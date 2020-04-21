@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Shadowrun Dragonfall Fr\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2015-05-27 13:44+0100\n"
-"PO-Revision-Date: 2020-04-07 03:05+0200\n"
+"PO-Revision-Date: 2020-04-21 15:49+0200\n"
 "Language-Team: HawK-EyE\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -39153,7 +39153,7 @@ msgstr "T'as vu quelque chose qui t'interresse?"
 
 #: /data/convos/52abb7126636619429005443.convo:ConversationNode:text
 msgid "Hello... ah, welcome back, $(l.sir). What can I do for you?"
-msgstr "Bonjour... ah, ravi de vous revoir, $(l.sir). Que puis-je faire pour vous?"
+msgstr "Bonjour... ah, ravi de vous revoir, $(l.sir). Que puis-je faire pour vous ?"
 
 #: /data/convos/528411fd30303164170012aa.convo:ConversationNode:text
 msgid ""
@@ -39257,7 +39257,7 @@ msgid ""
 "\n"
 "And I have cash, I totally do! It's up in my room, but you guys won't let me up there to get it!"
 msgstr ""
-"Maaaais j'en ai besoin, Kroner! Allez!\n"
+"Maaaais j'en ai besoin, Kroner ! Allez !\n"
 "\n"
 "{{GM}}Ses mots sortent en un gémissement désespéré. Peau pale, yeux caves, et une lèvre tremblotante sont tous les symptômes du manque.{{/GM}}\n"
 "\n"
@@ -39275,7 +39275,7 @@ msgstr ""
 
 #: /data/convos/5260338a63613410230047f5.convo:ConversationNode:text
 msgid "But... but that was all I had! And I... you know... I have to get right. Soon."
-msgstr "Mais... mais c'est tout ce que j'ai! Et je... tu sais... Je dois me défoncer. Bientôt."
+msgstr "Mais... mais c'est tout ce que j'ai ! Et je... tu sais... Je dois me défoncer. Bientôt."
 
 #: /data/convos/5260338a63613410230047f5.convo:ConversationNode:text
 msgid ""
@@ -39295,7 +39295,7 @@ msgid ""
 "\n"
 "C'mon, Kroner, you've got to be fucking kidding me..."
 msgstr ""
-"Services?\n"
+"Services ?\n"
 "\n"
 "{{GM}}La compréhension apparaît lentement sur le visage de la jeune femme. La colère passe dans ses yeux.{{/GM}}\n"
 "\n"
@@ -39909,7 +39909,7 @@ msgid ""
 msgstr ""
 "Je n'arrivais pas à me convaincre d'ouvrir cette porte. Je ne pouvais pas mettre en danger ma famille comme ça. \n"
 "\n"
-"Pas pour elle. Ni pour quiconque"
+"Pas pour elle. Ni pour quiconque."
 
 #: /data/convos/5266f911663661b825003110.convo:ConversationNode:text
 msgid "Thank you, sir, for taking the time to speak with us. "
@@ -49943,9 +49943,11 @@ msgid ""
 "\n"
 "There's no cover. Just go on in and get your fix."
 msgstr ""
-"{{GM}}Il lève les yeux, vous inspecte rapidement, et soupire.{{/GM}}\n"
+"{{GM}}Il lève les yeux, vous donne un bref aperçu et soupire.{{/GM}}\n"
 "\n"
-"Bienvenue au Das Kesselhaus, subissant un changement de direction. Encore une fois."
+"Bienvenue au Das Kesselhaus, désormais placé sous une nouvelle direction. Encore une fois.\n"
+"\n"
+"Il n'y a rien à cacher. Entrez et prenez votre dose."
 
 #: /data/convos/525c39db6636611c07003b3b.convo:ConversationNode:text
 msgid ""
@@ -49955,15 +49957,15 @@ msgid ""
 "\n"
 "Just play nice, or you'll meet Herr Zapp. "
 msgstr ""
-"C'est Kroner au bar là-bas. Il s'occupera de vous.\n"
+"Kroner est au bar là-bas. Il s'occupera de vous.\n"
 "\n"
-"{{GM}}Il replonge le nez dans sa bande dessinée tout en tapant un pouce charnue sur le plastique noir en bandoulière de sa ceinture. Un pistolet paralysant haute puissance.\n"
+"{{GM}}Il replonge le nez dans sa bande dessinée tout en tapant un pouce charnue sur le plastique noir en bandoulière de sa ceinture. Un pistolet paralysant haute puissance.{{/GM}}\n"
 "\n"
-"Restez cool, ou vous ferez la rencontre de Herr Zapp."
+"Restez cool, ou vous ferez la rencontre de Herr Zapp. "
 
 #: /data/convos/525c39db6636611c07003b3b.convo:ConversationNode:text
 msgid "Have fun. "
-msgstr "Amusez-vous bien."
+msgstr "Amusez-vous bien. "
 
 #: /data/convos/525c39db6636611c07003b3b.convo:ConversationLink:responsetext
 msgid "I'm looking for someone. Maybe you know him."
@@ -57843,7 +57845,6 @@ msgid "Yes. I have come to the same conclusion."
 msgstr "Oui. Je suis venu à la même conclusion."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "{{GM}}He turns to stare at you.{{/GM}}\n"
 "\n"
@@ -57851,20 +57852,21 @@ msgid ""
 "\n"
 "A great many tragic events have transpired in the past year, yes. But to pin them all on *our* actions without a shred of supporting evidence is both narcissistic and ridiculous."
 msgstr ""
-"{{GM}} Il se tourne vers vous regarder. {{/GM}}\n"
-"You're corrélation de la confusion avec la causalité\n"
-", $(l.name). Une erreur enfantine ... motivé, sans aucun doute, par des sentiments latents de culpabilité sur la mort de vos amis.\n"
-"\\nA grand nombre d'événements tragiques ont transpiré dans la dernière année, oui. Mais pour tous épingler sur nos * * actions sans l'ombre d'une preuve à l'appui est à la fois narcissique et ridicule."
+"{{GM}}Il se tourne pour vous fixer.{{/GM}}\n"
+"\n"
+"Vous confondez corrélation et causalité, $(l.name). Une erreur enfantine... motivée, sans doute, par des sentiments latents de culpabilité concernant la mort de vos amis.\n"
+"\n"
+"Un grand nombre d'événements tragiques ont eu lieu au cours de l'année écoulée, oui. Mais les mettre tous sur le dos de *nos* actions sans la moindre preuve à l'appui est à la fois narcissique et ridicule."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "{{GM}}He turns to study his terminal, frowning.{{/GM}}\n"
 "\n"
 "Get your head in the game, $(l.name), and drop the notion that what's happening is all about you."
 msgstr ""
-"{{GM}} Il se tourne pour étudier son terminal, fronçant les sourcils. {{/GM}}\n"
-"\\nget votre tête dans le jeu, $(l.name), et déposer l'idée que ce qui se passe est tout de vous."
+"{{GM}}Il se tourne pour étudier son terminal, fronçant les sourcils.{{/GM}}\n"
+"\n"
+"Reprenez vos esprits, $(l.name), et laissez tomber l'idée que ce qui se passe ne concerne que vous."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationLink:responsetext
 #: /data/convos/52c07a48616136f411002aef.convo:ConversationNode:text
@@ -57873,42 +57875,38 @@ msgid "If you say so."
 msgstr "Si vous le dites."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationLink:responsetext
-#, fuzzy
 msgid "All right then, go ahead. Tell me what *you* think is happening."
-msgstr "Très bien, alors, allez-y. Dites-moi ce que * vous * pensez qui se passe."
+msgstr "Très bien, alors, allez-y. Dites-moi ce que *vous* pensez qui se passe."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationLink:responsetext
-#, fuzzy
 msgid "I'm not being ridiculous - you're in denial."
 msgstr "Je ne suis pas ridicule - vous êtes dans le déni."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid "I do. And I will tell you what I think is happening, and what I think that we must do."
-msgstr "Je fais. Et je vais vous dire ce que je pense qui se passe, et ce que je pense que nous devons faire."
+msgstr "C'est ce que je fais. Et je vais vous dire ce que je pense qu'il se passe, et ce que je pense que nous devons faire."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "We are looking at a natural - or, if you prefer, *paranatural* - catastrophe. Something has thrown off the balance between magic and reality.\n"
 "\n"
 "The magical background count of the world is rising, and as the Earth becomes more and more mana-rich, we're seeing increasingly devastating results."
 msgstr ""
-"Nous envisageons un naturel - ou, si vous préférez, * paranatural * - catastrophe. Quelque chose a jeté l'équilibre entre la magie et la réalité.\n"
-"\\nLe comptage de fond magique du monde est en hausse, et que la Terre devient de plus en plus de mana riche, nous voyons des résultats de plus en plus dévastateurs."
+"Il s'agit d'une catastrophe naturelle - ou, si vous préférez, *paranaturelle* -. Quelque chose a perturbé l'équilibre entre la magie et la réalité.\n"
+"\n"
+"Le nombre de lieux magiques augmente dans le monde, et comme la Terre devient de plus en plus riche en mana, nous constatons des résultats de plus en plus dévastateurs."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "Very well, $(l.name).\n"
 "\n"
 "I will."
 msgstr ""
 "Très bien, $(l.name).\n"
-"\\nI."
+"\n"
+"Je m'en souviendrais."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "{{GM}}He scoffs.{{/GM}}\n"
 "\n"
@@ -57916,67 +57914,63 @@ msgid ""
 "\n"
 "I will give you an alternative theory to entertain."
 msgstr ""
-"{{GM}} Il se moque. {{/GM}}\n"
-"\\nStubborn comme un bœuf, tout comme Audran.\n"
-"\\nJe vous donnera une théorie alternative pour divertir."
+"{{GM}}Il se moque.{{/GM}}\n"
+"\n"
+"Têtu comme un bœuf, comme Audran.\n"
+"\n"
+"Je vais vous donner une théorie alternative pour vous divertir."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid "And nor do I... not exactly, at least. But I can make an educated guess."
-msgstr "Et ni je ... pas exactement, au moins. Mais je peux faire une supposition éclairée."
+msgstr "Et moi non plus... pas exactement, du moins. Mais je peux émettre une hypothèse raisonnable."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "We are looking at a natural - or, if you prefer, paranatural - catastrophe. Something has thrown off the balance between magic and reality.\n"
 "\n"
 "The magical background count of the world is rising, and as the Earth becomes more and more mana-rich, we're seeing increasingly devastating results."
 msgstr ""
-"Nous envisageons un naturel - ou, si vous préférez, paranatural - catastrophe. Quelque chose a jeté l'équilibre entre la magie et la réalité.\n"
-"\\nLe comptage de fond magique du monde est en hausse, et que la Terre devient de plus en plus de mana riche, nous voyons des résultats de plus en plus dévastateurs."
+"Il s'agit d'une catastrophe naturelle - ou, si vous préférez, paranaturelle -. Quelque chose a perturbé l'équilibre entre la magie et la réalité.\n"
+"\n"
+"Le nombre de lieux magiques augmente dans le monde, et comme la Terre devient de plus en plus riche en mana, nous constatons des résultats de plus en plus dévastateurs."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "Paranatural disasters, like the mana rift that consumed Sydney. Widespread madness. And most terribly, the appearance of dangerous new paranormal life-forms.\n"
 "\n"
 "Predators that couldn't survive in mana-poor environments are flooding into our world. And as the mana level continues to rise, larger and more dangerous things are appearing."
 msgstr ""
-"catastrophes Paranatural, comme la faille de mana qui a consommé Sydney. la folie généralisée. Et le plus terrible, l'apparition de nouvelles formes de vie paranormaux dangereuses.\n"
-"\\nPredators qui ne pouvait pas survivre dans des environnements de mana pauvres inondent dans notre monde. Et comme le niveau de mana continue d'augmenter, les choses plus grandes et plus dangereuses apparaissent."
+"Des catastrophes paranaturelles, comme la brèche de mana qui a consumé Sydney. Une folie généralisée. Et plus terrible encore, l'apparition de nouvelles formes de vie paranormales dangereuses.\n"
+"\n"
+"Les prédateurs qui ne pouvaient pas survivre dans des environnements pauvres en mana inondent notre monde. Et comme le niveau de mana continue d'augmenter, des choses plus grandes et plus dangereuses apparaissent."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid "In order to solve the problem, we need to find a way to plug the leak. But we have a more immediate concern: the creatures that are invading our world are growing larger and more dangerous at an exponential rate."
-msgstr "Afin de résoudre le problème, nous avons besoin de trouver un moyen de colmater la fuite. Mais nous avons une préoccupation plus immédiate: les créatures qui envahissent notre monde sont de plus en plus grand et plus dangereux à un rythme exponentiel."
+msgstr "Afin de résoudre le problème, nous devons trouver un moyen de colmater la fuite. Mais nous avons une préoccupation plus immédiate : les créatures qui envahissent notre monde deviennent plus grandes et plus dangereuses à un rythme exponentiel."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "Our first priority must be finding a way to combat these things. \n"
 "\n"
 "*Then* we tackle the long-term challenge of staunching the tide of mana that is flowing into the world."
 msgstr ""
-"Notre première priorité doit être de trouver un moyen de lutter contre ces choses.\n"
-"\\n * Ensuite * nous abordons le défi à long terme de la marée de étancher mana qui circule dans le monde."
+"Notre première priorité doit être de trouver un moyen de combattre ces choses. \n"
+"\n"
+"*Ensuite*, nous nous attaquerons au défi à long terme qui consiste à endiguer la marée de mana qui déferle sur le monde."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationLink:responsetext
-#, fuzzy
 msgid "All right, let's talk about killing these things. What's our best option?"
-msgstr "Très bien, nous allons parler de tuer ces choses. Quelle est notre meilleure option?"
+msgstr "Très bien, parlons de tuer ces choses. Quelle est notre meilleure option ?"
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationLink:responsetext
-#, fuzzy
 msgid "Give me a big enough gun, and I can kill just about anything."
-msgstr "Donnez-moi un assez grand fusil, et je peux tuer à peu près tout."
+msgstr "Donnez-moi un fusil assez gros, et je peux tuer à peu près n'importe quoi."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationLink:responsetext
-#, fuzzy
 msgid "These things are magical in nature. Seems to me that we need to find a magical solution."
-msgstr "Ces choses sont magiques dans la nature. Il me semble que nous avons besoin de trouver une solution magique."
+msgstr "Ces choses sont de nature magique. Il me semble que nous devons trouver une solution magique."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "Conventional weapons haven't done much to hurt them, I'm afraid. Even the small ones have shown an extraordinary resilience to physical damage, and bigger ones that have been popping up are nigh unkillable. There was an amoeboid thing with many tongues terrorizing the skies above Buenos Aires... they destroyed half the city trying to bring it down.\n"
 "\n"
@@ -57984,42 +57978,41 @@ msgid ""
 "\n"
 "Bad business."
 msgstr ""
-"Les armes conventionnelles ont pas fait beaucoup pour leur faire du mal, je le crains. Même les petits ont montré une extraordinaire résistance aux dommages physiques, et plus grands qui ont été surgissent sont presque invulnérable. Il y avait une chose amoeboid avec de nombreuses langues terrorisant les cieux au-dessus de Buenos Aires ... ils ont détruit la moitié de la ville en essayant de le ramener.\n"
-"\\n {{GM}} Il secoue la tête. {{/GM}}\n"
-"\\nBAD affaires."
+"Les armes conventionnelles n'ont pas fait grand-chose pour les blesser, j'en ai peur. Même les plus petites ont fait preuve d'une extraordinaire résistance aux dommages physiques, et les plus grosses qui ont fait leur apparition sont pratiquement inutilisables. Il y avait une chose amiboïde avec de nombreuses langues qui terrorisait le ciel au-dessus de Buenos Aires... ils ont détruit la moitié de la ville en essayant de la faire tomber.\n"
+"\n"
+"{{GM}}Il secoue la tête.{{/GM}}\n"
+"\n"
+"Sale affaire."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "Magic might work better, but as the global background count rises, it will become less and less reliable as a solution.\n"
 "\n"
 "We need to find something else, and we need to find it fast."
 msgstr ""
-"Magie pourrait mieux fonctionner, mais comme le comptage de fond mondiale augmente, il deviendra de moins en moins fiable comme une solution.\n"
-"\\nNous besoin de trouver quelque chose d'autre, et nous avons besoin de le trouver rapidement."
+"La magie pourrait mieux fonctionner, mais à mesure que le nombre de cas augmente, elle devient de moins en moins fiable comme solution.\n"
+"\n"
+"Nous devons trouver autre chose, et vite."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "{{GM}}He lights another cigarette, musing.{{/GM}}\n"
 "\n"
 "Maybe a biological control could work? Perhaps a natural enemy could be found to fight these things... or, at the very least, to buy us some time."
 msgstr ""
-"{{GM}} Il allume une autre cigarette, rêvant. {{/GM}}\n"
-"\\nmaybe un contrôle biologique pourrait fonctionner? Peut-être un ennemi naturel n'a pu être trouvée pour lutter contre ces choses ... ou, à tout le moins, de nous acheter un certain temps."
+"{{GM}}Il allume une autre cigarette, en rêvassant.{{/GM}}\n"
+"\n"
+"Peut-être qu'un contrôle biologique pourrait fonctionner ? Peut-être pourrait-on trouver un ennemi naturel pour lutter contre ces choses... ou, tout au moins, pour gagner du temps."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationLink:responsetext
-#, fuzzy
 msgid "What about germ warfare? You did it with Panacea; maybe you could do it again?"
-msgstr "Qu'en est-il la guerre bactériologique? Vous l'avez fait avec Panacea; peut-être vous pourriez le faire à nouveau?"
+msgstr "Qu'en est-il de la guerre bactériologique ? Vous l'avez fait avec Panacée ; peut-être pourriez-vous la refaire ?"
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationLink:responsetext
-#, fuzzy
 msgid "Anything capable of killing one of these things would also be dangerous to us, wouldn't it?"
-msgstr "Tout capable de tuer une de ces choses serait aussi dangereux pour nous, ne serait-il?"
+msgstr "Tout ce qui pourrait tuer l'une de ces choses serait également dangereux pour nous, n'est-ce pas ?"
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "{{GM}}He shakes his head.{{/GM}}\n"
 "\n"
@@ -58027,22 +58020,23 @@ msgid ""
 "\n"
 "Besides which, the physiology of these creatures is so alien that I wouldn't know where to begin."
 msgstr ""
-"{{GM}} Il secoue la tête. {{/GM}}\n"
-"\\nAucune. Il m'a fallu plus de quarante ans pour développer Panacea, et je serai la chance de vivre encore six mois.\n"
-"\\ qui renferme également, la physiologie de ces créatures est si étranger que je ne sais pas où commencer."
+"{{GM}}Il secoue la tête.{{/GM}}\n"
+"\n"
+"Non. Il m'a fallu plus de quarante ans pour développer Panacée, et j'aurai la chance de vivre encore six mois.\n"
+"\n"
+"De plus, la physiologie de ces créatures est si étrange que je ne saurais pas par où commencer."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "{{GM}}He stubs out his cigarette and grabs another with a shaking hand. Lighting it, he eagerly sucks in the smoke.{{/GM}}\n"
 "\n"
 "What we need is something powerful enough to keep these things at bay, but intelligent enough to be capable of reason."
 msgstr ""
-"{{GM}} Il écrase sa cigarette et attrape une autre d'une main tremblante. Lighting, il suce avidement dans la fumée. {{/GM}}\n"
-"\\nNouveautés nous avons besoin est quelque chose d'assez puissant pour garder ces choses à distance, mais assez intelligent pour être capable de raison."
+"{{GM}}Il sort sa cigarette et en prend une autre en serrant la main. Il l'allume et aspire la fumée avec impatience.{{/GM}}\n"
+"\n"
+"Ce dont nous avons besoin, c'est de quelque chose d'assez puissant pour tenir ces choses à distance, mais d'assez intelligent pour être capable de raisonner."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "Yes, there is that.\n"
 "\n"
@@ -58050,17 +58044,17 @@ msgid ""
 "\n"
 "What we need is something powerful enough to keep these things at bay, but intelligent enough to be capable of reason."
 msgstr ""
-"Oui, il y a cela.\n"
-"\\n {{GM}} Il écrase sa cigarette et attrape une autre d'une main tremblante. Lighting, il suce avidement dans la fumée. {{/GM}}\n"
-"\\nNouveautés nous avons besoin est quelque chose d'assez puissant pour garder ces choses à distance, mais assez intelligent pour être capable de raison."
+"Oui, il y a ça aussi.\n"
+"\n"
+"{{GM}}Il sort sa cigarette et en prend une autre en serrant la main. Il l'allume et aspire la fumée avec impatience.{{/GM}}\n"
+"\n"
+"Ce dont nous avons besoin, c'est de quelque chose d'assez puissant pour tenir ces choses à distance, mais d'assez intelligent pour être capable de raisonner."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationLink:responsetext
-#, fuzzy
 msgid "...You mean, like a dragon?"
-msgstr "... Vous voulez dire, comme un dragon?"
+msgstr "…Vous voulez dire, comme un dragon ?"
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "Yes.\n"
 "\n"
@@ -58069,11 +58063,12 @@ msgid ""
 "The cigarette drops from his lip and falls to the floor.{{/GM}}"
 msgstr ""
 "Oui.\n"
-"\\n {{GM}} Vauclair reste là pendant un moment, clignotant. Puis son corps frêle commence à trembler.\n"
-"\\nLe cigarette tombe de sa lèvre et tombe au sol. {{/GM}}"
+"\n"
+"{{GM}}Vauclair reste là un instant, clignant des yeux. Puis son corps frêle se met à trembler.\n"
+"\n"
+"La cigarette tombe de sa lèvre et tombe sur le sol.{{/GM}}"
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "{{GM}}Saucer-eyed, he covers his mouth with a withered hand.{{/GM}}\n"
 "\n"
@@ -58081,77 +58076,71 @@ msgid ""
 "\n"
 "*I* did this."
 msgstr ""
-"{{GM}} Saucer yeux, il couvre sa bouche avec une main desséchée. {{/GM}}\n"
-"\\noh, Dieu. Nous l'avons fait.\n"
-"\\n * I * a fait cela."
+"{{GM}}Il couvre sa bouche avec une main flétrie.{{/GM}}\n"
+"\n"
+"Oh, mon Dieu. On a fait ça.\n"
+"\n"
+"*J'ai* fait ça."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "He leans forward, bracing himself against the computer terminal in front of him.\n"
 "\n"
 "He gulps down air in short, panicked breaths."
 msgstr ""
-"Il se penche en avant, se préparant contre le terminal d'ordinateur en face de lui.\n"
-"\\nhe ingurgite air dans un souffle court et paniqués."
+"Il se penche vers l'avant, en se plaçant contre le terminal informatique qui se trouve devant lui.\n"
+"\n"
+"Il avale de l'air en prenant de courtes respirations de panique."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationLink:responsetext
-#, fuzzy
 msgid "Told you so, Doc. Who's a narcissist now?"
-msgstr "vous l'a dit, Doc. Qui est un narcissique maintenant?"
+msgstr "Je vous l'avais dit, Doc. Qui est narcissique maintenant ?"
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationLink:responsetext
-#, fuzzy
 msgid "You okay, Doc?"
-msgstr "Ça va bien, Doc?"
+msgstr "Vous allez bien, Doc ?"
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationLink:responsetext
-#, fuzzy
 msgid "Hang on. How is this your fault? I don't see it."
-msgstr "Attendre. Comment est-ce votre faute? Je ne le vois pas."
+msgstr "Attendez. En quoi est-ce votre faute ? Je ne vois pas."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationLink:responsetext
-#, fuzzy
 msgid "Breathe, Vauclair. You still have a world to save."
 msgstr "Respirez, Vauclair. Vous avez toujours un monde à sauver."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "Vauclair stands there, leaning on his console, his eyes bulging. His teeth grind.\n"
 "\n"
 "Finally, he raises his head to look you in the eye."
 msgstr ""
-"Vauclair est là, appuyé sur sa console, ses yeux exorbités. Ses dents grincent.\n"
-"\\nFinally, il lève la tête pour vous regarder dans les yeux."
+"Vauclair se tient là, appuyé sur sa console, les yeux gonflés. Ses dents grincent.\n"
+"\n"
+"Enfin, il lève la tête pour vous regarder dans les yeux."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "Killing the dragons... it must have thrown the world out of balance somehow. But how... how was I to know? There were no signs, no indications... there was *nothing!*\n"
 "\n"
 "What I did was *right!*"
 msgstr ""
-"Tuer les dragons ... il doit avoir jeté le monde hors de l'équilibre en quelque sorte. Mais comment ... comment pouvais-je savoir? Il n'y avait aucun signe, aucune indication ... il n'y avait rien *! *\n"
-"\\nNouveautés je l'ai eu raison *! *"
+"Tuer les dragons... cela a dû déséquilibrer le monde d'une manière ou d'une autre. Mais comment... comment pouvais-je le savoir ? Il n'y avait aucun signe, aucune indication... il n'y avait *rien* !\n"
+"\n"
+"Ce que j'ai fait était *bien* !"
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationLink:responsetext
-#, fuzzy
 msgid "It looked that way to me, too, Doctor. "
-msgstr "Il avait l'air de cette façon à moi aussi, Docteur. "
+msgstr "C'est ce qui m'a semblé aussi, docteur. "
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationLink:responsetext
-#, fuzzy
 msgid "The evidence would argue otherwise."
-msgstr "La preuve serait prétendre le contraire."
+msgstr "Les preuves démontreraient le contraire."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationLink:responsetext
-#, fuzzy
 msgid "If by \"right\" you mean \"the worst thing you possibly could have done,\" then yes."
-msgstr "Si par\\ 'droite ' vous voulez dire\\ 'la pire chose que vous éventuellement aurait pu le faire, ' alors oui."
+msgstr "Si par \"bien\" vous entendez \"la pire chose que vous auriez pu faire\", alors oui."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "...But it wasn't right, was it?\n"
 "\n"
@@ -58159,12 +58148,13 @@ msgid ""
 "\n"
 "I acted without considering all of the variables... didn't even consider that such variables could exist! I was *blind!*"
 msgstr ""
-"... Mais il n'a pas droit, était-il?\n"
-"\\n {{GM}} Il regarde vers ses mains tremblantes. {{/GM}}\n"
-"\\nI a agi sans tenir compte de toutes les variables ... n'a même pas considéré que ces variables pourraient exister! J'étais aveugle!*"
+"…Mais ce n'était pas juste, n'est-ce pas ?\n"
+"\n"
+"{{GM}}Il fixe ses mains tremblantes.{{/GM}}\n"
+"\n"
+"J'ai agi sans tenir compte de toutes les variables... sans même considérer que de telles variables pouvaient exister ! J'étais *aveugle* !"
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "{{GM}}He holds his silence for a long while, struggling with himself.\n"
 "\n"
@@ -58172,72 +58162,67 @@ msgid ""
 "\n"
 "I was a fool."
 msgstr ""
-"{{GM}} Il tient son silence pendant un long moment, aux prises avec lui-même.\n"
-"\\nFinally, d'une voix calme rampe hors de lui. {{/GM}}\n"
-"\\nI était un imbécile."
+"{{GM}}Il garde le silence pendant un long moment, luttant contre lui-même.\n"
+"\n"
+"Finalement, une voix calme sort de lui.{{/GM}}\n"
+"\n"
+"J'étais un imbécile."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationLink:responsetext
-#, fuzzy
 msgid "This isn't your fault, Vauclair. You didn't know that this would happen - you *couldn't* have known."
-msgstr "Ce ne sont pas de votre faute, Vauclair. Vous ne saviez pas que cela se produirait - vous * ne pouvait pas * avoir connu."
+msgstr "Ce n'est pas votre faute, Vauclair. Vous ne saviez pas que cela arriverait - vous ne pouviez *pas* le savoir."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationLink:responsetext
-#, fuzzy
 msgid "Well, I'm convinced. You're right, Vauclair - this is your fault."
-msgstr "Eh bien, je suis convaincu. Vous avez raison, Vauclair - cela est votre faute."
+msgstr "J'en suis convaincu. Tu as raison, Vauclair - c'est ta faute."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationLink:responsetext
-#, fuzzy
 msgid "Maybe. But you can still turn this around."
-msgstr "Peut être. Mais vous pouvez toujours changer cela."
+msgstr "Peut-être. Mais vous pouvez encore renverser la situation."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "No. Not this, precisely. But when I rolled the dice with Panacea, I knew that there were risks.\n"
 "\n"
 "I must be prepared to accept the consequences. To own them. And so I do."
 msgstr ""
-"Non, pas cela, précisément. Mais quand je roulais les dés avec Panacea, je savais qu'il y avait des risques.\n"
-"\\nJe doit être prêt à accepter les conséquences. Pour les posséder. Et donc je fais."
+"Non. Pas cela, précisément. Mais quand j'ai lancé les dés avec Panacée, je savais qu'il y avait des risques.\n"
+"\n"
+"Je dois être prêt à en accepter les conséquences. A les assumer. Et c'est ce que je fais."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "Vauclair opens his desk drawer and reaches in with both hands. When he pulls them back out, you see the object that he's holding: a vintage Luger handgun.\n"
 "\n"
 "Gingerly, he grips it in his right hand and raises it to his temple."
 msgstr ""
-"Vauclair ouvre le tiroir de son bureau et atteint avec les deux mains. Quand il les tire en arrière, vous voyez l'objet qu'il tient:. Une arme de poing Luger cru\n"
-"\\nGingerly, il la saisit dans sa main droite et l'élève dans son temple."
+"Vauclair ouvre le tiroir de son bureau et y met les deux mains. Lorsqu'il les retire, vous voyez l'objet qu'il tient : un pistolet Luger d'époque.\n"
+"\n"
+"Avec précaution, il le prend dans sa main droite et le soulève jusqu'à sa tempe."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "It was a pleasure working with you, $(l.name). I'm sorry that I asked you to come all this way for nothing.\n"
 "\n"
 "Now turn away, if you please."
 msgstr ""
-"Ce fut un plaisir de travailler avec vous, $(l.name). Je suis désolé que je vous ai demandé de venir tout ce chemin pour rien.\n"
-"\\nnow détourne, si vous s'il vous plaît."
+"Ce fut un plaisir de travailler avec vous, $(l.name). Je suis désolé de vous avoir demandé de faire tout ce chemin pour rien.\n"
+"\n"
+"Maintenant, partez, s'il vous plaît."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationLink:responsetext
-#, fuzzy
 msgid "{{GM}}Attempt to knock the gun out of his hand.{{/GM}}"
-msgstr "{{GM}} Tentative de frapper l'arme de sa main. {{/GM}}"
+msgstr "{{GM}}Tentative de lui arracher l'arme des mains.{{/GM}}"
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationLink:responsetext
-#, fuzzy
 msgid "{{GM}}Turn away.{{/GM}} Godspeed, Doctor."
-msgstr "{{GM}} Détournez. {{/GM}} Godspeed, Docteur."
+msgstr "{{GM}}Partir.{{/GM}} Bonne chance, docteur."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationLink:responsetext
-#, fuzzy
 msgid "{{GM}}Refuse.{{/GM}} No, I won't! Don't do it, Vauclair... you saved the world once. You can do it again!"
-msgstr "{{GM}} Refuser. {{/GM}} Non, je ne veux pas! Ne pas le faire, Vauclair ... vous a sauvé le monde une fois. Vous pouvez le faire à nouveau!"
+msgstr "{{GM}}Refuser.{{/GM}} Non, je ne le ferai pas ! Ne faites pas ça, Vauclair... vous avez sauvé le monde une fois. Vous pouvez le refaire !"
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "The instant you begin to move, the old man's finger jerks the trigger.\n"
 "\n"
@@ -58245,22 +58230,23 @@ msgid ""
 "\n"
 "And then, all at once, it speeds up again, and Dr. Adrian Vauclair's body crumples to the floor."
 msgstr ""
-"L'instant où vous commencez à bouger, le doigt du vieil homme jerks la gâchette\n"
-"\\nPour Un moment -. Rien de plus qu'une fraction de seconde, vraiment - vous pouvez lire la peur et la douleur sur le visage de Vauclair. Le temps semble ralentir.\n"
-"\\nEt puis, tout à coup, il accélère à nouveau, et le corps du Dr Adrian Vauclair froisse au sol."
+"A l'instant où vous commencez à bouger, le doigt du vieil homme appuie sur la gâchette.\n"
+"\n"
+"Pendant un instant - rien de plus qu'une fraction de seconde, en fait - on peut lire la peur et le chagrin sur le visage de Vauclair. Le temps semble ralentir.\n"
+"\n"
+"Et puis, d'un seul coup, il s'accélère à nouveau, et le corps du Dr Adrian Vauclair s'effondre sur le sol."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "You turn away.\n"
 "\n"
 "Seconds later, you hear the roar of the Luger, and the dull smack of a body crumpling to the floor."
 msgstr ""
-"Vous détournez.\n"
-"\\nSeconds plus tard, vous entendez le rugissement du Luger, et smack sourd d'un corps froissant au sol."
+"Vous vous détournez.\n"
+"\n"
+"Quelques secondes plus tard, vous entendez le rugissement du Luger et le bruit sourd d'un corps qui s'effondre sur le sol."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "\"Saved the world.\" Funny.\n"
 "\n"
@@ -58268,12 +58254,13 @@ msgid ""
 "\n"
 "I didn't save the world, $(l.name). I damned it."
 msgstr ""
-"\\ 'Sauvés le monde. ' Drôle.\n"
-"\\n {{GM}} Il sourit faiblement à vous, mais il y a des larmes coulant de ses yeux. {{/GM}}\n"
-"\\nJe n'a pas sauvé le monde , $(l.name). Je damné il."
+"\"Sauvé le monde\". C'est drôle.\n"
+"\n"
+"{{GM}}Il vous sourit faiblement, mais des larmes coulent de ses yeux.{{/GM}}\n"
+"\n"
+"Je n'ai pas sauvé le monde, $(l.name). Je l'ai maudit."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "At least I know that, when I arrive in Hell, I'll be in good company.\n"
 "\n"
@@ -58281,12 +58268,13 @@ msgid ""
 "\n"
 "I'll see you soon, Hermie."
 msgstr ""
-"Au moins, je sais que, quand je suis arrivé en enfer, je serai en bonne compagnie.\n"
-"\\n {{GM}} Son doigt se resserre sur la gâchette. Le souffle attrape dans sa gorge. {{/GM}}\n"
-"\\nI'll vous voir bientôt, Hermie."
+"Au moins, je sais que, lorsque j'arriverai en enfer, je serai en bonne compagnie.\n"
+"\n"
+"{{GM}}Son doigt serre sur la gâchette. La respiration se fait dans sa gorge.{{/GM}}\n"
+"\n"
+"A bientôt, Hermie."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "{{GM}}He smirks at you, but his hands are still trembling.{{/GM}}\n"
 "\n"
@@ -58294,12 +58282,13 @@ msgid ""
 "\n"
 "Well, the joke is on you. I've already accepted the consequences of my actions. I own them; they are mine to atone for, and mine alone."
 msgstr ""
-"{{GM}} Il ricane à vous, mais ses mains tremblent encore. {{/GM}}\n"
-"\\nYou're essayant d'obtenir sous ma peau. Pour frotter mon nez dans cette, oui?\n"
-"\\nwell, la plaisanterie est sur vous. Je l'ai déjà accepté les conséquences de mes actions. Je les possède; ils sont les miens pour expier, et le mien seul."
+"{{GM}}Il vous sourit, mais ses mains tremblent encore.{{/GM}}\n"
+"\n"
+"Vous essayez de me mettre hors de moi. De me mettre le nez là-dedans, c'est ça ?\n"
+"\n"
+"Eh bien, la plaisanterie est pour vous. J'ai déjà accepté les conséquences de mes actes. Elles m'appartiennent ; c'est à moi de les expier, et à moi seul."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "{{GM}}He shakes his head sadly.{{/GM}}\n"
 "\n"
@@ -58307,42 +58296,43 @@ msgid ""
 "\n"
 "There is no \"fixing\" this. I can only atone for it. And so I shall."
 msgstr ""
-"{{GM}} Il secoue tristement la tête. {{/GM}}\n"
-"\\nNothing peut faire de ce droit. Rien du tout.\n"
-"\\nIl est pas\\ 'fixation ' cela. Je ne peux expier. Et je le ferai."
+"{{GM}}Il secoue la tête tristement.{{/GM}}\n"
+"\n"
+"Rien ne peut arranger les choses. Rien du tout.\n"
+"\n"
+"On ne peut pas \"réparer\" cela. Je ne peux qu'expier. Et c'est ce que je vais faire."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "{{GM}}He blinks up at you.{{/GM}}\n"
 "\n"
 "It would, wouldn't it?"
 msgstr ""
-"{{GM}} Il clignote vers vous. {{/GM}}\n"
-"\\nIl serait, non?"
+"{{GM}}Il cligne des yeux.{{/GM}}\n"
+"\n"
+"N'est-ce pas ?"
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "{{GM}}He stares down at his trembling hands.{{/GM}}\n"
 "\n"
 "I acted without considering all of the variables... didn't even consider that such variables could exist! I was *blind!*"
 msgstr ""
-"{{GM}} Il regarde vers ses mains tremblantes. {{/GM}}\n"
-"\\nI a agi sans tenir compte de toutes les variables ... n'a même pas considéré que ces variables pourraient exister! J'étais aveugle!*"
+"{{GM}}Il fixe ses mains tremblantes.{{/GM}}\n"
+"\n"
+"J'ai agi sans tenir compte de toutes les variables... sans même considérer que de telles variables pouvaient exister ! J'étais *aveugle* !"
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "{{GM}}He spits his response out at you, his eyes burning.{{/GM}}\n"
 "\n"
 "Lay blame if you like. You were *with* me on this, shadowrunner."
 msgstr ""
-"{{GM}} Il crache sa réponse sur vous, ses yeux brûlants. {{/GM}}\n"
-"\\nLay blâmer si vous le souhaitez. Vous étiez * avec * moi sur ce, shadowrunner."
+"{{GM}}Il vous crache sa réponse, ses yeux brûlent.{{/GM}}\n"
+"\n"
+"Blâmez-les si vous voulez. Vous étiez avec *moi* sur ce coup, shadowrunner."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "{{GM}}He gulps in another deep, rattling breath. Calms himself. When he speaks again, his voice comes out in a wooden monotone.{{/GM}}\n"
 "\n"
@@ -58350,12 +58340,13 @@ msgid ""
 "\n"
 "I was *blind!*"
 msgstr ""
-"{{GM}} Il ingurgite dans un autre, râle profond. s'Apaise. Quand il parle de nouveau, sa voix sort d'une voix monotone en bois. {{/GM}}\n"
-"\\nVous sont tout à fait raison, cependant. J'agi sans tenir compte de toutes les variables ... n'a même pas considéré que ces variables pourraient exister!\n"
-"\\nI était * aveugle! *"
+"{{GM}}Il avale un autre souffle profond et bruyant. Il se calme. Quand il parle à nouveau, sa voix se fait monotone.{{/GM}}\n"
+"\n"
+"Mais vous avez tout à fait raison. J'ai agi sans tenir compte de toutes les variables… je n'ai même pas envisagé que de telles variables puissent exister !\n"
+"\n"
+"J'étais *aveugle* !"
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "{{GM}}He doesn't meet your eyes.{{/GM}}\n"
 "\n"
@@ -58363,23 +58354,23 @@ msgid ""
 "\n"
 "The dragons... they must have been keeping these things in check! And I *killed* them!"
 msgstr ""
-"{{GM}} Il ne répond pas à vos yeux. {{/GM}}\n"
-"\\nLes ... les dragons. Avez-vous * voyez pas? *\n"
-" dragons\n"
-"Les ... ils doivent avoir été tenu de ces choses en échec! Et je * tué * eux!"
+"{{GM}}Il ne vous regarde pas.{{/GM}}\n"
+"\n"
+"Les... les dragons. Vous ne les *voyez* pas ?\n"
+"\n"
+"Les dragons... ils ont dû garder ces choses sous contrôle ! Et je les ai *tués* !"
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "I admire your enthusiasm, but you're wrong about that. Conventional weapons haven't done much to hurt these things.\n"
 "\n"
 "Even the small ones have shown an extraordinary resilience to physical damage, and bigger ones that have been popping up are nigh unkillable."
 msgstr ""
-"J'admire votre enthousiasme, mais vous avez tort à ce sujet. Les armes conventionnelles ont pas fait beaucoup de mal à ces choses.\n"
-"\\nMême les petits ont montré une extraordinaire résistance aux dommages physiques, et plus grands qui ont été surgissent sont presque invulnérable."
+"J'admire votre enthousiasme, mais vous vous trompez. Les armes conventionnelles n'ont pas fait grand chose pour nuire à ces choses.\n"
+"\n"
+"Même les plus petits ont fait preuve d'une extraordinaire résistance aux dommages physiques, et les plus gros qui ont fait leur apparition sont pratiquement indestructibles."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "There was an amoeboid thing with many tongues terrorizing the skies above Buenos Aires... they tried to use helicopter gunships to shoot it down. They eventually succeeded, but not without destroying half of their own city in the process.\n"
 "\n"
@@ -58387,190 +58378,177 @@ msgid ""
 "\n"
 "Bad business."
 msgstr ""
-"Il y avait une chose amoeboid avec de nombreuses langues terrorisant les cieux au-dessus de Buenos Aires ... ils ont essayé d'utiliser des hélicoptères de combat pour tirer vers le bas. Ils ont finalement réussi, mais pas sans détruire la moitié de leur propre ville dans le processus.\n"
-"\\n {{GM}} Il secoue la tête. {{/GM}}\n"
-" affaires\n"
-"BAD."
+"Une amibe aux nombreuses langues terrorisait le ciel au-dessus de Buenos Aires... ils ont essayé d'utiliser des hélicoptères de combat pour l'abattre. Ils ont fini par réussir, mais non sans avoir détruit la moitié de leur propre ville dans le processus.\n"
+"\n"
+"{{GM}}Il secoue la tête.{{/GM}}\n"
+"\n"
+"Sale affaire."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "Magic might work in the short term, but as the global background count rises, it will become less and less reliable as a solution.\n"
 "\n"
 "We need a weapon that won't fail us before the job is done."
 msgstr ""
-"Magie pourrait fonctionner à court terme, mais comme le comptage de fond mondiale augmente, il deviendra de moins en moins fiable comme une solution.\n"
-"\\nNous besoin d'une arme qui ne nous manquera pas avant que le travail est fait."
+"La magie peut fonctionner à court terme, mais à mesure que le nombre de cas dans le monde augmentera, elle deviendra de moins en moins fiable comme solution.\n"
+"\n"
+"Nous avons besoin d'une arme qui ne nous fera pas défaut avant que le travail ne soit terminé."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "Unfortunately, conventional weapons haven't done much to hurt these creatures.\n"
 "\n"
 "Even the small ones have shown an extraordinary resilience to physical damage, and bigger ones that have been popping up are nigh unkillable."
 msgstr ""
-"Malheureusement, les armes conventionnelles ont pas fait beaucoup de mal à ces créatures.\n"
-"\\nMême les petits ont montré une extraordinaire résistance aux dommages physiques, et plus grands qui ont été surgissent sont presque invulnérable."
+"Malheureusement, les armes conventionnelles n'ont pas fait grand chose pour blesser ces créatures.\n"
+"\n"
+"Même les plus petits ont fait preuve d'une résistance extraordinaire aux dommages physiques, et les plus gros qui sont apparus sont pratiquement indestructibles."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationLink:responsetext
-#, fuzzy
 msgid "{{CC}}Charisma: 5{{/CC}} Why don't you go first, Doc?"
-msgstr "{{CC}} Charisma: 5 {{/CC}} Pourquoi tu ne vas pas le premier, Doc?"
+msgstr "{{CC}}Charisme : 5{{/CC}} Pourquoi ne pas commencer par vous, Doc ?"
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationLink:responsetext
-#, fuzzy
 msgid "Um. Things are bad, all right."
-msgstr "Um. Les choses vont mal, tout droit."
+msgstr "Hum. La situation est grave, d'accord."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "Yes... very well.\n"
 "\n"
 "Clearly, something has thrown off the balance between magic and reality."
 msgstr ""
-"Oui ...\n"
-"Clearly très bien.\n"
-", quelque chose a jeté l'équilibre entre la magie et la réalité."
+"Oui... d'accord.\n"
+"\n"
+"Il est clair que quelque chose a bouleversé l'équilibre entre la magie et la réalité."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationLink:responsetext
-#, fuzzy
 msgid "Clearly."
 msgstr "Clairement."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "The magical background count of the world is rising, and as the Earth becomes more and more mana-rich, we're seeing increasingly devastating results.\n"
 "\n"
 "Paranatural disasters like the mana rift that consumed Sydney. Widespread madness. And most terribly, the appearance of dangerous new paranormal lifeforms."
 msgstr ""
-"Le magique comptage de fond du monde augmente et que la Terre devient de plus en plus de mana riche, nous voyons des résultats de plus en plus dévastateurs. Catastrophes\n"
-"\\nParanatural comme le rift de mana qui a consommé Sydney. la folie généralisée. Et le plus terrible, l'apparition de nouvelles formes de vie dangereuses paranormaux."
+"Le nombre de lieux magiques dans le monde augmente, et à mesure que la Terre devient de plus en plus riche en mana, nous constatons des résultats de plus en plus dévastateurs.\n"
+"\n"
+"Des catastrophes paranaturelles comme la brèche dans le mana qui a consumé Sydney. Une folie généralisée. Et plus terrible encore, l'apparition de nouvelles formes de vie paranormales dangereuses."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "Predators that couldn't survive in mana-poor environments are flooding into our world.\n"
 "\n"
 "And as the mana level continues to rise, larger and more dangerous things are appearing."
 msgstr ""
-"Les prédateurs qui ne pourraient pas survivre dans des environnements de mana pauvres sont les inondations dans notre monde.\n"
-"\\nEt que le niveau de mana continue d'augmenter, les choses plus grandes et plus dangereuses apparaissent."
+"Les prédateurs qui n'ont pas pu survivre dans des environnements pauvres en hommes envahissent notre monde.\n"
+"\n"
+"Et comme le niveau de mana continue d'augmenter, des choses plus grandes et plus dangereuses apparaissent."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationLink:responsetext
-#, fuzzy
 msgid "Sounds about right. So how are we going to fix this?"
-msgstr "Parait à peu près juste. Alors, comment allons-nous résoudre ce problème?"
+msgstr "Cela semble juste. Alors comment allons-nous régler ce problème ?"
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "{{GM}}He stares at you.{{/GM}}\n"
 "\n"
 "You didn't read my research, did you?"
 msgstr ""
-"{{GM}} Il vous regarde. {{/GM}}\n"
-"\\nVous n'a pas lu mes recherches, vous avez fait?"
+"{{GM}}Il vous regarde.{{/GM}}\n"
+"\n"
+"Vous n'avez pas lu mes recherches, n'est-ce pas ?"
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationLink:responsetext
-#, fuzzy
 msgid "Look, Doc, I'm really not much of a researcher. Can't you just sum this stuff up for me?"
-msgstr "Regardez, Doc, je ne suis vraiment pas beaucoup d'un chercheur. Tu ne peux pas résumer ce genre de choses pour moi?"
+msgstr "Ecoutez, Doc, je ne suis vraiment pas un grand chercheur. Vous ne pouvez pas me résumer tout ça ?"
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationLink:responsetext
-#, fuzzy
 msgid "I skimmed over enough to get the drift. Bad things are happening, I get it. Let's move on."
-msgstr "J'écrémé plus assez pour obtenir la dérive. Les mauvaises choses se produisent, je comprends. Allons-nous en."
+msgstr "J'en ai écumé assez pour comprendre la situation. De sales choses se passent, j'ai compris. Passons à autre chose."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationLink:responsetext
-#, fuzzy
 msgid "Don't blow a gasket. I'll go read up."
-msgstr "Ne pas souffler un joint d'étanchéité. Je vais lire vers le haut."
+msgstr "Pas besoin d'en rajouter. Je vais aller lire ça."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid "I'd rather you read the notes. If you're going to help me, I need you fully informed."
-msgstr "Je préfère vous lire les notes. Si vous allez me aider, je dois vous pleinement informé."
+msgstr "Je préfère que vous lisiez les notes. Si vous voulez m'aider, j'ai besoin que vous soyez bien informé."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationLink:responsetext
-#, fuzzy
 msgid "I have better things to do with my time than run around reading old news clippings. Sum it up for me."
-msgstr "J'ai de meilleures choses à faire avec mon temps que de courir autour de la lecture de vieilles coupures de presse. Résumer pour moi."
+msgstr "J'ai mieux à faire de mon temps que de courir partout en lisant de vieilles coupures de presse. Résumez-moi tout cela."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationLink:responsetext
-#, fuzzy
 msgid "You win, Doc. I'll go read through your notes."
-msgstr "Vous gagnez, Doc. Je vais lire vos notes."
+msgstr "Vous gagnez, Doc. Je vais aller lire vos notes."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "{{GM}}He grits his teeth.{{/GM}}\n"
 "\n"
 "If you insist."
 msgstr ""
-"{{GM}} Il serre les dents. {{/GM}}\n"
-"\\nSi vous insistez."
+"{{GM}}Il grince des dents.{{/GM}}\n"
+"\n"
+"Si vous insistez."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid "The long and the short of it is, something has thrown off the balance between magic and reality."
-msgstr "Le long et le court, c'est, quelque chose a jeté l'équilibre entre la magie et la réalité."
+msgstr "Dans le long et le court terme, quelque chose a rompu l'équilibre entre la magie et la réalité."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationLink:responsetext
 msgid "Keep going."
 msgstr "Continuez."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "Good. Yes.\n"
 "\n"
 "That would be best."
 msgstr ""
 "Bien. Oui.\n"
-"\\nthat serait préférable."
+"\n"
+"Ce serait mieux."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "Be quick about it. No more foolishness.\n"
 "\n"
 "We don't have a lot of time."
 msgstr ""
-"Soyez rapide à ce sujet. Pas plus folie.\n"
-"\\nNous ne dispose pas de beaucoup de temps."
+"Faites vite. Et plus de bêtises.\n"
+"\n"
+"Nous n'avons pas beaucoup de temps."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "{{GM}}He shoots you an irritable glance.{{/GM}}\n"
 "\n"
 "Don't worry about me, I won't be keeling over anytime today. Now read up so that we can move on to talking about solutions."
 msgstr ""
-"{{GM}} Il vous tire un regard irritable. {{/GM}}\n"
-"\\ndon't vous soucier de moi, je ne serai pas chavirer à tout moment aujourd'hui. Maintenant lire afin que nous puissions passer à parler de solutions."
+"{{GM}}Il vous jette un regard irritable.{{/GM}}\n"
+"\n"
+"Ne vous inquiétez pas pour moi, je ne vais pas me laisser abattre aujourd'hui. Et maintenant, informez-vous pour que nous puissions passer à la recherche de solutions."
 
 #: /data/items/a2_agchemie-cccprojectdata.item:UIRep:name
-#, fuzzy
 msgid "Project Atlas Data"
-msgstr "Projet de données Atlas"
+msgstr "Données du Projet Atlas"
 
 #: /data/items/a2_agchemie-cccprojectdata.item:UIRep:description
-#, fuzzy
 msgid "Data on Project Atlas copied from the AGC computer systems."
-msgstr "Les données sur l'Atlas Project copiés à partir des systèmes informatiques AGC."
+msgstr "Données sur le projet Atlas copiées à partir des systèmes informatiques de l'AGC."
 
 #: /data/convos/528519976261640406004f03.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "A huge ork in ragged combat fatigues steps forward to meet you. He walks with the swollen bravado of a man who's used to getting what he wants.\n"
 "\n"
 "One of his meaty arms jerks up, hand held upright in the universal sign for \"stop.\" The other clutches a bulky assault rifle."
 msgstr ""
-"Un énorme ork en treillis de combat en haillons pas en avant pour vous rencontrer. Il marche avec la bravade gonflée d'un homme qui est utilisé pour obtenir ce qu'il veut.\n"
-"\\nUn de ses saccades d'armes de viande vers le haut, la main tenue debout dans le signe universel pour\\ 'arrêt. ' Les autres embrayages un fusil d'assaut encombrant."
+"Un énorme ork dans une armure déchiquetée par le combat fait un pas en avant pour vous rencontrer. Il marche avec le sang-froid d'un homme qui a l'habitude d'obtenir ce qu'il veut.\n"
+"\n"
+"Un de ses bras charnus se relève brusquement, la main tendue en position verticale dans le signe universel \"stop\". L'autre saisit un fusil d'assaut encombrant."
 
 #: /data/convos/528519976261640406004f03.convo:ConversationNode:text
 #, fuzzy
@@ -63966,7 +63944,6 @@ msgstr "Interviewer"
 #: /data/scenes/a1_hotel_s1.srt:CharacterInstance:char_name
 #: /data/scenes/a3_rabbithole_s1.srt:CharacterInstance:char_name
 #: /data/scenes/a3_haven.srt:CharacterInstance:char_name
-#, fuzzy
 msgid "Green Winters"
 msgstr "Green Winters"
 
@@ -69464,61 +69441,59 @@ msgid ""
 msgstr ""
 "$(l.name).\n"
 "\n"
-"{{GM}}Amsel vous examine avec appréhension. Ses yeux sont injectés de sang, son expression sinistre.{{/GM}}\n"
+"{{GM}}Amsel vous regarde avec appréhension. Ses yeux sont injectés de sang, son expression est sinistre {{{GM}}.\n"
 "\n"
-"As-tu obtenu des informations à propos de Green Winters ?"
+"Avez-vous obtenu des informations sur Green Winters ?"
 
 #: /data/convos/523b948f346238e41d007555.convo:ConversationLink:responsetext
 msgid "Yes, I spoke to Altuğ. He gave me this memory stick."
 msgstr "Oui, j'ai parlé à Altuğ. Il m'a donné cette clé USB."
 
 #: /data/convos/523b948f346238e41d007555.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "Let us see what his agent has to say.\n"
 "\n"
 "{{GM}}Amsel snatches the memory stick from your hand and slots it into his computer terminal.{{/GM}}"
 msgstr ""
-"Voyons voir ce que son agent a à dire.\n"
-"\\n {{GM}} Amsel arrache le bâton de mémoire de votre main et fentes dans son terminal d'ordinateur. {{/GM}}"
+"Voyons ce que son agent a à dire.\n"
+"\n"
+"{{GM}}Amsel vous arrache la clé USB de la main et l'introduit dans son terminal d'ordinateur.{{/GM}}"
 
 #: /data/convos/523b948f346238e41d007555.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "He navigates a series of command line menus and a wall of amber text floods the screen.\n"
 "\n"
 "Amsel scans it, mouthing the words as his eyes flit back and forth."
 msgstr ""
-"Il navigue une série de menus de ligne de commande et un mur de texte orange inonde l'écran.\n"
-"\\nAmsel scanne, bouche les mots que ses yeux voltigent avant et en arrière."
+"Il navigue dans une série de menus en ligne de commande et un mur de texte orange inonde l'écran.\n"
+"\n"
+"Amsel le scrute, prononçant les mots tandis que ses yeux font des allers-retours."
 
 #: /data/convos/523b948f346238e41d007555.convo:ConversationNode:text
-#, fuzzy
 msgid "Burakgazi’s agent tailed Green Winters to a hotel in a cesspool of a kiez called \"Drogenkippe\"."
-msgstr "L'agent de Burakgazi à queue vert Winters à un hôtel dans un cloaque d'un kiez appelé\\ 'Drogenkippe '."
+msgstr "L'agent de Burakgazi a suivi Green Winters jusqu'à un hôtel situé dans le cloaque d'un kiez appelé \"Drogenkippe\"."
 
 #: /data/convos/523b948f346238e41d007555.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "The hotel is called Das Kesselhaus. It is a renovated factory nestled deep in the heart of Drogenkippe.\n"
 "\n"
 "It appears that Winters is holed up there."
 msgstr ""
-"L'hôtel est appelé Das Kesselhaus. Il est une ancienne usine rénovée nichée au fond du cœur de Drogenkippe.\n"
-"\\nIl semble que Winters est enfermé là."
+"L'hôtel s'appelle Das Kesselhaus. C'est une usine rénovée, nichée au cœur du Drogenkippe.\n"
+"\n"
+"Il semble que Winters se cache là-haut."
 
 #: /data/convos/523b948f346238e41d007555.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "Recently, there was some… contention between two gangs over control of this neighborhood.\n"
 "\n"
 "Due to the gang violence, the agent refused to follow Winters inside of the hotel, but he confirms that he is still inside."
 msgstr ""
-"Récemment, il y avait ... discorde entre deux gangs pour le contrôle de ce quartier.\n"
-"\\ndue à la violence des gangs, l'agent a refusé de suivre Winters à l'intérieur de l'hôtel, mais il confirme qu'il est toujours à l'intérieur."
+"Récemment, il y a eu une... dispute entre deux gangs pour le contrôle de ce quartier.\n"
+"\n"
+"En raison de la violence des gangs, l'agent a refusé de suivre Winters à l'intérieur de l'hôtel, mais il confirme qu'il est toujours à l'intérieur."
 
 #: /data/convos/523b948f346238e41d007555.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "Well, what are we waiting for?\n"
 "\n"
@@ -69526,9 +69501,11 @@ msgid ""
 "\n"
 "Gear up, people. We have a hotel to raid."
 msgstr ""
-"Eh bien, qu'est-ce qu'on attend?\n"
-"\\n {{GM}} Eiger élingues son fusil sur son épaule avec un seul mouvement de rechange. {{/GM}}\n"
-"\\nGear, les gens. Nous avons un hôtel de raid."
+"Eh bien, qu'attendons-nous ?\n"
+"\n"
+"{{GM}}Eiger envoie son fusil sur l'épaule d'un seul mouvement.{{/GM}}\n"
+"\n"
+"Préparez-vous. Nous avons un hôtel à attaquer."
 
 #: /data/convos/523b948f346238e41d007555.convo:ConversationNode:text
 #, fuzzy
@@ -102866,7 +102843,6 @@ msgid "An encoded credstick. This is a high-end model, with strong cryptography 
 msgstr "Un créditube crypté. C'est un modèle haut de gamme, avec un système de cryptage à toute épreuve contre les utilisations non autorisées."
 
 #: /data/convos/523be886346238e41d007cef.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "The attack... it was terrible, $(l.name). So much death.\n"
 "\n"
@@ -102874,12 +102850,13 @@ msgid ""
 "\n"
 "I had not killed since I retired from running the shadows. Not until today."
 msgstr ""
-"L'attaque ... il était terrible, $(l.name). Tant la mort.\n"
-"\\n {{GM}} Elle secoue la tête. {{/GM}}\n"
-"\\nJe avait pas tué depuis je me suis retiré de courir les ombres. Pas jusqu'à aujourd'hui."
+"L'attaque... elle a été terrible, $(l.name). Tant de morts.\n"
+"\n"
+"{{GM}}Elle secoue la tête.{{/GM}}\n"
+"\n"
+"Je n'avais encore tué personne depuis ma retraite de shadowrunner. Personne jusqu'à aujourd'hui."
 
 #: /data/convos/523be886346238e41d007cef.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "But you are not here to listen to me complain.\n"
 "\n"
@@ -102887,19 +102864,19 @@ msgid ""
 "\n"
 "So what can I get for you? Name it, and I will provide."
 msgstr ""
-"Mais vous n'êtes pas ici pour écouter me plaindre.\n"
-"\\n {{GM}} Elle se force à sourire. {{/GM}}\n"
-"\\nso ce que je peux obtenir pour vous? Nom, et je vais vous donner."
+"Mais vous n'êtes pas ici pour m'écouter me plaindre.\n"
+"\n"
+"{{GM}}Elle se force à sourire.{{/GM}}\n"
+"\n"
+"Que puis-je faire pour vous ? Indiquez-moi ce dont vous avez besoin et je vous le fournirai."
 
 #: /data/convos/523be886346238e41d007cef.convo:ConversationNode:text
-#, fuzzy
 msgid "The dwarvish tech vendor smiles at you with practiced ease, her almond eyes twinkling with the glare from a dozen trid screens. She speaks in a clipped, heavily-accented German."
-msgstr "Le fournisseur de technologie Dwarvish vous sourit avec facilité pratique, ses yeux en amande scintillant avec l'éclat d'une douzaine de écrans TRID. Elle parle dans un tondue, fortement accentuée allemande."
+msgstr "La vendeuse de technologie naine vous sourit avec une facilité déconcertante, ses yeux en amande scintillent sous les reflets d'une douzaine d'écrans trid. Elle parle avec un allemand haché et fortement accentué."
 
 #: /data/convos/523be886346238e41d007cef.convo:ConversationNode:text
-#, fuzzy
 msgid "Welcome to the Data Haven. Can I help you with something?"
-msgstr "Bienvenue sur le Haven Data. puis je vous aider?"
+msgstr "Bienvenue au Data Haven. Comment puis-je vous aider ?"
 
 #: /data/convos/523be886346238e41d007cef.convo:ConversationLink:responsetext
 #, fuzzy
