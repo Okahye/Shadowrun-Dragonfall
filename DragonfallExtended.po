@@ -8,12 +8,12 @@ msgstr ""
 "Project-Id-Version: Shadowrun Dragonfall Fr\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2015-05-27 13:44+0100\n"
-"PO-Revision-Date: 2020-04-21 15:49+0200\n"
+"PO-Revision-Date: 2020-12-12 20:08+0100\n"
 "Language-Team: HawK-EyE\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 2.2.4\n"
+"X-Generator: Poedit 2.4.2\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "Language: fr\n"
 "Last-Translator: HawK-EyE <hawkeye.falloutgen@gmail.com>\n"
@@ -58561,9 +58561,8 @@ msgstr ""
 "\\nVous ne ressemble pas à un Magnifiker. Vous n'êtes pas l'un d'entre nous, et je suppose que vous n'est pas ici pour le Hub, soit. Alors dis-moi ... qui êtes-vous et quel est votre intérêt dans ce bâtiment?"
 
 #: /data/convos/528519976261640406004f03.convo:ConversationLink:responsetext
-#, fuzzy
 msgid "Business. Can't discuss it. I'm sure you understand."
-msgstr "Entreprise. Vous ne pouvez pas discuter. Je suis sûr que vous comprenez."
+msgstr "Les affaires. Je ne peux pas en parler. Je suis sûr que vous comprenez."
 
 #: /data/convos/528519976261640406004f03.convo:ConversationLink:responsetext
 #, fuzzy
@@ -58666,12 +58665,10 @@ msgstr ""
 "\\n ... Voilà une conversation différente."
 
 #: /data/convos/528519976261640406004f03.convo:ConversationLink:responsetext
-#, fuzzy
 msgid "What would you need me to do?"
-msgstr "Que voulez-vous besoin de moi pour faire?"
+msgstr "Que voulez-vous que je fasse?"
 
 #: /data/convos/528519976261640406004f03.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "And what, exactly, do you want us to do?\n"
 "\n"
@@ -58679,12 +58676,13 @@ msgid ""
 "\n"
 "Ullrich doesn't seem to notice.{{/GM}}"
 msgstr ""
-"Et quoi, exactement, voulez-vous que nous fassions?\n"
-"\\n {{GM}} Le ton de Eiger est neutre, sa posture détendue. Mais une de ses mains vient par hasard pour se reposer sur la crosse de son fusil de chasse.\n"
-"\\nUllrich ne semble pas remarquer. {{/GM}}"
+"Et quoi, voulez-vous que nous fassions exactement?\n"
+"\n"
+" {{GM}} Le ton d'Eiger est neutre, sa posture détendue. Mais une de ses mains vient par hasard se reposer sur la crosse de son fusil de chasse.\n"
+"\n"
+"Ullrich ne semble pas le remarquer. {{/GM}}"
 
 #: /data/convos/528519976261640406004f03.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "We're having some... trouble with a local mage gang. The Magnifikers.\n"
 "\n"
@@ -58692,9 +58690,11 @@ msgid ""
 "\n"
 "They attacked us without warning, took up in our building, and kicked us onto the street."
 msgstr ""
-"Nous avons quelques ... problèmes avec un gang de mage local. Les Magnifikers.\n"
-"\\n {{GM}} L'ork tourne la tête et crache. {{/GM}}\n"
-"\\nthey nous a attaqués sans avertissement, a pris dans notre bâtiment, et nous a lancé dans la rue."
+"Nous avons quelques... problèmes avec un gang de mages locaux. Les Magnifikers.\n"
+"\n"
+"{{GM}} L'ork tourne la tête et crache. {{/GM}}\n"
+"\n"
+"Ils nous ont attaqués sans avertissement, ont occupés notre bâtiment, et nous ont mis à la rue."
 
 #: /data/convos/528519976261640406004f03.convo:ConversationNode:text
 #, fuzzy
