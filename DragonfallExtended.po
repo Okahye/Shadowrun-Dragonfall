@@ -71559,7 +71559,7 @@ msgstr "Arooo."
 #: /data/scenes/haven.srt:TsCall:Display Text over Actor:text
 #, fuzzy
 msgid "Let's get inside."
-msgstr "Let's get inside."
+msgstr "Allons à l'intérieur."
 
 #: /data/scenes/haven.srt:TsCall:Display Text over Actor:text
 #, fuzzy
@@ -71567,18 +71567,19 @@ msgid ""
 "Can't happen fast enough, love. The sooner we get in, the sooner I can get "
 "drunk."
 msgstr ""
-"Can't happen fast enough, love. The sooner we get in, the sooner I can get "
-"drunk."
+"Ça ne peut pas arriver assez vite, mon amour. Le plus tôt nous entrons, le "
+"plus tôt je peux me saouler."
 
 #: /data/scenes/haven.srt:TsCall:Set Screen Label Progress Bar (int):text
 #, fuzzy
 msgid "Data Taps Checked: $(story.Hub_countTranspondersPlaced) / 3"
-msgstr "Data Taps Checked: $(story.Hub_countTranspondersPlaced) / 3"
+msgstr "Taps de données vérifiées: $ (story.Hub_countTranspondersPlaced) / 3"
 
 #: /data/scenes/haven.srt:TsCall:Display Text over Prop:text
 #, fuzzy
 msgid "This data tap’s protocol buffer is now reset."
-msgstr "This data tap’s protocol buffer is now reset."
+msgstr ""
+"Le tampon de protocole de ce robinet de données est maintenant réinitialisé."
 
 #: /data/scenes/haven.srt:TsCall:Display Text In Popup:caption
 #, fuzzy
@@ -71587,9 +71588,9 @@ msgid ""
 "\n"
 "When members of your team become permanently incapacitated on a mission, they'll be automatically extracted for emergency medical care. They will be patched up and ready for action the next time you return to your safehouse. Avoid this loss of firepower by always carrying some BuMoNa Trauma Kits into the field. These can be purchased at the Street Doc's office in the Kreuzbasar."
 msgstr ""
-"You now command a team of Shadowrunners. When traveling to new mission locations you will be able to choose which members of your team to bring, and modify their loadout for the run.\n"
+"Vous commandez maintenant une équipe de Shadowrunners. Lorsque vous voyagez vers de nouveaux emplacements de mission, vous pourrez choisir les membres de votre équipe à apporter et modifier leur chargement pour la course.\n"
 "\n"
-"When members of your team become permanently incapacitated on a mission, they'll be automatically extracted for emergency medical care. They will be patched up and ready for action the next time you return to your safehouse. Avoid this loss of firepower by always carrying some BuMoNa Trauma Kits into the field. These can be purchased at the Street Doc's office in the Kreuzbasar."
+"Lorsque les membres de votre équipe sont frappés d'incapacité permanente lors d'une mission, ils seront automatiquement extraits pour des soins médicaux d'urgence. Ils seront réparés et prêts à être utilisés la prochaine fois que vous reviendrez dans votre refuge. Évitez cette perte de puissance de feu en emportant toujours des kits de traumatologie BuMoNa sur le terrain. Ceux-ci peuvent être achetés au bureau du Street Doc dans le Kreuzbasar."
 
 #: /data/scenes/haven.srt:TsCall:Display Text In Popup:title
 #, fuzzy
