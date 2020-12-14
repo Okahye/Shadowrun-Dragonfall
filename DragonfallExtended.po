@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Shadowrun Dragonfall Fr\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2015-05-27 13:44+0100\n"
-"PO-Revision-Date: 2020-12-14 15:34+0100\n"
+"PO-Revision-Date: 2020-12-14 18:58+0100\n"
 "Last-Translator: HawK-EyE <hawkeye.falloutgen@gmail.com>\n"
 "Language-Team: HawK-EyE\n"
 "Language: fr\n"
@@ -63017,7 +63017,7 @@ msgstr "Merchant"
 #: /data/scenes/haven.srt:CharacterInstance:char_name /data/scenes/a3_haven.srt:CharacterInstance:char_name
 #, fuzzy
 msgid "Dr. Xabier Ezkibel"
-msgstr "Dr. Xabier Ezkibel"
+msgstr "Dr Xabier Ezkibel"
 
 #: /data/scenes/haven.srt:CharacterInstance:char_name /data/scenes/a3_haven.srt:CharacterInstance:char_name
 #, fuzzy
@@ -63051,22 +63051,22 @@ msgstr "Green Winters"
 #: /data/scenes/haven.srt:CharacterInstance:char_name
 #, fuzzy
 msgid "Reporter"
-msgstr "Reporter"
+msgstr "Journaliste"
 
 #: /data/scenes/haven.srt:CharacterInstance:char_name
 #, fuzzy
 msgid "Survivor"
-msgstr "Survivor"
+msgstr "Survivant"
 
 #: /data/scenes/haven.srt:CharacterInstance:char_name
 #, fuzzy
 msgid "DVD Camera"
-msgstr "DVD Camera"
+msgstr "Caméra DVD"
 
 #: /data/scenes/haven.srt:CharacterInstance:char_name /data/scenes/a3_haven.srt:CharacterInstance:char_name
 #, fuzzy
 msgid "Volunteer Worker"
-msgstr "Volunteer Worker"
+msgstr "Travailleur bénévole"
 
 #: /data/scenes/haven.srt:CharacterInstance:char_name /data/chars/crew_lv1_monika.ch_inst:CharacterInstance:char_name /data/scenes/a3_apexrising_s2.srt:CharacterInstance:char_name /data/scenes/a3_haven.srt:CharacterInstance:char_name /data/scenes/a1_intro_s2.srt:CharacterInstance:char_name /data/scenes/a1_intro_s1.srt:CharacterInstance:char_name
 #, fuzzy
@@ -63076,7 +63076,7 @@ msgstr "Monika"
 #: /data/scenes/haven.srt:CharacterInstance:char_name
 #, fuzzy
 msgid "Maintenance Worker"
-msgstr "Maintenance Worker"
+msgstr "Ouvrier d'entretien"
 
 #: /data/scenes/haven.srt:CharacterInstance:char_name
 #, fuzzy
@@ -63086,12 +63086,12 @@ msgstr "Frau Müller"
 #: /data/scenes/haven.srt:CharacterInstance:char_name /data/scenes/a3_haven.srt:CharacterInstance:char_name
 #, fuzzy
 msgid "Voice on Phone"
-msgstr "Voice on Phone"
+msgstr "Voix au téléphone"
 
 #: /data/scenes/haven.srt:CharacterInstance:char_name /data/scenes/a3_haven.srt:CharacterInstance:char_name
 #, fuzzy
 msgid "Anonymous Message"
-msgstr "Anonymous Message"
+msgstr "Message anonyme"
 
 #: /data/scenes/haven.srt:CharacterInstance:char_name /data/scenes/a3_haven.srt:CharacterInstance:char_name
 #, fuzzy
@@ -63106,22 +63106,22 @@ msgstr "Heimerich"
 #: /data/scenes/haven.srt:CharacterInstance:char_name
 #, fuzzy
 msgid "Nasal Woman"
-msgstr "Nasal Woman"
+msgstr "Femme nasale"
 
 #: /data/scenes/haven.srt:CharacterInstance:char_name
 #, fuzzy
 msgid "High-Pitched Man"
-msgstr "High-Pitched Man"
+msgstr "Homme haut de gamme"
 
 #: /data/scenes/haven.srt:CharacterInstance:char_name
 #, fuzzy
 msgid "Corrupted File"
-msgstr "Corrupted File"
+msgstr "Fichier corrompu"
 
 #: /data/scenes/haven.srt:CharacterInstance:char_name
 #, fuzzy
 msgid "MEET 'N MATE SINGLES DATING PROFILE"
-msgstr "MEET 'N MATE SINGLES DATING PROFILE"
+msgstr "PROFIL DE RENCONTRE SINGLES MEET 'N MATE"
 
 #: /data/scenes/haven.srt:CharacterInstance:char_name
 #, fuzzy
@@ -63129,9 +63129,8 @@ msgid "Bachmeier"
 msgstr "Bachmeier"
 
 #: /data/scenes/haven.srt:CharacterInstance:char_name
-#, fuzzy
 msgid "From the Desk of Werner Harding"
-msgstr "From the Desk of Werner Harding"
+msgstr "Depuis le bureau de Werner Harding"
 
 #: /data/scenes/haven.srt:CharacterInstance:char_name /data/scenes/a3_haven.srt:CharacterInstance:char_name
 #, fuzzy
@@ -63144,27 +63143,24 @@ msgid "Adrian Vauclair"
 msgstr "Adrian Vauclair"
 
 #: /data/scenes/haven.srt:CharacterInstance:char_name
-#, fuzzy
 msgid "Old Woman"
-msgstr "Old Woman"
+msgstr "Vieille femme"
 
 #: /data/scenes/haven.srt:CharacterInstance:char_name /data/chars/berlinrunner_lv6_luckystrike.ch_inst:CharacterInstance:char_name /data/chars/berlinrunner_lv3_luckystrike.ch_inst:CharacterInstance:char_name /data/chars/berlinrunner_lv5_luckystrike.ch_inst:CharacterInstance:char_name /data/chars/berlinrunner_lv2_luckystrike.ch_inst:CharacterInstance:char_name /data/scenes/a3_haven.srt:CharacterInstance:char_name
 #: /data/chars/berlinrunner_lv4_luckystrike.ch_inst:CharacterInstance:char_name
-#, fuzzy
 msgid "Lucky Strike"
-msgstr "Lucky Strike"
+msgstr "Coup de chance"
 
 #: /data/scenes/haven.srt:CharacterInstance:description_bio /data/chars/berlinrunner_lv6_luckystrike.ch_inst:CharacterInstance:description_bio /data/chars/berlinrunner_lv3_luckystrike.ch_inst:CharacterInstance:description_bio /data/chars/berlinrunner_lv5_luckystrike.ch_inst:CharacterInstance:description_bio /data/chars/berlinrunner_lv2_luckystrike.ch_inst:CharacterInstance:description_bio
 #: /data/scenes/a3_haven.srt:CharacterInstance:description_bio /data/chars/berlinrunner_lv4_luckystrike.ch_inst:CharacterInstance:description_bio
 #, fuzzy
 msgid "A street samurai infused with tattooed circuitry. Skilled with blades, grenades and guns."
-msgstr "A street samurai infused with tattooed circuitry. Skilled with blades, grenades and guns."
+msgstr "Un samouraï de rue imprégné de circuits tatoués. Habile avec des lames, des grenades et des fusils."
 
 #: /data/scenes/haven.srt:CharacterInstance:hiring_tag /data/chars/berlinrunner_lv6_luckystrike.ch_inst:CharacterInstance:hiring_tag /data/chars/berlinrunner_lv3_luckystrike.ch_inst:CharacterInstance:hiring_tag /data/chars/berlinrunner_lv5_luckystrike.ch_inst:CharacterInstance:hiring_tag /data/chars/berlinrunner_lv2_luckystrike.ch_inst:CharacterInstance:hiring_tag /data/scenes/a3_haven.srt:CharacterInstance:hiring_tag
 #: /data/chars/berlinrunner_lv4_luckystrike.ch_inst:CharacterInstance:hiring_tag
-#, fuzzy
 msgid "Mercenary: Street Samurai"
-msgstr "Mercenary: Street Samurai"
+msgstr "Mercenaire: Samouraï de rue"
 
 #: /data/scenes/haven.srt:CharacterInstance:char_name /data/scenes/a3_haven.srt:CharacterInstance:char_name
 #, fuzzy
@@ -63172,179 +63168,160 @@ msgid "Bannik"
 msgstr "Bannik"
 
 #: /data/scenes/haven.srt:SceneGoal:name
-#, fuzzy
 msgid "Take the U-Bahn to Meet Alice"
-msgstr "Take the U-Bahn to Meet Alice"
+msgstr "Prenez le U-Bahn pour rencontrer Alice"
 
 #: /data/scenes/haven.srt:SceneGoal:name
-#, fuzzy
 msgid "Discuss Your Findings with Amsel"
-msgstr "Discuss Your Findings with Amsel"
+msgstr "Discutez de vos découvertes avec Amsel"
 
 #: /data/scenes/haven.srt:SceneGoal:name
 #, fuzzy
 msgid "Take the U-Bahn to Gesundbrunnen Kiez"
-msgstr "Take the U-Bahn to Gesundbrunnen Kiez"
+msgstr "Prendre le U-Bahn jusqu'à Gesundbrunnen Kiez"
 
 #: /data/scenes/haven.srt:SceneGoal:name
-#, fuzzy
 msgid "Resolve the Situation in the Sewers"
-msgstr "Resolve the Situation in the Sewers"
+msgstr "Résous la situation dans les égouts"
 
 #: /data/scenes/haven.srt:SceneGoal:name
-#, fuzzy
 msgid "Notify Samuel of the Humanis Plot"
-msgstr "Notify Samuel of the Humanis Plot"
+msgstr "Informez Samuel du complot Humanis"
 
 #: /data/scenes/haven.srt:SceneGoal:name
 #, fuzzy
 msgid "Meet with Frau Müller"
-msgstr "Meet with Frau Müller"
+msgstr "Rencontre avec Frau Müller"
 
 #: /data/scenes/haven.srt:SceneGoal:name
-#, fuzzy
 msgid "Talk to Amsel"
-msgstr "Talk to Amsel"
+msgstr "Parlez à Amsel"
 
 #: /data/scenes/haven.srt:SceneGoal:name
-#, fuzzy
 msgid "Take the Encrypted PDA to Amsel"
-msgstr "Take the Encrypted PDA to Amsel"
+msgstr "Apportez le PDA crypté à Amsel"
 
 #: /data/scenes/haven.srt:SceneGoal:name
-#, fuzzy
 msgid "Notify Luca Duerr That His Task is Complete"
-msgstr "Notify Luca Duerr That His Task is Complete"
+msgstr "Avisez Luca Duerr que sa tâche est terminée"
 
 #: /data/scenes/haven.srt:SceneGoal:name
 #, fuzzy
 msgid "Return the Data to the Schockwellenreiter Payphone"
-msgstr "Return the Data to the Schockwellenreiter Payphone"
+msgstr "Renvoyer les données au téléphone payant Schockwellenreiter"
 
 #: /data/scenes/haven.srt:SceneGoal:name /data/scenes/a3_haven.srt:SceneGoal:name
 #, fuzzy
 msgid "Take the U-Bahn to Schattennest"
-msgstr "Take the U-Bahn to Schattennest"
+msgstr "Prendre le U-Bahn jusqu'à Schattennest"
 
 #: /data/scenes/haven.srt:SceneGoal:name
-#, fuzzy
 msgid "Take the U-Bahn to the Pharma Laboratory Complex"
-msgstr "Take the U-Bahn to the Pharma Laboratory Complex"
+msgstr "Prenez le U-Bahn jusqu'au complexe de laboratoires pharmaceutiques"
 
 #: /data/scenes/haven.srt:SceneGoal:name
 #, fuzzy
 msgid "Take the U-Bahn to AG Chemie Europa"
-msgstr "Take the U-Bahn to AG Chemie Europa"
+msgstr "Prendre le U-Bahn jusqu'à AG Chemie Europa"
 
 #: /data/scenes/haven.srt:SceneGoal:name
 #, fuzzy
 msgid "Take the U-Bahn to OTK International's Offices"
-msgstr "Take the U-Bahn to OTK International's Offices"
+msgstr "Prenez le U-Bahn jusqu'aux bureaux d'OTK International"
 
 #: /data/scenes/haven.srt:SceneGoal:name
 #, fuzzy
 msgid "Meet with Gunari About the Missing Shipment"
-msgstr "Meet with Gunari About the Missing Shipment"
+msgstr "Rencontre avec Gunari à propos de l'envoi manquant"
 
 #: /data/scenes/haven.srt:SceneGoal:name
-#, fuzzy
 msgid "Return to Gunari For Your Payment"
-msgstr "Return to Gunari For Your Payment"
+msgstr "Retournez voir Gunari pour votre paiement"
 
 #: /data/scenes/haven.srt:SceneGoal:name /data/scenes/a3_haven.srt:SceneGoal:name
-#, fuzzy
 msgid "Find Someone to Decipher the Aztechnology Data"
-msgstr "Find Someone to Decipher the Aztechnology Data"
+msgstr "Trouvez quelqu'un pour déchiffrer les données aztechnologiques"
 
 #: /data/scenes/haven.srt:SceneGoal:name /data/scenes/a3_haven.srt:SceneGoal:name
-#, fuzzy
 msgid "Decide What to do with the Aztechnology Data"
-msgstr "Decide What to do with the Aztechnology Data"
+msgstr "Décidez quoi faire des données Aztechnology"
 
 #: /data/scenes/haven.srt:SceneGoal:name
-#, fuzzy
 msgid "Investigate Your Mission Computer"
-msgstr "Investigate Your Mission Computer"
+msgstr "Examinez votre ordinateur de mission"
 
 #: /data/scenes/haven.srt:SceneGoal:name
 #, fuzzy
 msgid "Flush the Data Taps for Altuğ"
-msgstr "Flush the Data Taps for Altuğ"
+msgstr "Rincer les robinets de données pour Altuğ"
 
 #: /data/scenes/haven.srt:SceneGoal:name
-#, fuzzy
 msgid "Return to Altuğ"
-msgstr "Return to Altuğ"
+msgstr "Retournez à Altuğ"
 
 #: /data/scenes/haven.srt:SceneGoal:name
 #, fuzzy
 msgid "Meet with Altuğ Burakgazi"
-msgstr "Meet with Altuğ Burakgazi"
+msgstr "Rencontre avec Altuğ Burakgazi"
 
 #: /data/scenes/haven.srt:SceneGoal:name
 #, fuzzy
 msgid "Take the Memory Stick to Amsel"
-msgstr "Take the Memory Stick to Amsel"
+msgstr "Apportez le Memory Stick à Amsel"
 
 #: /data/scenes/haven.srt:SceneGoal:name /data/scenes/a3_haven.srt:SceneGoal:name
 #, fuzzy
 msgid "Take the U-Bahn to Drogenkippe"
-msgstr "Take the U-Bahn to Drogenkippe"
+msgstr "Prendre le U-Bahn jusqu'à Drogenkippe"
 
 #: /data/scenes/haven.srt:SceneGoal:name
 #, fuzzy
 msgid "Take the U-Bahn to Aztechnology's Berlin Compound"
-msgstr "Take the U-Bahn to Aztechnology's Berlin Compound"
+msgstr "Prenez le U-Bahn jusqu'à Aztechnology's Berlin Compound"
 
 #: /data/scenes/haven.srt:SceneGoal:name
-#, fuzzy
 msgid "Raise ¥50,000 to Pay Alice"
-msgstr "Raise ¥50,000 to Pay Alice"
+msgstr "Collectez 50000¥ pour payer Alice"
 
 #: /data/scenes/haven.srt:SceneGoal:name
-#, fuzzy
 msgid "Meet with Samuel Beckenbauer About a Job"
-msgstr "Meet with Samuel Beckenbauer About a Job"
+msgstr "Rencontrez Samuel Beckenbauer à propos d'un emploi"
 
 #: /data/scenes/haven.srt:SceneGoal:name
-#, fuzzy
 msgid "Notify Amsel About Your Meeting with Frau Müller"
-msgstr "Notify Amsel About Your Meeting with Frau Müller"
+msgstr "Informez Amsel de votre rencontre avec Frau Müller"
 
 #: /data/scenes/haven.srt:SceneGoal:name /data/scenes/a3_haven.srt:SceneGoal:name
 #, fuzzy
 msgid "Take the Van to Harrow's Compound"
-msgstr "Take the Van to Harrow's Compound"
+msgstr "Emmenez la camionnette à Harrow's Compound"
 
 #: /data/scenes/haven.srt:SceneGoal:name /data/scenes/a3_haven.srt:SceneGoal:name
-#, fuzzy
 msgid "Meet with Eiger's Contact"
-msgstr "Meet with Eiger's Contact"
+msgstr "Rencontrez le contact d'Eiger"
 
 #: /data/scenes/haven.srt:SceneGoal:name
 #, fuzzy
 msgid "Take the U-Bahn to Frankfurter Tor"
-msgstr "Take the U-Bahn to Frankfurter Tor"
+msgstr "Prenez le U-Bahn jusqu'à Frankfurter Tor"
 
 #: /data/scenes/haven.srt:SceneGoal:name
 #, fuzzy
 msgid "Take the U-Bahn to Adenauerplatz"
-msgstr "Take the U-Bahn to Adenauerplatz"
+msgstr "Prendre le U-Bahn jusqu'à Adenauerplatz"
 
 #: /data/scenes/haven.srt:SceneGoal:name /data/scenes/a3_haven.srt:SceneGoal:name
 #, fuzzy
 msgid "Return the Bioware Samples to Dr. Ezkibel"
-msgstr "Return the Bioware Samples to Dr. Ezkibel"
+msgstr "Renvoyez les échantillons Bioware au Dr Ezkibel"
 
 #: /data/scenes/haven.srt:SceneGoal:name /data/scenes/a3_haven.srt:SceneGoal:name
-#, fuzzy
 msgid "Meet with Dr. Ezkibel"
-msgstr "Meet with Dr. Ezkibel"
+msgstr "Rencontrez le Dr Ezkibel"
 
 #: /data/items/ar 2 lady (luckystrike).item:UIRep:description 3
-#, fuzzy
 msgid "Rifle: This weapon has been customized over the years by its owner."
-msgstr "Rifle: This weapon has been customized over the years by its owner."
+msgstr "Fusil: Cette arme a été personnalisée au fil des ans par son propriétaire."
 
 #: /data/convos/52675434626164703000513a.convo:ConversationNode:text
 #, fuzzy
@@ -63353,9 +63330,9 @@ msgid ""
 "\n"
 "A moment later, a deep, sonorous voice speaks into your ear. You recognize it instantly: your Lodge contact, Luca Duerr."
 msgstr ""
-"Without warning, your commlink's screen bursts into static. You hear a telltale series of clicks: Someone has established an audio connection to your commlink.\n"
+"Sans avertissement, l'écran de votre commlink devient statique. Vous entendez une série de clics révélateurs: quelqu'un a établi une connexion audio avec votre commlink.\n"
 "\n"
-"A moment later, a deep, sonorous voice speaks into your ear. You recognize it instantly: your Lodge contact, Luca Duerr."
+"Un instant plus tard, une voix profonde et sonore vous parvient à l'oreille. Vous le reconnaissez instantanément: votre contact Lodge, Luca Duerr."
 
 #: /data/convos/52675434626164703000513a.convo:ConversationNode:text
 #, fuzzy
@@ -63364,9 +63341,9 @@ msgid ""
 "\n"
 "I have a proposition for you."
 msgstr ""
-"$(l.name). Do not speak, just listen.\n"
+"$ (l.nom). Ne parlez pas, écoutez simplement.\n"
 "\n"
-"I have a proposition for you."
+"J'ai une proposition pour vous."
 
 #: /data/convos/52675434626164703000513a.convo:ConversationNode:text
 #, fuzzy
@@ -63375,9 +63352,9 @@ msgid ""
 "\n"
 "My associates and I are interested in acquiring the MKVI for our own studies. We would like you to deliver the device to us."
 msgstr ""
-"I understand that your team is currently en route to retrieve a package... the MKVI Prototype, if I'm not mistaken.\n"
+"Je comprends que votre équipe est actuellement en route pour récupérer un paquet ... le prototype MKVI, si je ne me trompe pas.\n"
 "\n"
-"My associates and I are interested in acquiring the MKVI for our own studies. We would like you to deliver the device to us."
+"Mes associés et moi sommes intéressés par l'acquisition du MKVI pour nos propres études. Nous aimerions que vous nous livriez l'appareil."
 
 #: /data/convos/52675434626164703000513a.convo:ConversationNode:text
 #, fuzzy
@@ -63386,14 +63363,14 @@ msgid ""
 "\n"
 "Load the MKVI into the transport, and you will be rewarded. \"Herr Schmidt\" will also be dealt with to protect you from reprisal."
 msgstr ""
-"Once you've acquired the MKVI, you will proceed back to the garage as planned. There, you will find a transport parked beside your client's van.\n"
+"Une fois que vous avez acquis le MKVI, vous retournerez au garage comme prévu. Là, vous trouverez un transport garé à côté de la camionnette de votre client.\n"
 "\n"
-"Load the MKVI into the transport, and you will be rewarded. \"Herr Schmidt\" will also be dealt with to protect you from reprisal."
+"Chargez le MKVI dans le transport et vous serez récompensé. «Herr Schmidt» sera également traité pour vous protéger des représailles."
 
 #: /data/convos/52675434626164703000513a.convo:ConversationNode:text
 #, fuzzy
 msgid "To accept our offer, simply proceed as instructed and return the prototype to us. Please note that we need the MKVI in undamaged condition... if it is not in full working order, it is useless to us."
-msgstr "To accept our offer, simply proceed as instructed and return the prototype to us. Please note that we need the MKVI in undamaged condition... if it is not in full working order, it is useless to us."
+msgstr "Pour accepter notre offre, procédez simplement comme indiqué et retournez-nous le prototype. Veuillez noter que nous avons besoin du MKVI en bon état ... s'il n'est pas en parfait état de fonctionnement, il nous est inutile."
 
 #: /data/convos/52675434626164703000513a.convo:ConversationNode:text
 #, fuzzy
@@ -63402,9 +63379,9 @@ msgid ""
 "\n"
 "Good day."
 msgstr ""
-"As you know, our organization takes good care of its friends. It would be to your advantage to help us.\n"
+"Comme vous le savez, notre organisation prend bien soin de ses amis. Il serait à votre avantage de nous aider.\n"
 "\n"
-"Good day."
+"Bonne journée."
 
 #: /data/convos/52675434626164703000513a.convo:ConversationNode:text
 #, fuzzy
@@ -63413,14 +63390,14 @@ msgid ""
 "\n"
 "A moment later, the sound of your teammates' comm chatter floods back into your ears."
 msgstr ""
-"The line goes dead with a click.\n"
+"La ligne s'éteint en un clic.\n"
 "\n"
-"A moment later, the sound of your teammates' comm chatter floods back into your ears."
+"Un instant plus tard, le son du bavardage de communication de vos coéquipiers revient dans vos oreilles."
 
 #: /data/convos/52675434626164703000513a.convo:ConversationLink:responsetext
 #, fuzzy
 msgid "Hey, hold up a second."
-msgstr "Hey, hold up a second."
+msgstr "Hé, attendez une seconde."
 
 #: /data/convos/52675434626164703000513a.convo:ConversationNode:text
 #, fuzzy
@@ -63429,24 +63406,24 @@ msgid ""
 "\n"
 "What's going on, chief?"
 msgstr ""
-"{{GM}}Blitz stops short.{{/GM}}\n"
+"{{GM}} Blitz s'arrête court. {{/ GM}}\n"
 "\n"
-"What's going on, chief?"
+"Que se passe-t-il, chef?"
 
 #: /data/convos/52675434626164703000513a.convo:ConversationLink:responsetext
 #, fuzzy
 msgid "I just got a comm from a contact of mine. His organization wants the MKVI for themselves, and they're offering us a lot of money to make that happen."
-msgstr "I just got a comm from a contact of mine. His organization wants the MKVI for themselves, and they're offering us a lot of money to make that happen."
+msgstr "Je viens de recevoir une communication d'un de mes contacts. Son organisation veut le MKVI pour elle-même, et elle nous offre beaucoup d'argent pour y parvenir."
 
 #: /data/convos/52675434626164703000513a.convo:ConversationLink:responsetext
 #, fuzzy
 msgid "That was Herr Schmidt. There's been a change of plans... he's gonna have two vans waiting in the garage. We're to put the MKVI in the second one."
-msgstr "That was Herr Schmidt. There's been a change of plans... he's gonna have two vans waiting in the garage. We're to put the MKVI in the second one."
+msgstr "C'était Herr Schmidt. Il y a eu un changement de plan ... il va avoir deux fourgons qui attendent dans le garage. Nous devons mettre le MKVI dans le second."
 
 #: /data/convos/52675434626164703000513a.convo:ConversationLink:responsetext
 #, fuzzy
 msgid "I just wanted to say how proud I am of this team. Let's get this job done."
-msgstr "I just wanted to say how proud I am of this team. Let's get this job done."
+msgstr "Je voulais juste dire à quel point je suis fier de cette équipe. Faisons ce travail."
 
 #: /data/convos/52675434626164703000513a.convo:ConversationNode:text
 #, fuzzy
@@ -63455,14 +63432,14 @@ msgid ""
 "\n"
 "What's going on?"
 msgstr ""
-"{{GM}}Glory stops short.{{/GM}}\n"
+"{{GM}} Glory s'arrête court. {{/ GM}}\n"
 "\n"
-"What's going on?"
+"Que se passe-t-il?"
 
 #: /data/convos/52675434626164703000513a.convo:ConversationLink:responsetext
 #, fuzzy
 msgid " I just got a comm from a contact of mine. His organization wants the MKVI for themselves, and they're offering us a lot of money to make that happen."
-msgstr " I just got a comm from a contact of mine. His organization wants the MKVI for themselves, and they're offering us a lot of money to make that happen."
+msgstr "Je viens de recevoir une communication d'un de mes contacts. Son organisation veut le MKVI pour elle-même, et elle nous offre beaucoup d'argent pour y parvenir."
 
 #: /data/convos/52675434626164703000513a.convo:ConversationNode:text
 #, fuzzy
@@ -63471,24 +63448,24 @@ msgid ""
 "\n"
 "What's going on?"
 msgstr ""
-"{{GM}}Eiger stops short.{{/GM}}\n"
+"{{GM}} L'Eiger s'arrête court. {{/ GM}}\n"
 "\n"
-"What's going on?"
+"Que se passe-t-il?"
 
 #: /data/convos/52675434626164703000513a.convo:ConversationLink:responsetext
 #, fuzzy
 msgid "That was Herr Schmidt. There's been a change of plans... he's gonna have a second van pull in while we're upstairs. He wants us to load the MKVI into that one."
-msgstr "That was Herr Schmidt. There's been a change of plans... he's gonna have a second van pull in while we're upstairs. He wants us to load the MKVI into that one."
+msgstr "C'était Herr Schmidt. Il y a eu un changement de plan ... il va faire garer une deuxième camionnette pendant que nous sommes à l'étage. Il veut que nous chargions le MKVI dans celui-là."
 
 #: /data/convos/52675434626164703000513a.convo:ConversationNode:text
 #, fuzzy
 msgid "This contact of yours, boss... we talkin' about who I think we're talkin' about?"
-msgstr "This contact of yours, boss... we talkin' about who I think we're talkin' about?"
+msgstr "Ce contact avec toi, patron ... on parle de qui je pense que nous parlons?"
 
 #: /data/convos/52675434626164703000513a.convo:ConversationLink:responsetext
 #, fuzzy
 msgid "That depends on who you think we're talking about."
-msgstr "That depends on who you think we're talking about."
+msgstr "Cela dépend de qui vous pensez que nous parlons."
 
 #: /data/convos/52675434626164703000513a.convo:ConversationNode:text
 #, fuzzy
@@ -63497,19 +63474,19 @@ msgid ""
 "\n"
 "The one that I told you not to take money from."
 msgstr ""
-"The organization that we discussed a little while back. The big, scary one.\n"
+"L'organisation dont nous avons discuté il y a quelque temps. Le grand, effrayant.\n"
 "\n"
-"The one that I told you not to take money from."
+"Celui dont je vous ai dit de ne pas prendre d'argent."
 
 #: /data/convos/52675434626164703000513a.convo:ConversationLink:responsetext
 #, fuzzy
 msgid "Yeah. That's who we're talking about."
-msgstr "Yeah. That's who we're talking about."
+msgstr "Ouais. C'est de qui nous parlons."
 
 #: /data/convos/52675434626164703000513a.convo:ConversationLink:responsetext
 #, fuzzy
 msgid "In all fairness, by the time you told me that, it was already too late."
-msgstr "In all fairness, by the time you told me that, it was already too late."
+msgstr "En toute honnêteté, au moment où vous me l'avez dit, il était déjà trop tard."
 
 #: /data/convos/52675434626164703000513a.convo:ConversationNode:text
 #, fuzzy
@@ -63518,14 +63495,14 @@ msgid ""
 "\n"
 "And now they've got you on their leash, with us alongside you."
 msgstr ""
-"Yeah. I was afraid you'd say that.\n"
+"Ouais. J'avais peur que tu dises ça.\n"
 "\n"
-"And now they've got you on their leash, with us alongside you."
+"Et maintenant, ils vous tiennent en laisse, avec nous à vos côtés."
 
 #: /data/convos/52675434626164703000513a.convo:ConversationNode:text
 #, fuzzy
 msgid "What is he talking about?"
-msgstr "What is he talking about?"
+msgstr "De quoi parle-t-il?"
 
 #: /data/convos/52675434626164703000513a.convo:ConversationNode:text
 #, fuzzy
@@ -63536,16 +63513,16 @@ msgid ""
 "\n"
 "But this is the Black Lodge we're talkin' about. If they want somethin' from us, it might be best to just give it to 'em."
 msgstr ""
-"{{GM}}His brow furrows.{{/GM}}\n"
+"{{GM}} Ses sourcils se froncent. {{/ GM}}\n"
 "\n"
-"I dunno, boss. I don't like lettin' anyone tell me what to do... I wanna say to hell with 'em, and leave it at that.\n"
+"Je ne sais pas, patron. Je n'aime pas laisser quelqu'un me dire quoi faire ... Je veux dire au diable avec eux, et en rester là.\n"
 "\n"
-"But this is the Black Lodge we're talkin' about. If they want somethin' from us, it might be best to just give it to 'em."
+"Mais c'est de la Black Lodge dont nous parlons. S'ils veulent quelque chose de nous, il vaudrait peut-être mieux leur donner."
 
 #: /data/convos/52675434626164703000513a.convo:ConversationLink:responsetext
 #, fuzzy
 msgid "I'm a little surprised to hear you say that, Dietrich. You've always struck me as... fearless, for lack of a better word."
-msgstr "I'm a little surprised to hear you say that, Dietrich. You've always struck me as... fearless, for lack of a better word."
+msgstr "Je suis un peu surpris de vous entendre dire ça, Dietrich. Tu m'as toujours frappé comme ... intrépide, faute d'un meilleur mot."
 
 #: /data/convos/52675434626164703000513a.convo:ConversationNode:text
 #, fuzzy
@@ -63554,24 +63531,24 @@ msgid ""
 "\n"
 "What have you gotten us into, fearless leader?"
 msgstr ""
-"{{GM}}She turns to stare at you.{{/GM}}\n"
+"{{GM}} Elle se retourne pour vous regarder. {{/ GM}}\n"
 "\n"
-"What have you gotten us into, fearless leader?"
+"Dans quoi nous avez-vous mis, chef intrépide?"
 
 #: /data/convos/52675434626164703000513a.convo:ConversationLink:responsetext
 #, fuzzy
 msgid "With luck? Enough money, resources, and influence to handle Feuerschwinge on our own terms."
-msgstr "With luck? Enough money, resources, and influence to handle Feuerschwinge on our own terms."
+msgstr "Avec de la chance? Assez d'argent, de ressources et d'influence pour gérer Feuerschwinge à nos propres conditions."
 
 #: /data/convos/52675434626164703000513a.convo:ConversationLink:responsetext
 #, fuzzy
 msgid "I won't lie - we're in bed with some dangerous people. But this could work to our benefit."
-msgstr "I won't lie - we're in bed with some dangerous people. But this could work to our benefit."
+msgstr "Je ne mentirai pas - nous sommes au lit avec des personnes dangereuses. Mais cela pourrait fonctionner à notre avantage."
 
 #: /data/convos/52675434626164703000513a.convo:ConversationLink:responsetext
 #, fuzzy
 msgid "It's a long story. Just trust me, I'll get us through this."
-msgstr "It's a long story. Just trust me, I'll get us through this."
+msgstr "C'est une longue histoire. Croyez-moi, je vais nous aider."
 
 #: /data/convos/52675434626164703000513a.convo:ConversationNode:text
 #, fuzzy
@@ -63582,16 +63559,16 @@ msgid ""
 "\n"
 "Make the right one, for all of our sakes."
 msgstr ""
-"{{GM}}There is a long pause.{{/GM}}\n"
+"{{GM}} Il y a une longue pause. {{/ GM}}\n"
 "\n"
-"I don't like anything about this. But at the end of the day, I guess that it's your call.\n"
+"Je n'aime rien à ce sujet. Mais à la fin de la journée, je suppose que c'est votre appel.\n"
 "\n"
-"Make the right one, for all of our sakes."
+"Faites le bon, pour notre bien à tous."
 
 #: /data/convos/52675434626164703000513a.convo:ConversationNode:text
 #, fuzzy
 msgid "I'll back you, chief, no matter what you choose to do. But I, for one, hope that you take the offer."
-msgstr "I'll back you, chief, no matter what you choose to do. But I, for one, hope that you take the offer."
+msgstr "Je vous soutiendrai, chef, peu importe ce que vous choisissez de faire. Mais pour ma part, j'espère que vous accepterez l'offre."
 
 #: /data/convos/52675434626164703000513a.convo:ConversationNode:text
 #, fuzzy
@@ -63602,11 +63579,11 @@ msgid ""
 "\n"
 "You do the math."
 msgstr ""
-"We still have a dragon to deal with. We need resources more than we need Herr Schmidt to like us. And if this contact of yours has access to those resources, well...\n"
+"Nous avons encore un dragon à traiter. Nous avons besoin de ressources plus que nous n'en avons besoin pour que M. Schmidt nous aime. Et si votre contact a accès à ces ressources, eh bien ...\n"
 "\n"
-"{{GM}}He shrugs.{{/GM}}\n"
+"{{GM}} Il hausse les épaules. {{/ GM}}\n"
 "\n"
-"You do the math."
+"Vous faites le calcul."
 
 #: /data/convos/52675434626164703000513a.convo:ConversationNode:text
 #, fuzzy
@@ -63617,11 +63594,11 @@ msgid ""
 "\n"
 "Whatever decision you make, we'll back you. I just hope that we don't come to regret it."
 msgstr ""
-"{{GM}}There is a long pause.{{/GM}}\n"
+"{{GM}} Il y a une longue pause. {{/ GM}}\n"
 "\n"
-"It's clear that there's more going on here than we know. But we're on a run - this isn't the right time to argue about it.\n"
+"Il est clair qu'il se passe plus de choses ici que nous ne le savons. Mais nous sommes en fuite - ce n'est pas le bon moment pour en discuter.\n"
 "\n"
-"Whatever decision you make, we'll back you. I just hope that we don't come to regret it."
+"Quelle que soit votre décision, nous vous soutiendrons. J'espère juste que nous ne le regretterons pas."
 
 #: /data/convos/52675434626164703000513a.convo:ConversationNode:text
 #, fuzzy
@@ -63630,9 +63607,9 @@ msgid ""
 "\n"
 "$(l.name)... just what have you gotten us into?"
 msgstr ""
-"{{GM}}She turns to stare at you.{{/GM}}\n"
+"{{GM}} Elle se retourne pour vous regarder. {{/ GM}}\n"
 "\n"
-"$(l.name)... just what have you gotten us into?"
+"$ (l.name) ... dans quoi nous avez-vous mis au juste?"
 
 #: /data/convos/52675434626164703000513a.convo:ConversationNode:text
 #, fuzzy
@@ -63643,11 +63620,11 @@ msgid ""
 "\n"
 "What the hell have you gotten us into, chief?"
 msgstr ""
-"I don't want to be on anyone else's bad side... especially not theirs. I didn't even think that they existed.\n"
+"Je ne veux pas être du mauvais côté de quelqu'un d'autre ... surtout pas le leur. Je ne pensais même pas qu'ils existaient.\n"
 "\n"
-"{{GM}}He turns to stare at you.{{/GM}}\n"
+"{{GM}} Il se retourne pour vous regarder. {{/ GM}}\n"
 "\n"
-"What the hell have you gotten us into, chief?"
+"Dans quoi diable nous avez-vous mis, chef?"
 
 #: /data/convos/52675434626164703000513a.convo:ConversationNode:text
 #, fuzzy
@@ -63656,14 +63633,14 @@ msgid ""
 "\n"
 "That doesn't mean that I can't recognize a threat, though."
 msgstr ""
-"Nah. I've got a lot of fear in me, same as anyone else. I just don't let it tell me what to do.\n"
+"Non. J'ai beaucoup de peur en moi, comme n'importe qui d'autre. Je ne le laisse pas me dire quoi faire.\n"
 "\n"
-"That doesn't mean that I can't recognize a threat, though."
+"Cela ne veut pas dire que je ne peux pas reconnaître une menace."
 
 #: /data/convos/52675434626164703000513a.convo:ConversationLink:responsetext
 #, fuzzy
 msgid "Are you saying that they'd turn their guns on us?"
-msgstr "Are you saying that they'd turn their guns on us?"
+msgstr "Êtes-vous en train de dire qu'ils allaient nous retourner leurs armes?"
 
 #: /data/convos/52675434626164703000513a.convo:ConversationNode:text
 #, fuzzy
@@ -63672,9 +63649,9 @@ msgid ""
 "\n"
 "You don't get to be a global conspiracy by lettin' people step on your toes."
 msgstr ""
-"Not right away, but sure. I've heard enough stories to believe that they would... it's happened plenty often before.\n"
+"Pas tout de suite, mais bien sûr. J'ai entendu assez d'histoires pour croire qu'elles le feraient ... c'est arrivé souvent avant.\n"
 "\n"
-"You don't get to be a global conspiracy by lettin' people step on your toes."
+"Vous ne devenez pas une conspiration mondiale en laissant les gens marcher sur vos orteils."
 
 #: /data/convos/52675434626164703000513a.convo:ConversationNode:text
 #, fuzzy
@@ -63683,19 +63660,19 @@ msgid ""
 "\n"
 "It probably wouldn't happen soon - they're nothing if not patient. Might even take a year or two. But eventually, long after we've forgotten all about this little adventure, they'll come knockin'."
 msgstr ""
-"I guess what I'm sayin' is, you should know what you've gotten us into. Disappoint the Lodge, an' they might come after us.\n"
+"Je suppose que ce que je dis, c'est que vous devriez savoir dans quoi vous nous avez mis. Décevoir le Lodge, et ils pourraient venir après nous.\n"
 "\n"
-"It probably wouldn't happen soon - they're nothing if not patient. Might even take a year or two. But eventually, long after we've forgotten all about this little adventure, they'll come knockin'."
+"Cela n'arriverait probablement pas de sitôt - ils ne sont rien sinon patients. Cela pourrait même prendre un an ou deux. Mais finalement, longtemps après que nous ayons tout oublié de cette petite aventure, ils viendront frapper."
 
 #: /data/convos/52675434626164703000513a.convo:ConversationLink:responsetext
 #, fuzzy
 msgid "If the Black Lodge is that dangerous, I'll keep us on their good side."
-msgstr "If the Black Lodge is that dangerous, I'll keep us on their good side."
+msgstr "Si le Black Lodge est si dangereux, je vais nous garder de leur bon côté."
 
 #: /data/convos/52675434626164703000513a.convo:ConversationLink:responsetext
 #, fuzzy
 msgid "I won't let anyone intimidate me into doing anything. If I decide to take Duerr's offer, it won't be because I'm scared of him."
-msgstr "I won't let anyone intimidate me into doing anything. If I decide to take Duerr's offer, it won't be because I'm scared of him."
+msgstr "Je ne laisserai personne m'intimider en faisant quoi que ce soit. Si je décide d'accepter l'offre de Duerr, ce ne sera pas parce que j'ai peur de lui."
 
 #: /data/convos/52675434626164703000513a.convo:ConversationNode:text
 #, fuzzy
@@ -63706,11 +63683,11 @@ msgid ""
 "\n"
 "Let's get movin', then. We've got a job to do."
 msgstr ""
-"That's probably wise, boss. I don't like it, but it is what it is.\n"
+"C'est probablement sage, patron. Je n'aime pas ça, mais c'est ce que c'est.\n"
 "\n"
-"{{GM}}He scowls.{{/GM}}\n"
+"{{GM}} Il se renfrogne. {{/ GM}}\n"
 "\n"
-"Let's get movin', then. We've got a job to do."
+"Allons bouger, alors. Nous avons un travail à faire."
 
 #: /data/convos/52675434626164703000513a.convo:ConversationNode:text
 #, fuzzy
@@ -63721,11 +63698,11 @@ msgid ""
 "\n"
 "Let's get movin', then. We've got a job to do."
 msgstr ""
-"Fine by me, boss. I'd probably do the same thing... just wanted to make sure that you knew the stakes of the game.\n"
+"Bien pour moi, patron. Je ferais probablement la même chose ... je voulais juste m'assurer que vous connaissiez les enjeux du jeu.\n"
 "\n"
-"{{GM}}He cracks his knuckles.{{/GM}}\n"
+"{{GM}} Il se fend les jointures. {{/ GM}}\n"
 "\n"
-"Let's get movin', then. We've got a job to do."
+"Allons bouger, alors. Nous avons un travail à faire."
 
 #: /data/convos/52675434626164703000513a.convo:ConversationNode:text
 #, fuzzy
@@ -142997,9 +142974,8 @@ msgid "Grimly, your teammates set about struggling into the complicated and ill-
 msgstr "Grimly, your teammates set about struggling into the complicated and ill-fitting uniforms."
 
 #: /data/convos/530281cd3030312812001961.convo:ConversationNode:text
-#, fuzzy
 msgid "This cabinet is stocked with high-end medical kits. There are enough kits for each member of your team to have one."
-msgstr "This cabinet is stocked with high-end medical kits. There are enough kits for each member of your team to have one."
+msgstr "Cette armoire est garnie de kits médicaux haut de gamme. Il y a suffisamment de kits pour que chaque membre de votre équipe en ait un."
 
 #: /data/convos/530281cd3030312812001961.convo:ConversationLink:responsetext
 #, fuzzy
