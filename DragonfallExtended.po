@@ -71490,38 +71490,38 @@ msgid ""
 "microphone, either... he must have muted the volume on your end of the "
 "conversation."
 msgstr ""
-"The ork doesn't respond. You don't hear your own echo over Amsel's "
-"microphone, either... he must have muted the volume on your end of the "
-"conversation."
+"L'ork ne répond pas. Vous n'entendez pas non plus votre propre écho sur le "
+"microphone d'Amsel ... il a dû couper le volume à la fin de la conversation."
 
 #: /data/items/a3_apexrising_s1-ulrikekey.item:UIRep:name
 #, fuzzy
 msgid "Elevator Control Chip"
-msgstr "Elevator Control Chip"
+msgstr "Puce de contrôle d'ascenseur"
 
 #: /data/items/a3_apexrising_s1-ulrikekey.item:UIRep:description
 #, fuzzy
 msgid ""
 "The part removed from the Elevator by Ullrich to make it non functional."
 msgstr ""
-"The part removed from the Elevator by Ullrich to make it non functional."
+"La pièce retirée de l'ascenseur par Ullrich pour la rendre non "
+"fonctionnelle."
 
 #: /data/maps/haven.srm:InteractionBehaviorRoot:InteractionBehaviorInspect:inspecttext
 #, fuzzy
 msgid "The special today is a $(scene.CafeSpecial)."
-msgstr "The special today is a $(scene.CafeSpecial)."
+msgstr "La spéciale d'aujourd'hui est un $ (scene.CafeSpecial)."
 
 #: /data/maps/haven.srm:InteractionBehaviorRoot:InteractionBehaviorInspect:inspecttext
 #: /data/maps/a3_haven.srm:InteractionBehaviorRoot:InteractionBehaviorInspect:inspecttext
 #, fuzzy
 msgid "\"The $(l.name) Civic Center.\""
-msgstr "\"The $(l.name) Civic Center.\""
+msgstr "\"Le centre civique $ (l.name).\""
 
 #: /data/scenes/haven.srt:SceneDef:scene_title
 #: /data/scenes/a3_haven.srt:SceneDef:scene_title
 #, fuzzy
 msgid "THE KREUZBASAR"
-msgstr "THE KREUZBASAR"
+msgstr "LE KREUZBASAR"
 
 #: /data/scenes/haven.srt:SceneDef:scene_synopsis
 #: /data/scenes/a3_haven.srt:SceneDef:scene_synopsis
@@ -71535,20 +71535,20 @@ msgid ""
 "\n"
 "At each advancement level, you may choose one of two possible combat skills for each of your runners. Choose wisely."
 msgstr ""
-"As you lead your team through the shadows, your companions will continue to develop and learn new combat skills. Clicking the icon in the lower right-hand corner of the screen will open the Crew Advancement menu. When this icon is highlighted, one or more of your companions is eligible to learn a new combat skill.\n"
+"Alors que vous dirigez votre équipe à travers les ombres, vos compagnons continueront à développer et à apprendre de nouvelles compétences de combat. Cliquez sur l'icône dans le coin inférieur droit de l'écran pour ouvrir le menu Avancement de l'équipage. Lorsque cette icône est en surbrillance, un ou plusieurs de vos compagnons sont éligibles pour apprendre une nouvelle compétence de combat.\n"
 "\n"
-"At each advancement level, you may choose one of two possible combat skills for each of your runners. Choose wisely."
+"À chaque niveau d'avancement, vous pouvez choisir l'une des deux compétences de combat possibles pour chacun de vos coureurs. Choisis sagement."
 
 #: /data/scenes/haven.srt:TsCall:Display Text In Popup:title
 #, fuzzy
 msgid "Crew Advancement Available"
-msgstr "Crew Advancement Available"
+msgstr "Avancement d'équipage disponible"
 
 #: /data/scenes/haven.srt:TsCall:Display Text over Actor:text
 #: /data/scenes/a3_haven.srt:TsCall:Display
 #, fuzzy
 msgid "Woof!"
-msgstr "Woof!"
+msgstr "Trame!"
 
 #: /data/scenes/haven.srt:TsCall:Display Text over Actor:text
 #: /data/scenes/a3_haven.srt:TsCall:Display
