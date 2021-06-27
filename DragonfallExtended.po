@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Shadowrun Dragonfall Fr\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2015-05-27 13:44+0100\n"
-"PO-Revision-Date: 2021-06-26 22:42+0200\n"
+"PO-Revision-Date: 2021-06-27 12:25+0200\n"
 "Last-Translator: HawK-EyE <hawkeye.falloutgen@gmail.com>\n"
 "Language-Team: HawK-EyE\n"
 "Language: fr\n"
@@ -57639,7 +57639,7 @@ msgid ""
 msgstr ""
 "{{GM}}Eiger lève un sourcil.{{/GM}}\n"
 "\n"
-"C'est votre décision, chef intrépide. Vous décidez de la suite des évènements."
+"C'est votre décision, chef intrépide. Vous connaissez notre programme à suivre."
 
 #: /data/convos/528519976261640406004f03.convo:ConversationLink:responsetext
 msgid "It's a deal, Ullrich."
@@ -58236,7 +58236,6 @@ msgid "If you don't back down and let me through that door, I'm going to put you
 msgstr "Si vous ne reculez pas et ne me laissez pas franchir cette porte, je vais vous descendre."
 
 #: /data/convos/528519976261640406004f03.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "{{GM}}Glory raises an eyebrow.{{/GM}}\n"
 "\n"
@@ -58244,21 +58243,19 @@ msgid ""
 msgstr ""
 "{{GM}}Glory lève un sourcil.{{/GM}}\n"
 "\n"
-"C'est votre décision, $(l.name). Vous connaissez le calendrier sur lequel nous travaillons."
+"C'est votre décision, $(l.name). Vous connaissez notre programme à suivre."
 
 #: /data/convos/528519976261640406004f03.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "{{GM}}Dietrich raises an eyebrow.{{/GM}}\n"
 "\n"
 "Your call, boss. You know the timetable we're working on."
 msgstr ""
-"{{GM}}Dietrich lève un sourcil.{{/GM}}\n"
+"{{GM}}Glory lève un sourcil.{{/GM}}\n"
 "\n"
-"C'est votre décision, patron. Vous connaissez le calendrier sur lequel nous travaillons."
+"C'est votre décision, patron. Vous connaissez notre programme à suivre."
 
 #: /data/convos/528519976261640406004f03.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "{{GM}}Blitz raises an eyebrow.{{/GM}}\n"
 "\n"
@@ -58266,7 +58263,7 @@ msgid ""
 msgstr ""
 "{{GM}}Blitz lève un sourcil.{{/GM}}\n"
 "\n"
-"C'est votre décision, chef. Vous connaissez le calendrier sur lequel nous travaillons."
+"C'est votre décision, chef. Vous connaissez notre programme à suivre."
 
 #: /data/convos/528519976261640406004f03.convo:ConversationNode:text
 msgid ""
@@ -58311,7 +58308,6 @@ msgstr ""
 "Ullrich ne semble pas le remarquer.{{/GM}}"
 
 #: /data/convos/528519976261640406004f03.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "Yeah. Well. I can't exactly take that at face value.\n"
 "\n"
@@ -58321,16 +58317,15 @@ msgid ""
 "\n"
 "...*situation* right now."
 msgstr ""
-"Ouais. Bien. Je ne peux pas vraiment prendre cela pour argent comptant.\n"
+"Ouais. Bien. Je ne peux pas vraiment prendre ça pour argent comptant.\n"
 "\n"
-"Regardez. Ce serait mieux pour tout le monde si vous reveniez. Nous ne voulons pas vous combattre, mais nous ne pouvons pas risquer de laisser un joueur inconnu entrer dans ce jeu...\n"
+"Bon. Ce serait mieux pour tout le monde si vous faisiez demi-tour. Nous ne voulons pas nous battre avec vous, mais nous ne pouvons pas risquer de laisser un nouveau venu dans cette...\n"
 "\n"
-"{{GM}}Il fait une pause un moment pour chercher le bon mot.{{/GM}}\n"
+"{{GM}}Il s'interrompt un moment pour chercher le mot juste.{{/GM}}\n"
 "\n"
-"... *situation* en ce moment."
+"...*situation* actuelle."
 
 #: /data/convos/528519976261640406004f03.convo:ConversationNode:text
-#, fuzzy
 msgid ""
 "Oh, it's *important,* you say?\n"
 "\n"
@@ -58338,11 +58333,11 @@ msgid ""
 "\n"
 "Well... by all means, go on in then."
 msgstr ""
-"Oh, c'est *important *, vous dites?\n"
+"Oh, c'est *important *, vous dites ?\n"
 "\n"
-"{{GM}}Il fait un geste de balayage en direction du bâtiment derrière lui. Les autres durs assortis derrière lui sourient.{{/GM}}\n"
+"{{GM}}Il fait un geste de balayage en direction du bâtiment derrière lui. Les autres durs à cuire derrière lui sourient.{{/GM}}\n"
 "\n"
-"Eh bien... par tous les moyens, continuez alors."
+"Eh bien... s'il vous plait, continuez alors."
 
 #: /data/convos/528519976261640406004f03.convo:ConversationLink:responsetext
 msgid "Really? Thanks."
