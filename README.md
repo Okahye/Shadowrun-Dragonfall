@@ -1,8 +1,8 @@
-# Shadowrun: Dragonfall — Traduction française 🐉
+# Shadowrun: Dragonfall — Traduction française
 
 Traduction française complète et revue en profondeur de *Shadowrun: Dragonfall – Director's Cut* : **18 566 entrées, 100 % traduites**.
 
-## 🆕 Mise à jour majeure : une nouvelle base de travail
+## Mise à jour majeure (30/11/2026) : une nouvelle base de travail
 
 Cette version remplace intégralement l'ancienne traduction du fichier `DragonfallExtended.po`. Pour rappel, la version précédente reposait pour une large part sur des traductions automatiques (Google Translate, 2020), qui restaient perfectibles : phrases calquées sur l'anglais, fautes d'accord, formulations gauches, incohérences de registre entre les personnages.
 
@@ -20,7 +20,7 @@ Cette version remplace intégralement l'ancienne traduction du fichier `Dragonfa
 
 **5. Test en jeu continu** : chaque version a été jouée et vérifiée à l'écran, et les retours de test ont alimenté les corrections de la version suivante, jusqu'à cette publication.
 
-## 📖 Un glossaire construit sur des sources solides
+## Un glossaire construit sur des sources solides
 
 Traduire Shadowrun, ce n'est pas seulement traduire des phrases : c'est parler une langue, celle des rues de 2075. Pour que chaque terme soit le bon, le vocabulaire a été arbitré terme par terme, à partir de **quatre sources croisées** :
 
@@ -38,7 +38,7 @@ Traduire Shadowrun, ce n'est pas seulement traduire des phrases : c'est parler u
 - Les termes d'implants restent techniques : *deck*, *decker*, *credstick*, *rigger*
 - L'allemand de Berlin est respecté : *Kreuzbasar*, *Feuerstelle*, *kiez*
 
-## 🕹️ Comment jouer en français
+## Comment jouer en français
 
 ### Installation de la traduction
 
@@ -61,8 +61,8 @@ Traduire Shadowrun, ce n'est pas seulement traduire des phrases : c'est parler u
 
 Une fois dans le jeu, vous devriez voir les menus en français. Mais attention ! Lorsque vous créez une nouvelle campagne, après la création du personnage, l'écran de chargement et les dialogues sont en anglais. Bizarrement, le jeu ne prend pas en compte les fichiers de traduction lorsqu'on démarre une nouvelle campagne. Pas de panique : revenez au menu principal (ou redémarrez le jeu), puis chargez la partie sauvegardée automatiquement et le jeu passera en français.
 
-## 🤝 Remerciements et suite
+## Remerciements et suite
 
 Ce travail est le fruit d'une collaboration entre un passionné de longue date et les outils d'IA de Mistral. Le fichier continue d'être amélioré : les retours des joueurs (typos, maladresses, incohérences) sont les bienvenus via les *Issues* du dépôt.
 
-Bonne course dans les ombres de Berlin. 🌃
+Bonne course dans les ombres de Berlin.
