@@ -1,38 +1,68 @@
-# Shadowrun-Dragonfall
+# Shadowrun: Dragonfall — Traduction française 🐉
 
-Branche secondaire de la traduction en français de Dragonfall
+Traduction française complète et revue en profondeur de *Shadowrun: Dragonfall – Director's Cut* : **18 566 entrées, 100 % traduites**.
 
-Toutes les traductions automatiques non vérifiées manuellement (56% du total) qui avaient été générées au départ (probablement 2015) ont été remplacées par des traductions de google translate (décembre 2020) de bien meilleure qualité
+## 🆕 Mise à jour majeure : une nouvelle base de travail
 
-## Instructions pour jouer en français
+Cette version remplace intégralement l'ancienne traduction du fichier `DragonfallExtended.po`. Pour rappel, la version précédente reposait pour une large part sur des traductions automatiques (Google Translate, 2020), qui restaient perfectibles : phrases calquées sur l'anglais, fautes d'accord, formulations gauches, incohérences de registre entre les personnages.
 
-1. <https://github.com/Okahye/Shadowrun-Dragonfall/raw/master/DragonfallExtended.mo> version compilée contenant 49% de dialogues en français vérifiés manuellement et le reste en anglais
-2. <https://github.com/pepin-de-landen/Shadowrun-Dragonfall/blob/master/FullFrench.mo> traduction complète (version compilée) où les dialogues non vérifiés sont françisés automatiquement par Google Translate (51% d'entre eux sont potentiellement incorrects)
+### La démarche
 
-Comment installer la traduction ?
+**1. Relecture et correction intégrale des 18 566 entrées du fichier**, entrée par entrée, avec la traduction originale anglaise sous les yeux à chaque fois. Objectif : éliminer les calques de l'anglais, les lourdeurs et les fautes, tout en respectant le ton et le rythme de l'écriture de Dragonfall.
 
-1. Allez dans \Shadowrun Dragonfall Director’s Cut\Dragonfall_Data\StreamingAssets\ContentPacks\DragonfallExtended\data\
-2. Créez un répertoire "loc" puis
-3. Créez un répertoire "fr" dans le répertoire loc
-4. Copiez le fichier "DragonfallExtended.mo" dans le répertoire "fr" (ou le fichier "FullFrench.mo" sous le nom "DragonfallExtended.mo")
-5. ou bien le fichier "FullFrench.mo" avec  44% de traductions vérifiées et 56% de traductions automatiques issues de Google Translate
+**2. Traduction assistée par IA (Mistral, via Vibe)**, utilisée comme un outil au service d'un travail humain : proposition de reformulations, harmonisation du style, détection des coquilles. Chaque proposition a été validée ou corrigée manuellement.
 
-Note : Le chemin complet doit être \Shadowrun Dragonfall Director’s Cut\Dragonfall_Data\StreamingAssets\ContentPacks\DragonfallExtended\data\loc\fr\
+**3. Un vrai travail d'harmonisation :**
+- Registres de langue respectés : vouvoiement du joueur envers les PNJ, tutoiement entre coéquipiers, argot des rues de Berlin là où il se doit
+- Personnages fidèles : Eiger reste sèche, Blitz reste un decker bavasseur, Dietrich garde son cœur de barde
 
-Mais pour que les fichiers soient utilisés il faut passer son jeu en français (voir section suivante)
+**4. Corrections ciblées** : réparation de 79 entrées dupliquées, reformulation de plus d'une centaine de passages jugés trop raides, correction des fautes d'accord et de frappe restantes.
 
- Comment passer son jeu en français ?
+**5. Test en jeu continu** : chaque version a été jouée et vérifiée à l'écran, et les retours de test ont alimenté les corrections de la version suivante, jusqu'à cette publication.
 
-1. Installez le jeu et lancez-le une première fois (permet d'initialiser les clefs dans l'éditeur de registre)
-2. Ouvrez Regedit.exe
-3. Allez dans HKEY_CURRENT_USER\Software\Harebrained Schemes\Dragonfall
-4. Double-cliquez sur Settings.Language_h2828946908
-5. Changez la valeur "NONE" en "FR"
+## 📖 Un glossaire construit sur des sources solides
+
+Traduire Shadowrun, ce n'est pas seulement traduire des phrases : c'est parler une langue, celle des rues de 2075. Pour que chaque terme soit le bon, le vocabulaire a été arbitré terme par terme, à partir de **quatre sources croisées** :
+
+**1. Les livres de règles officiels français** (Shadowrun 5e et 6e édition) : la terminologie officielle de l'éditeur a primé pour tout ce qui touche aux mécaniques et à la magie. Ainsi, les mages lancent des *sortilèges* par *Sorcellerie* et *invoquent* des esprits par *Conjuration*, conformément aux aides de jeu SR6 officielles.
+
+**2. La traduction officielle de Shadowrun Returns** (le jeu de base) : décompilée et comparée entrée par entrée, pour que Dragonfall parle exactement la même langue que le jeu dont il est l'extension. Capacités, attributs, dégâts, libellés de combat : tout a été aligné.
+
+**3. Le glossaire légué par l'ancienne équipe de traduction (2015)** : repris, trié, et corrigé là où il divergeait des sources officielles.
+
+**4. Un méta-glossaire d'arbitrage construit pendant le travail** : des centaines de termes, leurs occurrences dans le jeu, leurs traductions concurrentes, et pour chacun une décision canonique figée et appliquée partout. Quelques exemples des règles retenues :
+
+- **APEX** reste sans article, majuscules comprises : c'est un nom, pas un nom commun
+- **IC** (Intrusion Countermeasure) reste en VO, comme dans les livres de règles
+- L'argot des ombres reste en VO là où il fait partie de la langue : *chummer*, *drek*, *geek*, *soykaf*
+- Les termes d'implants restent techniques : *deck*, *decker*, *credstick*, *rigger*
+- L'allemand de Berlin est respecté : *Kreuzbasar*, *Feuerstelle*, *kiez*
+
+## 🕹️ Comment jouer en français
+
+### Installation de la traduction
+
+1. Téléchargez `DragonfallExtended.po` (ce dépôt)
+2. Compilez-le en `.mo` — par exemple avec **Poedit** ou la commande `msgfmt DragonfallExtended.po -o DragonfallExtended.mo`
+3. Allez dans `\Shadowrun Dragonfall Director's Cut\Dragonfall_Data\StreamingAssets\ContentPacks\DragonfallExtended\data\`
+4. Créez un répertoire `loc`, puis un répertoire `fr` dans `loc`
+5. Copiez le fichier `.mo` compilé dans `loc\fr` sous le nom `DragonfallExtended.mo`
+
+> Chemin complet : `\Shadowrun Dragonfall Director's Cut\Dragonfall_Data\StreamingAssets\ContentPacks\DragonfallExtended\data\loc\fr\`
+
+### Passer le jeu en français
+
+1. Installez le jeu et lancez-le une première fois (permet d'initialiser les clés dans l'éditeur de registre)
+2. Ouvrez `Regedit.exe`
+3. Allez dans `HKEY_CURRENT_USER\Software\Harebrained Schemes\Dragonfall`
+4. Double-cliquez sur `Settings.Language_h2828946908`
+5. Changez la valeur `"NONE"` en `"FR"`
 6. Fermez regedit et lancez le jeu
 
-Une fois dans le jeu, vous devriez voir les menus en français (youpi!). Mais attention !
-Lorsque vous créez une nouvelle campagne, après la création du personnage, l'écran de chargement et les dialogues sont en anglais (damned!).
-Bizarrement, le jeu ne prend pas en compte les fichiers de traduction lorsqu'on démarre une nouvelle campagne.
-Pas de panique, il vous suffit de revenir au menu principal (ou de redémarrer le jeu) puis charger la partie sauvegardée automatiquement et le jeu passera en français.
+Une fois dans le jeu, vous devriez voir les menus en français. Mais attention ! Lorsque vous créez une nouvelle campagne, après la création du personnage, l'écran de chargement et les dialogues sont en anglais. Bizarrement, le jeu ne prend pas en compte les fichiers de traduction lorsqu'on démarre une nouvelle campagne. Pas de panique : revenez au menu principal (ou redémarrez le jeu), puis chargez la partie sauvegardée automatiquement et le jeu passera en français.
 
-Bon jeu à tous !
+## 🤝 Remerciements et suite
+
+Ce travail est le fruit d'une collaboration entre un passionné de longue date et les outils d'IA de Mistral. Le fichier continue d'être amélioré : les retours des joueurs (typos, maladresses, incohérences) sont les bienvenus via les *Issues* du dépôt.
+
+Bonne course dans les ombres de Berlin. 🌃
