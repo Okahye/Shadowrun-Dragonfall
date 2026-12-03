@@ -2,7 +2,8 @@
 
 ## Description de la traduction
 
-Traduction française complète et revue en profondeur de *Shadowrun: Dragonfall – Director's Cut* : **18 566 entrées de campagne, 100 % traduites**, plus le **pack de contenu `berlin` (1 073 entrées : objets, sorts, capacités, libellés d'interface)**.
+Traduction française complète et revue en profondeur de *Shadowrun: Dragonfall – Director's Cut* : 
+**18 566 entrées de campagne, 100 % traduites**, plus le **pack de contenu `berlin` (1 073 entrées : objets, sorts, capacités, libellés d'interface)**.
 
 Le dépôt contient :
 
