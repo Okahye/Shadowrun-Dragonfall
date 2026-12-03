@@ -58,4 +58,4 @@ Le vocabulaire a été arbitré terme par terme à partir de quatre sources croi
 
 Ce travail est le fruit d'une collaboration entre un passionné de longue date et les outils d'IA de Mistral. Le fichier continue d'être amélioré : les retours des joueurs (typos, maladresses, incohérences) sont les bienvenus via les *Issues* du dépôt.
 
-Bonne run.
+Bonnes runs dans les ombres.
