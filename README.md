@@ -1,6 +1,15 @@
 # Shadowrun: Dragonfall — Traduction française
 
-Traduction française complète et revue en profondeur de *Shadowrun: Dragonfall – Director's Cut* : **18 566 entrées, 100 % traduites**.
+Traduction française complète et revue en profondeur de *Shadowrun: Dragonfall – Director's Cut* : **18 566 entrées de campagne, 100 % traduites**, auxquelles s'ajoute la traduction du **pack de contenu `berlin` (1 073 entrées)** : les objets, sorts, capacités et libellés d'interface du pack Berlin (fétiches, barrières d'air, drones, implants, etc.) s'affichent désormais eux aussi en français.
+
+Le dépôt contient quatre fichiers de traduction :
+
+| Fichier | Contenu | Utilisation |
+|---|---|---|
+| `DragonfallExtended.po` / `DragonfallExtended.mo` | Campagne Dragonfall Director's Cut (18 566 entrées) | Le `.mo` est le fichier utilisé par le jeu |
+| `berlin.po` / `berlin.mo` | Pack de contenu `berlin` (1 073 entrées : objets, sorts, capacités) | Le `.mo` est le fichier utilisé par le jeu |
+
+> Les `.mo` sont déjà compilés et prêts à l'emploi ; les `.po` sont les sources (à ouvrir dans Poedit si vous voulez relire ou modifier la traduction).
 
 ## Mise à jour majeure (30/11/2026) : une nouvelle base de travail
 
@@ -20,6 +29,12 @@ Cette version remplace intégralement l'ancienne traduction du fichier `Dragonfa
 
 **5. Test en jeu continu** : chaque version a été jouée et vérifiée à l'écran, et les retours de test ont alimenté les corrections de la version suivante, jusqu'à cette publication.
 
+### Mise à jour du 03/12/2026 : pack Berlin, glossaire et correctifs v63
+
+- **Nouveau : traduction du pack de contenu `berlin`** (1 073 entrées). Ce pack définit les objets et capacités utilisés par la campagne (sorts, fétiches d'invocation, drones, implants, armes) : sans lui, ces noms et descriptions restaient affichés en anglais pendant le jeu. Les deux fichiers s'installent chacun dans leur dossier `loc\fr` (voir ci-dessous).
+- **Correctifs de la campagne (v63)** : harmonisation des chiffres et statuts avec les textes anglais sources (Saignement, Bleeding, On Fire, griffes), libellés d'armes et d'équipement (Enfield, Renraku, katana forgée main), fétiches d'invocation Feu et Terre alignés sur le patron des autres fétiches, et corrections de formulations relevées lors des tests en jeu.
+- **Publication du glossaire** : le fichier [`GLOSSAIRE.md`](GLOSSAIRE.md) documente les choix de traduction terme par terme (terminologie officielle, argot conservé en VO, noms propres allemands, etc.).
+
 ## Un glossaire construit sur des sources solides
 
 Traduire Shadowrun, ce n'est pas seulement traduire des phrases : c'est parler une langue, celle des rues de 2075. Pour que chaque terme soit le bon, le vocabulaire a été arbitré terme par terme, à partir de **quatre sources croisées** :
@@ -30,25 +45,35 @@ Traduire Shadowrun, ce n'est pas seulement traduire des phrases : c'est parler u
 
 **3. Le glossaire légué par l'ancienne équipe de traduction (2015)** : repris, trié, et corrigé là où il divergeait des sources officielles.
 
-**4. Un méta-glossaire d'arbitrage construit pendant le travail** : des centaines de termes, leurs occurrences dans le jeu, leurs traductions concurrentes, et pour chacun une décision canonique figée et appliquée partout. Quelques exemples des règles retenues :
+**4. Un méta-glossaire d'arbitrage construit pendant le travail** : des centaines de termes, leurs occurrences dans le jeu, leurs traductions concurrentes, et pour chacun une décision canonique figée et appliquée partout (voir [`GLOSSAIRE.md`](GLOSSAIRE.md)). Quelques exemples des règles retenues :
 
 - **APEX** reste sans article, majuscules comprises : c'est un nom, pas un nom commun
 - **IC** (Intrusion Countermeasure) reste en VO, comme dans les livres de règles
 - L'argot des ombres reste en VO là où il fait partie de la langue : *chummer*, *drek*, *geek*, *soykaf*
 - Les termes d'implants restent techniques : *deck*, *decker*, *credstick*, *rigger*
 - L'allemand de Berlin est respecté : *Kreuzbasar*, *Feuerstelle*, *kiez*
+- Les noms allemands et les désignations comme *Knight Errant* ne sont pas traduits
 
 ## Comment jouer en français
 
 ### Installation de la traduction
 
-1. Téléchargez `DragonfallExtended.po` (ce dépôt)
-2. Compilez-le en `.mo` — par exemple avec **Poedit** ou la commande `msgfmt DragonfallExtended.po -o DragonfallExtended.mo`
-3. Allez dans `\Shadowrun Dragonfall Director's Cut\Dragonfall_Data\StreamingAssets\ContentPacks\DragonfallExtended\data\`
-4. Créez un répertoire `loc`, puis un répertoire `fr` dans `loc`
-5. Copiez le fichier `.mo` compilé dans `loc\fr` sous le nom `DragonfallExtended.mo`
+Les fichiers `.mo` compilés sont fournis sur ce dépôt : pas besoin de les recompiler.
 
-> Chemin complet : `\Shadowrun Dragonfall Director's Cut\Dragonfall_Data\StreamingAssets\ContentPacks\DragonfallExtended\data\loc\fr\`
+1. Téléchargez `DragonfallExtended.mo` et `berlin.mo` (ce dépôt)
+2. Allez dans `\Shadowrun Dragonfall Director's Cut\Dragonfall_Data\StreamingAssets\ContentPacks\`
+3. Créez, dans chacun des deux dossiers de packs ci-dessous, l'arborescence `data\loc\fr` si elle n'existe pas encore :
+   - `DragonfallExtended\data\loc\fr\`
+   - `berlin\data\loc\fr\`
+4. Copiez :
+   - `DragonfallExtended.mo` dans `ContentPacks\DragonfallExtended\data\loc\fr\`
+   - `berlin.mo` dans `ContentPacks\berlin\data\loc\fr\`
+
+> Chemins complets :
+> `\Shadowrun Dragonfall Director's Cut\Dragonfall_Data\StreamingAssets\ContentPacks\DragonfallExtended\data\loc\fr\DragonfallExtended.mo`
+> `\Shadowrun Dragonfall Director's Cut\Dragonfall_Data\StreamingAssets\ContentPacks\berlin\data\loc\fr\berlin.mo`
+
+Si vous préférez compiler vous-même les `.mo` à partir des sources `.po` (par exemple avec **Poedit** ou la commande `msgfmt DragonfallExtended.po -o DragonfallExtended.mo`), le résultat doit remplacer le `.mo` correspondant au même endroit.
 
 ### Passer le jeu en français
 
