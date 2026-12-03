@@ -1,0 +1,592 @@
+# Glossaire de traduction — Shadowrun: Dragonfall (Français)
+
+> Document de référence consolidant la totalité du travail de traduction réalisé (versions v53b à v63, publiées sur GitHub).
+> Statut : publié sur GitHub (Okahye/Shadowrun-Dragonfall, 03/12/2026).
+> Format bilingue : terme anglais → traduction française canonique, avec justification.
+
+## 1. Mode d'emploi
+
+- **RÈGLE FIGÉE** : décision définitive, à appliquer partout, y compris rétroactivement.
+- **LAISSER TEL QUEL** : le terme reste en anglais (indiqué dans la colonne traduction).
+- **ARTEFACT EXCLU** : faux terme issu du découpage statistique (mot courant, fragment de phrase). Consigné ici uniquement pour ne pas le réintroduire.
+- Les termes sont classés par contexte d'apparition : dialogues, scènes, fiches de personnages, objets, autres.
+
+## 2. Règles de style et de traduction (transversales)
+
+### 2.1 Registres et personnes
+- **Vouvoiement** entre le joueur et les PNJ ; **tutoiement** entre le joueur et ses coéquipiers (Glory, Dietrich, Eiger, Blitz...), ainsi qu'entre coéquipiers.
+- **Narration {{GM}}** : toujours adressée au « vous » (deuxième personne du pluriel), même en dialogue tutoyé.
+- **Glory est une femme** : accords au féminin dans toutes ses répliques et narrations.
+- Ton familier/argot des rues conservé (chummer, drek, slot, geek) ; registre soutenu pour les corporations et PNJ formels.
+
+### 2.2 Terminologie magique (décision SR6, arbitrée par HawK-EyE)
+- **Spellcasting → Sorcellerie** (les mages lancent des **sortilèges** via Sorcellerie).
+- **Conjuring → Conjuration** (les conjurateurs **invoquent** des esprits ; actions « Lancer un sort », « Invoquer un esprit », « Bannissement »).
+- L'ancienne proposition « Incantation/Invocation » est **abandonnée**. « Prestidigitation » proscrit (magicien de foire).
+
+### 2.3 Germanismes et noms propres
+- Noms propres allemands **non traduits** : Kreuzbasar, Feuerstelle, Kreuzritter, Saeder-Krupp, Diehl Defense, Flux, etc.
+- Termes du lore laissés en anglais (jargon Shadowrun) : **APEX** (sans article), **IC**, **decker**, **credstick**, **kiez**, **burnout** (sans majuscule), **Harrow**, etc.
+
+### 2.4 Typographie et format
+- Ponctuation française : espace (insécable en jeu) avant « ! ? : ; », guillemets français « ».
+- Balises de format préservées à l'identique : {{GM}}...{{/GM}} (narration), {{CC}}...{{/CC}} (choix/étiquettes), jetons $(l.name), $(l.freund), $(s.race), etc. — jamais traduits.
+- Les retours à la ligne du msgid doivent se retrouver à l'identique dans le msgstr (contrôle Poedit).
+- Abords mécaniques : « 5 dégâts PV », « 1 dégât PA », « 16 DÉG » (abrégé), « Recharge : N », « Coût : N PA », « Dure 3 tours ».
+
+
+## 3. Glossaire EN → FR : règles figées
+
+### Multi-contexte (abilities +autre)
+
+- **Heal** → **soigner (contextuel)** (4 occurrences)
+  - _Justification_ : Verbe de soins, traduction libre en phase 2.
+  - _Exemple_ : « Soigner »
+
+### Autres fichiers de données
+
+- **Current Floor** → **Étage actuel** (5 occurrences)
+  - _Justification_ : 5/5 blanches cohérentes (libellé UI ascenseur).
+  - _Exemple_ : « Étage actuel: 1 »
+- **Earth Elemental Fetish** → **Fétiche d'Élémentaire de Terre** (5 occurrences)
+  - _Justification_ : Mécanique vérifiée en jeu : le fétiche INVOQUE un esprit élémentaire (avatar qui se matérialise et combat), pas une décharge. Règle d'objet : 'Fétiche d'Élémentaire de <Terre/Feu/Eau/Air/Toxique> Force <N>'. Cohérent avec ton arbitrage. | Règle figée antérieure.
+  - _Exemple_ : « Fétiche d'Élémentaire de Terre Force 6 »
+- **Elemental Fetish** → **Fétiche d'Élémentaire** (10 occurrences)
+  - _Justification_ : Mécanique vérifiée en jeu : le fétiche INVOQUE un esprit élémentaire (avatar qui se matérialise et combat), pas une décharge. Règle d'objet : 'Fétiche d'Élémentaire de <Terre/Feu/Eau/Air/Toxique> Force <N>'. Cohérent avec ton arbitrage. | Règle figée antérieure : 'Fétiche d'Élémentaire de <X> Force <N>'.
+  - _Exemple_ : « Fétiche d'Élémentaire de Terre Force 6 »
+- **Fire Elemental Fetish** → **Fétiche d'Élémentaire de Feu** (5 occurrences)
+  - _Justification_ : Mécanique vérifiée en jeu : le fétiche INVOQUE un esprit élémentaire (avatar qui se matérialise et combat), pas une décharge. Règle d'objet : 'Fétiche d'Élémentaire de <Terre/Feu/Eau/Air/Toxique> Force <N>'. Cohérent avec ton arbitrage. | Règle figée antérieure.
+  - _Exemple_ : « Fétiche de Feu élémentaire de Force 4 »
+- **Lightning AOE** → **Foudre (zone)** (4 occurrences)
+  - _Justification_ : Capacité : effet foudre en zone.
+  - _Exemple_ : « Attaque de foudre de zone qui fait 14 DÉG et PA-1. Retire 1 point d'Armure aux cibles affectées. »
+- **Smartlink** → **smartlink (tel quel, minuscule)** (6 occurrences)
+  - _Justification_ : CONFIRMÉ SR6 FR (Livre de base p.50) : 'sans smartlink ou dont le smartlink est désactivé'. Jamais traduit.
+  - _Exemple_ : « SCK Model 100 (Smartlink) »
+
+### Multi-contexte (autre (chars))
+
+- **Ability / Skill / Attribute (taxonomie des capacités)** → **ability -> capacité | skill -> compétence | attribute -> attribut** (ability' ~40+, artefact 'Gain Ability' s… occurrences)
+  - _Justification_ : Décision arbitrale : taxonomie des capacités fixée. Les ATTRIBUTS restent attributs, les SKILLS sont les compétences, et les ABILITIES (introduites par Dragonfall, inexistantes comme mécanique dans l'officiel SRR : 2 usages narratifs seulement) sont les CAPACITÉS. 'gains an ability' -> 'acquiert/gagne une capacité' (dé…
+  - _Exemple_ : « Eiger acquiert une capacité qui peut cibler deux ennemis en une seule action. Coût: 1 AP. »
+
+### Multi-contexte (autre (items/chars))
+
+- **N HP DMG / N AP DMG (motif de dégâts composés)** → **N dégât(s) PV / N dégât(s) PA (dégâts juste après le chiffre, accord singulier/pluriel)** (dizaines (fiches de capacités) occurrences)
+  - _Justification_ : Décision arbitrale : on dit 'dégâts de points de vie' ou 'dégâts de points d'action', donc le mot dégâts suit immédiatement le chiffre : '5 dégâts PV', '1 dégât PA'. Exemples : 'targets take 5 HP DMG and 1 AP DMG' -> 'les cibles subissent 5 dégâts PV et 1 dégât PA'. Ne pas confondre avec le DMG simple ('16 DMG' -> '16 …
+  - _Exemple_ : « Le Tueur de Dragons : '...les cibles subissent 5 dégâts PV et 1 dégât PA. Coût: 1 PA. Durée: 3.' »
+
+### Multi-contexte (autre +chars)
+
+- **AOE** → **zone** (5 occurrences)
+  - _Justification_ : SR6 FR : 'aire d'effet'/'sort de zone' ; dans les capacités du jeu : 'X (zone)'. Harmoniser en phase 2.
+  - _Exemple_ : « Attaque de foudre de zone qui fait 14 DÉG et PA-1. Retire 1 point d'Armure aux cibles affectées. »
+- **Earth Elemental** → **Élémentaire de Terre** (12 occurrences)
+  - _Justification_ : Mécanique vérifiée en jeu : le fétiche INVOQUE un esprit élémentaire (avatar qui se matérialise et combat), pas une décharge. Règle d'objet : 'Fétiche d'Élémentaire de <Terre/Feu/Eau/Air/Toxique> Force <N>'. Cohérent avec ton arbitrage. | Règle figée antérieure.
+  - _Exemple_ : « Fétiche d'Élémentaire de Terre Force 6 »
+- **Elemental** → **Élémentaire** (26 occurrences)
+  - _Justification_ : Mécanique vérifiée en jeu : le fétiche INVOQUE un esprit élémentaire (avatar qui se matérialise et combat), pas une décharge. Règle d'objet : 'Fétiche d'Élémentaire de <Terre/Feu/Eau/Air/Toxique> Force <N>'. Cohérent avec ton arbitrage. | Règle figée antérieure (HawK-EyE). Famille : Élémentaire de Terre/Feu/Eau/Air/Toxiq…
+  - _Exemple_ : « Fétiche d'Élémentaire de Terre Force 6 »
+- **Fire Elemental** → **Élémentaire de Feu** (12 occurrences)
+  - _Justification_ : Mécanique vérifiée en jeu : le fétiche INVOQUE un esprit élémentaire (avatar qui se matérialise et combat), pas une décharge. Règle d'objet : 'Fétiche d'Élémentaire de <Terre/Feu/Eau/Air/Toxique> Force <N>'. Cohérent avec ton arbitrage. | Règle figée antérieure.
+  - _Exemple_ : « Fétiche de Feu élémentaire de Force 4 »
+
+### Multi-contexte (autre +items)
+
+- **RNDS** → **tours** (8 occurrences)
+  - _Justification_ : Décision arbitrale + confirmé par la traduction officielle SRR : 'Lasts 3 RNDS.' -> 'Dure 3 tours.', 'for 3 RNDS' -> 'pendant 3 tours'. En contexte Shadowrun, RND = rounds (tours de combat), PAS random : aucune confusion possible dans les fiches de capacités. À corriger dans les lignes oranges où RND est resté en angla…
+  - _Exemple_ : « Une fois déclenché, vous gagnez +1 PA mais subissez +2 DÉG par attaque. Dure 3 tours. »
+
+### Multi-contexte (autre +scenes)
+
+- **Floor** → **Floor N -> Étage N (libellés) ; floor commun -> sol (contextuel)** (13 occurrences)
+  - _Justification_ : Harmoniser avec 'Current Floor -> Étage actuel'. 'Floor 4, Room 405' -> 'Étage 4, chambre 405'.
+  - _Exemple_ : « Résidant actuellement à l'étage 4, dans la chambre 405. »
+
+### Fiches de personnages et capacités
+
+- **Augment** → **Améliorer ('Augment: Decking' -> 'Améliorer : Decking' ; 'Augment Cyberware: X' -> 'Améliorer le cyberware : X')** (6 occurrences)
+  - _Justification_ : Libellé d'amélioration en jeu ; SR6 FR parle d''augmentations' (cyberware/bioware). Verbe d'interface : 'Améliorer'.
+  - _Exemple_ : « Amélioration des compétences: Decking »
+- **Cooldown** → **Recharge** (9 occurrences)
+  - _Justification_ : Décision arbitrale : 'Cooldown: N' -> 'Recharge: N' (choix court, précédent officiel D&D 5e FR 'Recharge 5-6'. Alternative écartée: 'Temps de recharge', trop long). À harmoniser aussi dans les 13 fiches existantes (dont 4 laissées en anglais et 1 'Délai'). | Règle figée antérieure ; confirmé SRR ('Dure 3 tours').
+  - _Exemple_ : « Glory gagne une attaque de mêlée, un coup de lames, suivi par un coup de pied. Perce jusqu'à 2 points d'Armure. Peut faire perdre des PA. Coût: 1 PA. »
+
+### Multi-contexte (chars +autre)
+
+- **Electro** → **Noyau électrique** (7 occurrences)
+  - _Justification_ : Fragment du nom de sort ; voir ligne Electro Core.
+  - _Exemple_ : « Noyau Electrique II »
+- **Electro Core** → **Noyau électrique** (7 occurrences)
+  - _Justification_ : Nom de sort/objet 'Electro Core I/II/III' -> 'Noyau électrique I/II/III' ; harmoniser 'Noyau Electrique' (accent).
+  - _Exemple_ : « Noyau Electrique II »
+
+### Multi-contexte (chars +scenes)
+
+- **Crew** → **équipe** (6 occurrences)
+  - _Justification_ : Contextuel : 'l'équipe' (les runners du Kreuzbasar).
+  - _Exemple_ : « Equipage: Decker »
+- **Gear** → **équipement** (6 occurrences)
+  - _Justification_ : Standard SR6 FR (catalogue d'équipement).
+  - _Exemple_ : « Gain Équipement: Fusil de précision modifié »
+- **Shaman** → **chamane** (4 occurrences)
+  - _Justification_ : SR6 FR : 'Chamane urbaine' (archétype, Livre de base p.84). Minuscule en texte courant.
+  - _Exemple_ : « Tu essaies de rentrer à la maison plus tôt pour le “Wyrm Talk,” chérie? {{GM}}Dietrich. Chaman. Le vétéran de l'équipe. Il lui sourit, ses tatou »
+- **Sniper** → **tireur d'élite** (4 occurrences)
+  - _Justification_ : Standard ; absent du SRR et de SR6 FR.
+  - _Exemple_ : « Gain Équipement: Fusil de précision modifié »
+
+### Dialogues (conversations)
+
+- **Academic** → **Universitaire** (5 occurrences)
+  - _Justification_ : À ARBITRER : sujet de connaissance en dehors de l'étiquette. | Validé HawK-EyE. Sujet de connaissance -> 'Universitaire' ; l'étiquette reste 'Chercheur (Academic)'.
+  - _Exemple_ : « {{CC}}Étiquette: Académique{{/CC}} Dr Vauclair, je pense que votre obsession des dragons a pris le dessus au point que vous n'êtes plus capable de mai »
+- **Astral Perception** → **perception astrale** (5 occurrences)
+  - _Justification_ : Libellé de test des blanches 'Perception Astrale' à harmoniser en minuscules dans le corps de texte ; SR6 FR : Perception astrale. Libellé combiné 'Sorcellerie/Conjuring' reste à harmoniser en phase 2.
+  - _Exemple_ : « {{CC}}Spellcasting/Conjuring{{/CC}} {{GM}}Utiliser votre perception astrale pour lire l'aura d'Absinthe.{{/GM}} »
+- **Awakening** → **Éveil (l'Éveil)** (4 occurrences)
+  - _Justification_ : Cohérent avec la règle Awakened -> Éveillés ; 'the Awakening' (2011) -> 'l'Éveil'.
+  - _Exemple_ : « Les dragons d'aujourd'hui sont des créatures subtiles, pleines de patience et de ruse. Feuerschwinge ne l'était pas. A son réveil, elle a fait un c »
+- **BTHRM** → **SALLE DE BAINS** (5 occurrences)
+  - _Justification_ : 5/5 ; libellé de pièce tout-caps (plan de l'immeuble), garder l'acronyme FR.
+  - _Exemple_ : « {{GM}}Essayez de remplacer l'ancien fusible de SALLE DE BAINS par CIRCUIT.{{/GM}} »
+- **CSMDS** → **SDMIE** (7 occurrences)
+  - _Justification_ : 7/7 blanches ; acronyme de la maladie in-game, jamais traduit autrement.
+  - _Exemple_ : « UNE MALADIE MYSTÉRIEUSE ATTEINT LE STATUT DE PANDÉMIE 2054-12-10 L'Organisation Mondiale de la Santé vient de publier une déclaration sur une nouv »
+- **Demon** → **Titonius Rex (conservé) ; démon (générique, minuscule)** (5 occurrences)
+  - _Justification_ : À ARBITRER : blanches utilisent 'Titonius Rex' (démon parodique). | Validé par défaut HawK-EyE (lot 6 propositions). 'Demon Lord' si utilisé -> 'seigneur des démons'.
+  - _Exemple_ : « Dommage, parce que je te le dis quand même: Titonius Rex et le père de sa chérie elfique aident un groupe d'elfes a combattre les Jubuthons et ils se »
+- **Demon Lord** → **Titonius Rex (conservé) ; démon (générique, minuscule)** (5 occurrences)
+  - _Justification_ : À ARBITRER : idem, contexte Titonius Rex. | Validé par défaut HawK-EyE (lot 6 propositions). 'Demon Lord' si utilisé -> 'seigneur des démons'.
+  - _Exemple_ : « Dommage, parce que je te le dis quand même: Titonius Rex et le père de sa chérie elfique aident un groupe d'elfes a combattre les Jubuthons et ils se »
+- **Diehl Defense** → **Diehl Defense (tel quel)** (6 occurrences)
+  - _Justification_ : Corporation allemande réelle (armement) ; nom propre, ne pas traduire. Cohérent avec la règle des germanismes.
+  - _Exemple_ : « J'ai, umh... J'ai pensé à Adrian aujourd'hui. Pas comme il était quand il a disparu.... ni comme le légendaire tueur de dragon, ou le grand PDG de Die »
+- **East** → **Est (libellé de plan)** (4 occurrences)
+  - _Justification_ : Points cardinaux en majuscule si libellé, minuscule en texte.
+  - _Exemple_ : « Pendant la Seconde Guerre mondiale, de nombreux tunnels inachevés et des stations le long de la ligne U8 ont été converties en abris de raid aérien, y »
+- **England** → **Angleterre** (4 occurrences)
+  - _Justification_ : 4/4 cohérentes.
+  - _Exemple_ : « Vraiment ? Je veux dire, si t'es à la recherche du fantôme de Robin des bois ou un truc du genre, tu devrais pas être en Angleterre ? Ça me parait »
+- **Etiquette Academic** → **Étiquette: Chercheur (Academic)** (5 occurrences)
+  - _Justification_ : Règle figée antérieure.
+  - _Exemple_ : « {{CC}}Étiquette: Académique{{/CC}} Dr Vauclair, je pense que votre obsession des dragons a pris le dessus au point que vous n'êtes plus capable de mai »
+- **Etiquette Security** → **Étiquette: Sécurité** (5 occurrences)
+  - _Justification_ : Règle figée antérieure.
+  - _Exemple_ : « {{CC}}Étiquette: Sécurité{{/CC}} Ne vous inquiétez pas, je l'ai déjà scanné. Et n'oubliez pas de pointer avant de partir... Vous savez comment le Cent »
+- **Etiquette Street** → **Étiquette: Rue** (8 occurrences)
+  - _Justification_ : Règle figée antérieure (7 étiquettes).
+  - _Exemple_ : « {{CC}}Étiquette: Rue{{/CC}} Pas besoin de parler en code, je ne balancerais rien sur vous. Parlez-moi de ces "autres options." »
+- **Executive Wing** → **Aile de la Direction** (11 occurrences)
+  - _Justification_ : Règle figée antérieure.
+  - _Exemple_ : « Ces produits contrefaits ont été commandés par un investisseur extérieur, et avaient été transférés dans un entrepôt frigorifique dans l'aile des cadr »
+- **Firewing** → **Feuerschwinge (harmoniser)** (32 occurrences)
+  - _Justification_ : Firewing' est l'alias anglais de la dragonne dans les dialogues EN. RÈGLE : tout 'Firewing' -> 'Feuerschwinge' (cohérence avec la règle germanismes + 351 occ. déjà en Feuerschwinge). BLANCHES avec 'Firewing' -> changements rétroactifs.
+  - _Exemple_ : « {{GM}}Amsel semble interloqué. Il prend un moment avant de répondre.{{/GM}} L’Aile de feu. C'est… inattendu. Pardonnez-moi… Ce nom ramène beauco »
+- **Ghost Rat** → **Ghost Rat (tel quel)** (4 occurrences)
+  - _Justification_ : À ARBITRER : contrebandiers du SOX ('Ratte fantôme' dans une blanche). | Validé HawK-EyE : pas de traduction officielle SR6/SRR -> garder l'anglais 'Ghost Rat' (jamais 'Ratte fantôme' ni 'Rat fantôme'). Contrebandiers du SOX.
+  - _Exemple_ : « Je bavardais une fille qui prétendait être une Ratte fantôme... c'est à dire une contrebandiere qui opère dans le SOX. Elle m'a parlé d'un culte du dr »
+- **High Threat Response** → **High Threat Response (tel quel)** (6 occurrences)
+  - _Justification_ : À ARBITRER : unité d'élite de Knight Errant, 'équipe High Threat Response'. | Validé HawK-EyE via règle SR6 : aucun équivalent dans les PDFs SR6 FR ni dans SRR -> nom d'unité propre au jeu, gardé en anglais comme Knight Errant. 'l'équipe High Threat Response'.
+  - _Exemple_ : « L'installation toute entière est en état d'alerte maximum, $(l.name). J'ai bien peur que l'équipe High Threat Response soit déjà en route vers votre p »
+- **Horned God** → **Dieu Cornu** (6 occurrences)
+  - _Justification_ : 6/6 blanches cohérentes (culte de Harrow).
+  - _Exemple_ : « Pour ceux d'entre nous dans le sanctuaire intérieur, Harrow partagerait plus encore. Il avait un pouvoir tel que je n'avais jamais vu... pas les poing »
+- **Inducer** → **inducteur** (5 occurrences)
+  - _Justification_ : Fragment de 'Pain Inducer' ; harmoniser avec 'inducteur de douleur'.
+  - _Exemple_ : « Ouais, d'accord. Euh, en fait, attends une seconde... J'ai planqué l'inducteur de douleur juste ici. {{GM}}Il agite sa main en direction de la sall »
+- **Last Tenant** → **Dernier locataire** (5 occurrences)
+  - _Justification_ : Libellé d'inventaire, majuscule.
+  - _Exemple_ : « Dernier locataire: Findler-Man. »
+- **Lord** → **Dieu** (14 occurrences)
+  - _Justification_ : Règle figée antérieure.
+  - _Exemple_ : « Mieux vaut se tenir à ceux qui sont perdus, des âmes désespérées qui ont déjà passé des années dans les rues. Les pommés dont personne ne se soucie. »
+- **Mr Grinder** → **Grinder (tel quel) / M. Grinder (si vouvoyé)** (19 occurrences)
+  - _Justification_ : Personnage : prêteur/violeur du Kiez, rival de la Landenberg Ring. Nom propre conservé (cf. M. Johnson -> 'M.' si vouvoyé).
+  - _Exemple_ : « Non, en effet. Bref,. Au final, cela n'a plus d'importance. M. Grinder sera payé, et Plotz va signer le chèque. »
+- **Mr Harrow** → **M. Harrow** (4 occurrences)
+  - _Justification_ : Nom propre de personnage ; blanches utilisent 'M. Harrow'.
+  - _Exemple_ : « Je... euh... c'était de l'audace. S'il vous plait, ne le dites pas à Marta ou à M. Harrow. Je ne veux pas avoir des ennuis. »
+- **Mystery Box** → **Boîte mystère** (6 occurrences)
+  - _Justification_ : Harmoniser 'Boite Mystère' -> 'Boîte mystère' (accent + casse) en phase 2.
+  - _Exemple_ : « {{CC}}Boite Mystère{{/CC}} {{GM}}Lui donner la boîte.{{/GM}} Voici ta boîte mystère, Blitz. Amuse-toi bien. »
+- **Night of Rage** → **Nuits de la Rage** (9 occurrences)
+  - _Justification_ : Décision arbitrale : terme à considérer EN ENTIER (nom d'événement historique du lore Shadowrun, pas un groupe de mots). 'Night of' seul supprimé du glossaire (artefact de segmentation). Pluriel retenu car l'événement a eu lieu dans de nombreuses villes. Harmonisation rétroactive : 7 lignes validées écrivent 'Nuit de l…
+  - _Exemple_ : « Stahl a dépassé les bornes. Son orgueil le ménera à sa perte. Écoutez bien mes paroles. Au cours des prochaines heures, le Policlub Humanis va pren »
+- **Norwegian** → **norvégien** (5 occurrences)
+  - _Justification_ : Minuscule, comme 'russe' (règle figée antérieure des gentilés).
+  - _Exemple_ : « {{GM}}Eiger feuillette la revue, naviguant rapidement parmis les pages pleines de taches de soykaf.{{/GM}} Norvégien, peut-être... Je pense que c'e »
+- **Pain Inducer** → **inducteur de douleur** (5 occurrences)
+  - _Justification_ : Blanches cohérentes ; harmoniser 'Inducteur de douleur' en phase 2 selon casse UI.
+  - _Exemple_ : « Ouais, d'accord. Euh, en fait, attends une seconde... J'ai planqué l'inducteur de douleur juste ici. {{GM}}Il agite sa main en direction de la sall »
+- **Play Track** → **Lire la piste** (6 occurrences)
+  - _Justification_ : UI du lecteur audio (jukebox du refuge) : 'Lire la piste 1'. Harmoniser 'Lire Piste 1' -> 'Lire la piste 1'.
+  - _Exemple_ : « {{GM}}Lire Piste 1.{{/GM}} »
+- **Quit** → **Quitter** (4 occurrences)
+  - _Justification_ : À ARBITRER : msgid UI 'Quit' (menu). | Validé par défaut HawK-EyE (lot 6 propositions).
+  - _Exemple_ : « Arrête de te retenir, chef. Appuie de suite sur le bouton Nous ne devons pas lui donner l'occasion de se sauver. »
+- **Robin Hood** → **Robin des bois** (7 occurrences)
+  - _Justification_ : 7/7 blanches cohérentes.
+  - _Exemple_ : « Tu veux dire Rabengeister ? Les corbeaux fantômes ? Ça sonne comme un conte pour enfant. Tu aurais eu plus de chance en cherchant un Robin des bois »
+- **Russian** → **russe (minuscule : mafia russe, les Russes, République russe)** (~18 occurrences)
+  - _Justification_ : Décision arbitrale : le R majuscule n'est que la convention anglaise. En français, l'adjectif de nationalité prend la minuscule ('la mafia russe', 'l'ingénierie russe'), le nom substantivé reste 'les Russes'. Déjà quasi unanime dans les lignes validées.
+- **Syndicate** → **syndicat** (4 occurrences)
+  - _Justification_ : CONFIRMÉ SRR : 'un labo du syndicat Yakuza'.
+  - _Exemple_ : « {{GM}}Eiger l'ignore. Son regard reste fixé sur le livre.{{/GM}} Ce n'est peut-être rien. Ou ça pourrait signifier qu'il est à nouveau de mèche ave »
+- **Tenant** → **locataire** (7 occurrences)
+  - _Justification_ : 7/7 blanches cohérentes ; majuscule si étiquette d'inventaire ('Dernier locataire').
+  - _Exemple_ : « Dernier locataire: Findler-Man. »
+- **Wednesday** → **mercredi** (4 occurrences)
+  - _Justification_ : Standard.
+  - _Exemple_ : « "Mercredi." »
+
+### Multi-contexte (convos + scenes)
+
+- **Decking (libellé de test) - règle dérivée** → **Decking (gardé en anglais dans les libellés {{CC}}Decking: N{{/CC}})** (80+ occurrences)
+  - _Justification_ : Les blanches et le SRR officiel gardent 'Decking' en anglais (36x dans SRR). Ne jamais traduire le libellé de compétence ; traduire en revanche le verbe d'action qui suit (Hacker/Déverrouiller/Forcer/Pirater, connotation numérique).
+  - _Exemple_ : « {{CC}}Decking: 3{{/CC}} {{GM}}Hacker la serrure.{{/GM}} »
+- **Feuerschwinge (dragonne antagoniste)** → **Feuerschwinge (invariable, nom propre allemand, jamais traduit)** (351 occurrences)
+  - _Justification_ : Nom propre de la dragonne antagoniste de Dragonfall ('Aile de Feu'). Gardé en allemand, majuscule, jamais traduit ni francisé. 351 occurrences, majoritairement dans les lignes validées.
+  - _Exemple_ : « Feuerschwinge s'est réveillée en 2012. »
+- **Germanismes : Kreuzbasar / Kesselhaus / Altstadt / Adenauerplatz / Torstraße / Alexanderplatz / Schöneberg / Kreuzberg /…** → **Garder tous les termes allemands tels quels (lieux, rues, noms de famille)** (~700 (Kreuzbasar 536, Kesselhaus 26, Alt… occurrences)
+  - _Justification_ : Validé HawK-EyE 29/11/2026. Kreuzbasar, Kesselhaus, Altstadt, Adenauerplatz, Torstraße, Alexanderplatz, Schöneberg, Kreuzberg, Harfeld + noms Landenberg, Stromberg, Haushofer, Heimerich, Neumann : jamais traduits. Source croisée Streetpedia SR6 FR : Saeder-Krupp, Neu-Essen, AG Chemie conservés par la trad officielle BBE.…
+  - _Exemple_ : « Tu vas au Kreuzbasar ? Passe par l'Altstadt. »
+- **Herr <Nom> (Herr Schmidt 84, Herr Fuchs 46, Herr Amsel 41, Herr Zapp 16, Herr Brackhaus 2...)** → **Garder 'Herr <Nom>' tel quel (couleur locale allemande)** (~200 occurrences)
+  - _Justification_ : Validé HawK-EyE 29/11/2026 : 'Herr' équivalent de Monsieur, conservé pour la couleur locale. Faute à harmoniser phase 2 : 'Herr Shmidt' (2) -> 'Herr Schmidt'. Streetpedia SR6 FR confirme 'Hans Brackhaus' (alias de recruteur de Saeder-Krupp, jamais traduit).
+  - _Exemple_ : « Herr Brackhaus a un travail pour vous. »
+- **Magie : Spellcasting / Conjuring / Spell (famille)** → **Spellcasting -> Sorcellerie | Conjuring -> Conjuration | Spell -> sortilège | libellé combiné : 'Sorcellerie/Conjuration'** (~25 (libellés de tests combinés + fiches… occurrences)
+  - _Justification_ : ARBITRAGE FINAL HawK-EyE (SR6) : décision suite aux PDFs SR6 FR officiels. Les MAGES lancent des SORTILÈGES via Sorcellerie (SR6 renomme Sorcery), les conjurateurs Invoquent des esprits via Conjuration (actions 'Lancer un sort', 'Invoquer un esprit', 'Bannissement'). L'ancienne proposition SR5 (Incantation/Invocation) es…
+  - _Exemple_ : « {{CC}}Incantation/Invocation{{/CC}} {{GM}}Utiliser votre Perception Astrale pour lire l'aura...{{/GM}} »
+
+### Multi-contexte (convos +autre)
+
+- **Attack** → **Attaquer (verbe de choix de dialogue)** (33 occurrences)
+  - _Justification_ : Choix d'action 'Attack X' -> 'Attaquer X'. Traduction standard.
+  - _Exemple_ : « {{CC}}Rapidité: $(story.Global_Skillcheck_Hard){{/CC}} {{GM}}Attaquez-le avant qu'il ne puisse terminer.{{/GM}} »
+- **Override** → **Nominal : Neutralisation ; verbe : contextuel (Désactiver/Forcer/Hacker)** (12 occurrences)
+  - _Justification_ : Rattaché à la règle Decking/Override du tour précédent. SRR : 'BTL Override' -> 'Neutralisation du BTL'.
+  - _Exemple_ : « {{CC}}Decking: 3{{/CC}} {{GM}}Hacker la serrure.{{/GM}} »
+
+### Multi-contexte (convos +chars)
+
+- **Dragonslayer** → **Tueur de dragons (esprit mentor) / tueur de dragons (commun)** (7 occurrences)
+  - _Justification_ : CONFIRMÉ SR6 FR (Livre de base p.171, esprits mentors). 'Dragonslayer's Favor' -> 'Faveur du Tueur de dragons'. Aljernon = chamane de cet esprit mentor.
+  - _Exemple_ : « {{GM}}Dietrich jette un œil par dessus son épaule. Vous regardant dans les yeux.{{/GM}} Merci pour ça, boss. Mon neveu est en sécurité, je te dois »
+- **Razor-clawed** → **griffes acérées** (4 occurrences)
+  - _Justification_ : Proposition : 'griffes acérées' (description de créature, à arbitrer en contexte). | Validé par défaut HawK-EyE (lot 6 propositions).
+  - _Exemple_ : « Du gâteau ou pas, on devrait faire gaffe. {{GM}}Glory. Une samourai des rues armée de griffes cybernétiques. Sa voix est froide et neutre, son expr »
+
+### Multi-contexte (convos +items)
+
+- **Corporate** → **Etiquette: Corporate' -> 'Étiquette: Corporation' ; adjectif -> 'corporatiste'** (8 occurrences)
+  - _Justification_ : L'étiquette suit la liste figée des 7 étiquettes. Adjectif/nom générique : 'corporate' -> 'corporatiste' (une ère corporatiste, une équipe corporatiste) ; 'Corporation' pour l'entité.
+  - _Exemple_ : « Une vieux drone planeur d'entreprise sur lequel on a ajouté une amélioration d'arme. »
+- **Data** → **données ; Paydata -> Données de paiement** (14 occurrences)
+  - _Justification_ : CONFIRMÉ SRR : '{{CC}}Paydata{{/CC}}' -> '{{CC}}Données de paiement{{/CC}}'. Libellés 'X Data' -> 'Données X'.
+  - _Exemple_ : « Données de valeur: Recherches en chimie »
+- **Scandinavian** → **scandinave** (4 occurrences)
+  - _Justification_ : Minuscule, même règle que les gentilés.
+  - _Exemple_ : « Les pages sont remplies à craquer de texte manuscrit. Vous ne reconnaissez pas la langue, mais à en juger par les marques d'accent, vous devinez que c »
+
+### Multi-contexte (convos +scenes)
+
+- **Awakened** → **Éveillés / Éveillé (adj.)** (7 occurrences)
+  - _Justification_ : CONFIRMÉ SRR : 'ceux qui sont Éveillés au plan astral'. Le phénomène : 'l'Éveil' (blanches : 'les premières années de l'Éveil').
+  - _Exemple_ : « Les premières années de l'Eveil ont été traumatisantes, Eiger. Pas seulement au niveau national, mais à l'échelle mondiale aussi. De nouvelles espè »
+- **Aztechnology** → **Aztechnology (tel quel)** (32 occurrences)
+  - _Justification_ : Streetpedia SR6 FR confirme l'orthographe sans accent. Nom de méga-corporation, jamais traduit ; argot : 'Azzies'.
+  - _Exemple_ : « Mot de passe administrateur d'Aztechnologie »
+- **Company Man** → **l'Agent (nom d'affichage) / l'agent corporatiste (narration {{GM}})** (7 occurrences)
+  - _Justification_ : À ARBITRER : occurrences = Herr Fuchs (agent Saeder-Krupp). | CONTEXTE VÉRIFIÉ (PO) : c'est le nom du PNJ agent de Herr Fuchs (mission labo pharma, scene a2_pharma). Nom d'affichage blanche : 'Employé'. Narrations blanches : 'le Corpo' ou 'le Company Man' (non traduit). Ton neutre/respectueux, concept Shadowrun classiq…
+  - _Exemple_ : « Herr Fuchs nous a envoyé pour vous contrôler. Compte tenu de ses récents problèmes avec les shadowrunners, cela ne devrait pas être une surprise. { »
+- **Dr Adrian** → **Dr Adrian Vauclair (tel quel)** (11 occurrences)
+  - _Justification_ : Fragment du nom ; harmoniser sur le nom complet.
+  - _Exemple_ : « Finalement, l’Aile de feu a été abattue par le docteur Adrian Vauclair. Enfin - avec l'aide de la Luftwaffe, bien sûr. Mais c'est bien les armes expér »
+- **Dr Adrian Vauclair** → **Dr Adrian Vauclair (tel quel)** (10 occurrences)
+  - _Justification_ : Personnage central (frère d'Adrian... en fait le Dr Adrian Vauclair = adversaire, cf. Siegfried berlinois). 'Dr' conservé en français standard.
+  - _Exemple_ : « Finalement, l’Aile de feu a été abattue par le docteur Adrian Vauclair. Enfin - avec l'aide de la Luftwaffe, bien sûr. Mais c'est bien les armes expér »
+- **Dr Ezkibel** → **Dr Ezkibel (tel quel)** (5 occurrences)
+  - _Justification_ : Personnage (médecin du Kreuzbasar).
+  - _Exemple_ : « Permettez-moi de vous interrompre. C'est $(s.name), Dr. Ezkibel. »
+- **Flux State** → **Flux State (invariable, sans trait d'union ; 'le Flux State de Berlin')** (9 occurrences)
+  - _Justification_ : Validé HawK-EyE : garder 'Flux State' tel quel, comme la Streetpedia SR6 FR officielle (p.14 : 'l'ancien Flux State de Berlin'). Berlin 2054 dans Dragonfall est en plein Flux State. Harmoniser 'Flux-State' (avec trait d'union) vers 'Flux State'.
+  - _Exemple_ : « Mais Monika, elle aurait tout fait pour sa Cause. N'importe quoi pour le Flux State. {{GM}}Il soupire.{{/GM}} Winters a juré que les données qu' »
+- **Flux-State** → **Flux State (invariable, sans trait d'union ; 'le Flux State de Berlin')** (4 occurrences)
+  - _Justification_ : Validé HawK-EyE : garder 'Flux State' tel quel, comme la Streetpedia SR6 FR officielle (p.14 : 'l'ancien Flux State de Berlin'). Berlin 2054 dans Dragonfall est en plein Flux State. Harmoniser 'Flux-State' (avec trait d'union) vers 'Flux State'.
+  - _Exemple_ : « Nous sommes en 2054. La promesse d'anonymat et de grande opportunité vous attire dans la ville libre de Berlin: le Flux-State, une grande expérience d »
+- **Magic** → **magie** (4 occurrences)
+  - _Justification_ : Standard ; l'attribut 'Magic' en majuscule dans les fiches si la VO le capitalise.
+  - _Exemple_ : « {{CC}}Pouvoir d'adepte: Résistance Magique{{/CC}} {{GM}}Concentrez votre Chi afin de détourner les sorts.{{/GM}} »
+- **Power** → **Pouvoir d'adepte ('Adept Power: X' -> 'Pouvoir d'adepte : X')** (10 occurrences)
+  - _Justification_ : CONFIRMÉ SR6 FR : section 'Pouvoirs d'adepte' (Livre de base p.159). Ne pas confondre avec l'alimentation électrique (contexte : 'power coupling' -> 'couplage électrique', traduction contextuelle).
+  - _Exemple_ : « {{CC}}Pouvoir d'adepte: Résistance Magique{{/CC}} {{GM}}Concentrez votre Chi afin de détourner les sorts.{{/GM}} »
+- **Shutdown** → **Arrêt (nom) ; verbe : Désactiver/Couper (contextuel)** (4 occurrences)
+  - _Justification_ : Objectifs de mission : 'Shutdown Building Security' -> 'Arrêt de la sécurité du bâtiment' ; 'Emergency AI Shutdown And Purge' -> 'Arrêt d'urgence et purge de l'IA' (harmoniser avec ces libellés en phase 2).
+  - _Exemple_ : « Vous tournez plusieurs pages contenant des procédures de confinement, ainsi que des directives indiquant quand utiliser chaque procédure. Enfin vou »
+- **South** → **Sud (libellé de plan)** (4 occurrences)
+  - _Justification_ : Idem.
+  - _Exemple_ : « >> Redémarrage de la pompe... Terminé. Vérification du débit d'eau de la turbine Sud... ECHEC. La turbine sud a été désactivée. Le débit constan »
+
+### Objets et équipement
+
+- **Outfit** → **tenue** (6 occurrences)
+  - _Justification_ : Contextuel ; dans les fiches : 'tenue/équipement'.
+  - _Exemple_ : « Vêtement de Okano »
+
+### Multi-contexte (maps +scenes)
+
+- **Laboratory** → **laboratoire** (4 occurrences)
+  - _Justification_ : Standard ; 'Laboratory Atrium' -> 'Atrium du laboratoire'.
+  - _Exemple_ : « Observation du laboratoire »
+
+### Scènes et descriptions
+
+- **Door Panel** → **Panneau de porte** (4 occurrences)
+  - _Justification_ : Proposition : 'Panneau de porte' (libellé d'interaction). | Validé par défaut HawK-EyE (lot 6 propositions).
+  - _Exemple_ : « Panneau de porte d'Humanis »
+- **Enforcer** → **Agent (de Knight Errant / du Kiez / Rammbock)** (11 occurrences)
+  - _Justification_ : CONFIRMÉ SRR : 'Lonestar Enforcer' -> 'Agent de Lone Star'. Archétype d'ennemi.
+  - _Exemple_ : « Exécuteur Knight Errant »
+- **Locate** → **Localiser (objectif de mission)** (4 occurrences)
+  - _Justification_ : Locate X' -> 'Localiser X'.
+  - _Exemple_ : « Localiser l'ingénieur »
+- **Male** → **Homme (libellé)** (4 occurrences)
+  - _Justification_ : Libellé de sélection de personnage.
+  - _Exemple_ : « Présentateur de journaux »
+- **Paramilitary** → **paramilitaire** (9 occurrences)
+  - _Justification_ : Blanches : 'Garde paramilitaire' ; adjectif/nom standard.
+  - _Exemple_ : « Garde paramilitaire »
+- **Paramilitary Security** → **sécurité paramilitaire** (5 occurrences)
+  - _Justification_ : Combinaison des deux règles.
+  - _Exemple_ : « Sécurité paramilitaire »
+- **Security Camera** → **Caméra de sécurité** (15 occurrences)
+  - _Justification_ : Règle figée antérieure.
+  - _Exemple_ : « Caméra de sécurité »
+
+### Multi-contexte (scenes +chars)
+
+- **Shrine Spirit** → **esprit du sanctuaire** (4 occurrences)
+  - _Justification_ : À ARBITRER : contexte culte/pèlerinage. | Validé par défaut HawK-EyE (lot 6 propositions).
+  - _Exemple_ : « {{GM}}Elle plonge son doigt de nouveau dans le baume et le dépose sur votre front. La pommade est à la fois fraîche et grasse sur votre peau.{{/GM}} »
+
+
+## 4. Faux positifs validés (cohérents, pas de règle active)
+
+- **CEO** → PDG — Décision arbitrale : les 9 occurrences (8 validées + 1 fuzzy) sont toutes traduites 'PDG', sans exception. Les candidats 'dragon'/'Lofwyr'/'Diehl' étaient des co-occurrences (Lofwyr = PDG-dragon de Saeder-Krupp dans le lore), pas des traductions. Fau…
+
+## 6. Artefacts exclus (ne pas réintroduire)
+
+Faux termes issus du découpage statistique (mots courants, fragments de phrase, débuts de dialogue). Consignés pour mémoire :
+
+- About
+- Accepted
+- Add
+- AI
+- ALL
+- Allow
+- AM
+- AND
+- Apparently the
+- ARE
+- Ask
+- AT
+- Back
+- Bad
+- Bauer Recreational
+- BE
+- Believe
+- Berlin The
+- Besides
+- Beyond
+- Blitz You
+- Call
+- Calls
+- CAN
+- Clear
+- Clear the Area
+- Close
+- Control
+- Cost AP Cooldown
+- Cut
+- Damn
+- Decking Override
+- DIE
+- Disengage
+- DO
+- DON'T
+- DOWN
+- Drop
+- Earth Elemental The
+- Easy
+- Fair
+- Finally
+- Find
+- Fire
+- Fire Elemental The
+- FOR
+- Free
+- FROM
+- Get
+- Getting
+- Ghosts of
+- Ghosts of the
+- Give
+- Glory You
+- Go
+- Going
+- Good
+- Hand
+- Hang
+- HAVE
+- Heart of Feuerstelle
+- Hell
+- Help
+- High Threat
+- Hit
+- Hold
+- Hood
+- Horned
+- Hotel Registration
+- Hotel Registration Security
+- HP
+- HRServ Hotel Registration
+- Huh
+- IN
+- Investigate
+- IT
+- Jack
+- James'
+- Keep
+- KEEP
+- Keep the
+- Kill
+- Knock
+- Know
+- Lasts
+- Lasts RNDS
+- Lay
+- Leave
+- Let
+- Listen
+- Little
+- Living
+- Locate the
+- Log
+- Look
+- Looking
+- Make
+- Makes
+- Man
+- ME
+- Meanwhile
+- MINE
+- Monika-image
+- More
+- Move
+- Must Survive
+- MY
+- Neumann Bliss
+- New
+- NEXT
+- Nice
+- Nicely
+- NOT
+- Note
+- OF
+- Oh God
+- Okay
+- Old
+- Oops
+- OR
+- Other
+- OUT
+- Pick
+- Pretty
+- Pride
+- Put
+- Reach
+- Recreational
+- Registration
+- Registration Security
+- Registration Security Services
+- Remember
+- Response
+- Return
+- Right
+- Rules of
+- Rules of Living
+- Run
+- Safe
+- Say
+- Schröder Cram
+- Search
+- Search the
+- Security Services
+- See
+- Show
+- Shut
+- Some
+- Son
+- Son of
+- Sorry My
+- Sounds
+- Step
+- Still
+- Stop
+- Such
+- Suddenly
+- Take
+- TAKE
+- Take the
+- Taken
+- Talk
+- Tank
+- Tell
+- Test
+- THAT
+- THE
+- THEY
+- Think
+- THIS
+- Threat Response
+- Threat Response Team
+- TO
+- Trithemius'
+- Turn
+- Um
+- Until
+- UP
+- Use
+- Use Astral
+- Use Astral Perception
+- Use the
+- Vent
+- Wait
+- Walk
+- Watch
+- Way
+- Well Um
+- Whatcha
+- Whatever
+- WHEN
+- Which
+- While
+- WHO
+- Whoever
+- WILL
+- WITH
+- Within
+- Without
+- Wow
+- Wrong
+- Y-you
+- Yep
+- YOU
+- YOUR
+
+## 7. Sources et traçabilité
+
+- Base : glossaire d'arbitrage « Glossaire Dragonfall - Arbitrage » (297 lignes, Drive), arbitrages validés par HawK-EyE (28-30/11/2026).
+- Terminologie officielle : PDFs Shadowrun 6 FR officiels (Aides de jeu), traduction officielle SRR (srr_officiel_decompile.csv).
+- Traductions applicables : campagne DragonfallExtended.po/.mo v63 (md5 ffbb5e78d30e28d26a80256b45b9c283 / a81a59f6f13a1fd5ca65f1bb43500433) et pack de contenu berlin.po/.mo v4 (md5 e2da1383233b6ba25d958399db5ddd26 / 66399bd3aa74abc3cc6c9ebd5e290940), publiés sur GitHub (Okahye/Shadowrun-Dragonfall).
+- Historique complet des versions : fichier « finitions_suivi.md » (Drive).
