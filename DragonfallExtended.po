@@ -2187,7 +2187,7 @@ msgstr "Fétiche d'Élémentaire de Terre Force 6"
 
 #: /data/items/bound earth spirit 6 (dietrich).item:UIRep:description
 msgid "Summons a Force 6 Earth Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire de Terre Force 6. Le fétiche est consommé lorsqu'il est utilisé."
+msgstr "Invoque un Élémentaire de Terre de Force 6. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/convos/5387ce6237393730100080a4.convo:ConversationNode:text
 msgid "This is the vault door control node."
@@ -2740,7 +2740,7 @@ msgstr "Stunball 1"
 
 #: /data/items/berlin_spell dark aoe stun.item:UIRep:description
 msgid "Magical explosion that does -1 AP."
-msgstr "Explosion magique qui fait -1 PA."
+msgstr "Explosion magique qui inflige -1 PA."
 
 #: /data/convos/5258897d6636614001005b04.convo:ConversationNode:text
 msgid ""
@@ -3051,7 +3051,7 @@ msgstr "Fétiche d'Élémentaire de Terre Force 3"
 
 #: /data/items/bound earth spirit 3 (dietrich).item:UIRep:description
 msgid "Summons a Force 3 Earth Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire de Terre Force 3. Le fétiche est consommé lorsqu'il est utilisé."
+msgstr "Invoque un Élémentaire de Terre de Force 3. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/bound earth spirit 2 (dietrich).item:UIRep:name
 msgid "Force 2 Earth Elemental Fetish"
@@ -3059,7 +3059,7 @@ msgstr "Fétiche d'Élémentaire de Terre Force 2"
 
 #: /data/items/bound earth spirit 2 (dietrich).item:UIRep:description
 msgid "Summons a Force 2 Earth Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire de Terre Force 2. Le fétiche est consommé lorsqu'il est utilisé."
+msgstr "Invoque un Élémentaire de Terre de Force 2. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/convos/522a1c5c30303174140018d7.convo:ConversationNode:text
 msgid ""
@@ -3183,7 +3183,7 @@ msgstr "Fétiche d'Élémentaire de Terre Force 5"
 
 #: /data/items/bound earth spirit 5 (dietrich).item:UIRep:description
 msgid "Summons a Force 5 Earth Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire de Terre Force 5. Le fétiche est consommé lorsqu'il est utilisé."
+msgstr "Invoque un Élémentaire de Terre de Force 5. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/bound earth spirit 4 (dietrich).item:UIRep:name
 msgid "Force 4 Earth Elemental Fetish"
@@ -3191,7 +3191,7 @@ msgstr "Fétiche d'Élémentaire de Terre Force 4"
 
 #: /data/items/bound earth spirit 4 (dietrich).item:UIRep:description
 msgid "Summons a Force 4 Earth Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire de Terre Force 4. Le fétiche est consommé lorsqu'il est utilisé."
+msgstr "Invoque un Élémentaire de Terre de Force 4. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/convos/52857afa6261647c0b005041.convo:ConversationNode:text
 msgid "This elevator appears to be offline. The control panel's LCD screen is unlit, and its metal casing is badly dented."
@@ -4632,7 +4632,7 @@ msgstr "Flame Sombre (Seeker)"
 #: /data/items/berlin_spell spirit copy flamethrower.item:UIRep:description
 #: /data/items/berlin_spell dark flame.item:UIRep:description
 msgid "A line of fire controlled by the caster and directed at one target."
-msgstr "Une ligne de feu contrôlée par le lanceur et dirigé vers une cible."
+msgstr "Une ligne de feu contrôlée par le lanceur et dirigée vers une cible."
 
 #: /data/convos/5241d7993030314c16003fda.convo:ConversationNode:text
 msgid ""
@@ -12778,7 +12778,7 @@ msgid ""
 "Isn't it obvious? \n"
 "\n"
 "The Siegessäule: a monument to the hubris of the Prussian state, gets blown to bits. So someone takes a lot of bits and builds a monument to the hubris of anarchy. "
-msgstr "N'Est-ce pas évident ?\n\nLa Siegessäule : un monument dédié à l'orgueil de l'Etat prussien, fut réduit en morceaux. Donc, quelqu'un a pris des morceaux et construit un monument à la démesure de l'anarchie. "
+msgstr "N'est-ce pas évident ?\n\nLa Siegessäule, un monument dédié à l'orgueil de l'État prussien, est réduite en morceaux. Donc, quelqu'un a pris des morceaux et construit un monument à la démesure de l'anarchie. "
 
 #: /data/convos/52ebe4573961639c1f00491d.convo:ConversationNode:text
 msgid "I mean, what more is there to say?"
@@ -12930,7 +12930,7 @@ msgstr "Tournez la lame pour augmenter un peu les dégâts internes. DÉG-2, +5 
 
 #: /data/abilities/eviscerate (hand razors).ab:UIRep:name
 msgid "Hemorrhaging: HP -5 per RND"
-msgstr "Hémorragie : -5 PV par tour"
+msgstr "Saignement : PV -5 par tour"
 
 #: /data/convos/527a888f303031240b00306a.convo:ConversationNode:text
 msgid "Once again, the grounds of the Harfeld Manor are silent, save for the faint whistling of the wind."
@@ -15665,7 +15665,7 @@ msgstr ">>>Outrepassement de droits accepté."
 
 #: /data/abilities/dante bite (rip armor).ab:UIRep:name
 msgid "Rip Armor"
-msgstr "Armure Rip"
+msgstr "Arracher l'armure"
 
 #: /data/abilities/dante bite (rip armor).ab:UIRep:description
 msgid "A bite attack that strips 2 Armor from the target, and +1 AP DMG. Accuracy -5%."
@@ -19271,7 +19271,7 @@ msgstr "Fairlight Excalibur"
 
 #: /data/items/cyberdeckexcalibur (blitz).item:UIRep:description
 msgid "The deck that every decker dreams of owning. It's the Holy Grail of cyberdecks."
-msgstr "La plate-forme que tout decker qui se respecte rêve de posséder. Il est le Saint Graal de cyberdecks."
+msgstr "Le deck dont tout decker rêve de posséder. C'est le Saint Graal des cyberdecks."
 
 #: /data/items/pi 1 modified savalette (glory).item:UIRep:name
 msgid "Savalette Guardian"
@@ -24565,7 +24565,7 @@ msgstr "Coup de griffe"
 
 #: /data/items/berlin_claw swipe_mauler.item:UIRep:description
 msgid "A crushing claw attack that does -8 HP DMG."
-msgstr "Violente attaque de griffe faisant -8 HP DMG."
+msgstr "Violente attaque de griffe infligeant -8 PV."
 
 #: /data/chars/crew_lv4_eiger.ch_inst:CharacterInstance:char_name
 #: /data/chars/crew_lv5_eiger.ch_inst:CharacterInstance:char_name
@@ -26885,7 +26885,7 @@ msgstr "Des balises/traceurs pour le bloqueur de Cyberware."
 #: /data/items/sword 2 katana (bodyguard).item:UIRep:name
 #: /data/items/sword 1 katana (luckystrike).item:UIRep:name
 msgid "Hand-Forged Katana"
-msgstr "Un Katana forgé à la main"
+msgstr "Katana forgé à la main"
 
 #: /data/items/sword 3 katana (luckystrike).item:UIRep:description
 #: /data/items/sword 2 katana (luckystrike).item:UIRep:description
@@ -27819,7 +27819,7 @@ msgstr "Je ne peux pas travailler si je me fais tirer dessus ! S'il te plaît, o
 
 #: /data/items/eiger_grenade 2 (flashbang).item:UIRep:name
 msgid "Knight Errant Flashbang Grenade"
-msgstr "Grenade Flashbang de Chevalier Errant"
+msgstr "Grenade Flashbang Knight Errant"
 
 #: /data/items/eiger_grenade 2 (flashbang).item:UIRep:description
 msgid "An effective shock grenade. Does -2 AP to everyone hit by its blast. Makes targets easier to hit."
@@ -32430,7 +32430,7 @@ msgstr "Grenade Flashbang Renraku"
 
 #: /data/items/eiger_grenade 3 (flashbang).item:UIRep:description
 msgid "Renraku's top-of-the-line flash grenade. Does -3 AP to everyone hit by its blast. Makes targets easier to hit."
-msgstr "La meilleure des Flash Grenade Renraku. Inflige -3 AP à tout le monde touché par son explosion. Rend les cibles plus faciles à atteindre."
+msgstr "La grenade flash haut de gamme de Renraku. Inflige -3 PA à tous ceux touchés par son explosion. Rend les cibles plus faciles à toucher."
 
 #: /data/convos/5359b1b030303168150008a7.convo:ConversationNode:text
 msgid ""
@@ -33694,19 +33694,19 @@ msgstr "91612"
 
 #: /data/items/bound fire spirit 4 (dietrich).item:UIRep:name
 msgid "Force 4 Fire Elemental Fetish"
-msgstr "Fétiche de Feu élémentaire de Force 4"
+msgstr "Fétiche d'Élémentaire de Feu Force 4"
 
 #: /data/items/bound fire spirit 4 (dietrich).item:UIRep:description
 msgid "Summons a Force 4 Fire Elemental. The fetish is consumed when used."
-msgstr "Invoque un fétiche de Feu élémentaire de Force 4. Le fétiche est consommé lorsqu'il est utilisé."
+msgstr "Invoque un Élémentaire de Feu de Force 4. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/bound fire spirit 5 (dietrich).item:UIRep:name
 msgid "Force 5 Fire Elemental Fetish"
-msgstr "Fétiche de Feu élémentaire de Force 5"
+msgstr "Fétiche d'Élémentaire de Feu Force 5"
 
 #: /data/items/bound fire spirit 5 (dietrich).item:UIRep:description
 msgid "Summons a Force 5 Fire Elemental. The fetish is consumed when used."
-msgstr "Invoque un fétiche de Feu élémentaire de Force 5. Le fétiche est consommé lorsqu'il est utilisé."
+msgstr "Invoque un Élémentaire de Feu de Force 5. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/convos/523cb418346238d026006192.convo:ConversationNode:text
 msgid ""
@@ -36931,7 +36931,7 @@ msgstr "Fétiche d'Élémentaire de Feu Force 2"
 
 #: /data/items/bound fire spirit 2 (dietrich).item:UIRep:description
 msgid "Summons a Force 2 Fire Elemental. The fetish is consumed when used."
-msgstr "Invoque un élémentaire de feu de Force 2. Le fétiche est consommé lorsqu'il est utilisé."
+msgstr "Invoque un Élémentaire de Feu de Force 2. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/abilities/aimed shot (paininducer).ab:UIRep:name
 #: /data/abilities/aimed shot (slapdash single).ab:UIRep:name
@@ -36948,7 +36948,7 @@ msgstr "Fétiche d'Élémentaire de Feu Force 3"
 
 #: /data/items/bound fire spirit 3 (dietrich).item:UIRep:description
 msgid "Summons a Force 3 Fire Elemental. The fetish is consumed when used."
-msgstr "Invoque un élémentaire de feu de Force 3. Le fétiche est consommé lorsqu'il est utilisé."
+msgstr "Invoque un Élémentaire de Feu de Force 3. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/bound fire spirit 6 (dietrich).item:UIRep:name
 msgid "Force 6 Fire Elemental Fetish"
@@ -36956,7 +36956,7 @@ msgstr "Fétiche d'Élémentaire de Feu Force 6"
 
 #: /data/items/bound fire spirit 6 (dietrich).item:UIRep:description
 msgid "Summons a Force 6 Fire Elemental. The fetish is consumed when used."
-msgstr "Invoque un élémentaire de feu de Force 6. Le fétiche est consommé lorsqu'il est utilisé."
+msgstr "Invoque un Élémentaire de Feu de Force 6. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/convos/52a79a5f6636617011006e6c.convo:ConversationNode:text
 msgid "It's a fusebox. Nothing looks out of order."
@@ -37592,7 +37592,7 @@ msgstr "Éclair de puissance 1"
 #: /data/items/berlin_spell darkbolt 2.item:UIRep:description
 #: /data/items/berlin_spell darkbolt 1.item:UIRep:description
 msgid "The most basic spell every mage knows and always has ready."
-msgstr "Le sort le plus élémentaire que chaque mage connaît et a toujours de prêt."
+msgstr "Le sort le plus élémentaire que chaque mage connaît et garde toujours prêt."
 
 #: /data/convos/525c3d08303031d410005d43.convo:ConversationNode:text
 msgid ""
@@ -45552,7 +45552,7 @@ msgstr "Tir en rafale"
 
 #: /data/abilities/shoot (boss minigun burst).ab:UIRep:description
 msgid "Two attacks in one action that increases chance of critical. Uses 5 bullets."
-msgstr "Deux attaques en une action qui augmentent les chances de critique. Utilise 5 balles."
+msgstr "Deux attaques en une action qui augmentent les chances de coup critique. Utilise 5 balles."
 
 #: /data/convos/523b9421346238e41d00754c.convo:ConversationNode:text
 msgid ""
@@ -50952,7 +50952,7 @@ msgstr "Code du gars de la maintenance"
 
 #: /data/items/monika_clothes.item:UIRep:name
 msgid "Slick Decker Outfit"
-msgstr "Uniforme de Decker Luxueux"
+msgstr "Uniforme de decker luxueux"
 
 #: /data/items/monika_clothes.item:UIRep:description
 msgid "Keepin' it fresh."
@@ -87245,7 +87245,7 @@ msgstr "Une explosion de flammes qui inflige aussi -8 PV par tour pendant 2 tour
 
 #: /data/items/dante fireball.item:UIRep:name
 msgid "On Fire: HP -8 per RND"
-msgstr "En feu : HP -8 par RND"
+msgstr "En feu : PV -8 par tour"
 
 #: /data/items/sword 2 katana (bodyguard).item:UIRep:description
 msgid "A work of art and a deadly weapon. May do AP DMG on a critical hit."
@@ -90905,7 +90905,7 @@ msgstr "Enfield AS-7"
 
 #: /data/items/sh 3 eiger's enfield as-7.item:UIRep:description
 msgid "Shotgun: An assault shotgun that has a burst fire option."
-msgstr "Fusil à pompa : un fusil à pompe d'assaut avec une option de tir en rafale."
+msgstr "Fusil à pompe : un fusil à pompe d'assaut avec une option de tir en rafale."
 
 #: /data/convos/52449d8d30303170160026a4.convo:ConversationLink:responsetext
 msgid "Is there any part of this building that *isn't* restricted?"
@@ -92943,7 +92943,7 @@ msgstr "Drone Knight Errant basique"
 #: /data/items/blitztrust_mid_drone_item.item:UIRep:description
 #: /data/items/blitztrust_high_drone_item.item:UIRep:description
 msgid "A basic combat drone carried by KE riggers."
-msgstr "Un drone de combat basique embarqué par les riggers de KE."
+msgstr "Un drone de combat basique transporté par les riggers Knight Errant."
 
 #, #: /data/convos/5220fd7a3030316c1400164b.convo:ConversationNode:text
 msgid ""
@@ -98257,7 +98257,7 @@ msgstr "Provoque des saignements abondants sur la cible lors de l'impact. Les d�
 
 #: /data/items/fist 3 spiked fist (pummelo).item:UIRep:name
 msgid "Bleeding: HP -3 per RND"
-msgstr "Saignement : HP -3 par RND"
+msgstr "Saignement : PV -3 par tour"
 
 #: /data/items/fist 2 spiked fist (pummelo).item:UIRep:description
 msgid "Causes moderate bleeding to target upon impact. Damage is your Strength + 1. May do AP DMG on a critical hit."
@@ -99042,7 +99042,7 @@ msgstr "Un souffle de feu qui inflige 12 dégâts, puis 5 dégâts supplémentai
 
 #: /data/items/dante flame breath.item:UIRep:name
 msgid "On Fire: HP -5 per RND"
-msgstr "En feu : HP -5 par RND"
+msgstr "En feu : PV -5 par tour"
 
 #: /data/items/blitztrust_mid_drone_item.item:UIRep:name
 msgid "Deluxe Knight Errant Drone"
@@ -99945,7 +99945,7 @@ msgid ""
 "{{GM}}Kami hands you a folded piece of paper. Inside is a memory stick.{{/GM}}\n"
 "\n"
 "Please extend my consolations to him. The death of Fräulein Schäfer must have hit him hard."
-msgstr "Le « menu » pour Herr Amsel, oncle.\n\n{{GM}}Kami vous tend un papier plié. À l'intérieur, une puce mémoire.{{/GM}}\n\nTransmettez-lui mes condoléances, je vous prie. La mort de Fräulein Schäfer a dû le frapper dur."
+msgstr "Le « menu » pour Herr Amsel, oncle.\n\n{{GM}}Kami vous tend un papier plié. À l'intérieur, une puce mémoire.{{/GM}}\n\nTransmettez-lui mes condoléances, je vous prie. La mort de Fräulein Schäfer a dû être une rude épreuve pour lui."
 
 #: /data/convos/523bfc69346238e41d008008.convo:ConversationNode:text
 msgid ""
@@ -100072,7 +100072,7 @@ msgid ""
 "Of course they were! I would be surprised they weren't! This is Berlin, after all. In the Flux, everyone spies! If you do not spy, how will you know who is in power and who will be in power next?\n"
 "\n"
 "If you are to stay here, efendim, you must get used to it. \"Who enters the Turkish bath, will sweat,\" as my Uncle Taydemer always says."
-msgstr "{{GM}}Il rit.{{/GM}}\n\nMais bien sûr qu'ils l'étaient ! Je serais étonné du contraire ! Nous sommes à Berlin, tout de même. Dans le Flux, tout le monde espionne ! Si vous n'espionnez pas, comment saurez-vous qui tient le pouvoir et qui le tiendra demain ?\n\nSi vous comptez rester ici, efendim, il faudra vous y faire. « Qui entre au hammam doit transpirer », comme le dit toujours mon oncle Taydemer."
+msgstr "{{GM}}Il rit.{{/GM}}\n\nMais bien sûr qu'ils espionnaient ! Je serais étonné du contraire ! Nous sommes à Berlin, tout de même. Dans le Flux, tout le monde espionne ! Si vous n'espionnez pas, comment saurez-vous qui tient le pouvoir et qui le tiendra demain ?\n\nSi vous comptez rester ici, efendim, il faudra vous y faire. « Qui entre au hammam doit transpirer », comme le dit toujours mon oncle Taydemer."
 
 #: /data/convos/523bfc69346238e41d008008.convo:ConversationNode:text
 msgid "Nevertheless, I shall have one of my people look into it. "
@@ -100124,7 +100124,7 @@ msgstr "{{GM}}Il hoche la tête gravement.{{/GM}}\n\nExcellentissime. C'est une 
 
 #: /data/convos/523bfc69346238e41d008008.convo:ConversationLink:responsetext
 msgid "Whatever you think is best. "
-msgstr "Comme vous l'entendez. "
+msgstr "Comme vous voudrez. "
 
 #: /data/convos/523bfc69346238e41d008008.convo:ConversationLink:responsetext
 msgid "Sounds good. Keep me in the loop."
@@ -102499,7 +102499,7 @@ msgstr "Le Tueur de dragons inflige 16 DÉG à tous les ennemis dans un rayon de
 
 #: /data/items/berlin_idoldragonslayer (explode).item:UIRep:name
 msgid "Lightning: HP -5, AP -1 per RND"
-msgstr "Foudre : -5 PV, -1 PA par tour"
+msgstr "Foudre : PV -5, PA -1 par tour"
 
 #: /data/items/berlin_sr 2 walther ma-2100 (eiger).item:UIRep:name
 msgid "Walther MA-2100"
@@ -102507,7 +102507,7 @@ msgstr "Walther MA-2100"
 
 #: /data/items/berlin_sr 2 walther ma-2100 (eiger).item:UIRep:description
 msgid "Rifle: The official sniper rifle of the CSA, effective at long range. Pierces up to 1 Armor."
-msgstr "Fusil : Le fusil de sniper officiel du CSA, efficace à longue portée. Perce jusqu'à 1 Armure."
+msgstr "Fusil : le fusil de sniper officiel de la CSA, efficace à longue portée. Perce jusqu'à 1 point d'Armure."
 
 #: /data/items/berlin_spell mana charge 2 dietrich.item:UIRep:name
 msgid "Dragonslayer's Favor 2"
@@ -106316,7 +106316,7 @@ msgstr "Oui, je connais le sentiment. J'ai essayé de lui faire payer, mais le b
 
 #: /data/convos/523cc440346238d0260069af.convo:ConversationLink:responsetext
 msgid "Right there with you. I ventilated the son of a bitch before I left the Ruhrplex."
-msgstr "D'accord avec vous. Je ventilé le fils de pute avant que je quitte le Ruhrplex."
+msgstr "Je suis avec toi. J'ai ventilé ce fils de pute avant de quitter le Ruhrplex."
 
 #: /data/convos/523cc440346238d0260069af.convo:ConversationLink:responsetext
 msgid "There were extenuating circumstances. If he didn't do what he did, his family would've paid the price."
