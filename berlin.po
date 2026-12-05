@@ -1,4 +1,4 @@
-# SOME DESCRIPTIVE TITLE.
+successfully downloaded text file (SHA: dd1999ff19c0b9e21d12af0ae0e74fa346deb217)# SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
@@ -2178,7 +2178,7 @@ msgstr "Sniffer Niv. 3"
 #: /data/items/berlin_pr sniffer 3.item:UIRep:description
 msgid ""
 "Increases your chance to hit against enemy IC and deckers by 25% for 3 RNDS."
-msgstr "Augmente vos chances de toucher les IC et deckers ennemis de 25 % pendant 3 tours."
+msgstr "Augmente vos chances de toucher les CI et deckers ennemis de 25 % pendant 3 tours."
 
 #: /data/items/berlin_pr sniffer 3.item:UIRep:name
 msgid "Sniffer: Accuracy +25%"
@@ -2211,7 +2211,7 @@ msgstr "Sniffer Niv. 2"
 #: /data/items/berlin_pr sniffer 2.item:UIRep:description
 msgid ""
 "Increases your chance to hit against enemy IC and deckers by 20% for 3 RNDS."
-msgstr "Augmente vos chances de toucher les IC et deckers ennemis de 20 % pendant 3 tours."
+msgstr "Augmente vos chances de toucher les CI et deckers ennemis de 20 % pendant 3 tours."
 
 #: /data/items/berlin_pr sniffer 2.item:UIRep:name
 msgid "Sniffer: Accuracy +20%"
@@ -2239,7 +2239,7 @@ msgstr "Blaster Niv. 1"
 
 #: /data/items/berlin_pr blaster 1.item:UIRep:description
 msgid "An area-effect Matrix attack that deals -50 IP DMG to IC and deckers."
-msgstr "Une attaque de Matrice à zone d'effet qui inflige -50 PI de dégâts aux IC et aux deckers."
+msgstr "Une attaque de Matrice à zone d'effet qui inflige -50 PI de dégâts aux CI et aux deckers."
 
 #: /data/items/berlin_pr sniffer 1.item:UIRep:name
 msgid "Sniffer Lvl 1"
@@ -2248,7 +2248,7 @@ msgstr "Sniffer Niv. 1"
 #: /data/items/berlin_pr sniffer 1.item:UIRep:description
 msgid ""
 "Increases your chance to hit against enemy IC and deckers by 15% for 3 RNDS."
-msgstr "Augmente vos chances de toucher les IC et deckers ennemis de 15 % pendant 3 tours."
+msgstr "Augmente vos chances de toucher les CI et deckers ennemis de 15 % pendant 3 tours."
 
 #: /data/items/berlin_pr sniffer 1.item:UIRep:name
 msgid "Sniffer: Accuracy +15%"
@@ -2278,7 +2278,7 @@ msgstr "Blaster Niv. 3"
 
 #: /data/items/berlin_pr blaster 3.item:UIRep:description
 msgid "An area-effect Matrix attack that deals -100 IP DMG to IC and deckers."
-msgstr "Une attaque de Matrice à zone d'effet qui inflige -100 PI de dégâts aux IC et aux deckers."
+msgstr "Une attaque de Matrice à zone d'effet qui inflige -100 PI de dégâts aux CI et aux deckers."
 
 #: /data/items/berlin_ghoul mid melee.item:UIRep:description
 msgid "A poison fist that does DMG and then causes -4 HP for 1 RND."
@@ -2304,7 +2304,7 @@ msgstr "Blaster Niv. 2"
 
 #: /data/items/berlin_pr blaster 2.item:UIRep:description
 msgid "An area-effect Matrix attack that deals -75 IP DMG to IC and deckers."
-msgstr "Une attaque de Matrice à zone d'effet qui inflige -75 PI de dégâts aux IC et aux deckers."
+msgstr "Une attaque de Matrice à zone d'effet qui inflige -75 PI de dégâts aux CI et aux deckers."
 
 #: /data/items/berlin_errant_low_drone.item:UIRep:name
 msgid "Basic Knight Errant Drone"
@@ -3373,7 +3373,7 @@ msgstr "Bombe à goudron Niv. 1"
 msgid ""
 "An area-effect matrix attack that deals -25 IP DMG to IC and deckers, and "
 "roots them in place for 1 RND."
-msgstr "Une attaque de Matrice à zone d'effet qui inflige -25 PI de dégâts aux IC et aux deckers, et les immobilise pendant 1 tour."
+msgstr "Une attaque de Matrice à zone d'effet qui inflige -25 PI de dégâts aux CI et aux deckers, et les immobilise pendant 1 tour."
 
 #: /data/items/berlin_esp tar bomb 1.item:UIRep:name 3.item:UIRep:name
 #: 2.item:UIRep:name
@@ -3463,7 +3463,7 @@ msgstr "Bombe à goudron Niv. 3"
 msgid ""
 "An area-effect Matrix attack that deals -75 IP DMG to IC and deckers, and "
 "roots them in place for 1 RND."
-msgstr "Une attaque de Matrice à zone d'effet qui inflige -75 PI de dégâts aux IC et aux deckers, et les immobilise pendant 1 tour."
+msgstr "Une attaque de Matrice à zone d'effet qui inflige -75 PI de dégâts aux CI et aux deckers, et les immobilise pendant 1 tour."
 
 #: /data/items/berlin_obvious cyberarm 2.item:UIRep:name
 msgid "Yamatetsu Cyberarm (Alphaware)"
@@ -3499,7 +3499,7 @@ msgstr "Bombe à goudron Niv. 2"
 msgid ""
 "An area-effect Matrix attack that deals -50 IP DMG to IC and deckers, and "
 "roots them in place for 1 RND."
-msgstr "Une attaque de Matrice à zone d'effet qui inflige -50 PI de dégâts aux IC et aux deckers, et les immobilise pendant 1 tour."
+msgstr "Une attaque de Matrice à zone d'effet qui inflige -50 PI de dégâts aux CI et aux deckers, et les immobilise pendant 1 tour."
 
 #: /data/items/berlin_hellstorm barrier 4.item:UIRep:name
 msgid "Hellstorm Barrier 2"
@@ -4114,7 +4114,7 @@ msgstr "Érosion Niv. 3"
 #: /data/items/berlin_pr erosion 3.item:UIRep:description
 msgid ""
 "Erodes integrity points of IC. Does -100 IP, with ongoing -25 IP for 2 RNDS."
-msgstr "Érode les points d'intégrité des IC. Inflige -100 PI et -25 PI continus pendant 2 tours."
+msgstr "Érode les points d'intégrité des CI. Inflige -100 PI et -25 PI continus pendant 2 tours."
 
 #: /data/items/berlin_pr erosion 3.item:UIRep:name 2.item:UIRep:name
 #: 1.item:UIRep:name
@@ -4160,7 +4160,7 @@ msgstr "Érosion Niv. 2"
 #: /data/items/berlin_pr erosion 2.item:UIRep:description
 msgid ""
 "Erodes integrity points of IC. Does -75 IP, with ongoing -25 IP for 2 RNDS."
-msgstr "Érode les points d'intégrité des IC. Inflige -75 PI et -25 PI continus pendant 2 tours."
+msgstr "Érode les points d'intégrité des CI. Inflige -75 PI et -25 PI continus pendant 2 tours."
 
 #: /data/items/berlin_ar 2 hk g12a3z.item:UIRep:description
 msgid "Rifle: Smaller than most assault rifles, yet just as deadly."
@@ -4199,7 +4199,7 @@ msgstr "Érosion Niv. 1"
 #: /data/items/berlin_pr erosion 1.item:UIRep:description
 msgid ""
 "Erodes integrity points of IC. Does -50 IP, with ongoing -25 IP for 2 RNDS."
-msgstr "Érode les points d'intégrité des IC. Inflige -50 PI et -25 PI continus pendant 2 tours."
+msgstr "Érode les points d'intégrité des CI. Inflige -50 PI et -25 PI continus pendant 2 tours."
 
 #: /data/items/berlin_pi 2 remington roomsweeper.item:UIRep:name
 msgid "Remington Roomsweeper"
