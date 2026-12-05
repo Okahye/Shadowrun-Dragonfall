@@ -8,6 +8,7 @@
 
 - **RÈGLE FIGÉE** : décision définitive, à appliquer partout, y compris rétroactivement.
 - **LAISSER TEL QUEL** : le terme reste en anglais (indiqué dans la colonne traduction).
+- **HIÉRARCHIE DES SOURCES TERMINOLOGIQUES (RÈGLE FIGÉE, v73)** : pour tout doute terminologique, consulter dans l'ordre : **0)** le présent glossaire (décisions déjà tranchées, ne pas re-vérifier) ; **1) SR6 VF (Black Book Éditions)** — livre de base puis extensions (corpus OCR), source officielle de référence, toute décision y prise est canonique ; **2) la traduction officielle VF de Shadowrun Returns** (srr_officiel_decompile.csv) pour les termes propres aux jeux vidéo si SR6 ne tranche pas ; **3) en dernier recours seulement** les sources externes (wikis, forums), non fiabilisées : à signaler comme telles dans le suivi et à ne jamais figer sans contre-vérification. Tout terme absent des trois sources reste en VO avec signalement.
 - **ARTEFACT EXCLU** : faux terme issu du découpage statistique (mot courant, fragment de phrase). Consigné ici uniquement pour ne pas le réintroduire.
 - Les termes sont classés par contexte d'apparition : dialogues, scènes, fiches de personnages, objets, autres.
 
