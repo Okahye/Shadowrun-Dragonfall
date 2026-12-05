@@ -36,6 +36,10 @@ Les menus devraient alors s'afficher en français. Attention : quand vous créez
 
 ## Changelog
 
+### 05/12/2026 — v73 : coquilles et terminologie SR6
+
+Injection groupée des coquilles relevées en jeu : reformulations de répliques (Blitz face au coffre, cuisinier de la planque) et terminologie alignée sur la gamme officielle SR6 VF (Ombres portées, Black Book Éditions) : backdoor et fixer conservés en VO, ork, runneuse, métahumaine, Matrice à la majuscule, « Code mystérieux » pour le coffre de l'hôtel. Arbitrage appuyé sur le corpus de référence SR6 VF du projet (21 livres, texte intégral extrait et vérifié).
+
 ### 05/12/2026 — v72 : harmonisation des pronoms et finitions
 
 Harmonisation du tutoiement/vouvoiement à la suite d'un audit complet des dialogues : coéquipiers, Silke (tutoiement dans les moments intimes), Feuerschwinge, Marta et Glory. Suppression des espaces parasites en début de paragraphe (108 corrections), ponctuation nettoyée (86 lignes de points multiples), jetons du moteur réparés (23 corrections de casse), chaînes de traduction cassées consolidées (61), dédoublonnage de répliques et corrections de coquilles relevées en jeu.
