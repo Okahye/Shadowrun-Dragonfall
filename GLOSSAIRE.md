@@ -35,6 +35,23 @@
 - Abords mécaniques : « 5 dégâts PV », « 1 dégât PA », « 16 DÉG » (abrégé), « Recharge : N », « Coût : N PA », « Dure 3 tours ».
 
 
+### 2.5 Conventions réutilisables hors Dragonfall (v64-v73, pour Shadowrun: Hong Kong, scénarios Berlin, etc.)
+
+> Cette section consolide les conventions découvertes/appliquées après la v63, utiles pour TOUTE traduction Shadowrun ultérieure.
+> Règle d'entretien : une entrée s'ajoute AU MOMENT où une correction fixe une convention réutilisable (pas de re-scan global) ;
+> à chaque publication, audit rapide du diff du lot seulement.
+
+- **memory stick** → **« clé USB »** (jamais « clé de mémoire » ni « puce mémoire »). Terme naturel FR, valable pour tout objet données du VIe siècle. (v72)
+- **"WATCH ME" (étiquette d'un média/disque)** → **« LISEZ MOI »**, référence assumée aux fichiers lisezmoi/readme. Choix HawK-EyE. (v73)
+- **"<Lieu> Code" / "<Room> 405 Code" (objets keycode, journaux de quête)** → **« Code de X »** (ex. « Code de la chambre 405 »). Un code = SINGULIER ; un objet de code de quête mystérieux reste « Code mystérieux », pas « Nombres mystérieux » (l'EN "Mysterious Numbers" est trompeur : en jeu c'est UN code). (v73)
+- **Flux-State (pan-européen)** → **« Flux State »**, sans trait d'union, toujours en anglais. Harmonisé v64 ; usage constant dans Dragonfall et les scénarios Berlin.
+- **megaplex (agglomération Berlin/Ruhr)** → **« Ruhrplex »**. Le lore FR des éditions allemandes/utilisé en jeu ; jamais « mégaplexe ». (v62)
+- **Tutoiement du joueur** : coéquipiers (règle existante) ET tout PNJ dès qu'une intimité narrative est établie (cas Silke, tutoiement après la restitution de l'objet personnel au hub). À l'inverse, Feuerschwinge/dragons : registre en majuscules, vouvoiement par défaut, tutoiement menaçant possible à trancher locuteur par locuteur. (v72)
+- **Tueur de la Matrice** (surnom médiatique, Harrow/APEX) : article défini + majuscules à « Matrice » ; traduire "Matrix Killer" toujours identique. (v64)
+- **Surnoms/insultes de dragon en VO capitale** ("LIBÈRE-MOI") : conserver les MAJUSCULES, registre biblique/menace. (v72)
+- **Contrôle qualité avant publication** : scan des espaces de largeur nulle (U+200B) et doubles espaces parasites hors ASCII-art ; vérifier accords des participes passés après « ont été » ; apostrophes jamais suivies d'un espace. (v73)
+- **BBS Shadowland** : doubles espaces d'alignement = VOLONTAIRES (imitation du formatage des posts) ; timestamps/signatures "- Pseudo <hh:mm:ss/jj-mm-aa>" non traduits. (v72)
+
 ## 3. Glossaire EN → FR : règles figées
 
 ### Multi-contexte (abilities +autre)
