@@ -36,6 +36,10 @@ Les menus devraient alors s'afficher en français. Attention : quand vous créez
 
 ## Changelog
 
+### 05/12/2026 — v72 : harmonisation des pronoms et finitions
+
+Harmonisation du tutoiement/vouvoiement à la suite d'un audit complet des dialogues : coéquipiers, Silke (tutoiement dans les moments intimes), Feuerschwinge, Marta et Glory. Suppression des espaces parasites en début de paragraphe (108 corrections), ponctuation nettoyée (86 lignes de points multiples), jetons du moteur réparés (23 corrections de casse), chaînes de traduction cassées consolidées (61), dédoublonnage de répliques et corrections de coquilles relevées en jeu.
+
 ### 03/12/2026 — v63 : pack Berlin, glossaire et correctifs
 
 Traduction du pack de contenu `berlin` (1 073 entrées) : les objets et capacités utilisés par la campagne (sorts, fétiches d'invocation, drones, implants, armes) s'affichaient auparavant en anglais. Il s'installe dans son propre dossier `loc\fr`, indépendamment de la campagne.
