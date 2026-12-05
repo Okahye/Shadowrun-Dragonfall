@@ -26,7 +26,7 @@
 
 ### 2.3 Germanismes et noms propres
 - Noms propres allemands **non traduits** : Kreuzbasar, Feuerstelle, Kreuzritter, Saeder-Krupp, Diehl Defense, Flux, etc.
-- Termes du lore laissés en anglais (jargon Shadowrun) : **APEX** (sans article), **IC**, **decker**, **credstick**, **kiez**, **burnout** (sans majuscule), **Harrow**, etc.
+- Termes du lore laissés en anglais (jargon Shadowrun) : **APEX** (sans article), **decker**, **credstick**, **kiez**, **burnout** (sans majuscule), **Harrow**, etc.
 
 ### 2.4 Typographie et format
 - Ponctuation française : espace (insécable en jeu) avant « ! ? : ; », guillemets français « ».
@@ -47,7 +47,7 @@
 - **Flux-State (pan-européen)** → **« Flux State »**, sans trait d'union, toujours en anglais. Harmonisé v64 ; usage constant dans Dragonfall et les scénarios Berlin.
 - **megaplex (agglomération Berlin/Ruhr)** → **« Ruhrplex »**. Le lore FR des éditions allemandes/utilisé en jeu ; jamais « mégaplexe ». (v62)
 - **Tutoiement du joueur** : coéquipiers (règle existante) ET tout PNJ dès qu'une intimité narrative est établie (cas Silke, tutoiement après la restitution de l'objet personnel au hub). À l'inverse, Feuerschwinge/dragons : registre en majuscules, vouvoiement par défaut, tutoiement menaçant possible à trancher locuteur par locuteur. (v72)
-- **Tueur de la Matrice** (surnom médiatique, Harrow/APEX) : article défini + majuscules à « Matrice » ; traduire "Matrix Killer" toujours identique. (v64)- **IC (Intrusion Countermeasures)** → **« IC » invariable, FÉMININ** (« une IC », « de l'IC noire », « une IC hostile », « une IC goudronnante »). Jamais « du IC »/« un IC » ; genre justifié par l'équivalent français « contre-mesure d'intrusion » (une contre-mesure). NB : le sigle français « CI » (ShadowWiki : contre-mesure d'intrusion) n'est PAS retenu — cohérence avec le jargon decker laissé en VO (prononcé « ice » en argot) : APEX, decker, credstick. Variantes : « IC noir » = « IC noire », « programmes IC » (masc : le mot programme porte l'accord). (v73)
+- **Tueur de la Matrice** (surnom médiatique, Harrow/APEX) : article défini + majuscules à « Matrice » ; traduire "Matrix Killer" toujours identique. (v64)- **IC (Intrusion Countermeasures)** → **« CI » — contre-mesures d'intrusion : sigle français canonique du livre de base SR6 VF (Black Book Éditions), FÉMININ** (« une CI », « une CI noire », « des CI tueuses », « une CI hostile », « une CI goudronnante »). Lexique SR6 : « glace *n.f.* contre-mesures d'intrusion (**CI**) ; de l'anglais "IC" ou "ice" » ; argot connexe : « glacier » (serveur bourré de CI). Jamais « IC » dans les msgstr ; « IC » reste tel quel dans les msgid. Accords : « CI blanche », « des CI noires » ; « programmes CI » (masculin : « programme » porte l'accord). RÈGLE FIGÉE du projet : en cas de doute terminologique, suivre le livre officiel SR6. (v73)
 
 - **Surnoms/insultes de dragon en VO capitale** ("LIBÈRE-MOI") : conserver les MAJUSCULES, registre biblique/menace. (v72)
 - **Contrôle qualité avant publication** : scan des espaces de largeur nulle (U+200B) et doubles espaces parasites hors ASCII-art ; vérifier accords des participes passés après « ont été » ; apostrophes jamais suivies d'un espace. (v73)
