@@ -77577,7 +77577,7 @@ msgstr "{{GM}}Restez à cet étage.{{/GM}}"
 
 #, #: /data/convos/526035556361341023004800.convo:ConversationNode:text
 msgid "Knew you'd come. I've always been a good judge of character."
-msgstr "Je savais que vous viendriez. J'ai toujours été bon juge du caractère des gens."
+msgstr "Je savais que tu viendrais. J'ai toujours été bon juge du caractère des gens."
 
 #, #: /data/convos/526035556361341023004800.convo:ConversationNode:text
 msgid ""
@@ -77611,7 +77611,7 @@ msgstr "Parfait. Allons-y."
 
 #, #: /data/convos/526035556361341023004800.convo:ConversationNode:text
 msgid "Hey, thanks for the assist. Can't tell you how happy I am to leave this place behind."
-msgstr "Hé, merci pour le coup de main. Je ne peux pas vous dire à quel point ça me fait plaisir de tourner la page."
+msgstr "Hé, merci pour le coup de main. Je ne peux pas te dire à quel point ça me fait plaisir de tourner la page."
 
 #, #: /data/convos/526035556361341023004800.convo:ConversationLink:responsetext
 msgid "No problem."
@@ -77619,7 +77619,7 @@ msgstr "Pas de quoi."
 
 #, #: /data/convos/526035556361341023004800.convo:ConversationLink:responsetext
 msgid "Keep your thanks. It was just business."
-msgstr "Gardez vos remerciements. Ce n'est que du travail."
+msgstr "Garde tes remerciements. Ce n'est que du travail."
 
 #, #: /data/convos/526035556361341023004800.convo:ConversationLink:responsetext
 msgid "Happy to help. It must've been terrible to be stuck in here."
@@ -77642,7 +77642,7 @@ msgstr "{{CC}}Decker{{/CC}} Je suis decker moi-même. Alors non, désolé... le 
 
 #, #: /data/convos/526035556361341023004800.convo:ConversationLink:responsetext
 msgid "I do need a decker, but I don't think that you're the right guy for the job."
-msgstr "Il me faut un decker, mais je ne crois pas que vous soyez l'homme de la situation."
+msgstr "Il me faut un decker, mais je ne crois pas que tu sois l'homme de la situation."
 
 #, #: /data/convos/526035556361341023004800.convo:ConversationNode:text
 msgid ""
@@ -77658,7 +77658,7 @@ msgid ""
 "Well, um... I also have some rigging skills... I can do that, too. And I'm pretty handy with a gun. Worst case scenario, I'm another warm body to fill the ranks if somebody takes a hit.\n"
 "\n"
 "C'mon, buddy, let me sign on with you. You won't regret it."
-msgstr "Oh. Merde.\n\nEh bien, euh... je sais aussi piloter des drones... je peux faire ça aussi. Et je me débrouille pas mal au flingue. Pire cas, je suis un corps de plus pour remplir les rangs si quelqu'un encaisse.\n\nAllez, mon pote, laissez-moi signer avec vous. Vous ne le regretterez pas."
+msgstr "Oh. Merde.\n\nEh bien, euh... je sais aussi piloter des drones... je peux faire ça aussi. Et je me débrouille pas mal au flingue. Au pire, je peux toujours servir de chair à canon pendant que quelqu'un se remet sur pied.\n\nAllez, mon pote, laisse-moi signer avec toi. Tu ne le regretteras pas."
 
 #, #: /data/convos/526035556361341023004800.convo:ConversationLink:responsetext
 msgid "Okay, fine. Welcome aboard."
@@ -77666,7 +77666,7 @@ msgstr "Bon, d'accord. Bienvenue à bord."
 
 #, #: /data/convos/526035556361341023004800.convo:ConversationLink:responsetext
 msgid "I don't like you, and I don't trust you. Our business here is done."
-msgstr "Vous ne me plaisez pas, et je ne vous fais pas confiance. Notre affaire ici est terminée."
+msgstr "Tu ne me plais pas, et je ne te fais pas confiance. Notre collaboration s'arrête là."
 
 #, #: /data/convos/526035556361341023004800.convo:ConversationNode:text
 msgid ""
@@ -77684,7 +77684,7 @@ msgid ""
 "Well, um... I also have some rigging skills... I can do that, too. And I'm pretty handy with a gun.\n"
 "\n"
 "Worst case, I'm another warm body to fill the ranks if somebody takes a hit! That's something, right?"
-msgstr "Oh. Merde.\n\nEh bien, euh... je sais aussi piloter des drones... je peux faire ça aussi. Et je me débrouille pas mal au flingue.\n\nPire cas, je suis un corps de plus pour remplir les rangs si quelqu'un encaisse ! C'est déjà ça, non ?"
+msgstr "Oh. Merde.\n\nEh bien, euh... je sais aussi piloter des drones... je peux faire ça aussi. Et je me débrouille pas mal au flingue.\n\nAu pire, je peux toujours servir de chair à canon pendant que quelqu'un se remet sur pied ! C'est déjà ça, non ?"
 
 #, #: /data/convos/526035556361341023004800.convo:ConversationNode:text
 msgid "We should take him up on his offer. It was a stroke of luck that we found this guy, and the team still needs a decker."
@@ -77705,7 +77705,7 @@ msgstr "Très bien, Blitz, tu es des nôtres. Bienvenue à bord."
 
 #, #: /data/convos/526035556361341023004800.convo:ConversationLink:responsetext
 msgid "Nothing personal, but I hardly know you. You'd be better off looking for work elsewhere."
-msgstr "Rien de personnel, mais je vous connais à peine. Vous feriez mieux de chercher du travail ailleurs."
+msgstr "Rien de personnel, mais je te connais à peine. Tu ferais mieux de chercher du travail ailleurs."
 
 #, #: /data/convos/526035556361341023004800.convo:ConversationLink:responsetext
 msgid "I don't want you on this team, Blitz. Now scram."
