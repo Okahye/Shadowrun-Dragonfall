@@ -38,9 +38,7 @@ Les menus devraient alors s'afficher en français. Attention : quand vous créez
 
 ### 05/12/2026 — v73/v74 : coquilles et terminologie SR6
 
-Injection groupée des coquilles relevées en jeu : reformulations de répliques (Blitz face au coffre, cuisinier de la planque) et terminologie alignée sur la gamme officielle SR6 VF (Ombres portées, Black Book Éditions) : backdoor et fixer conservés en VO, ork, runneuse, métahumaine, Matrice à la majuscule, « Code mystérieux » pour le coffre de l'hôtel. Arbitrage appuyé sur le corpus de référence SR6 VF du projet (21 livres, texte intégral extrait et vérifié).
-
-Mise à jour v74 : passe de coquilles suivante — tutoiement de Blitz avec le joueur (rencontre et recrutement au Kesselhaus, sept répliques) et reformulations de répliques trop littérales (« Au pire, je peux toujours servir de chair à canon pendant que quelqu'un se remet sur pied », « Notre collaboration s'arrête là »).
+Injection groupée des coquilles relevées en jeu : reformulations de répliques (Blitz face au coffre, cuisinier de la planque) et terminologie alignée sur la gamme officielle SR6 VF (Ombres portées, Black Book Éditions) : backdoor et fixer conservés en VO, ork, runneuse, métahumaine, Matrice à la majuscule, « Code mystérieux » pour le coffre de l'hôtel. Arbitrage appuyé sur le corpus de référence SR6 VF du projet (21 livres, texte intégral extrait et vérifié). Passe suivante en v74, le même jour : tutoiement de Blitz avec le joueur (rencontre et recrutement au Kesselhaus, sept répliques) et reformulations de répliques trop littérales (« Au pire, je peux toujours servir de chair à canon pendant que quelqu'un se remet sur pied », « Notre collaboration s'arrête là »).
 
 ### 05/12/2026 — v72 : harmonisation des pronoms et finitions
 
