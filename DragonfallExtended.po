@@ -1330,7 +1330,7 @@ msgid ""
 "Thanks for this, boss. My nephew is safe, and I owe you.\n"
 "\n"
 "One other thing - the Dragonslayer is happy, too. We just did a ballsy thing, protected my family, and gave a monster a bloody nose in the process."
-msgstr "{{GM}}Dietrich jette un œil par dessus son épaule. Vous regardant dans les yeux.{{/GM}}\n\nMerci pour ça, patron. Mon neveu est en sécurité, je te dois une fière chandelle.\n\nAutre chose - le Dragonslayer est content, lui aussi. Nous n'avons pas eu froid aux yeux en protégeant ma famille, et en défonçant un monstre au passage."
+msgstr "{{GM}}Dietrich jette un œil par-dessus son épaule. Vous regardant dans les yeux.{{/GM}}\n\nMerci pour ça, patron. Mon neveu est en sécurité, je te dois une fière chandelle.\n\nAutre chose - le Tueur de dragons est content, lui aussi. Nous n'avons pas eu froid aux yeux en protégeant ma famille, et en défonçant un monstre au passage."
 
 #: /data/convos/52f82113346238b41e005432.convo:ConversationLink:responsetext
 msgid "Glad to hear that He approves."
@@ -1351,7 +1351,7 @@ msgid ""
 "{{GM}}He grins.{{/GM}}\n"
 "\n"
 "I can feel the power coursin' through me, boss. I don't know what form it'll take yet, but it's there, and soon enough I'll be able to use it."
-msgstr "Tu devrais l'être. Quand le Dragonslayer est heureux, il se montre généreux en récompenses.\n\n{{GM}}Il arbore un large sourire.{{/GM}}\n\nJe peux sentir la puissance parcourir mon corps, patron. Je ne sais pas encore quelle forme elle prendra, mais c'est là, et je saurai bientôt m'en servir."
+msgstr "Tu devrais l'être. Quand le Tueur de dragons est heureux, Il se montre généreux en récompenses.\n\n{{GM}}Il arbore un large sourire.{{/GM}}\n\nJe peux sentir la puissance parcourir mon corps, patron. Je ne sais pas encore quelle forme elle prendra, mais c'est là, et je saurai bientôt m'en servir."
 
 #: /data/convos/52f82113346238b41e005432.convo:ConversationNode:text
 msgid ""
@@ -6430,7 +6430,7 @@ msgid ""
 msgstr ""
 "Friedrich ! Je suis ravi de vos progrès récents.\n"
 "\n"
-"Pour vous montrer ma confiance croissante en vous, je vous donne une nouvelle mission, en plus de vos fonctions de stagiaire. A partir de demain, je voudrais que vous rangiez l'armurerie. Le code d'accès est \"Pureté\" - Ne l'oubliez pas !"
+"Pour vous montrer ma confiance croissante en vous, je vous donne une nouvelle mission, en plus de vos fonctions de stagiaire. A partir de demain, je voudrais que vous rangiez l'armurerie. Le code d'accès est \"Purity\" - Ne l'oubliez pas !"
 
 #: /data/convos/5269a0c0303031bc140010c2.convo:ConversationNode:text
 msgid ""
@@ -11511,7 +11511,7 @@ msgstr "Code de la porte du Bureau Humanis"
 
 #: /data/items/a2_humanis_s2-doorcode.item:UIRep:description
 msgid ">Pride"
-msgstr "> Fierté"
+msgstr "> Pride"
 
 #: /data/convos/52d30ac732343788160039d5.convo:ConversationNode:text
 msgid ""
@@ -25619,7 +25619,7 @@ msgstr "Dietrich"
 
 #: /data/chars/crew_lv4_dietrich.ch_inst:CharacterInstance:description_bio
 msgid "Middle-aged former punk rocker and shaman of the Dragonslayer icon."
-msgstr "Ancien Punk-Rocker d'age moyen et shaman de l'iconique Dragonslayer."
+msgstr "Ancien punk-rocker d'âge moyen et chaman de l'emblématique Tueur de dragons."
 
 #: /data/items/blitz high drone turret.item:UIRep:name
 msgid "Class A Drone Turret"
@@ -28738,7 +28738,7 @@ msgstr "Le voyant vert s'allume lorsque les portes se déverrouillent derrière 
 
 #: /data/maps/bonus_trust_blitz_s1.srm:InteractionBehaviorRoot:InteractionBehaviorTransition:confirmation_text
 msgid "You are about to exit this location and return to the Kreuzbasar. Continue?"
-msgstr "Vous êtes sur le point de quitter cet endroit et retourner à la Kreuzbasar. Continuer ?"
+msgstr "Vous êtes sur le point de quitter cet endroit et retourner au Kreuzbasar. Continuer ?"
 
 #: /data/maps/a1_hotel_s1.srm:CharacterInstance:char_name
 msgid "Typhoon"
@@ -31196,7 +31196,7 @@ msgid ""
 "\n"
 "ENTER DOOR CODE."
 msgstr ""
-"{{GM}}Le logo Humanis Policlub remplit la majorité de l'écran sur le panneau. Un message de bienvenue, écrit dans une police agressive de style cartoon, apparaît en dessous.{{/GM}}\n"
+"{{GM}}Le logo du Policlub Humanis remplit la majorité de l'écran sur le panneau. Un message de bienvenue, écrit dans une police agressive de style cartoon, apparaît en dessous.{{/GM}}\n"
 "\n"
 "ENTRER LE CODE DE LA PORTE."
 
@@ -31210,7 +31210,7 @@ msgstr "Une zone de saisie et un clavier virtuel remplacent le logo Humanis à l
 
 #: /data/convos/52d18921303031280e008020.convo:ConversationLink:responsetext
 msgid "Pride"
-msgstr "Fierté"
+msgstr "Pride"
 
 #: /data/convos/52d18921303031280e008020.convo:ConversationNode:text
 msgid "The door unlocks with a faint click."
@@ -36467,7 +36467,7 @@ msgstr "L'éclat des lumières de l'étage inférieur s'efface et vos yeux s'ada
 
 #: /data/convos/5267edc86261649834000de0.convo:ConversationLink:responsetext
 msgid "Formula 17"
-msgstr "Formule 17"
+msgstr "Formula 17"
 
 #: /data/items/a2_agchemie-cccdrugformula.item:UIRep:description
 msgid "A complicated chemical formula for a cognitive suppression drug, developed as part of Project Atlas."
@@ -37221,7 +37221,7 @@ msgid ""
 "\n"
 "Hard to believe it's been almost twenty years."
 msgstr ""
-"Dr. Adrian Vauclair. Le héros du peuple. Le Tueur de Dragons.\n"
+"Dr. Adrian Vauclair. Le héros du peuple. Le Tueur de dragons.\n"
 "\n"
 "Mon frère.\n"
 "\n"
@@ -37863,7 +37863,7 @@ msgstr ""
 
 #: /data/convos/5266f911663661b825003110.convo:ConversationLink:responsetext
 msgid "{{GM}}Whisper back.{{/GM}} Not now, Blitz."
-msgstr "{{GM}}Chuchoter par dessus votre épaule.{{/GM}} Pas maintenant, Blitz."
+msgstr "{{GM}}Chuchoter par-dessus votre épaule.{{/GM}} Pas maintenant, Blitz."
 
 #: /data/convos/5266f911663661b825003110.convo:ConversationLink:responsetext
 msgid "{{GM}}Announce loudly.{{/GM}} Hey, everybody! Blitz is scared!"
@@ -41773,7 +41773,7 @@ msgid ""
 msgstr ""
 "Je suis certaine que tu le ferais.\n"
 "\n"
-"{{GM}}Elle vous regarde par dessus son épaule.{{/GM}}\n"
+"{{GM}}Elle vous regarde par-dessus son épaule.{{/GM}}\n"
 "\n"
 "Belle trouvaille, $(l.name)... nous avons touché un nerf sensible. Aucune autre idée ?"
 
@@ -67769,7 +67769,7 @@ msgstr "Code de la porte de l'armurerie"
 
 #: /data/items/a2_humanis_s2-armorypassword.item:UIRep:description
 msgid "\"Purity\""
-msgstr "« Pureté »"
+msgstr "\"Purity\""
 
 #: /data/convos/52840d783030316417001290.convo:ConversationNode:text
 msgid ""
@@ -69631,7 +69631,7 @@ msgid ""
 "Stahl's survival proved an embarrassment for his handler, Marquez. The first of my rivals.\n"
 "\n"
 "It would have been better for her if Stahl had been made a martyr; his survival has created a rift within the Humanis Policlub that looks quite damning on paper."
-msgstr "Chaque tâche que vous avez accomplie pour moi m'a fait monter d'un échelon.\n\nLa survie de Stahl s'est révélée embarrassante pour sa responsable, Marquez. La première de mes rivales.\n\nCela aurait été mieux pour elle que Stahl devienne un martyr ; sa survie a créé une faille au sein du Humanis Policlub qui, sur le papier, se révèle assez compromettante."
+msgstr "Chaque tâche que vous avez accomplie pour moi m'a fait monter d'un échelon.\n\nLa survie de Stahl s'est révélée embarrassante pour sa responsable, Marquez. La première de mes rivales.\n\nCela aurait été mieux pour elle que Stahl devienne un martyr ; sa survie a créé une faille au sein du Policlub Humanis qui, sur le papier, se révèle assez compromettante."
 
 #: /data/convos/527abf9e636134b83400302e.convo:ConversationNode:text
 msgid "I'll spare you the details on the other little tasks that I had you perform, but suffice it to say that each was an arrow aimed at the heart of a rival. And the elimination of Aleshire on your trial run created a vacancy within my organization that only I could fill... he was one of us, by the way."
@@ -70780,7 +70780,7 @@ msgid ""
 "Samuel Beckenbauer has approached me with an offer of work.\n"
 "\n"
 "Apparently, an associate of his has learned some disturbing details regarding the Berlin chapter of the Humanis Policlub. He would like to contract your team to investigate these rumors."
-msgstr "{{GM}}Le visage d'Amsel apparaît sur l'écran.{{/GM}}\n\nSamuel Beckenbauer m'a approché avec une offre de travail.\n\nApparemment, une de ses connaissances a appris des détails troublants concernant la section berlinoise du Humanis Policlub. Il aimerait contracter votre équipe pour enquêter sur ces rumeurs."
+msgstr "{{GM}}Le visage d'Amsel apparaît sur l'écran.{{/GM}}\n\nSamuel Beckenbauer m'a approché avec une offre de travail.\n\nApparemment, une de ses connaissances a appris des détails troublants concernant la section berlinoise du Policlub Humanis. Il aimerait contracter votre équipe pour enquêter sur ces rumeurs."
 
 #: /data/convos/527abf9e636134b83400302e.convo:ConversationNode:text
 msgid ""
@@ -70796,7 +70796,7 @@ msgid ""
 "> Samuel Beckenbauer (CLIENT) suspects that the Humanis Policlub is planning something nefarious involving a highly toxic chemical.\n"
 "\n"
 "> Beckenbauer wants you to infiltrate a group of smugglers to gain entry into a Humanis compound."
-msgstr "Voici un bref récapitulatif des paramètres opérationnels de cette mission, tels que me les a communiqués notre client :\n\n> Samuel Beckenbauer (CLIENT) soupçonne que le Humanis Policlub prépare quelque chose de sinistre impliquant un produit chimique hautement toxique.\n\n> Beckenbauer veut que vous infiltriez un groupe de contrebandiers pour gagner l'entrée d'un camp Humanis."
+msgstr "Voici un bref récapitulatif des paramètres opérationnels de cette mission, tels que me les a communiqués notre client :\n\n> Samuel Beckenbauer (CLIENT) soupçonne que le Policlub Humanis prépare quelque chose de sinistre impliquant un produit chimique hautement toxique.\n\n> Beckenbauer veut que vous infiltriez un groupe de contrebandiers pour gagner l'entrée d'un camp Humanis."
 
 #: /data/convos/527abf9e636134b83400302e.convo:ConversationNode:text
 msgid ""
@@ -70868,7 +70868,7 @@ msgid ""
 "> Samuel Beckenbauer (CLIENT) suspects that the Humanis Policlub is planning something nefarious involving a highly toxic chemical.\n"
 "\n"
 "> Beckenbauer wants you to infiltrate a group of smugglers to gain entry into a Humanis compound."
-msgstr "Voici un bref récapitulatif des paramètres opérationnels de cette mission, tels que me les a communiqués notre client.\n\n> Samuel Beckenbauer (CLIENT) soupçonne que le Humanis Policlub prépare quelque chose de sinistre impliquant un produit chimique hautement toxique.\n\n> Beckenbauer veut que vous infiltriez un groupe de contrebandiers pour gagner l'entrée d'un camp Humanis."
+msgstr "Voici un bref récapitulatif des paramètres opérationnels de cette mission, tels que me les a communiqués notre client.\n\n> Samuel Beckenbauer (CLIENT) soupçonne que le Policlub Humanis prépare quelque chose de sinistre impliquant un produit chimique hautement toxique.\n\n> Beckenbauer veut que vous infiltriez un groupe de contrebandiers pour gagner l'entrée d'un camp Humanis."
 
 #: /data/convos/527abf9e636134b83400302e.convo:ConversationNode:text
 msgid ""
@@ -73714,7 +73714,7 @@ msgstr "Cette console se compose d'un champ de saisie de texte et d'un clavier v
 
 #: /data/convos/5269a9bc303031bc14001125.convo:ConversationLink:responsetext
 msgid "Purity"
-msgstr "Pureté"
+msgstr "Purity"
 
 #: /data/convos/5269a9bc303031bc14001125.convo:ConversationNode:text
 msgid "The door slides open with a hiss."
@@ -79974,7 +79974,7 @@ msgstr "Insultez-moi encore, et je vous brise en deux."
 
 #, #: /data/convos/5260599e303031cc10006e09.convo:ConversationLink:responsetext
 msgid "There's been a lot of cargo moving through here. Planning something big, Volker?"
-msgstr "Il a passé beaucoup de marchandises par ici. Vous préparez quelque chose de gros, Volker ?"
+msgstr "Pas mal de cargaison est passée par ici dernièrement. Vous préparez un gros coup, Volker ?"
 
 #, #: /data/convos/5260599e303031cc10006e09.convo:ConversationNode:text
 msgid ""
@@ -80851,7 +80851,7 @@ msgstr "C0C12"
 
 #: /data/convos/5267edc86261649834000de0.convo:ConversationLink:responsetext
 msgid "Phosgene Gas"
-msgstr "Gaz phosgène"
+msgstr "Phosgene Gas"
 
 #: /data/convos/5267edc86261649834000de0.convo:ConversationLink:responsetext
 msgid "Phosgene"
@@ -80883,7 +80883,7 @@ msgstr "Stromberg"
 
 #: /data/convos/5267edc86261649834000de0.convo:ConversationLink:responsetext
 msgid "Project Atlas"
-msgstr "Projet Atlas"
+msgstr "Project Atlas"
 
 #: /data/convos/5267edc86261649834000de0.convo:ConversationLink:responsetext
 msgid "Atlas"
@@ -80891,7 +80891,7 @@ msgstr "Atlas"
 
 #: /data/convos/5267edc86261649834000de0.convo:ConversationLink:responsetext
 msgid "Vice President"
-msgstr "Vice-président"
+msgstr "Vice President"
 
 #: /data/convos/5267edc86261649834000de0.convo:ConversationLink:responsetext
 msgid "VP"
@@ -80899,7 +80899,7 @@ msgstr "VP"
 
 #: /data/convos/5267edc86261649834000de0.convo:ConversationLink:responsetext
 msgid "MKVI Prototype"
-msgstr "Prototype MKVI"
+msgstr "MKVI Prototype"
 
 #: /data/convos/5267edc86261649834000de0.convo:ConversationNode:text
 msgid ""
@@ -83961,7 +83961,7 @@ msgid ""
 "I wouldn't listen to them because I knew that I was *right.* I *knew* what had to be done... what they were all blind to.\n"
 "\n"
 "I was Hermie's big brother. I was the great and celebrated dragonslayer. I knew better."
-msgstr "Je ne les écoutais pas parce que je savais que j'avais *raison.* Je *savais* ce qu'il fallait faire... ce à quoi ils étaient tous aveugles.\n\nJ'étais le grand frère d'Hermie. J'étais le grand et célèbre Tueur de Dragons. Je savais mieux que quiconque."
+msgstr "Je ne les écoutais pas parce que je savais que j'avais *raison.* Je *savais* ce qu'il fallait faire... ce à quoi ils étaient tous aveugles.\n\nJ'étais le grand frère d'Hermie. J'étais le grand et célèbre Tueur de dragons. Je savais mieux que quiconque."
 
 #, #: /data/convos/52940263636134d43100009a.convo:ConversationNode:text
 msgid ""
@@ -88225,7 +88225,7 @@ msgid ""
 "{{GM}}The Humanis Policlub logo fills the majority of the screen on this terminal. A welcome message, written in a cartoonishly aggressive font, appears below.{{/GM}}\n"
 "\n"
 "PLEASE LOG IN TO BEGIN."
-msgstr "{{GM}}Le logo Humanis Policlub occupe la majorité de l'écran de ce terminal. Un message de bienvenue, écrit dans une police caricaturalement agressive, apparaît ci-dessous.{{/GM}}\n\nVEUILLEZ VOUS CONNECTER POUR COMMENCER."
+msgstr "{{GM}}Le logo du Policlub Humanis occupe la majorité de l'écran de ce terminal. Un message de bienvenue, écrit dans une police caricaturalement agressive, apparaît ci-dessous.{{/GM}}\n\nVEUILLEZ VOUS CONNECTER POUR COMMENCER."
 
 #: /data/convos/52698d6b303031bc14000f4e.convo:ConversationLink:responsetext
 msgid "{{GM}}Enter a login password.{{/GM}}"
@@ -88245,7 +88245,7 @@ msgstr "Un champ de saisie et un clavier virtuel remplacent le logo Humanis à l
 
 #: /data/convos/52698d6b303031bc14000f4e.convo:ConversationLink:responsetext
 msgid "Forever"
-msgstr "Pour toujours"
+msgstr "Forever"
 
 #: /data/convos/52698d6b303031bc14000f4e.convo:ConversationLink:responsetext
 msgid "Humanis"
@@ -88253,11 +88253,11 @@ msgstr "Humanis"
 
 #: /data/convos/52698d6b303031bc14000f4e.convo:ConversationLink:responsetext
 msgid "HumanisForever"
-msgstr "Humanis pour toujours"
+msgstr "HumanisForever"
 
 #: /data/convos/52698d6b303031bc14000f4e.convo:ConversationLink:responsetext
 msgid "Humanis Forever"
-msgstr "Humanis pour toujours"
+msgstr "Humanis Forever"
 
 #: /data/convos/526984603030319808003919.convo:ConversationNode:text
 msgid "After a few minutes of sifting through account sheets, you find what you're looking for: a complete donor list for the Berlin chapter of Humanis."
@@ -92272,7 +92272,7 @@ msgid ""
 "{{GM}}The Humanis Policlub logo fills the majority of the screen on this terminal. A welcome message, written in a cartoonishly aggressive font, appears below.{{/GM}}\n"
 "\n"
 "HUMANIS FOREVER. PLEASE LOG IN TO BEGIN."
-msgstr "{{GM}}Le logo Humanis Policlub occupe la majorité de l'écran de ce terminal. Un message de bienvenue, écrit dans une police caricaturalement agressive, apparaît ci-dessous.{{/GM}}\n\nHUMANIS FOREVER. VEUILLEZ VOUS CONNECTER POUR COMMENCER."
+msgstr "{{GM}}Le logo du Policlub Humanis occupe la majorité de l'écran de ce terminal. Un message de bienvenue, écrit dans une police caricaturalement agressive, apparaît ci-dessous.{{/GM}}\n\nHUMANIS FOREVER. VEUILLEZ VOUS CONNECTER POUR COMMENCER."
 
 #: /data/convos/52698d6b303031bc14000f4e.convo:ConversationNode:text
 msgid "A list of the newest batch of Humanis recruits scrolls onto the screen."
@@ -94459,7 +94459,7 @@ msgstr "Vous êtes sur le point de vous rendre dans les bureaux d'OTK Internatio
 
 #: /data/convos/522a2500663661840f00009b.convo:ConversationLink:responsetext
 msgid "{{GM}}Assemble the team and travel to the Schattennest to infiltrate the Humanis Policlub compound.{{/GM}}"
-msgstr "{{GM}}Rassembler l'équipe et vous rendre au Schattennest pour infiltrer l'enceinte du Humanis Policlub.{{/GM}}"
+msgstr "{{GM}}Rassembler l'équipe et vous rendre au Schattennest pour infiltrer l'enceinte du Policlub Humanis.{{/GM}}"
 
 #: /data/convos/522a2500663661840f00009b.convo:ConversationLink:responsetext
 msgid "{{GM}}Assemble the team and travel to Aztechnology's Berlin compound to sabotage their \"Bloodline\" research project.{{/GM}}"
@@ -103242,7 +103242,7 @@ msgstr "{{GM}}Dietrich vous claque l'épaule.{{/GM}}\n\nT'es un sacré bon $(l.m
 
 #: /data/convos/523cc440346238d0260069af.convo:ConversationLink:responsetext
 msgid "Yeah... you were saying that the Dragonslayer was happy, and that you'd been given a reward."
-msgstr "Ouais... tu disais que le Tueur de Dragons était content, et qu'on t'avait accordé une récompense."
+msgstr "Ouais... tu disais que le Tueur de dragons était content, et qu'on t'avait accordé une récompense."
 
 #: /data/convos/523cc440346238d0260069af.convo:ConversationNode:text
 msgid ""
@@ -103251,7 +103251,7 @@ msgid ""
 "{{GM}}His grin widens.{{/GM}}\n"
 "\n"
 "And now I know what that means, and what I can do with it."
-msgstr "Exactement. Grâce à nos actions, ne mâchons pas les mots, *héroïques*, là-bas dans cette porcherie, le Tueur de Dragons a jugé bon de m'accorder Sa faveur.\n\n{{GM}}Son sourire s'élargit.{{/GM}}\n\nEt maintenant je sais ce que ça veut dire, et ce que je peux en faire."
+msgstr "Exactement. Grâce à nos actions, ne mâchons pas les mots, *héroïques*, là-bas dans cette porcherie, le Tueur de dragons a jugé bon de m'accorder Sa faveur.\n\n{{GM}}Son sourire s'élargit.{{/GM}}\n\nEt maintenant je sais ce que ça veut dire, et ce que je peux en faire."
 
 #: /data/convos/523cc440346238d0260069af.convo:ConversationLink:responsetext
 msgid "Well? Don't keep me in suspense."
@@ -103273,7 +103273,7 @@ msgid ""
 "I've just torn open a channel between myself and the Dragonslayer. That power that you feel is His power, pouring through the aether and into that spot.\n"
 "\n"
 "If you're familiar with ley lines, it's the same basic concept... I consecrate a patch of ground, and as long as I stand in that spot, all of my magic gets stronger."
-msgstr "Je viens d'ouvrir un canal entre moi et le Tueur de Dragons. Cette puissance que tu ressens, c'est la Sienne, qui se déverse à travers l'éther et dans cette zone.\n\nSi tu connais les lignes telluriques, c'est le même principe... Je consacre une parcelle de sol, et tant que je reste à cet endroit, toute ma magie en sort renforcée."
+msgstr "Je viens d'ouvrir un canal entre moi et le Tueur de dragons. Cette puissance que tu ressens, c'est la Sienne, qui se déverse à travers l'éther et dans cette zone.\n\nSi tu connais les lignes telluriques, c'est le même principe... Je consacre une parcelle de sol, et tant que je reste à cet endroit, toute ma magie en sort renforcée."
 
 #: /data/convos/523cc440346238d0260069af.convo:ConversationNode:text
 msgid ""
@@ -103301,7 +103301,7 @@ msgid ""
 "Don't see why not. Like I said, it's basically a ley line... as long as you're on the Dragonslayer's good side, I don't see why you couldn't use it.\n"
 "\n"
 "My idol, He isn't stingy with His gifts."
-msgstr "{{GM}}Il hausse les épaules.{{/GM}}\n\nJe vois pas pourquoi pas. Comme je disais, c'est en gros une ligne tellurique... tant que tu es bien vu du Tueur de Dragons, je vois pas pourquoi tu pourrais pas l'utiliser.\n\nMon idole, Il n'est pas avare de Ses dons."
+msgstr "{{GM}}Il hausse les épaules.{{/GM}}\n\nJe vois pas pourquoi pas. Comme je disais, c'est en gros une ligne tellurique... tant que tu es bien vu du Tueur de dragons, je vois pas pourquoi tu pourrais pas l'utiliser.\n\nMon idole, Il n'est pas avare de Ses dons."
 
 #: /data/convos/523cc440346238d0260069af.convo:ConversationNode:text
 msgid ""
@@ -103329,7 +103329,7 @@ msgid ""
 "You don't question the Dragonslayer, boss. It's never a good idea.\n"
 "\n"
 "Besides, if you can't see the utility of a thing like this, I don't know what to tell you."
-msgstr "{{GM}}Il hausse les épaules.{{/GM}}\n\nOn ne remet pas le Tueur de Dragons en question, patron. C'est jamais une bonne idée.\n\nEn plus, si tu vois pas l'utilité d'un truc pareil, je sais pas quoi te dire."
+msgstr "{{GM}}Il hausse les épaules.{{/GM}}\n\nOn ne remet pas le Tueur de dragons en question, patron. C'est jamais une bonne idée.\n\nEn plus, si tu vois pas l'utilité d'un truc pareil, je sais pas quoi te dire."
 
 #: /data/convos/523cc440346238d0260069af.convo:ConversationNode:text
 msgid ""
@@ -104402,7 +104402,7 @@ msgstr "Comment tu es passé de chanteur leader d'un groupe à runner des ombres
 
 #: /data/convos/523cc440346238d0260069af.convo:ConversationLink:responsetext
 msgid "Tell me about the Dragonslayer."
-msgstr "Parle-moi du Tueur de Dragons."
+msgstr "Parle-moi du Tueur de dragons."
 
 #: /data/convos/523cc440346238d0260069af.convo:ConversationLink:responsetext
 msgid "Nothing right now, Dietrich."
@@ -104533,7 +104533,7 @@ msgid ""
 "One nice thing about shamanism... as long as you keep your idol happy, it doesn't *matter* what else you do.\n"
 "\n"
 "The Dragonslayer chose me to be His servant. And as long as I was scrappin' with someone bigger'n me, He didn't much care whether I did it on stage or in the shadows."
-msgstr "Un truc sympa avec le chamanisme... tant que tu gardes ton idole contente, ça n'a pas *d'importance* ce que tu fais d'autre.\n\nLe Tueur de Dragons m'a choisi pour être Son serviteur. Et tant que je me battais avec des plus costauds que moi, Il se fichait pas mal de savoir si je le faisais sur scène ou dans les ombres."
+msgstr "Un truc sympa avec le chamanisme... tant que tu gardes ton idole contente, ça n'a pas *d'importance* ce que tu fais d'autre.\n\nLe Tueur de dragons m'a choisi pour être Son serviteur. Et tant que je me battais avec des plus costauds que moi, Il se fichait pas mal de savoir si je le faisais sur scène ou dans les ombres."
 
 #: /data/convos/523cc440346238d0260069af.convo:ConversationNode:text
 msgid ""
@@ -104848,7 +104848,7 @@ msgid ""
 "{{GM}}He shrugs.{{/GM}}\n"
 "\n"
 "I dunno. Guess I figured that'd be the best way to find one."
-msgstr "Le Tueur de Dragons voulait que je combatte un *vrai* ennemi. Alors j'ai laissé le groupe derrière moi, et je me suis tourné vers les ombres.\n\n{{GM}}Il hausse les épaules.{{/GM}}\n\nJe sais pas. Je suppose que c'était le meilleur moyen d'en trouver un."
+msgstr "Le Tueur de dragons voulait que je combatte un *vrai* ennemi. Alors j'ai laissé le groupe derrière moi, et je me suis tourné vers les ombres.\n\n{{GM}}Il hausse les épaules.{{/GM}}\n\nJe sais pas. Je suppose que c'était le meilleur moyen d'en trouver un."
 
 #: /data/convos/523cc440346238d0260069af.convo:ConversationLink:responsetext
 msgid "Considering current events, I'd say that you're not wrong about that."
@@ -104885,7 +104885,7 @@ msgstr "Le dernier ?"
 
 #: /data/convos/523cc440346238d0260069af.convo:ConversationNode:text
 msgid "'Course. I might be able to sit around feelin' pleased with myself if I followed the Creator, or the Moon Maiden. But the Dragonslayer ain't that kind of idol."
-msgstr "Bien sûr. Je pourrais peut-être rester assis à me congratuler si je vénérais le Créateur, ou la Dame de Lune. Mais le Tueur de Dragons n'est pas ce genre d'idole."
+msgstr "Bien sûr. Je pourrais peut-être rester assis à me congratuler si je vénérais le Créateur, ou la Dame de Lune. Mais le Tueur de dragons n'est pas ce genre d'idole."
 
 #: /data/convos/523cc440346238d0260069af.convo:ConversationNode:text
 msgid ""
@@ -104916,7 +104916,7 @@ msgstr "Eh bien, patron. Vu comme ça, ça s'arrêtera le jour où je choisirai 
 
 #: /data/convos/523cc440346238d0260069af.convo:ConversationNode:text
 msgid "But that's the way the Dragonslayer wants it. And who am I to refuse Him?"
-msgstr "Mais c'est ça que veut le Tueur de Dragons. Et qui suis-je pour Le refuser ?"
+msgstr "Mais c'est ça que veut le Tueur de dragons. Et qui suis-je pour Le refuser ?"
 
 #: /data/convos/523cc440346238d0260069af.convo:ConversationNode:text
 msgid ""
@@ -104979,7 +104979,7 @@ msgid ""
 "Well, I suppose that I could refuse. But that probably wouldn't be a good idea... especially not now.\n"
 "\n"
 "Remember, boss, the Dragonslayer is where my magic comes from. If I turn away from Him, you'd better believe that He'll turn away from me."
-msgstr "Eh bien, je suppose que je pourrais refuser. Mais ce serait sans doute pas une bonne idée... surtout pas maintenant.\n\nSouviens-toi, patron, c'est du Tueur de Dragons que vient ma magie. Si je me détourne de Lui, crois bien qu'Il se détournera de moi."
+msgstr "Eh bien, je suppose que je pourrais refuser. Mais ce serait sans doute pas une bonne idée... surtout pas maintenant.\n\nSouviens-toi, patron, c'est du Tueur de dragons que vient ma magie. Si je me détourne de Lui, crois bien qu'Il se détournera de moi."
 
 #: /data/convos/523cc440346238d0260069af.convo:ConversationNode:text
 msgid "Besides which, I don't even know if I *can* refuse Him anymore. He's been with me for so long, I don't know where He stops and I begin."
@@ -105013,7 +105013,7 @@ msgid ""
 "'Course not. The Dragonslayer doesn't want me to die.\n"
 "\n"
 "But He *does* want me to kill dragons. That ain't supposed to be safe, or easy."
-msgstr "Bien sûr que non. Le Tueur de Dragons ne veut pas ma mort.\n\nMais Il *veut* que je tue des dragons. C'est pas censé être sans danger, ni facile."
+msgstr "Bien sûr que non. Le Tueur de dragons ne veut pas ma mort.\n\nMais Il *veut* que je tue des dragons. C'est pas censé être sans danger, ni facile."
 
 #: /data/convos/523cc440346238d0260069af.convo:ConversationNode:text
 msgid "It isn't my idol's fault that I'm getting too old to keep up with His wishes. "
@@ -105033,7 +105033,7 @@ msgid ""
 "I've never tried to bargain, or negotiate, with the Dragonslayer before. I'm not sure how I feel about it, and I don't know how He'd take it, either... the Dragonslayer doesn't like to be questioned, and His temper's even shorter than mine.\n"
 "\n"
 "But I'll tell you what, boss... I'll think about it."
-msgstr "J'ai jamais essayé de marchander, ou de négocier, avec le Tueur de Dragons. Je ne sais pas trop quoi en penser, et je ne sais pas non plus comment Il le prendrait... le Tueur de Dragons n'aime pas être remis en question, et Son humeur est encore plus courte que la mienne.\n\nMais je te dis quoi, patron... je vais y réfléchir."
+msgstr "J'ai jamais essayé de marchander, ou de négocier, avec le Tueur de dragons. Je ne sais pas trop quoi en penser, et je ne sais pas non plus comment Il le prendrait... le Tueur de dragons n'aime pas être remis en question, et Son humeur est encore plus courte que la mienne.\n\nMais je te dis quoi, patron... je vais y réfléchir."
 
 #: /data/convos/523cc440346238d0260069af.convo:ConversationNode:text
 msgid ""
@@ -105056,7 +105056,7 @@ msgstr "As-tu réfléchi à ce que j'ai dit plus tôt ?"
 
 #: /data/convos/523cc440346238d0260069af.convo:ConversationLink:responsetext
 msgid "Y'know, Dietrich... now that you've got a handle on your connection with the Dragonslayer, you could probably reach out to your old community again. Berlin's punks could benefit from your experience."
-msgstr "Tu sais, Dietrich... maintenant que tu maîtrises ta connexion avec le Tueur de Dragons, tu pourrais peut-être renouer avec ta vieille communauté. Les punks de Berlin pourraient profiter de ton expérience."
+msgstr "Tu sais, Dietrich... maintenant que tu maîtrises ta connexion avec le Tueur de dragons, tu pourrais peut-être renouer avec ta vieille communauté. Les punks de Berlin pourraient profiter de ton expérience."
 
 #: /data/convos/523cc440346238d0260069af.convo:ConversationNode:text
 msgid ""
@@ -105086,7 +105086,7 @@ msgid ""
 "When we rallied to fight the racists, my followers came along for the ride. Bunch 'o young kids, all full of piss 'n' vinegar 'n' the immortality of youth.\n"
 "\n"
 "I was full of that good ol' Dragonslayer spirit, pissed off and itchin' for a fight. And so I led those kids into the fray. They waded into the riot right alongside me, yellin' and screamin' with their fists in the air."
-msgstr "Quand on s'est ralliés pour combattre les racistes, mes fans ont suivi. Une bande de jeunes gosses, pleins de hargne et de ce sentiment d'immortalité de la jeunesse.\n\nJ'étais imprégné de ce bon vieil esprit du Tueur de Dragons, furieux et impatient d'en découdre. Alors j'ai mené ces gamins dans la mêlée. Ils se sont jetés dans l'émeute à mes côtés, hurlant et criant, les poings en l'air."
+msgstr "Quand on s'est ralliés pour combattre les racistes, mes fans ont suivi. Une bande de jeunes gosses, pleins de hargne et de ce sentiment d'immortalité de la jeunesse.\n\nJ'étais imprégné de ce bon vieil esprit du Tueur de dragons, furieux et impatient d'en découdre. Alors j'ai mené ces gamins dans la mêlée. Ils se sont jetés dans l'émeute à mes côtés, hurlant et criant, les poings en l'air."
 
 #: /data/convos/523cc440346238d0260069af.convo:ConversationNode:text
 msgid "I don't remember a whole lot of the fight itself, boss. But I do remember the aftermath."
@@ -105120,7 +105120,7 @@ msgstr "Ouais, patron. J'y ai pensé.\n\nC'est une idée intéressante, mais il 
 
 #: /data/convos/523cc440346238d0260069af.convo:ConversationLink:responsetext
 msgid "From what you've told me about the Dragonslayer, I don't think He'd like the way you're talking. Since when has He ever encouraged you to back down from a fight?"
-msgstr "D'après ce que tu m'as dit sur le Tueur de Dragons, je ne crois pas qu'Il aimerait t'entendre parler comme ça. Depuis quand t'a-t-Il jamais encouragé à fuir un combat ?"
+msgstr "D'après ce que tu m'as dit sur le Tueur de dragons, je ne crois pas qu'Il aimerait t'entendre parler comme ça. Depuis quand t'a-t-Il jamais encouragé à fuir un combat ?"
 
 #: /data/convos/523cc440346238d0260069af.convo:ConversationLink:responsetext
 msgid "I can't justify the risk of you losing your magic... not right now. Let's hold off on this until after we've gotten ourselves out of the mess we're already in."
@@ -105133,7 +105133,7 @@ msgid ""
 "Okay, so I'm gonna do this. I'll ask the Dragonslayer about... shifting priorities, I guess you'd say. Takin' on some deserving organization, and calling off the hunt for something more impressive than the Firewing.\n"
 "\n"
 "'Course, a fight like that would never really end. I'm never gonna bring down a corp or a policlub all on my lonesome."
-msgstr "Tu n'as pas tort, patron. Il ne voudrait pas que je recule, jamais. Pas même devant Lui.\n\nOK, alors je vais le faire. Je vais demander au Tueur de Dragons de... changer de priorités, si on veut. Prendre une organisation qui le mérite, et renoncer à la chasse à quelque chose de plus impressionnant que l'Aile de Feu.\n\nÉvidemment, un combat pareil finirait jamais vraiment. Je ne ferai jamais tomber une corp ou un policlub tout seul."
+msgstr "Tu n'as pas tort, patron. Il ne voudrait pas que je recule, jamais. Pas même devant Lui.\n\nOK, alors je vais le faire. Je vais demander au Tueur de dragons de... changer de priorités, si on veut. Prendre une organisation qui le mérite, et renoncer à la chasse à quelque chose de plus impressionnant que l'Aile de Feu.\n\nÉvidemment, un combat pareil finirait jamais vraiment. Je ne ferai jamais tomber une corp ou un policlub tout seul."
 
 #: /data/convos/523cc440346238d0260069af.convo:ConversationNode:text
 msgid ""
@@ -105161,7 +105161,7 @@ msgid ""
 "Tempting. But like you said, I've already kicked the holy hell out of them. Twice.\n"
 "\n"
 "If I'm gonna do this, it needs to be a step forward. The Dragonslayer won't be satisfied with me retreading old ground."
-msgstr "Tentant. Mais comme tu dis, je leur ai déjà mis une raclée d'enfer. Deux fois.\n\nSi je dois faire ça, il faut que ce soit un pas en avant. Le Tueur de Dragons ne se satisfera pas de me voir recommencer ce qui est déjà fait."
+msgstr "Tentant. Mais comme tu dis, je leur ai déjà mis une raclée d'enfer. Deux fois.\n\nSi je dois faire ça, il faut que ce soit un pas en avant. Le Tueur de dragons ne se satisfera pas de me voir recommencer ce qui est déjà fait."
 
 #: /data/convos/523cc440346238d0260069af.convo:ConversationNode:text
 msgid "Well, that's certainly thinkin' big. Give me a second, I'll ask."
@@ -105187,7 +105187,7 @@ msgstr "C'était tout ? Ça a suffi ?"
 
 #: /data/convos/523cc440346238d0260069af.convo:ConversationNode:text
 msgid "The Dragonslayer doesn't mince words, boss. If He didn't like the plan, He'd've told me."
-msgstr "Le Tueur de Dragons ne mâche pas ses mots, patron. Si le plan Lui avait déplu, Il me l'aurait dit."
+msgstr "Le Tueur de dragons ne mâche pas ses mots, patron. Si le plan Lui avait déplu, Il me l'aurait dit."
 
 #: /data/convos/523cc440346238d0260069af.convo:ConversationNode:text
 msgid ""
