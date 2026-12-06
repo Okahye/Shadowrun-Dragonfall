@@ -4,6 +4,14 @@
 > Statut : publié sur GitHub (Okahye/Shadowrun-Dragonfall, 03/12/2026).
 > Format bilingue : terme anglais → traduction française canonique, avec justification.
 
+## 0. Philosophie d'adaptation (maxime)
+
+> **Écrire pour l'écran, pas pour la page.** La VF est une adaptation, pas une traduction : chaque ligne est écrite pour être lue vite, à voix haute, pendant que l'action défile.
+
+- **Test unique pour toute retouche** : la ligne se lit-elle plus vite et plus fort à l'oral ? Si non, on garde la version existante.
+- **Priorités** : rythme de la phrase (courtes, coupées) ; oralité (idiomes vifs plutôt que calques) ; aller à l'essentiel — couper ce que l'écran montre déjà, condenser plutôt que délayer.
+- **Deux limites infranchissables** : jamais contredire le caractère établi d'un perso (ex. Glory reste froide et stoïque, même si une ligne plus « drôle » serait plus percutante) ; pas de réécriture qui invente du sens absent de l'original — gymnastique rarissime, seulement si elle rend vraiment la ligne plus efficace.
+
 ## 1. Mode d'emploi
 
 - **RÈGLE FIGÉE** : décision définitive, à appliquer partout, y compris rétroactivement.
