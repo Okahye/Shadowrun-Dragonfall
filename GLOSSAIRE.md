@@ -54,6 +54,23 @@
 - **Contrôle qualité avant publication** : scan des espaces de largeur nulle (U+200B) et doubles espaces parasites hors ASCII-art ; vérifier accords des participes passés après « ont été » ; apostrophes jamais suivies d'un espace. (v73)
 - **BBS Shadowland** : doubles espaces d'alignement = VOLONTAIRES (imitation du formatage des posts) ; timestamps/signatures "- Pseudo <hh:mm:ss/jj-mm-aa>" non traduits. (v72)
 
+
+### 2.6 Glossaire officiel SR6 « Aides de Jeu » — Liste de termes (canon prioritaire)
+- **Source** : SR6 Aides de Jeu (Black Book Éditions), page « Glossaire — Liste de termes » (capture HawK-EyE 06/12/2026, page non capturée par l'extraction du corpus : à traiter comme niveau 1 de la hiérarchie des sources, donc RÈGLE FIGÉE et prioritaire sur tout usage divergent).
+- **BTL** : « Better Than Life », forme de simsense très amplifié, illégale et très addictive → LAISSER EN « BTL » (PO conforme, 29 occurrences).
+- **Choc d'éjection** : désorientation résultant d'une éjection forcée de la Matrice (absent du PO Dragonfall à ce jour).
+- **CI** : contre-mesure d'intrusion, argot pour logiciel de sécurité (déjà figé v73, féminin).
+- **CI Noire** : programme défensif de la Matrice, capable de causer des dégâts physiques voire la mort d'un decker hors Matrice (accord féminin déjà figé v73).
+- **Créditube** : petit cylindre en plastique contenant des nuYens, pouvant aussi contenir des IDs → LE terme FR canonique du « credstick ». ⚠ HARMONISATION EN ATTENTE : le PO mélange « credstick » (124) et « créditube » (21) ; la mise en conformité totale (credstick → créditube) est consignée en CQ et attend le feu vert de HawK-EyE.
+- **Cyberdeck** : conservé EN (PO conforme). **Cyberware** : conservé EN.
+- **Fixer** : revendeur d'objets volés → conservé EN (figé v73).
+- **Jack** : un datajack, généralement implanté dans le crâne, pour entrer dans la Matrice. **Jackpoint** : point physique d'accès à la Matrice (PO conforme, 13 occurrences).
+- **M. Johnson** : argot pour agent corporatiste restant anonyme (quasi absent du PO Dragonfall).
+- **Mec** : « mon pote » (registre familier déjà utilisé). **Merde** : juron courant.
+- **Monde de la viande** : argot de decker pour le monde réel hors de la Matrice (à utiliser si l'EN « meat space/meat world » apparaît).
+- **Nerps** : antidouleur largement médiatisé et à la mode (absent du PO à ce jour).
+- **Nuyen** : monnaie (PO conforme, ¥/nuyen).
+
 ## 3. Glossaire EN → FR : règles figées
 
 ### Multi-contexte (abilities +autre)
