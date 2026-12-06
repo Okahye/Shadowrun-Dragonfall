@@ -36,7 +36,7 @@ Les menus devraient alors s'afficher en français. Attention : quand vous créez
 
 ## Changelog
 
-### 06/12/2026 — v75-v79 : passe de relecture en jeu (158 répliques revues)
+### 06/12/2026 — v75-v81 : passe de relecture en jeu (207 répliques revues)
 
 Relecture de la campagne à partir de captures d'écran en jeu, sources anglaises intactes :
 
@@ -45,6 +45,8 @@ Relecture de la campagne à partir de captures d'écran en jeu, sources anglaise
 - calques et contresens corrigés : « bâti comme une borne d'incendie » (fireplug), « de la mauvaise graine » (bad news), « changer d'avis » (change his mind), « tu m'as bien eu » (screwed me over), « Harrow, ça sent le roussi »
 - tournures trop littéraires débloquées chez Amsel, Maliit, Schrotty, Eiger et le gardien nain de la porte du Kiez
 - écran de chargement du complexe Humanis : « False Flag » devient « Fausse bannière » (titre de scène et objet), synopsis réécrit (« Vous entrez dans le complexe... »)
+- codes de saisie des claviers en jeu : la logique de la scène compare la saisie au mot anglais stocké dans le scénario, les indices, emails et cartes affichent donc désormais le code réel à taper (« Pride », « Purity », « Humanis Forever », « Project Atlas »)
+- terminologie alignée sur la gamme officielle SR6 VF : « Policlub Humanis », « Tueur de dragons » pour l'esprit mentor, Kreuzbasar au masculin ; bio de Dietrich harmonisée (punk-rocker, chaman)
 
 ### 05/12/2026 — v73/v74 : coquilles et terminologie SR6
 
