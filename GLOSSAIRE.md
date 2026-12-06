@@ -11,6 +11,7 @@
 - **Test unique pour toute retouche** : la ligne se lit-elle plus vite et plus fort à l'oral ? Si non, on garde la version existante.
 - **Priorités** : rythme de la phrase (courtes, coupées) ; oralité (idiomes vifs plutôt que calques) ; aller à l'essentiel — couper ce que l'écran montre déjà, condenser plutôt que délayer.
 - **Deux limites infranchissables** : jamais contredire le caractère établi d'un perso (ex. Glory reste froide et stoïque, même si une ligne plus « drôle » serait plus percutante) ; pas de réécriture qui invente du sens absent de l'original — gymnastique rarissime, seulement si elle rend vraiment la ligne plus efficace.
+- **La concision ne coûte jamais la clarté du référent** : on raccourcit un terme (« le coffre-fort des données » → « le coffre-fort ») seulement si le contexte lève l'ambiguïté ; au moindre doute sur ce dont on parle, garder le terme complet (cf. CQ-183).
 
 ## 1. Mode d'emploi
 
