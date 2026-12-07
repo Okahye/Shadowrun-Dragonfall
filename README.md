@@ -8,20 +8,22 @@ Le dépôt contient :
 
 | Fichier | Contenu | Utilisation |
 |---|---|---|
-| `DragonfallExtended.po` / `DragonfallExtended.mo` | Campagne Dragonfall Director's Cut (18 566 entrées) | Le `.mo` est le fichier utilisé par le jeu |
+| `game/Dragonfall_Data/StreamingAssets/ContentPacks/DragonfallExtended/data/loc/fr/DragonfallExtended.po` / `.mo` | Campagne Dragonfall Director's Cut (18 566 entrées) | Le `.mo` est le fichier utilisé par le jeu |
 | `berlin.po` / `berlin.mo` | Pack de contenu `berlin` (1 073 entrées) | Le `.mo` est le fichier utilisé par le jeu |
+| `game/Dragonfall_Data/StreamingAssets/ContentPacks/DragonfallExtended/data/maps/` et `.../data/scenes/` | Fichiers de jeu patchés : étiquettes d'interacteurs des cartes, écran de chargement du Kreuzbasar | À copier tels quels dans le dossier du jeu |
 | `GLOSSAIRE.md` | Choix de traduction terme par terme | Documentation |
+| `METHODOLOGIE_PATCHS.md`, `INSTALL.md`, `docs/`, `tools/` | Documentation complète de la chaîne de traduction et scripts | Outillage |
 
 Les `.mo` sont déjà compilés et prêts à l'emploi. Les `.po` sont les sources : à ouvrir dans Poedit si vous voulez relire ou modifier la traduction.
 
 ## Installation
 
-Téléchargez `DragonfallExtended.mo` et `berlin.mo`, puis, dans `\Shadowrun Dragonfall Director's Cut\Dragonfall_Data\StreamingAssets\ContentPacks\`, créez si besoin l'arborescence `data\loc\fr` dans chacun des deux dossiers :
+Le plus simple est de télécharger le dépôt (bouton *Code* → *Download ZIP*) et de copier le contenu du dossier `game\` vers `Shadowrun Dragonfall Director's Cut\`, en fusionnant les arborescences (tout est détaillé dans `INSTALL.md`, sauvegarde des fichiers d'origine incluse) :
 
-1. `ContentPacks\DragonfallExtended\data\loc\fr\` : copiez-y `DragonfallExtended.mo`
-2. `ContentPacks\berlin\data\loc\fr\` : copiez-y `berlin.mo`
+1. `game\Dragonfall_Data\StreamingAssets\ContentPacks\DragonfallExtended\data\` : traduction de la campagne (`loc\fr\DragonfallExtended.mo` et sa source `.po`), cartes et scène patchées (`maps\`, `scenes\`)
+2. `berlin.mo` : à copier dans `ContentPacks\berlin\data\loc\fr\` (créez l'arborescence si besoin)
 
-Si vous préférez compiler vous-même les `.mo` à partir des sources `.po` (avec Poedit ou la commande `msgfmt DragonfallExtended.po -o DragonfallExtended.mo`), remplacez le `.mo` correspondant au même endroit.
+Si vous préférez compiler vous-même les `.mo` à partir des sources `.po` (avec Poedit, ou `python3 tools/compile_mo.py DragonfallExtended.po DragonfallExtended.mo`), remplacez le `.mo` correspondant au même endroit.
 
 ### Passer le jeu en français
 
@@ -35,6 +37,14 @@ Si vous préférez compiler vous-même les `.mo` à partir des sources `.po` (av
 Les menus devraient alors s'afficher en français. Attention : quand vous créez une nouvelle campagne, l'écran de chargement et les dialogues restent en anglais (le jeu ne charge pas la traduction au démarrage d'une nouvelle campagne). Revenez au menu principal, puis chargez la partie sauvegardée automatiquement : le jeu passera en français.
 
 ## Changelog
+
+### 07/12/2026 — v82-v83 : finitions de relecture, écran du Kreuzbasar et interacteurs des cartes
+
+- passe de finitions relevées en jeu : intitulés des salaires des équipiers, « credstick » harmonisé en « créditube » partout (55 occurrences), tutoiement de Blitz harmonisé, formulations raides débloquées
+- relecture complète de l'introduction et du manoir Harfeld ; « Opérations matricielles » et « Hacker la porte de X » alignés sur le glossaire
+- écran de chargement d'arrivée au Kreuzbasar traduit directement dans le fichier de scène (patch « iso-longueur », méthode documentée dans `METHODOLOGIE_PATCHS.md`)
+- étiquettes d'interacteurs des cartes traduites et complétées : « Se brancher », « Se déconnecter », « Pirater le nœud », « Sortir », « Bouche d'aération », « Ouvrir », « Inspecter », « Prendre », « Utiliser »
+- nouvelle arborescence installable : le dépôt reflète l'arborescence du jeu dans `game/` (copier tel quel), avec documentation complète (`METHODOLOGIE_PATCHS.md`, `INSTALL.md`, `docs/`) et scripts de la chaîne (`tools/`)
 
 ### 06/12/2026 — v75-v81 : passe de relecture en jeu (207 répliques revues)
 

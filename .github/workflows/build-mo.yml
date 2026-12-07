@@ -1,0 +1,81 @@
+name: build-mo
+on:
+  push:
+    branches: [master]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: decode-verify-compile
+        run: |
+          set -e
+          test -f import_po.b64.part1 && test -f import_po.b64.part2
+          cat import_po.b64.part1 import_po.b64.part2 > full.b64
+          base64 -d full.b64 | gunzip > game/Dragonfall_Data/StreamingAssets/ContentPacks/DragonfallExtended/data/loc/fr/DragonfallExtended.po
+          echo "dfaf5eca72878d8acd0987284cd3a1c9  game/Dragonfall_Data/StreamingAssets/ContentPacks/DragonfallExtended/data/loc/fr/DragonfallExtended.po" | md5sum -c -
+          cat > compile_mo.py <<'PYEOF'
+          #!/usr/bin/env python3
+          # Compilation PO -> MO (format GNU gettext sans hash, mimetisme exact du MO de reference)
+          # Moteur identique a tools/inject_coquilles.py (valide byte-exact v81/v82/v83).
+          # Usage: python3 compile_mo.py input.po output.mo
+          import struct, sys
+          
+          def compiler_mo(po_texte):
+              def unq(s): return eval(s)
+              entries=[]; state=None; cid=[]; cst=[]; fuzzy=False
+              def flush():
+                  nonlocal state, cid, cst, fuzzy
+                  if state is not None and not fuzzy:
+                      entries.append((''.join(cid), ''.join(cst)))
+                  state=None; cid=[]; cst=[]; fuzzy=False
+              for ln in po_texte.split('\n'):
+                  if ln.startswith('#,'):
+                      if 'fuzzy' in ln: fuzzy=True
+                      continue
+                  if ln.startswith('#'): continue
+                  if ln.startswith('msgid "'):
+                      flush(); state='id'; cid=[unq(ln[6:].strip())]; continue
+                  if ln.startswith('msgstr'):
+                      state='str'; cst=[unq(ln[ln.index('"'):].strip())]; continue
+                  if ln.strip().startswith('"') and state in ('id','str'):
+                      v=unq(ln.strip()); (cid if state=='id' else cst).append(v)
+              flush()
+              d={}
+              for k,v in entries: d[k]=v
+              pairs=[p for p in d.items() if p[0]!='']  # PAS d'entree '' (mimetisme v81)
+              N=len(pairs)
+              ids=bytearray(); strs=bytearray(); ko=[]; vo=[]
+              for mid,mstr in pairs:
+                  mb=mid.encode('utf-8'); sb=mstr.encode('utf-8')
+                  ko += [len(mb), len(ids)]
+                  vo += [len(sb), len(strs)]
+                  ids += mb+b'\x00'; strs += sb+b'\x00'
+              ID_BASE=28+16*N; STR_BASE=ID_BASE+len(ids)
+              ko=[x if i%2==0 else x+ID_BASE for i,x in enumerate(ko)]
+              vo=[x if i%2==0 else x+STR_BASE for i,x in enumerate(vo)]
+              out=struct.pack('<Iiiiiii', 0x950412de, 0, N, 28, 28+8*N, 0, 0)
+              out += struct.pack('<%di'%(2*N), *ko) + struct.pack('<%di'%(2*N), *vo)
+              out += bytes(ids)+bytes(strs)
+              return out, N
+          
+          if __name__ == '__main__':
+              po, mo = sys.argv[1], sys.argv[2]
+              txt = open(po, encoding='utf-8').read()
+              out, n = compiler_mo(txt)
+              open(mo, 'wb').write(out)
+              print('entries:', n, 'taille:', len(out))
+          PYEOF
+          python3 compile_mo.py game/Dragonfall_Data/StreamingAssets/ContentPacks/DragonfallExtended/data/loc/fr/DragonfallExtended.po game/Dragonfall_Data/StreamingAssets/ContentPacks/DragonfallExtended/data/loc/fr/DragonfallExtended.mo
+          echo "6dc2b152eb83a0b48e8dae02e7b6a1be  game/Dragonfall_Data/StreamingAssets/ContentPacks/DragonfallExtended/data/loc/fr/DragonfallExtended.mo" | md5sum -c -
+      - name: commit-po-mo-cleanup
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add game/Dragonfall_Data/StreamingAssets/ContentPacks/DragonfallExtended/data/loc/fr/DragonfallExtended.po game/Dragonfall_Data/StreamingAssets/ContentPacks/DragonfallExtended/data/loc/fr/DragonfallExtended.mo
+          git rm -q import_po.b64.part1 import_po.b64.part2 .github/workflows/build-mo.yml
+          git commit -q -m "v83 : PO+MO verifie byte a byte (md5), arborescence game/ [skip ci]"
+          git push
