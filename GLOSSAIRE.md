@@ -100,6 +100,7 @@
 | Elevator (hotspot) | Ascenseur | |
 | Enter X (portail de zone) | Entrer dans X | ex. « Entrer dans le manoir » (Enter Manor) |
 | « Terminal » (SecurityTerminal) | Terminal | inchangé |
+| Exit (portail de sortie de map) | Sortir | générique, ex. sortie de secours fin du run d'intro (WarpDoorTurnBased, a1_intro_s2) |
 
 **Conventions d'action dans le PO (dialogues et tests de compétence) :**
 
