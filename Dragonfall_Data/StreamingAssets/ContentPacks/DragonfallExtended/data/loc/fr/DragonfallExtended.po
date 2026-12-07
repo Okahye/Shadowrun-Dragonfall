@@ -5931,7 +5931,7 @@ msgstr ""
 
 #: /data/convos/52b0f33b636134f804001950.convo:ConversationNode:text
 msgid "As you press your way forward through the cozy, smoke-filled confines of Cafe Cezve, you catch sight of Frau Müller."
-msgstr "Alors que vous vous frayez un chemin à travers les effluves chaudes et effumées du café. Cezve, vous apercevez Frau Müller."
+msgstr "Alors que vous vous frayez un chemin à travers les effluves chaudes et effumées du café Cezve, vous apercevez Frau Müller."
 
 #: /data/items/a2_subwayslums_s1-coldone.item:UIRep:name
 msgid "Cold One"
@@ -25336,7 +25336,7 @@ msgid ""
 "\n"
 "Bitz's voice cuts in a second later."
 msgstr ""
-"Votre commlink crépite à la vie, et vous pouvez entendre les sons lointains du café. Cezve - la gaieté, des rires, des tintements d'argenterie sur de la porcelaine.\n"
+"Votre commlink crépite à la vie, et vous pouvez entendre les sons lointains du café Cezve - la gaieté, des rires, des tintements d'argenterie sur de la porcelaine.\n"
 "\n"
 "La voix de Blitz fait irruption une seconde plus tard."
 
@@ -25437,7 +25437,7 @@ msgid ""
 msgstr ""
 "Euh, ouais, chef... Je suppose qu'il doit faire un peu froid dehors, hein ?\n"
 "\n"
-"{{GM}}Un autre grondement de rire lointain crépite sur votre ligne de communication. Vraisemblablement, les clients du Café. Cezve passent une belle soirée.{{/GM}}\n"
+"{{GM}}Un autre grondement de rire lointain crépite sur votre ligne de communication. Vraisemblablement, les clients du Café Cezve passent une belle soirée.{{/GM}}\n"
 "\n"
 "Désolé pour ça. Mais regarde le bon côté des choses : tu vas vivre une aventure ! C'est quelque chose, n'est-ce pas ?"
 
@@ -25471,7 +25471,7 @@ msgstr ""
 
 #: /data/convos/535da321346238fc10006ecd.convo:ConversationNode:text
 msgid "Another distant roar of laughter crackles over your commlink. Presumably, the patrons of Cafe Cezve are having a lovely evening."
-msgstr "Un autre grondement de rire lointain crépite sur votre ligne de communication. Vraisemblablement, les clients du Café. Cezve passent une belle soirée."
+msgstr "Un autre grondement de rire lointain crépite sur votre ligne de communication. Vraisemblablement, les clients du Café Cezve passent une belle soirée."
 
 #: /data/convos/535da321346238fc10006ecd.convo:ConversationNode:text
 msgid "That's the spirit! This run is gonna be a piece of cake, just you wait and see."
@@ -59510,7 +59510,7 @@ msgstr "Retournez voir Paul avec la marchandise."
 
 #: /data/scenes/a3_haven.srt:TsCall:Display Text at Screen Position:text
 msgid "Cafe Cezve"
-msgstr "Café. Cezve"
+msgstr "Café Cezve"
 
 #: /data/scenes/a3_haven.srt:TsCall:Display Text at Screen Position:text
 msgid "TRIAGE Cyberclinic"
@@ -76332,7 +76332,7 @@ msgstr "Pas besoin qu'elle se promène. Je la retrouverai à la station de U-Bah
 
 #: /data/convos/52a65dfa6636619427000342.convo:ConversationLink:responsetext
 msgid "Cafe Cezve. Altuğ’s going to find out about this anyway… might as well have this discussion in comfort."
-msgstr "Café. Cezve. Altuğ va le découvrir de toute façon… autant avoir cette discussion confortablement."
+msgstr "Café Cezve. Altuğ va le découvrir de toute façon… autant avoir cette discussion confortablement."
 
 #: /data/convos/52a65dfa6636619427000342.convo:ConversationNode:text
 msgid "Noted. I will set up the meet."
@@ -106003,7 +106003,7 @@ msgid ""
 "\n"
 "The train rumbles to a stop, and the doors slide open. Time to get this over with."
 msgstr ""
-"Drogenkippe. Ce serait en haut de la liste des endroits à éviter, mais c'est là que vous vous dirigez... et vous y allez seul cette fois. La dernière fois que vous avez vu Blitz, il transportait son terminal portable au Café. Cezve, probablement pour pouvoir faire sa terrasse dans l'environnement le plus confortable possible.\n"
+"Drogenkippe. Ce serait en haut de la liste des endroits à éviter, mais c'est là que vous vous dirigez... et vous y allez seul cette fois. La dernière fois que vous avez vu Blitz, il transportait son terminal portable au Café Cezve, probablement pour pouvoir faire sa terrasse dans l'environnement le plus confortable possible.\n"
 "\n"
 "Comme tout ce qui concerne Drogenkippe, le train U-Bahn qui le dessert est en mauvais état. La voiture dans laquelle vous conduisez pue comme une toilette chimique par une journée chaude. Sur le sol près de la porte, vous apercevez un morceau de fourrure en lambeaux piétiné ; plus vous le regardez, plus vous êtes convaincu que vous regardez les restes d'un écureuil mort depuis longtemps.\n"
 "\n"
