@@ -1,4 +1,4 @@
-successfully downloaded text file (SHA: dd1999ff19c0b9e21d12af0ae0e74fa346deb217)# SOME DESCRIPTIVE TITLE.
+# SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: jeu. 3. déc. 19:38:31 2026\n"
-"PO-Revision-Date: 2026-12-03 20:42+0100\n"
+"PO-Revision-Date: 2026-12-03 21:14+0100\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "Language: fr\n"
@@ -25,30 +25,20 @@ msgstr "Encéphalon NEXT"
 msgid "A bleeding-edge neural assistance processor. Adds +2 Intelligence."
 msgstr "Un processeur d'assistance neuronale de pointe. Confère +2 en Intelligence."
 
-#: /data/chars/errant_lv4_human_mage.ch_inst:CharacterInstance:char_name
-#: /data/chars/errant_lv1_human_mage.ch_inst:CharacterInstance:char_name
-#: /data/chars/errant_lv2_human_mage.ch_inst:CharacterInstance:char_name
-#: /data/chars/errant_lv5_human_mage.ch_inst:CharacterInstance:char_name
-#: /data/chars/errant_lv3_human_mage.ch_inst:CharacterInstance:char_name
-#: /data/chars/errant_lv6_human_mage.ch_inst:CharacterInstance:char_name
+#: /data/chars/errant_lv4_human_mage.ch_inst:CharacterInstance:char_name /data/chars/errant_lv1_human_mage.ch_inst:CharacterInstance:char_name
+#: /data/chars/errant_lv2_human_mage.ch_inst:CharacterInstance:char_name /data/chars/errant_lv5_human_mage.ch_inst:CharacterInstance:char_name
+#: /data/chars/errant_lv3_human_mage.ch_inst:CharacterInstance:char_name /data/chars/errant_lv6_human_mage.ch_inst:CharacterInstance:char_name
 msgid "Knight Errant Mage"
 msgstr "Mage Knight Errant"
 
-#: /data/chars/creature_lv4_scorpyrine.ch_inst:CharacterInstance:char_name
-#: /data/chars/creature_lv5_scorpyrine.ch_inst:CharacterInstance:char_name
-#: /data/chars/creature_lv1_scorpyrine.ch_inst:CharacterInstance:char_name
-#: /data/chars/creature_lv2_scorpyrine.ch_inst:CharacterInstance:char_name
-#: /data/chars/creature_lv3_scorpyrine.ch_inst:CharacterInstance:char_name
-#: /data/chars/creature_lv6_scorpyrine.ch_inst:CharacterInstance:char_name
+#: /data/chars/creature_lv4_scorpyrine.ch_inst:CharacterInstance:char_name /data/chars/creature_lv5_scorpyrine.ch_inst:CharacterInstance:char_name
+#: /data/chars/creature_lv1_scorpyrine.ch_inst:CharacterInstance:char_name /data/chars/creature_lv2_scorpyrine.ch_inst:CharacterInstance:char_name
+#: /data/chars/creature_lv3_scorpyrine.ch_inst:CharacterInstance:char_name /data/chars/creature_lv6_scorpyrine.ch_inst:CharacterInstance:char_name
 msgid "Scorpyrine"
 msgstr "Scorpyrine"
 
-#: /data/chars/errant_lv1_shaman.ch_inst:CharacterInstance:char_name
-#: /data/chars/errant_lv5_shaman.ch_inst:CharacterInstance:char_name
-#: /data/chars/errant_lv3_shaman.ch_inst:CharacterInstance:char_name
-#: /data/chars/errant_lv6_shaman.ch_inst:CharacterInstance:char_name
-#: /data/chars/errant_lv4_shaman.ch_inst:CharacterInstance:char_name
-#: /data/chars/errant_lv2_shaman.ch_inst:CharacterInstance:char_name
+#: /data/chars/errant_lv1_shaman.ch_inst:CharacterInstance:char_name /data/chars/errant_lv5_shaman.ch_inst:CharacterInstance:char_name /data/chars/errant_lv3_shaman.ch_inst:CharacterInstance:char_name
+#: /data/chars/errant_lv6_shaman.ch_inst:CharacterInstance:char_name /data/chars/errant_lv4_shaman.ch_inst:CharacterInstance:char_name /data/chars/errant_lv2_shaman.ch_inst:CharacterInstance:char_name
 msgid "Knight Errant Conjurer"
 msgstr "Invocateur Knight Errant"
 
@@ -57,23 +47,19 @@ msgid "Strip Armor III"
 msgstr "Arracharmure III"
 
 #: /data/items/berlin_spell weaken armor 3.item:UIRep:description
-msgid ""
-"Decreases the target's Armor by 6. Shares a cooldown with other Strip Armor "
-"spells."
-msgstr "Réduit l'Armure de la cible de 6. Partage un cooldown avec les autres sorts d'Arracharmure."
+msgid "Decreases the target's Armor by 6. Shares a cooldown with other Strip Armor spells."
+msgstr "Réduit l'Armure de la cible de 6. Partage un temps de recharge avec les autres sorts d'Arracharmure."
 
 #: /data/items/berlin_spell weaken armor 3.item:UIRep:name
 msgid "Armor Stripped: Armor -3"
-msgstr "Désintégration d'armure : Armure -3"
+msgstr "Armure arrachée : Armure -3"
 
 #: /data/items/berlin_player_outfit_combat3dps.item:UIRep:name
 msgid "Camouflaged Full Suit"
 msgstr "Combinaison de camouflage intégrale"
 
 #: /data/items/berlin_player_outfit_combat3dps.item:UIRep:description
-msgid ""
-"Excellent protection and mobility. A favorite of 'discreet' CorpSec units. "
-"Grants +1 Close Combat, +1 Ranged Combat, and +1 Dodge."
+msgid "Excellent protection and mobility. A favorite of 'discreet' CorpSec units. Grants +1 Close Combat, +1 Ranged Combat, and +1 Dodge."
 msgstr "Excellente protection et mobilité. Très prisée des unités CorpSec « discrètes ». Confère +1 en Combat rapproché, +1 en Combat à distance et +1 en Esquive."
 
 #: /data/items/berlin_spell weaken armor 2.item:UIRep:name
@@ -81,22 +67,16 @@ msgid "Strip Armor II"
 msgstr "Arracharmure II"
 
 #: /data/items/berlin_spell weaken armor 2.item:UIRep:description
-msgid ""
-"Decreases the target's Armor by 4. Shares a cooldown with other Strip Armor "
-"spells."
-msgstr "Réduit l'Armure de la cible de 4. Partage un cooldown avec les autres sorts d'Arracharmure."
+msgid "Decreases the target's Armor by 4. Shares a cooldown with other Strip Armor spells."
+msgstr "Réduit l'Armure de la cible de 4. Partage un temps de recharge avec les autres sorts d'Arracharmure."
 
-#: /data/items/berlin_spell weaken armor 2.item:UIRep:name
-#: /data/items/enemy_spell
+#: /data/items/berlin_spell weaken armor 2.item:UIRep:name /data/items/enemy_spell
 msgid "Armor Stripped: Armor -4"
-msgstr "Désintégration d'armure : Armure -4"
+msgstr "Armure arrachée : Armure -4"
 
-#: /data/chars/berlin_thug_lv6_melee.ch_inst:CharacterInstance:char_name
-#: /data/chars/berlin_thug_lv3_melee.ch_inst:CharacterInstance:char_name
-#: /data/chars/berlin_thug_lv5_melee.ch_inst:CharacterInstance:char_name
-#: /data/chars/berlin_thug_lv4_melee.ch_inst:CharacterInstance:char_name
-#: /data/chars/berlin_thug_lv1_melee.ch_inst:CharacterInstance:char_name
-#: /data/chars/berlin_thug_lv2_melee.ch_inst:CharacterInstance:char_name
+#: /data/chars/berlin_thug_lv6_melee.ch_inst:CharacterInstance:char_name /data/chars/berlin_thug_lv3_melee.ch_inst:CharacterInstance:char_name
+#: /data/chars/berlin_thug_lv5_melee.ch_inst:CharacterInstance:char_name /data/chars/berlin_thug_lv4_melee.ch_inst:CharacterInstance:char_name
+#: /data/chars/berlin_thug_lv1_melee.ch_inst:CharacterInstance:char_name /data/chars/berlin_thug_lv2_melee.ch_inst:CharacterInstance:char_name
 msgid "Street Thug"
 msgstr "Voyou des rues"
 
@@ -109,13 +89,10 @@ msgid "FN HAR (Smartlink)"
 msgstr "FN HAR (Smartlink)"
 
 #: /data/items/berlin_ar 2 fn har (smartlink).item:UIRep:description
-msgid ""
-"Rifle: An assault rifle used by CorpSec units. Pierces up to 2 Armor, with a "
-"Smartlink to improve accuracy."
+msgid "Rifle: An assault rifle used by CorpSec units. Pierces up to 2 Armor, with a Smartlink to improve accuracy."
 msgstr "Fusil : un fusil d'assaut utilisé par les unités CorpSec. Perce jusqu'à 2 points d'Armure, avec un Smartlink pour améliorer la précision."
 
-#: /data/items/berlin_cram.item:UIRep:name /data/abilities/use
-#: cram.ab:UIRep:name
+#: /data/items/berlin_cram.item:UIRep:name /data/abilities/use cram.ab:UIRep:name
 msgid "Cram"
 msgstr "Cram"
 
@@ -140,24 +117,19 @@ msgid "Strip Armor I"
 msgstr "Arracharmure I"
 
 #: /data/items/berlin_spell weaken armor 1.item:UIRep:description
-msgid ""
-"Decreases the target's Armor by 2. Shares a cooldown with other Strip Armor "
-"spells."
-msgstr "Réduit l'Armure de la cible de 2. Partage un cooldown avec les autres sorts d'Arracharmure."
+msgid "Decreases the target's Armor by 2. Shares a cooldown with other Strip Armor spells."
+msgstr "Réduit l'Armure de la cible de 2. Partage un temps de recharge avec les autres sorts d'Arracharmure."
 
-#: /data/items/berlin_spell weaken armor 1.item:UIRep:name
-#: /data/items/enemy_spell
+#: /data/items/berlin_spell weaken armor 1.item:UIRep:name /data/items/enemy_spell
 msgid "Armor Stripped: Armor -2"
-msgstr "Désintégration d'armure : Armure -2"
+msgstr "Armure arrachée : Armure -2"
 
 #: /data/items/berlin_stride.item:UIRep:name
 msgid "Stride"
 msgstr "Enjambée"
 
 #: /data/items/berlin_stride.item:UIRep:description
-msgid ""
-"Passive: The adept's Movement is increased by 2. Active: Movement increased "
-"by a further 2 for 3 RNDS."
+msgid "Passive: The adept's Movement is increased by 2. Active: Movement increased by a further 2 for 3 RNDS."
 msgstr "Passif : le Mouvement de l'adepte augmente de 2. Actif : le Mouvement augmente de 2 supplémentaires pendant 3 tours."
 
 #: /data/items/berlin_stride.item:UIRep:name
@@ -185,9 +157,7 @@ msgid "Encephalon"
 msgstr "Encéphalon"
 
 #: /data/items/berlin_encephalon.item:UIRep:description
-msgid ""
-"A processor that boosts a user's knowledge-based skills. Adds +1 "
-"Intelligence."
+msgid "A processor that boosts a user's knowledge-based skills. Adds +1 Intelligence."
 msgstr "Un processeur qui stimule les compétences intellectuelles de son utilisateur. Confère +1 en Intelligence."
 
 #: /data/items/berlin_bound water spirit 5.item:UIRep:name
@@ -203,25 +173,19 @@ msgid "Hydraulic Jack Mk 1"
 msgstr "Vérins hydrauliques Mk 1"
 
 #: /data/items/berlin_hydraulic jack mk 1.item:UIRep:description
-msgid ""
-"Increases run speed for short bursts, allowing the user to spring forward "
-"rapidly (+3 Movement)."
+msgid "Increases run speed for short bursts, allowing the user to spring forward rapidly (+3 Movement)."
 msgstr "Augmente la vitesse de course par courtes impulsions, permettant à l'utilisateur de bondir en avant rapidement (+3 Mouvement)."
 
 #: /data/items/berlin_hydraulic jack mk 1.item:UIRep:name
 msgid "Hydraulic Jack: Movement +3"
 msgstr "Vérins hydrauliques : Mouvement +3"
 
-#: /data/items/berlin_sword 2 katanadikote.item:UIRep:name
-#: katanadikoteokano.item:UIRep:name
+#: /data/items/berlin_sword 2 katanadikote.item:UIRep:name katanadikoteokano.item:UIRep:name
 msgid "Dikoted Katana"
 msgstr "Katana dikoté"
 
-#: /data/items/berlin_sword 2 katanadikote.item:UIRep:description
-#: katanadikoteokano.item:UIRep:description
-msgid ""
-"Melee: A katana that has undergone the Dikote process, making it truly "
-"deadly. May do AP DMG on critical hits."
+#: /data/items/berlin_sword 2 katanadikote.item:UIRep:description katanadikoteokano.item:UIRep:description
+msgid "Melee: A katana that has undergone the Dikote process, making it truly deadly. May do AP DMG on critical hits."
 msgstr "Mêlée : un katana ayant subi le procédé Dikote, ce qui le rend vraiment mortel. Peut infliger des dégâts PA sur les coups critiques."
 
 #: /data/items/berlin_bound water spirit 2.item:UIRep:name
@@ -265,23 +229,19 @@ msgid "Hydraulic Jack Mk 2"
 msgstr "Vérins hydrauliques Mk 2"
 
 #: /data/items/berlin_hydraulic jack mk 2.item:UIRep:description
-msgid ""
-"Increases run speed for short bursts, allowing the user to spring forward "
-"rapidly (+4 Movement)."
+msgid "Increases run speed for short bursts, allowing the user to spring forward rapidly (+4 Movement)."
 msgstr "Augmente la vitesse de course par courtes impulsions, permettant à l'utilisateur de bondir en avant rapidement (+4 Mouvement)."
 
 #: /data/items/berlin_hydraulic jack mk 2.item:UIRep:name
 msgid "Hydraulic Jack: Movement +4"
 msgstr "Vérins hydrauliques : Mouvement +4"
 
-#: /data/items/berlin_scorpyrine low ranged.item:UIRep:name mid high
-#: /data/abilities/scorpyrine ranged.ab:UIRep:name
+#: /data/items/berlin_scorpyrine low ranged.item:UIRep:name mid high /data/abilities/scorpyrine ranged.ab:UIRep:name
 msgid "Venom Spray"
 msgstr "Pulvérisation de venin"
 
 #: /data/items/berlin_scorpyrine low ranged.item:UIRep:description
-msgid ""
-"A venom spray that does -12 HP DMG and does -2 HP DMG that last for 2 RNDS."
+msgid "A venom spray that does -12 HP DMG and does -2 HP DMG that last for 2 RNDS."
 msgstr "Une pulvérisation de venin qui inflige -12 PV, puis -2 PV par tour pendant 2 tours."
 
 #: /data/items/berlin_scorpyrine low ranged.item:UIRep:name mid high
@@ -301,9 +261,7 @@ msgid "Pain Resistance"
 msgstr "Résistance à la douleur"
 
 #: /data/items/berlin_pain resistance.item:UIRep:description
-msgid ""
-"Passive: Decreases any DMG the adept takes by 2. Active: Decreases DMG by a "
-"further 3 for 3 RNDS."
+msgid "Passive: Decreases any DMG the adept takes by 2. Active: Decreases DMG by a further 3 for 3 RNDS."
 msgstr "Passif : réduit de 2 tous les dégâts subis par l'adepte. Actif : réduit les dégâts de 3 supplémentaires pendant 3 tours."
 
 #: /data/items/berlin_pain resistance.item:UIRep:name
@@ -323,21 +281,16 @@ msgid "Vision Magnification Eyes (Alpha)"
 msgstr "Yeux d'amplification de la vision (Alpha)"
 
 #: /data/items/berlin_vision magnification eyes 2.item:UIRep:description
-msgid ""
-"Renraku's state-of-the-art alpha cybereye with magnification enhancement. "
-"Adds 6% to hit."
+msgid "Renraku's state-of-the-art alpha cybereye with magnification enhancement. Adds 6% to hit."
 msgstr "Cyberœil alpha haut de gamme de Renraku avec amplification visuelle. Confère +6 % de chances de toucher."
 
-#: /data/abilities/dc aimed shot (single).ab:UIRep:name /data/abilities/aimed
-#: (single sniper).ab:UIRep:name (taser).ab:UIRep:name (revolver).ab:UIRep:name
+#: /data/abilities/dc aimed shot (single).ab:UIRep:name /data/abilities/aimed (single sniper).ab:UIRep:name (taser).ab:UIRep:name (revolver).ab:UIRep:name
 msgid "Aimed Shot"
 msgstr "Tir visé"
 
-#: /data/abilities/dc aimed shot (single).ab:UIRep:description
-#: /data/abilities/aimed (single sniper).ab:UIRep:description
-#: (revolver).ab:UIRep:description
+#: /data/abilities/dc aimed shot (single).ab:UIRep:description /data/abilities/aimed (single sniper).ab:UIRep:description (revolver).ab:UIRep:description
 msgid "Increases accuracy by 15%. Pierces up to 2 Armor."
-msgstr "Augmente la précision de 15 %. Perce jusqu'à 2 points d'Armure."
+msgstr "Augmente la précision de 15%. Perce jusqu'à 2 points d'Armure."
 
 #: /data/abilities/throw blade (wide).ab:UIRep:name
 msgid "Spread Throw"
@@ -368,9 +321,7 @@ msgid "Thrust"
 msgstr "Estoc"
 
 #: /data/abilities/dc attack (thrust).ab:UIRep:description
-msgid ""
-"+2 DMG over the weapon's base, and pierces up to 2 points of Armor. Ignores "
-"the weapon's AP damage. -10% to hit."
+msgid "+2 DMG over the weapon's base, and pierces up to 2 points of Armor. Ignores the weapon's AP damage. -10% to hit."
 msgstr "+2 dégâts au-delà de la base de l'arme, et perce jusqu'à 2 points d'Armure. Ignore les dégâts PA de l'arme. -10 % de chances de toucher."
 
 #: /data/items/berlin_mage vision.item:UIRep:name
@@ -381,14 +332,11 @@ msgstr "Vision de mage"
 msgid "Opens up the astral so the mage can see beyond the pale."
 msgstr "Ouvre l'astral pour que le mage puisse voir au-delà du voile."
 
-#: /data/items/berlin_aztechnology.item:UIRep:name
-#: /data/items/berlin_aztechnology disguise.item:UIRep:name
+#: /data/items/berlin_aztechnology.item:UIRep:name /data/items/berlin_aztechnology disguise.item:UIRep:name
 msgid "Aztechnology Person"
 msgstr "Employé d'Aztechnology"
 
-#: /data/items/berlin_aztechnology.item:UIRep:description
-#: /data/items/berlin_aztechnology disguise.item:UIRep:description
-#: /data/items/berlin_knight errant soldier.item:UIRep:description soldier
+#: /data/items/berlin_aztechnology.item:UIRep:description /data/items/berlin_aztechnology disguise.item:UIRep:description /data/items/berlin_knight errant soldier.item:UIRep:description soldier
 #: /data/items/berlin_lattice jacket.item:UIRep:description
 msgid "Yes, sometimes scent is part of the disguise. You'll get used to it."
 msgstr "Oui, l'odeur fait parfois partie du déguisement. On s'habitue, ne vous inquiétez pas."
@@ -398,23 +346,19 @@ msgid "Blur I"
 msgstr "Flou I"
 
 #: /data/items/berlin_spell blur 1.item:UIRep:description
-msgid ""
-"Makes a friendly target difficult to hit and increases Movement by 1. Lasts "
-"until the beginning of your next turn."
+msgid "Makes a friendly target difficult to hit and increases Movement by 1. Lasts until the beginning of your next turn."
 msgstr "Rend une cible alliée difficile à toucher et augmente son Mouvement de 1. Dure jusqu'au début de votre prochain tour."
 
 #: /data/items/berlin_spell blur 1.item:UIRep:name
 msgid "Blur: To be hit -25%, Movement +1"
 msgstr "Flou : Chances d'être touché -25 %, Mouvement +1"
 
-#: /data/abilities/shoot (pistol burst).ab:UIRep:name (minigun burst)
-#: audranintro.ab:UIRep:name
+#: /data/abilities/shoot (pistol burst).ab:UIRep:name (minigun burst) audranintro.ab:UIRep:name
 msgid "Burst Fire"
 msgstr "Tir en rafale"
 
 #: /data/abilities/shoot (pistol burst).ab:UIRep:description
-msgid ""
-"Two attacks in one action that increases chance of critical. Uses 3 bullets."
+msgid "Two attacks in one action that increases chance of critical. Uses 3 bullets."
 msgstr "Deux attaques en une seule action, augmentant les chances de coup critique. Utilise 3 balles."
 
 #: /data/items/berlin_spell blur 2.item:UIRep:name
@@ -422,9 +366,7 @@ msgid "Blur II"
 msgstr "Flou II"
 
 #: /data/items/berlin_spell blur 2.item:UIRep:description
-msgid ""
-"Makes a friendly target extremely difficult to hit and increases Movement by "
-"2. Lasts until the beginning of your next turn."
+msgid "Makes a friendly target extremely difficult to hit and increases Movement by 2. Lasts until the beginning of your next turn."
 msgstr "Rend une cible alliée extrêmement difficile à toucher et augmente son Mouvement de 2. Dure jusqu'au début de votre prochain tour."
 
 #: /data/items/berlin_spell blur 2.item:UIRep:name
@@ -433,13 +375,11 @@ msgstr "Flou : Chances d'être touché -40 %, Mouvement +2"
 
 #: /data/items/berlin_healthpack_med.item:UIRep:name
 msgid "Advanced Medkit"
-msgstr "MédiKit avancé"
+msgstr "Medkit avancé"
 
 #: /data/items/berlin_healthpack_med.item:UIRep:description
-msgid ""
-"The advanced medkit that heals you or any team member. Consumed when used. "
-"Can be used outside of combat."
-msgstr "Le médiKit avancé qui soigne son porteur ou n'importe quel membre de l'équipe. Consommé à l'usage. Utilisable hors combat."
+msgid "The advanced medkit that heals you or any team member. Consumed when used. Can be used outside of combat."
+msgstr "Le medkit avancé qui soigne son porteur ou n'importe quel membre de l'équipe. Consommé à l'usage. Utilisable hors combat."
 
 #: /data/items/berlin_cyberdeckkraftwerk1.item:UIRep:name
 msgid "Renraku Kraftwerk-1"
@@ -454,9 +394,7 @@ msgid "Flush Target"
 msgstr "Débusquer la cible"
 
 #: /data/abilities/flush target (smg burst).ab:UIRep:description
-msgid ""
-"The target loses their cover bonus for the rest of the turn. DMG -4, "
-"Accuracy -5%. Uses six bullets."
+msgid "The target loses their cover bonus for the rest of the turn. DMG -4, Accuracy -5%. Uses six bullets."
 msgstr "La cible perd son bonus de couverture pour le reste du tour. Dégâts -4, précision -5 %. Utilise six balles."
 
 #: /data/items/berlin_ar 3 ares alpha (smartlink).item:UIRep:name
@@ -464,9 +402,7 @@ msgid "Ares Alpha (Smartlink)"
 msgstr "Ares Alpha (Smartlink)"
 
 #: /data/items/berlin_ar 3 ares alpha (smartlink).item:UIRep:description
-msgid ""
-"Rifle: Ares' top-of-the-line assault rifle with bullpup design, built-in "
-"recoil compensation, and an integral Smartlink system."
+msgid "Rifle: Ares' top-of-the-line assault rifle with bullpup design, built-in recoil compensation, and an integral Smartlink system."
 msgstr "Fusil : le fusil d'assaut haut de gamme d'Ares, à architecture bullpup, avec compensation de recul intégrée et système Smartlink intégré."
 
 #: /data/abilities/activate trauma damper (bioware).ab:UIRep:name
@@ -474,9 +410,7 @@ msgid "Activate Trauma Damper"
 msgstr "Activer l'amortisseur de trauma"
 
 #: /data/abilities/activate trauma damper (bioware).ab:UIRep:description
-msgid ""
-"Floods the brain with concentrated endorphins and enkephalins. -3 incoming "
-"damage."
+msgid "Floods the brain with concentrated endorphins and enkephalins. -3 incoming damage."
 msgstr "Inonde le cerveau d'endorphines et d'encéphalines concentrées. -3 dégâts subis."
 
 #: /data/items/berlin_player_samuraistarter.item:UIRep:name
@@ -487,12 +421,9 @@ msgstr "Tenue de samouraï renforcée"
 msgid "Basic clothing for the shadowrunning street samurai."
 msgstr "Vêtements de base pour le samouraï des rues qui court les ombres."
 
-#: /data/chars/creature_lv4_hellhound.ch_inst:CharacterInstance:char_name
-#: /data/chars/creature_lv3_hellhound.ch_inst:CharacterInstance:char_name
-#: /data/chars/creature_lv2_hellhound.ch_inst:CharacterInstance:char_name
-#: /data/chars/creature_lv6_hellhound.ch_inst:CharacterInstance:char_name
-#: /data/chars/creature_lv1_hellhound.ch_inst:CharacterInstance:char_name
-#: /data/chars/creature_lv5_hellhound.ch_inst:CharacterInstance:char_name
+#: /data/chars/creature_lv4_hellhound.ch_inst:CharacterInstance:char_name /data/chars/creature_lv3_hellhound.ch_inst:CharacterInstance:char_name
+#: /data/chars/creature_lv2_hellhound.ch_inst:CharacterInstance:char_name /data/chars/creature_lv6_hellhound.ch_inst:CharacterInstance:char_name
+#: /data/chars/creature_lv1_hellhound.ch_inst:CharacterInstance:char_name /data/chars/creature_lv5_hellhound.ch_inst:CharacterInstance:char_name
 msgid "Hellhound"
 msgstr "Chien des Enfers"
 
@@ -520,15 +451,12 @@ msgstr "Katana"
 msgid "Melee: Cool sword. May do AP DMG on a critical hit."
 msgstr "Mêlée : une épée qui a de la classe. Peut infliger des dégâts PA sur les coups critiques."
 
-#: /data/items/berlin_pi 2 ares predator (errant).item:UIRep:name
-#: predator.item:UIRep:name
+#: /data/items/berlin_pi 2 ares predator (errant).item:UIRep:name predator.item:UIRep:name
 msgid "Ares Predator"
 msgstr "Ares Predator"
 
-#: /data/items/berlin_pi 2 ares predator (errant).item:UIRep:description
-#: predator.item:UIRep:description
-msgid ""
-"Pistol: An Ares classic considered the premier heavy pistol on the streets."
+#: /data/items/berlin_pi 2 ares predator (errant).item:UIRep:description predator.item:UIRep:description
+msgid "Pistol: An Ares classic considered the premier heavy pistol on the streets."
 msgstr "Pistolet : un classique d'Ares considéré comme le meilleur pistolet lourd des rues."
 
 #: /data/items/enemy_spell weaken armor 3.item:UIRep:name
@@ -541,11 +469,10 @@ msgstr "Réduit l'Armure de la cible de 6."
 
 #: /data/items/enemy_spell weaken armor 3.item:UIRep:name
 msgid "Armor Stripped: Armor -6"
-msgstr "Désintégration d'armure : Armure -6"
+msgstr "Armure arrachée : Armure -6"
 
 #: /data/items/berlin_scorpyrine mid ranged.item:UIRep:description
-msgid ""
-"A venom spray that causes -16 HP DMG and does -2 HP DMG that last for 2 RNDS."
+msgid "A venom spray that causes -16 HP DMG and does -2 HP DMG that last for 2 RNDS."
 msgstr "Une pulvérisation de venin qui inflige -16 PV, puis -2 PV par tour pendant 2 tours."
 
 #: /data/items/berlin_brightlight system.item:UIRep:name
@@ -553,9 +480,7 @@ msgid "BrightLight System"
 msgstr "Système BrightLight"
 
 #: /data/items/berlin_brightlight system.item:UIRep:description
-msgid ""
-"High-energy flashbulbs hidden in a cybereye. Capable of temporarily blinding "
-"an opponent."
+msgid "High-energy flashbulbs hidden in a cybereye. Capable of temporarily blinding an opponent."
 msgstr "Des flashs haute énergie cachés dans un cyberœil. Capable d'aveugler temporairement un adversaire."
 
 #: /data/items/berlin_fire barrier 5.item:UIRep:name
@@ -563,9 +488,7 @@ msgid "Fire Barrier"
 msgstr "Barrière de feu"
 
 #: /data/items/berlin_fire barrier 5.item:UIRep:description
-msgid ""
-"Set 5 Medium Cover barriers that last 3 RNDS. Anyone that enters takes -10 "
-"HP DMG."
+msgid "Set 5 Medium Cover barriers that last 3 RNDS. Anyone that enters takes -10 HP DMG."
 msgstr "Dresse 5 barrières de Couverture moyenne qui durent 3 tours. Quiconque les franchit subit -10 PV."
 
 #: /data/items/enemy_spell weaken armor 1.item:UIRep:name
@@ -581,9 +504,7 @@ msgid "Fire Barrier 2"
 msgstr "Barrière de feu 2"
 
 #: /data/items/berlin_fire barrier 4.item:UIRep:description
-msgid ""
-"Set 4 Medium Cover barriers that last 3 RNDS. Anyone that enters takes -9 HP "
-"DMG."
+msgid "Set 4 Medium Cover barriers that last 3 RNDS. Anyone that enters takes -9 HP DMG."
 msgstr "Dresse 4 barrières de Couverture moyenne qui durent 3 tours. Quiconque les franchit subit -9 PV."
 
 #: /data/items/enemy_spell weaken armor 2.item:UIRep:name
@@ -594,15 +515,12 @@ msgstr "Arracharmure 2"
 msgid "Decreases the target's Armor by 4."
 msgstr "Réduit l'Armure de la cible de 4."
 
-#: /data/items/berlin_player_adeptstreetmonk.item:UIRep:name
-#: /data/items/berlin_player_outfit_magic3chi.item:UIRep:name
+#: /data/items/berlin_player_adeptstreetmonk.item:UIRep:name /data/items/berlin_player_outfit_magic3chi.item:UIRep:name
 msgid "Street Monk Outfit"
 msgstr "Tenue de moine de rue"
 
 #: /data/items/berlin_player_adeptstreetmonk.item:UIRep:description
-msgid ""
-"The ultimate adept outfit for the ultimate adept. Grants +1 Movement, +1 "
-"Unarmed Combat, and +1 Dodge."
+msgid "The ultimate adept outfit for the ultimate adept. Grants +1 Movement, +1 Unarmed Combat, and +1 Dodge."
 msgstr "La tenue d'adepte ultime pour l'adepte ultime. Confère +1 en Mouvement, +1 en Combat à mains nues et +1 en Esquive."
 
 #: /data/items/berlin_fire barrier 3.item:UIRep:name
@@ -610,9 +528,7 @@ msgid "Fire Barrier 1"
 msgstr "Barrière de feu 1"
 
 #: /data/items/berlin_fire barrier 3.item:UIRep:description
-msgid ""
-"Set 3 Medium Cover barriers that last 3 RNDS. Anyone that enters takes -8 HP "
-"DMG."
+msgid "Set 3 Medium Cover barriers that last 3 RNDS. Anyone that enters takes -8 HP DMG."
 msgstr "Dresse 3 barrières de Couverture moyenne qui durent 3 tours. Quiconque les franchit subit -8 PV."
 
 #: /data/items/berlin_dronesupporta_sundowner.item:UIRep:name
@@ -620,17 +536,14 @@ msgid "Sundowner"
 msgstr "Sundowner"
 
 #: /data/items/berlin_dronesupporta_sundowner.item:UIRep:description
-msgid ""
-"This classic hoverdrone can support the team with both medkits and "
-"concussion grenades."
-msgstr "Ce drone volant classique peut soutenir l'équipe avec des médiKits comme avec des grenades à concussion."
+msgid "This classic hoverdrone can support the team with both medkits and concussion grenades."
+msgstr "Ce drone volant classique peut soutenir l'équipe avec des medkits comme avec des grenades à concussion."
 
 #: /data/abilities/acidbolt.ab:UIRep:name
 msgid "Cast Acid Bolt"
 msgstr "Lancer le Trait d'acide"
 
-#: /data/abilities/acidbolt.ab:UIRep:description /data/items/berlin_spell toxic
-#: bolt 1.item:UIRep:description
+#: /data/abilities/acidbolt.ab:UIRep:description /data/items/berlin_spell toxic bolt 1.item:UIRep:description
 msgid "A conjurer's basic acid bolt. Does damage over time to the target."
 msgstr "Le trait d'acide de base du conjurateur. Inflige des dégâts continus à la cible."
 
@@ -642,13 +555,11 @@ msgstr "Grenade fumigène"
 msgid "Creates smoke that reduces chance to hit by 15%. Lasts for 3 RNDS."
 msgstr "Crée une fumée qui réduit les chances de toucher de 15 %. Dure 3 tours."
 
-#: /data/items/berlin_spell blood bolt 1.item:UIRep:name 3.item:UIRep:name
-#: 2.item:UIRep:name
+#: /data/items/berlin_spell blood bolt 1.item:UIRep:name 3.item:UIRep:name 2.item:UIRep:name
 msgid "Blood Bolt"
 msgstr "Trait de sang"
 
-#: /data/items/berlin_spell blood bolt 1.item:UIRep:description
-#: 3.item:UIRep:description 2.item:UIRep:description
+#: /data/items/berlin_spell blood bolt 1.item:UIRep:description 3.item:UIRep:description 2.item:UIRep:description
 msgid "Blood magic, practiced by the mages employed by Aztechnology."
 msgstr "Magie du sang, pratiquée par les mages employés par Aztechnology."
 
@@ -660,10 +571,7 @@ msgstr "Combat à mains nues"
 msgid "No weapon. No problem. Damage is equal to your Strength."
 msgstr "Pas d'arme. Pas de problème. Les dégâts sont égaux à votre Force."
 
-#: /data/items/berlin_scorpyrine mid melee.item:UIRep:name low
-#: /data/abilities/scorpyrine melee.ab:UIRep:name high
-#: /data/abilities/firedrake /data/items/berlin_firedrake
-#: /data/items/berlin_gargoyle
+#: /data/items/berlin_scorpyrine mid melee.item:UIRep:name low /data/abilities/scorpyrine melee.ab:UIRep:name high /data/abilities/firedrake /data/items/berlin_firedrake /data/items/berlin_gargoyle
 msgid "Claw Swipe"
 msgstr "Coup de griffe"
 
@@ -676,16 +584,14 @@ msgid "Colt Manhunter"
 msgstr "Colt Manhunter"
 
 #: /data/items/berlin_pi 3 colt manhunter.item:UIRep:description
-msgid ""
-"Pistol: A heavy pistol created to perform under the most extreme situations."
+msgid "Pistol: A heavy pistol created to perform under the most extreme situations."
 msgstr "Pistolet : un pistolet lourd conçu pour performer dans les situations les plus extrêmes."
 
 #: /data/items/berlin_spell flamethrower 1.item:UIRep:name
 msgid "Flamethrower I"
 msgstr "Lance-flammes I"
 
-#: /data/items/berlin_spell flamethrower 1.item:UIRep:description
-#: 3.item:UIRep:description 4.item:UIRep:description 2.item:UIRep:description
+#: /data/items/berlin_spell flamethrower 1.item:UIRep:description 3.item:UIRep:description 4.item:UIRep:description 2.item:UIRep:description
 msgid "A line of fire controlled by the caster and directed at one target."
 msgstr "Une ligne de feu contrôlée par le lanceur et dirigée vers une cible."
 
@@ -694,9 +600,7 @@ msgid "Vision Magnification Eyes (Basic)"
 msgstr "Yeux d'amplification de la vision (Basiques)"
 
 #: /data/items/berlin_vision magnification eyes.item:UIRep:description
-msgid ""
-"Renraku's basic cybereye replacements extend and enhance your vision. Adds "
-"+3% to hit."
+msgid "Renraku's basic cybereye replacements extend and enhance your vision. Adds +3% to hit."
 msgstr "Les cyberyeux de base de Renraku étendent et améliorent votre vision. Confère +3 % de chances de toucher."
 
 #: /data/items/berlin_bone lacing kevlar 2.item:UIRep:name
@@ -704,9 +608,7 @@ msgid "Shiawase Bone Lacing, Kevlar"
 msgstr "Ossature renforcée Shiawase, en Kevlar"
 
 #: /data/items/berlin_bone lacing kevlar 2.item:UIRep:description
-msgid ""
-"Shiawase's hi-tech alpha bone lacing uses a Kevlar coating. Adds +1 Body and "
-"+1 Strength."
+msgid "Shiawase's hi-tech alpha bone lacing uses a Kevlar coating. Adds +1 Body and +1 Strength."
 msgstr "L'ossature renforcée alpha haute technologie de Shiawase utilise un revêtement en Kevlar. Confère +1 en Constitution et +1 en Force."
 
 #: /data/items/berlin_player_shamanstarter.item:UIRep:name
@@ -725,8 +627,7 @@ msgstr "Kit de réparation de drone simple"
 msgid "A standard drone repair kit that repairs a minimum of 10 HP."
 msgstr "Un kit de réparation simple pour les drones, réparant au moins 10 PV."
 
-#: /data/items/berlin_adversarycultist.item:UIRep:name
-#: /data/items/berlin_adversarycultist.item:UIRep:description
+#: /data/items/berlin_adversarycultist.item:UIRep:name /data/items/berlin_adversarycultist.item:UIRep:description
 msgid "Adversary Cultist"
 msgstr "Cultiste d'Adversaire"
 
@@ -735,9 +636,7 @@ msgid " Universal Omnitech Cyberleg (Alpha)"
 msgstr " Jambe cybernétique d'Universal Omnitech (Alpha)"
 
 #: /data/items/berlin_obvious cyberleg 2.item:UIRep:description
-msgid ""
-"Alpha-level cyberlegs made by Universal Omnitech. Adds +8 HP, +1 Quickness, "
-"and +1 Dodge."
+msgid "Alpha-level cyberlegs made by Universal Omnitech. Adds +8 HP, +1 Quickness, and +1 Dodge."
 msgstr "Cyberjambes de niveau alpha fabriquées par Universal Omnitech. Confèrent +8 PV, +1 en Rapidité et +1 en Esquive."
 
 #: /data/items/berlin_eye datajack.item:UIRep:name
@@ -745,9 +644,7 @@ msgid "Eye Datajack"
 msgstr "Datajack oculaire"
 
 #: /data/items/berlin_eye datajack.item:UIRep:description
-msgid ""
-"A datajack concealed inside of a cybereye. A favorite of spies and "
-"infiltrators."
+msgid "A datajack concealed inside of a cybereye. A favorite of spies and infiltrators."
 msgstr "Un datajack dissimulé à l'intérieur d'un cyberœil. Un favori des espions et des infiltrés."
 
 #: /data/items/berlin_ar 3 colt m23 (smartlink).item:UIRep:name
@@ -755,17 +652,14 @@ msgid "Colt M23 (Smartlink)"
 msgstr "Colt M23 (Smartlink)"
 
 #: /data/items/berlin_ar 3 colt m23 (smartlink).item:UIRep:description
-msgid ""
-"Rifle: An easy favorite of runners, combining high stopping power with ammo "
-"capacity and a Smartlink system."
+msgid "Rifle: An easy favorite of runners, combining high stopping power with ammo capacity and a Smartlink system."
 msgstr "Fusil : un grand favori des runners, alliant une forte puissance d'arrêt à une bonne capacité de munitions et un système Smartlink."
 
 #: /data/items/berlin_firedrake death explosion.item:UIRep:name
 msgid "Firedrake Explode"
 msgstr "Explosion du drake de feu"
 
-#: /data/items/berlin_firedrake death explosion.item:UIRep:description
-#: /data/items/berlin_explosive barrel (fire).item:UIRep:description
+#: /data/items/berlin_firedrake death explosion.item:UIRep:description /data/items/berlin_explosive barrel (fire).item:UIRep:description
 msgid "Fire explosion."
 msgstr "Explosion de feu."
 
@@ -774,9 +668,7 @@ msgid "Urban Mage Cloak"
 msgstr "Manteau de mage urbain"
 
 #: /data/items/berlin_player_outfit_magic2fast.item:UIRep:description
-msgid ""
-"An outfit designed to assist in both magic and evading the authorities. "
-"Grants +1 Willpower and +1 Move Speed."
+msgid "An outfit designed to assist in both magic and evading the authorities. Grants +1 Willpower and +1 Move Speed."
 msgstr "Une tenue conçue pour aider autant à la magie qu'à échapper aux autorités. Confère +1 en Volonté et +1 en Vitesse de déplacement."
 
 #: /data/items/berlin_spell flamethrower 3.item:UIRep:name
@@ -788,9 +680,7 @@ msgid "Wild Huntsman Idol"
 msgstr "Idole du Chasseur Sauvage"
 
 #: /data/items/berlin_idolwildhuntsman.item:UIRep:description
-msgid ""
-"The Huntsman grants all friends within three tiles DMG +4, but reduces "
-"accuracy by -10%. Lasts 3 RNDS."
+msgid "The Huntsman grants all friends within three tiles DMG +4, but reduces accuracy by -10%. Lasts 3 RNDS."
 msgstr "Le Chasseur accorde Dégâts +4 à tous les alliés dans un rayon de trois cases, mais réduit la précision de 10 %. Dure 3 tours."
 
 #: /data/items/berlin_idolwildhuntsman.item:UIRep:name
@@ -802,9 +692,7 @@ msgid "Acid Stream II"
 msgstr "Jet d'acide II"
 
 #: /data/items/berlin_spell acid stream 2.item:UIRep:description
-msgid ""
-"A stream of acid that also does ongoing -8 HP for 2 RNDS. Strips 1 Armor "
-"from the target."
+msgid "A stream of acid that also does ongoing -8 HP for 2 RNDS. Strips 1 Armor from the target."
 msgstr "Un jet d'acide qui inflige aussi -8 PV continus pendant 2 tours. Retire 1 Armure à la cible."
 
 #: /data/items/berlin_spell acid stream 2.item:UIRep:name
@@ -840,22 +728,19 @@ msgid "Aim III"
 msgstr "Visée III"
 
 #: /data/items/berlin_spell aim 3.item:UIRep:description
-msgid ""
-"Increases the target's to hit chance by 18%, does not stack, nor affect AOE "
-"abilities. Lasts 6 RNDS."
+msgid "Increases the target's to hit chance by 18%, does not stack, nor affect AOE abilities. Lasts 6 RNDS."
 msgstr "Augmente les chances de toucher de la cible de 18 %, ne se cumule pas et n'affecte pas les capacités de zone. Dure 6 tours."
 
 #: /data/items/berlin_spell aim 3.item:UIRep:name
 msgid "Aim: Accuracy +18%"
-msgstr "Visée : Précision +18 %"
+msgstr "Visée : Précision +18%"
 
 #: /data/items/berlin_spell ball lightning 1.item:UIRep:name
 msgid "Ball Lightning I"
 msgstr "Foudre en boule I"
 
 #: /data/items/berlin_spell ball lightning 1.item:UIRep:description
-msgid ""
-"Lightning explosion that also does -1 AP. Ongoing -5 HP and -1 AP for 1 RND."
+msgid "Lightning explosion that also does -1 AP. Ongoing -5 HP and -1 AP for 1 RND."
 msgstr "Explosion de foudre qui inflige aussi -1 PA. -5 PV et -1 PA continus pendant 1 tour."
 
 #: /data/items/berlin_spell ball lightning 1.item:UIRep:name 2.item:UIRep:name
@@ -867,8 +752,7 @@ msgid "Ball Lightning II"
 msgstr "Foudre en boule II"
 
 #: /data/items/berlin_spell ball lightning 2.item:UIRep:description
-msgid ""
-"Lightning explosion that also does -1 AP. Ongoing -5 HP and -1 AP for 2 RNDS."
+msgid "Lightning explosion that also does -1 AP. Ongoing -5 HP and -1 AP for 2 RNDS."
 msgstr "Explosion de foudre qui inflige aussi -1 PA. -5 PV et -1 PA continus pendant 2 tours."
 
 #: /data/items/berlin_spell flamethrower 2.item:UIRep:name
@@ -880,9 +764,7 @@ msgid "Muscle Augmentation"
 msgstr "Augmentation musculaire"
 
 #: /data/items/muscle augmentation.item:UIRep:description
-msgid ""
-"Bioware. Braids flourinated polymers into existing muscle tissue to increase "
-"physical performance. +1 Quickness, +1 Strength."
+msgid "Bioware. Braids flourinated polymers into existing muscle tissue to increase physical performance. +1 Quickness, +1 Strength."
 msgstr "Bioware. Tisse des polymères fluorés dans le tissu musculaire existant pour accroître la performance physique. +1 Rapidité, +1 Force."
 
 #: /data/items/berlin_spell acid stream 1.item:UIRep:name
@@ -890,9 +772,7 @@ msgid "Acid Stream I"
 msgstr "Jet d'acide I"
 
 #: /data/items/berlin_spell acid stream 1.item:UIRep:description
-msgid ""
-"A stream of acid that also does ongoing -6 HP for 1 RND. Strips 1 Armor from "
-"the target."
+msgid "A stream of acid that also does ongoing -6 HP for 1 RND. Strips 1 Armor from the target."
 msgstr "Un jet d'acide qui inflige aussi -6 PV continus pendant 1 tour. Retire 1 Armure à la cible."
 
 #: /data/items/berlin_spell acid stream 1.item:UIRep:name
@@ -904,23 +784,19 @@ msgid "Aim I"
 msgstr "Visée I"
 
 #: /data/items/berlin_spell aim 1.item:UIRep:description
-msgid ""
-"Increases the target's to hit chance by 12%, does not stack, nor affect AOE "
-"abilities. Lasts 2 RNDS."
+msgid "Increases the target's to hit chance by 12%, does not stack, nor affect AOE abilities. Lasts 2 RNDS."
 msgstr "Augmente les chances de toucher de la cible de 12 %, ne se cumule pas et n'affecte pas les capacités de zone. Dure 2 tours."
 
 #: /data/items/berlin_spell aim 1.item:UIRep:name
 msgid "Aim: Accuracy +12%"
-msgstr "Visée : Précision +12 %"
+msgstr "Visée : Précision +12%"
 
 #: /data/items/berlin_spell aim 2.item:UIRep:name
 msgid "Aim II"
 msgstr "Visée II"
 
 #: /data/items/berlin_spell aim 2.item:UIRep:description
-msgid ""
-"Increases the target's to hit chance by 15%, does not stack, nor affect AOE "
-"abilities. Lasts 4 RNDS."
+msgid "Increases the target's to hit chance by 15%, does not stack, nor affect AOE abilities. Lasts 4 RNDS."
 msgstr "Augmente les chances de toucher de la cible de 15 %, ne se cumule pas et n'affecte pas les capacités de zone. Dure 4 tours."
 
 #: /data/items/berlin_spell aim 2.item:UIRep:name
@@ -929,12 +805,10 @@ msgstr "Visée : Précision +15 %"
 
 #: /data/items/berlin_bumonaplatinum.item:UIRep:name
 msgid "BuMoNA Platinum Trauma Kit"
-msgstr "Kit Trauma platine BuMoNA"
+msgstr "Trousse de traumatologie platine BuMoNa"
 
 #: /data/items/berlin_bumonaplatinum.item:UIRep:description
-msgid ""
-"Restores a teammate to life with 100% of their total health. Consumed when "
-"used."
+msgid "Restores a teammate to life with 100% of their total health. Consumed when used."
 msgstr "Ranime un coéquipier avec 100 % de sa santé totale. Consommé à l'usage."
 
 #: /data/items/berlin_bound abomination spirit 5.item:UIRep:name
@@ -942,8 +816,7 @@ msgid "Force 5 Abomination Elemental Fetish"
 msgstr "Fétiche d'Élémentaire Abomination Force 5"
 
 #: /data/items/berlin_bound abomination spirit 5.item:UIRep:description
-msgid ""
-"Summons a Force 5 Abomination Elemental. The fetish is consumed when used."
+msgid "Summons a Force 5 Abomination Elemental. The fetish is consumed when used."
 msgstr "Invoque un Élémentaire Abomination de Force 5. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/berlin_player_outfit_combat2fast.item:UIRep:name
@@ -951,9 +824,7 @@ msgid "Victory Rapid Transit Light Jumpsuit"
 msgstr "Combinaison légère Rapid Transit Victory"
 
 #: /data/items/berlin_player_outfit_combat2fast.item:UIRep:description
-msgid ""
-"For runners on the go. Has breathable fabric, gel-based padding, and "
-"densiplast for top mobility. Grants +1 Dodge and +1 Move Speed."
+msgid "For runners on the go. Has breathable fabric, gel-based padding, and densiplast for top mobility. Grants +1 Dodge and +1 Move Speed."
 msgstr "Pour les runners pressés. Tissu respirant, rembourrage en gel et densiplast pour une mobilité maximale. Confère +1 en Esquive et +1 en Vitesse de déplacement."
 
 #: /data/items/berlin_bound abomination spirit 6.item:UIRep:name
@@ -961,8 +832,7 @@ msgid "Force 6 Abomination Elemental Fetish"
 msgstr "Fétiche d'Élémentaire Abomination Force 6"
 
 #: /data/items/berlin_bound abomination spirit 6.item:UIRep:description
-msgid ""
-"Summons a Force 6 Abomination Elemental. The fetish is consumed when used."
+msgid "Summons a Force 6 Abomination Elemental. The fetish is consumed when used."
 msgstr "Invoque un Élémentaire Abomination de Force 6. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/berlin_ar 3 colt m23.item:UIRep:name /data/items/enemy_ar
@@ -970,9 +840,7 @@ msgid "Colt M23"
 msgstr "Colt M23"
 
 #: /data/items/berlin_ar 3 colt m23.item:UIRep:description /data/items/enemy_ar
-msgid ""
-"Rifle: An easy favorite of runners, combining high stopping power with ammo "
-"capacity in a comfortable and familiar package."
+msgid "Rifle: An easy favorite of runners, combining high stopping power with ammo capacity in a comfortable and familiar package."
 msgstr "Fusil : un grand favori des runners, alliant une forte puissance d'arrêt à une bonne capacité de munitions dans un ensemble confortable et familier."
 
 #: /data/items/berlin_bound abomination spirit 3.item:UIRep:name
@@ -980,8 +848,7 @@ msgid "Force 3 Abomination Elemental Fetish"
 msgstr "Fétiche d'Élémentaire Abomination Force 3"
 
 #: /data/items/berlin_bound abomination spirit 3.item:UIRep:description
-msgid ""
-"Summons a Force 3 Abomination Elemental. The fetish is consumed when used."
+msgid "Summons a Force 3 Abomination Elemental. The fetish is consumed when used."
 msgstr "Invoque un Élémentaire Abomination de Force 3. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/berlin_bound abomination spirit 4.item:UIRep:name
@@ -989,8 +856,7 @@ msgid "Force 4 Abomination Elemental Fetish"
 msgstr "Fétiche d'Élémentaire Abomination Force 4"
 
 #: /data/items/berlin_bound abomination spirit 4.item:UIRep:description
-msgid ""
-"Summons a Force 4 Abomination Elemental. The fetish is consumed when used."
+msgid "Summons a Force 4 Abomination Elemental. The fetish is consumed when used."
 msgstr "Invoque un Élémentaire Abomination de Force 4. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/berlin_player_samuraimilitary.item:UIRep:name
@@ -1006,27 +872,21 @@ msgid "Force 1 Abomination Elemental Fetish"
 msgstr "Fétiche d'Élémentaire Abomination Force 1"
 
 #: /data/items/berlin_bound abomination spirit 1.item:UIRep:description
-msgid ""
-"Summons a Force 1 Abomination Elemental. The fetish is consumed when used."
+msgid "Summons a Force 1 Abomination Elemental. The fetish is consumed when used."
 msgstr "Invoque un Élémentaire Abomination de Force 1. Le fétiche se consume entièrement lors de son utilisation."
 
-#: /data/chars/errant_lv1_ork_shotgun.ch_inst:CharacterInstance:char_name
-#: /data/chars/errant_lv2_ork_shotgun.ch_inst:CharacterInstance:char_name
-#: /data/chars/errant_lv3_ork_shotgun.ch_inst:CharacterInstance:char_name
-#: /data/chars/errant_lv4_ork_shotgun.ch_inst:CharacterInstance:char_name
-#: /data/chars/errant_lv5_ork_shotgun.ch_inst:CharacterInstance:char_name
-#: /data/chars/errant_lv6_ork_shotgun.ch_inst:CharacterInstance:char_name
+#: /data/chars/errant_lv1_ork_shotgun.ch_inst:CharacterInstance:char_name /data/chars/errant_lv2_ork_shotgun.ch_inst:CharacterInstance:char_name
+#: /data/chars/errant_lv3_ork_shotgun.ch_inst:CharacterInstance:char_name /data/chars/errant_lv4_ork_shotgun.ch_inst:CharacterInstance:char_name
+#: /data/chars/errant_lv5_ork_shotgun.ch_inst:CharacterInstance:char_name /data/chars/errant_lv6_ork_shotgun.ch_inst:CharacterInstance:char_name
 msgid "Knight Errant Enforcer"
 msgstr "Exécuteur Knight Errant"
 
 #: /data/items/berlin_bumonagold.item:UIRep:name
 msgid "BuMoNA Gold Trauma Kit"
-msgstr "Kit Trauma or BuMoNA"
+msgstr "Trousse de traumatologie or BuMoNa"
 
 #: /data/items/berlin_bumonagold.item:UIRep:description
-msgid ""
-"Restores a teammate to life with 50% of their total health. Consumed when "
-"used."
+msgid "Restores a teammate to life with 50% of their total health. Consumed when used."
 msgstr "Ranime un coéquipier avec 50 % de sa santé totale. Consommé à l'usage."
 
 #: /data/items/berlin_bound abomination spirit 2.item:UIRep:name
@@ -1034,8 +894,7 @@ msgid "Force 2 Abomination Elemental Fetish"
 msgstr "Fétiche d'Élémentaire Abomination Force 2"
 
 #: /data/items/berlin_bound abomination spirit 2.item:UIRep:description
-msgid ""
-"Summons a Force 2 Abomination Elemental. The fetish is consumed when used."
+msgid "Summons a Force 2 Abomination Elemental. The fetish is consumed when used."
 msgstr "Invoque un Élémentaire Abomination de Force 2. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/berlin_player_outfit_thebestoutfit.item:UIRep:name
@@ -1043,9 +902,7 @@ msgid "Prototype Combat Suit"
 msgstr "Combinaison de combat prototype"
 
 #: /data/items/berlin_player_outfit_thebestoutfit.item:UIRep:description
-msgid ""
-"An armored ensemble developed for black-ops commandos. Grants +1 to all "
-"attributes."
+msgid "An armored ensemble developed for black-ops commandos. Grants +1 to all attributes."
 msgstr "Un ensemble blindé développé pour les commandos des opérations noires. Confère +1 à tous les attributs."
 
 #: /data/items/berlin_tb 2 shuriken.item:UIRep:name
@@ -1061,9 +918,7 @@ msgid "Synthacardium Mk 2 (Bioware)"
 msgstr "Synthacardium Mk 2 (Bioware)"
 
 #: /data/items/berlin_synthacardium mk 2 (bioware).item:UIRep:description
-msgid ""
-"Boosts heart function. Adds +1 to Dodge and Throwing Weapons, and +1 to "
-"Movement."
+msgid "Boosts heart function. Adds +1 to Dodge and Throwing Weapons, and +1 to Movement."
 msgstr "Stimule la fonction cardiaque. Confère +1 en Esquive et en Armes de lancer, et +1 en Mouvement."
 
 #: /data/items/berlin_spell petrify.item:UIRep:name
@@ -1071,8 +926,7 @@ msgid "Petrify"
 msgstr "Pétrifier"
 
 #: /data/items/berlin_spell petrify.item:UIRep:description
-msgid ""
-"Target loses all AP for 2 rounds and cannot attack or move. Lasts 2 RNDS."
+msgid "Target loses all AP for 2 rounds and cannot attack or move. Lasts 2 RNDS."
 msgstr "La cible perd tous ses PA pendant 2 tours : elle ne peut ni attaquer ni se déplacer."
 
 #: /data/items/berlin_spell petrify.item:UIRep:name
@@ -1084,9 +938,7 @@ msgid "SecureTech Vest"
 msgstr "Gilet SecureTech"
 
 #: /data/items/berlin_player_outfit_combat2ranged.item:UIRep:description
-msgid ""
-"An armored vest of lightweight materials. Solid protection with minimum "
-"reduction in mobility. Grants +1 Quickness and +5 HP."
+msgid "An armored vest of lightweight materials. Solid protection with minimum reduction in mobility. Grants +1 Quickness and +5 HP."
 msgstr "Un gilet pare-balles en matériaux légers. Une protection solide avec un minimum de perte de mobilité. Confère +1 en Rapidité et +5 PV."
 
 #: /data/items/berlin_bone lacing kevlar.item:UIRep:name
@@ -1110,19 +962,15 @@ msgid "Fichetti Concussion Grenade"
 msgstr "Grenade à concussion Fichetti"
 
 #: /data/items/berlin_grenade 1 (flash).item:UIRep:description
-msgid ""
-"Fichetti's basic non-lethal grenade. Does -1 AP to everyone hit by its blast."
+msgid "Fichetti's basic non-lethal grenade. Does -1 AP to everyone hit by its blast."
 msgstr "La grenade non létale de base de Fichetti. Inflige -1 PA à tous ceux touchés par son explosion."
 
 #: /data/items/berlin_pi 2 savalette guardian (smartlink).item:UIRep:name
 msgid "Savalette Guardian (Smartlink)"
 msgstr "Savalette Guardian (Smartlink)"
 
-#: /data/items/berlin_pi 2 savalette guardian
-#: (smartlink).item:UIRep:description
-msgid ""
-"Pistol: This popular heavy pistol can fire a three-round burst. includes a "
-"Smartlink, which reduces range penalties."
+#: /data/items/berlin_pi 2 savalette guardian (smartlink).item:UIRep:description
+msgid "Pistol: This popular heavy pistol can fire a three-round burst. includes a Smartlink, which reduces range penalties."
 msgstr "Pistolet : ce pistolet lourd populaire peut tirer par salves de trois balles. Intègre un Smartlink, qui réduit les malus de portée."
 
 #: /data/items/berlin_hellhound mid chomp.item:UIRep:name low high
@@ -1133,13 +981,11 @@ msgstr "Chomp"
 msgid "A bite from the powerful jaws of a hellbeast."
 msgstr "Morsure infligée par une bête infernale à la mâchoire puissante."
 
-#: /data/items/enemy_pi 1 fichetti security 500 (boosted).item:UIRep:name
-#: /data/items/berlin_pi 500.item:UIRep:name
+#: /data/items/enemy_pi 1 fichetti security 500 (boosted).item:UIRep:name /data/items/berlin_pi 500.item:UIRep:name
 msgid "Fichetti Security 500"
 msgstr "Fichetti Security 500"
 
-#: /data/items/enemy_pi 1 fichetti security 500
-#: (boosted).item:UIRep:description
+#: /data/items/enemy_pi 1 fichetti security 500 (boosted).item:UIRep:description
 msgid "A low grade pistol carried mostly by guards."
 msgstr "Un pistolet de mauvaise qualité principalement utilisé par les gardiens."
 
@@ -1156,9 +1002,7 @@ msgid "Ares Concussion Grenade"
 msgstr "Grenade à concussion d'Ares"
 
 #: /data/items/berlin_grenade 3 (flash).item:UIRep:description
-msgid ""
-"Ares' top-of-the-line concussion grenade. Does -3 AP to everyone hit by its "
-"blast."
+msgid "Ares' top-of-the-line concussion grenade. Does -3 AP to everyone hit by its blast."
 msgstr "La meilleure grenade à concussion d'Ares. Inflige -3 PA à tous ceux touchés par son explosion."
 
 #: /data/items/berlin_player_outfit_magic25chi.item:UIRep:name
@@ -1166,9 +1010,7 @@ msgid "Adept's Combat Vest"
 msgstr "Gilet de combat d'adepte"
 
 #: /data/items/berlin_player_outfit_magic25chi.item:UIRep:description
-msgid ""
-"Designed to protect adepts in heavy combat, allowing them to close on their "
-"target. Grants +1 Unarmed and +1 Willpower."
+msgid "Designed to protect adepts in heavy combat, allowing them to close on their target. Grants +1 Unarmed and +1 Willpower."
 msgstr "Conçu pour protéger les adeptes en combat rapproché, leur permettant d'atteindre leur cible. Confère +1 en Combat à mains nues et +1 en Volonté."
 
 #: /data/items/berlin_suprathyroid (bioware).item:UIRep:name
@@ -1176,9 +1018,7 @@ msgid "Suprathyroid (Bioware)"
 msgstr "Suprathyroïde (Bioware)"
 
 #: /data/items/berlin_suprathyroid (bioware).item:UIRep:description
-msgid ""
-"Supercharges the body's metabolic functions. Adds +1 to all physical "
-"attributes."
+msgid "Supercharges the body's metabolic functions. Adds +1 to all physical attributes."
 msgstr "Booste les fonctions métaboliques du corps. Confère +1 à tous les attributs physiques."
 
 #: /data/items/berlin_player_outfit_tech25fast.item:UIRep:name
@@ -1186,40 +1026,31 @@ msgid "Combat Medic Armor"
 msgstr "Armure de médecin de combat"
 
 #: /data/items/berlin_player_outfit_tech25fast.item:UIRep:description
-msgid ""
-"For medics on the go. Built-in biomonitor. Grants +1 Intelligence, +1 Move "
-"Speed, and +1 Biotech."
+msgid "For medics on the go. Built-in biomonitor. Grants +1 Intelligence, +1 Move Speed, and +1 Biotech."
 msgstr "Pour les médecins pressés. Biomonitor intégré. Confère +1 en Intelligence, +1 en Vitesse de déplacement et +1 en Biotech."
 
-#: /data/abilities/dc deadeye shot (revolver).ab:UIRep:name
-#: (single).ab:UIRep:name /data/abilities/deadeye (single sniper).ab:UIRep:name
+#: /data/abilities/dc deadeye shot (revolver).ab:UIRep:name (single).ab:UIRep:name /data/abilities/deadeye (single sniper).ab:UIRep:name
 msgid "Deadeye Shot"
-msgstr "Tir Mortel dans l'oeil"
+msgstr "Tir mortel dans l'œil"
 
-#: /data/abilities/dc deadeye shot (revolver).ab:UIRep:description
-#: (single).ab:UIRep:description /data/abilities/deadeye (single
-#: sniper).ab:UIRep:description
+#: /data/abilities/dc deadeye shot (revolver).ab:UIRep:description (single).ab:UIRep:description /data/abilities/deadeye (single sniper).ab:UIRep:description
 msgid "Increases accuracy by 20%. Pierces up to 3 Armor."
-msgstr "Augmente la précision de 20 %. Perce jusqu'à 3 points d'Armure."
+msgstr "Augmente la précision de 20%. Perce jusqu'à 3 points d'Armure."
 
 #: /data/items/berlin_smg 2 colt tz-110 (smartlink).item:UIRep:name
 msgid "Colt Cobra TZ-110 (Smartlink)"
-msgstr "Colt Cobra TZ-110 (Interfacé)"
+msgstr "Colt Cobra TZ-110 (Smartlink)"
 
 #: /data/items/berlin_smg 2 colt tz-110 (smartlink).item:UIRep:description
-msgid ""
-"SMG: A milspec submachine gun that's easily found on the streets, with an "
-"integral Smartlink system."
-msgstr "SMG : Une mitraillette aux spécifications militaires facile à trouver dans les rues, avec un système interfacé intégral."
+msgid "SMG: A milspec submachine gun that's easily found on the streets, with an integral Smartlink system."
+msgstr "SMG : Une mitraillette aux spécifications militaires facile à trouver dans les rues, avec un système Smartlink intégré."
 
 #: /data/items/enemy_ar 2 fn har.item:UIRep:name /data/items/berlin_ar
 msgid "FN HAR"
 msgstr "FN HAR"
 
 #: /data/items/enemy_ar 2 fn har.item:UIRep:description /data/items/berlin_ar
-msgid ""
-"Rifle: An assault rifle used by CorpSec units. More accurate and pierces up "
-"to 2 Armor."
+msgid "Rifle: An assault rifle used by CorpSec units. More accurate and pierces up to 2 Armor."
 msgstr "Fusil : un fusil d'assaut utilisé par les unités CorpSec. Plus précis et perce jusqu'à 2 points d'Armure."
 
 #: /data/items/berlin_induction datajack.item:UIRep:name
@@ -1227,19 +1058,15 @@ msgid "Induction Datajack"
 msgstr "Datajack à induction"
 
 #: /data/items/berlin_induction datajack.item:UIRep:description
-msgid ""
-"Useful for deckers and riggers who don't want to sacrifice valuable headware "
-"space."
-msgstr "Utile pour les deckers et riggers qui ne veulent pas sacrifier un espace headware précieux."
+msgid "Useful for deckers and riggers who don't want to sacrifice valuable headware space."
+msgstr "Utile pour les deckers et riggers qui ne veulent pas sacrifier un espace crânien précieux."
 
 #: /data/items/berlin_spell mana static.item:UIRep:name
 msgid "Mana Static"
 msgstr "Brouillage de mana"
 
 #: /data/items/berlin_spell mana static.item:UIRep:description
-msgid ""
-"An area effect spell that increases the cost of magic by 1 AP. Lasts for 3 "
-"RNDS."
+msgid "An area effect spell that increases the cost of magic by 1 AP. Lasts for 3 RNDS."
 msgstr "Un sort de zone qui augmente de 1 PA le coût de la magie. Dure 3 tours."
 
 #: /data/items/berlin_spell mana static.item:UIRep:name
@@ -1259,9 +1086,7 @@ msgid "Cyberskull (Obvious)"
 msgstr "Crâne cybernétique (visible)"
 
 #: /data/items/berlin_obvious cyberskull.item:UIRep:description
-msgid ""
-"This cyberskull sacrifices a user's appearance for added protection. Adds +2 "
-"Armor, but -1 Charisma."
+msgid "This cyberskull sacrifices a user's appearance for added protection. Adds +2 Armor, but -1 Charisma."
 msgstr "Ce crâne cybernétique sacrifie l'apparence de l'utilisateur au profit de la protection. Confère +2 en Armure, mais -1 en Charisme."
 
 #: /data/items/berlin_player_deckerjacket.item:UIRep:name
@@ -1269,9 +1094,7 @@ msgid "Agent Provocateur"
 msgstr "Agent Provocateur"
 
 #: /data/items/berlin_player_deckerjacket.item:UIRep:description
-msgid ""
-"Stylish, yet secure enough to wear on a run. Grants +1 Decking and +1 ESP "
-"Control."
+msgid "Stylish, yet secure enough to wear on a run. Grants +1 Decking and +1 ESP Control."
 msgstr "Stylé, mais assez sécurisé pour une run. Confère +1 en Decking et +1 en Contrôle d'ESP."
 
 #: /data/items/berlin_spell heal 3.item:UIRep:name
@@ -1287,9 +1110,7 @@ msgid "Full Auto Fire"
 msgstr "Tir entièrement automatique"
 
 #: /data/abilities/shoot (minigun full auto).ab:UIRep:description
-msgid ""
-"5 attacks in one round that do half or normal damage. -15% to hit. Uses 10 "
-"bullets."
+msgid "5 attacks in one round that do half or normal damage. -15% to hit. Uses 10 bullets."
 msgstr "5 attaques en un tour qui infligent la moitié ou la totalité des dégâts. Malus de -15 % au toucher. Utilise 10 balles."
 
 #: /data/items/berlin_spell shadow.item:UIRep:name
@@ -1297,9 +1118,7 @@ msgid "Shadow"
 msgstr "Ombre"
 
 #: /data/items/berlin_spell shadow.item:UIRep:description
-msgid ""
-"Creates a shadow zone in which characters cannot be targeted, nor target "
-"others. Lasts until the beginning of your next turn."
+msgid "Creates a shadow zone in which characters cannot be targeted, nor target others. Lasts until the beginning of your next turn."
 msgstr "Crée une zone d'ombre dans laquelle les personnages ne peuvent être ciblés ni cibler les autres. Dure jusqu'au début de votre prochain tour."
 
 #: /data/items/berlin_spell shadow.item:UIRep:name
@@ -1327,9 +1146,7 @@ msgid "HE Phosphorus Grenade"
 msgstr "Grenade explosive au phosphore"
 
 #: /data/items/berlin_grenade (he phosphorus).item:UIRep:description
-msgid ""
-"Packed with phosphorus, this grenade causes an additional -6 HP for 2 RNDS. "
-"Strips 3 Armor from affected targets."
+msgid "Packed with phosphorus, this grenade causes an additional -6 HP for 2 RNDS. Strips 3 Armor from affected targets."
 msgstr "Bourrée de phosphore, cette grenade inflige aussi -6 PV continus pendant 2 tours. Retire 3 Armure aux cibles touchées."
 
 #: /data/items/berlin_grenade (he phosphorus).item:UIRep:name
@@ -1361,9 +1178,7 @@ msgid "Trauma Damper (Bioware)"
 msgstr "Amortisseur de trauma (Bioware)"
 
 #: /data/items/berlin_trauma damper (bioware).item:UIRep:description
-msgid ""
-"Specialized receptors in the midbrain allow the user to temporarily ignore 3 "
-"damage from each incoming attack."
+msgid "Specialized receptors in the midbrain allow the user to temporarily ignore 3 damage from each incoming attack."
 msgstr "Des récepteurs spécialisés dans le mésencéphale permettent d'ignorer temporairement 3 dégâts de chaque attaque subie."
 
 #: /data/items/berlin_trauma damper (bioware).item:UIRep:name
@@ -1375,9 +1190,7 @@ msgid "Ruger 100-S (Smartlink)"
 msgstr "Ruger 100-S (Smartlink)"
 
 #: /data/items/berlin_sr 1 ruger 100-s (smartlink).item:UIRep:description
-msgid ""
-"Rifle: A stock sniper rifle easily found on the black market, with an "
-"integral Smartlink system."
+msgid "Rifle: A stock sniper rifle easily found on the black market, with an integral Smartlink system."
 msgstr "Fusil : un fusil de sniper standard facile à trouver au marché noir, avec un système Smartlink intégré."
 
 #: /data/items/berlin_spell slow 3.item:UIRep:name
@@ -1408,20 +1221,17 @@ msgstr "Lenteur : Mouvement -4"
 msgid "M79 Grenade Launcher"
 msgstr "Lance-grenades M79"
 
-#: /data/items/berlin_ex 1 m203.item:UIRep:description m203
-#: (errant).item:UIRep:description
+#: /data/items/berlin_ex 1 m203.item:UIRep:description m203 (errant).item:UIRep:description
 msgid "Launcher: A classic tube-fired grenade launcher."
 msgstr "Lance-grenades : un lance-grenades à tube classique."
 
 #: /data/items/berlin_healthpack.item:UIRep:name
 msgid "Basic Medkit"
-msgstr "MédiKit de base"
+msgstr "Medkit de base"
 
 #: /data/items/berlin_healthpack.item:UIRep:description
-msgid ""
-"The most basic medkit that heals you or any team member. Consumed when used. "
-"Can be used outside of combat."
-msgstr "Le médiKit le plus basique, qui soigne son porteur ou n'importe quel membre de l'équipe. Consommé à l'usage. Utilisable hors combat."
+msgid "The most basic medkit that heals you or any team member. Consumed when used. Can be used outside of combat."
+msgstr "Le medkit le plus basique, qui soigne son porteur ou n'importe quel membre de l'équipe. Consommé à l'usage. Utilisable hors combat."
 
 #: /data/items/berlin_bound toxic spirit 6.item:UIRep:name
 msgid "Force 6 Toxic Elemental Fetish"
@@ -1444,9 +1254,7 @@ msgid "Pain Editor"
 msgstr "Éditeur de douleur"
 
 #: /data/items/pain editor.item:UIRep:description
-msgid ""
-"Bioware. A cluster of specialized nervous tissue that filters out pain "
-"responses. +1 Willpower, -1 Intelligence."
+msgid "Bioware. A cluster of specialized nervous tissue that filters out pain responses. +1 Willpower, -1 Intelligence."
 msgstr "Bioware. Un amas de tissu nerveux spécialisé qui filtre les réactions à la douleur. +1 Volonté, -1 Intelligence."
 
 #: /data/abilities/activate toxin exhaler.ab:UIRep:name
@@ -1454,9 +1262,7 @@ msgid "Activate Toxin Exhaler"
 msgstr "Activer l'exhalateur de toxines"
 
 #: /data/abilities/activate toxin exhaler.ab:UIRep:description
-msgid ""
-"Melee range. A toxin sac implanted above the larynx sprays a poisonous mist "
-"into the target's face. Ignores all armor."
+msgid "Melee range. A toxin sac implanted above the larynx sprays a poisonous mist into the target's face. Ignores all armor."
 msgstr "Portée de mêlée. Une poche à toxines implantée au-dessus du larynx projette une brume empoisonnée au visage de la cible. Ignore toute armure."
 
 #: /data/items/berlin_player_shamanskirted.item:UIRep:name
@@ -1464,8 +1270,7 @@ msgid "Salish Runner"
 msgstr "Runner Salish"
 
 #: /data/items/berlin_player_shamanskirted.item:UIRep:description
-msgid ""
-"Clothes directly imported from the Salish-Shidhe Council. Grants +1 Charisma."
+msgid "Clothes directly imported from the Salish-Shidhe Council. Grants +1 Charisma."
 msgstr "Des vêtements importés directement du Conseil du Salish-Shidhe. Confère +1 en Charisme."
 
 #: /data/items/berlin_sword 1 baseball bat.item:UIRep:name
@@ -1489,9 +1294,7 @@ msgid "Stunbolt II"
 msgstr "Éclair étourdissant II"
 
 #: /data/items/berlin_spell stunbolt 2.item:UIRep:description
-msgid ""
-"A stun spell which does -1 AP to the target and ongoing -1 AP that lasts 1 "
-"RND."
+msgid "A stun spell which does -1 AP to the target and ongoing -1 AP that lasts 1 RND."
 msgstr "Un sort d'étourdissement qui inflige -1 PA à la cible, puis -1 PA continu pendant 1 tour."
 
 #: /data/items/berlin_spell stunbolt 2.item:UIRep:name stunball
@@ -1519,13 +1322,10 @@ msgid "Esprit Flashbang Grenade"
 msgstr "Grenade Flashbang Esprit"
 
 #: /data/items/berlin_grenade 1 (flashbang).item:UIRep:description
-msgid ""
-"Esprit's basic non-lethal grenade. Does -1 AP to everyone hit by its blast. "
-"Makes targets easier to hit."
+msgid "Esprit's basic non-lethal grenade. Does -1 AP to everyone hit by its blast. Makes targets easier to hit."
 msgstr "La grenade non létale de base d'Esprit. Inflige -1 PA à tous ceux touchés par son explosion. Rend les cibles plus faciles à toucher."
 
-#: /data/items/berlin_grenade 1 (flashbang).item:UIRep:name 3 2
-#: /data/abilities/shoot (shotgun scatter).ab:UIRep:name
+#: /data/items/berlin_grenade 1 (flashbang).item:UIRep:name 3 2 /data/abilities/shoot (shotgun scatter).ab:UIRep:name
 msgid "Unbalanced"
 msgstr "Déséquilibré"
 
@@ -1561,8 +1361,7 @@ msgstr "Médic Niv. 1"
 msgid "Heals yourself or a friendly target for 40 IP."
 msgstr "Rend 40 PI à vous-même ou à une cible alliée."
 
-#: /data/items/berlin_scorpyrine low melee.item:UIRep:description
-#: /data/items/berlin_firedrake
+#: /data/items/berlin_scorpyrine low melee.item:UIRep:description /data/items/berlin_firedrake
 msgid "A crushing claw attack that does -8 HP DMG."
 msgstr "Violente attaque de griffe infligeant -8 PV."
 
@@ -1602,15 +1401,12 @@ msgstr "Punch"
 msgid "An unarmed melee attack that does more HP damage than AP damage."
 msgstr "Une attaque corps-à-corps à mains nues, qui inflige plus de dégâts de PV que de PA."
 
-#: /data/items/berlin_player_outfit_tech25skill.item:UIRep:name
-#: /data/items/berlin_player_riggergolden.item:UIRep:name
+#: /data/items/berlin_player_outfit_tech25skill.item:UIRep:name /data/items/berlin_player_riggergolden.item:UIRep:name
 msgid "Golden Boy"
 msgstr "Golden Boy"
 
 #: /data/items/berlin_player_outfit_tech25skill.item:UIRep:description
-msgid ""
-"Good protection. Decking and drone integration. The outfit of choice for "
-"many tech-savvy runners. Grants +1 Decking and +1 Drone Combat."
+msgid "Good protection. Decking and drone integration. The outfit of choice for many tech-savvy runners. Grants +1 Decking and +1 Drone Combat."
 msgstr "Bonne protection. Decking et intégration de drones. La tenue de choix de nombreux runners branchés. Confère +1 en Decking et +1 en Combat de drone."
 
 #: /data/items/berlin_dronesupportc_smoker.item:UIRep:name
@@ -1618,9 +1414,7 @@ msgid "Smoker"
 msgstr "Smoker"
 
 #: /data/items/berlin_dronesupportc_smoker.item:UIRep:description
-msgid ""
-"A support drone that is equipped to lay a smoke trail anywhere you need it "
-"most."
+msgid "A support drone that is equipped to lay a smoke trail anywhere you need it most."
 msgstr "Drone d'assistance équipé pour répandre un nuage de fumée là où vous en avez besoin."
 
 #: /data/items/berlin_ar 1 ak98 (smartlink).item:UIRep:name
@@ -1628,9 +1422,7 @@ msgid "AK-97 (Smartlink)"
 msgstr "AK-97 (Smartlink)"
 
 #: /data/items/berlin_ar 1 ak98 (smartlink).item:UIRep:description
-msgid ""
-"Rifle: The most common assault rifle in the world, with an integral "
-"Smartlink system."
+msgid "Rifle: The most common assault rifle in the world, with an integral Smartlink system."
 msgstr "Fusil : le fusil d'assaut le plus répandu au monde, avec un système Smartlink intégré."
 
 #: /data/items/berlin_grenade 3 (flashbang).item:UIRep:name
@@ -1638,25 +1430,19 @@ msgid "Renraku Flashbang Grenade"
 msgstr "Grenade Flashbang Renraku"
 
 #: /data/items/berlin_grenade 3 (flashbang).item:UIRep:description
-msgid ""
-"Renraku's top-of-the-line flash grenade. Does -3 AP to everyone hit by its "
-"blast. Makes targets easier to hit."
+msgid "Renraku's top-of-the-line flash grenade. Does -3 AP to everyone hit by its blast. Makes targets easier to hit."
 msgstr "La meilleure grenade flash de Renraku. Inflige -3 PA à tous ceux touchés par son explosion. Rend les cibles plus faciles à toucher."
 
 #: /data/items/berlin_scorpyrine high ranged.item:UIRep:description
-msgid ""
-"A venom spray that does -18 HP DMG and does -2 HP DMG that last for 2 RNDS."
+msgid "A venom spray that does -18 HP DMG and does -2 HP DMG that last for 2 RNDS."
 msgstr "Une pulvérisation de venin qui inflige -18 PV, puis -2 PV par tour pendant 2 tours."
 
-#: /data/items/berlin_player_deckerstreet.item:UIRep:name
-#: /data/items/berlin_player_outfit_tech1.item:UIRep:name
+#: /data/items/berlin_player_deckerstreet.item:UIRep:name /data/items/berlin_player_outfit_tech1.item:UIRep:name
 msgid "Matrix Courier"
 msgstr "Coursier de la Matrice"
 
 #: /data/items/berlin_player_deckerstreet.item:UIRep:description
-msgid ""
-"For those who dress for inside the Matrix and out. Grants +1 Intelligence "
-"and +1 ESP Control."
+msgid "For those who dress for inside the Matrix and out. Grants +1 Intelligence and +1 ESP Control."
 msgstr "Pour ceux qui s'habillent autant pour la Matrice que pour l'extérieur. Confère +1 en Intelligence et +1 en Contrôle d'ESP."
 
 #: /data/items/berlin_grenade 2 (flashbang).item:UIRep:name
@@ -1664,17 +1450,12 @@ msgid "Knight Errant Flashbang Grenade"
 msgstr "Grenade Flashbang Knight Errant"
 
 #: /data/items/berlin_grenade 2 (flashbang).item:UIRep:description
-msgid ""
-"An effective flash grenade. Does -2 AP to everyone hit by its blast. Makes "
-"targets easier to hit."
+msgid "An effective flash grenade. Does -2 AP to everyone hit by its blast. Makes targets easier to hit."
 msgstr "Une grenade flash efficace. Inflige -2 PA à tous ceux touchés par son explosion. Rend les cibles plus faciles à toucher."
 
-#: /data/chars/errant_lv1_heavy_explosive.ch_inst:CharacterInstance:char_name
-#: /data/chars/errant_lv5_heavy_explosive.ch_inst:CharacterInstance:char_name
-#: /data/chars/errant_lv3_heavy_explosive.ch_inst:CharacterInstance:char_name
-#: /data/chars/errant_lv2_heavy_explosive.ch_inst:CharacterInstance:char_name
-#: /data/chars/errant_lv4_heavy_explosive.ch_inst:CharacterInstance:char_name
-#: /data/chars/errant_lv6_heavy_explosive.ch_inst:CharacterInstance:char_name
+#: /data/chars/errant_lv1_heavy_explosive.ch_inst:CharacterInstance:char_name /data/chars/errant_lv5_heavy_explosive.ch_inst:CharacterInstance:char_name
+#: /data/chars/errant_lv3_heavy_explosive.ch_inst:CharacterInstance:char_name /data/chars/errant_lv2_heavy_explosive.ch_inst:CharacterInstance:char_name
+#: /data/chars/errant_lv4_heavy_explosive.ch_inst:CharacterInstance:char_name /data/chars/errant_lv6_heavy_explosive.ch_inst:CharacterInstance:char_name
 msgid "Knight Errant Grenadier"
 msgstr "Grenadier Knight Errant"
 
@@ -1686,8 +1467,7 @@ msgstr "Black Hammer Niv. 1"
 msgid "An attack program that hits a decker's meat body for -15 HP."
 msgstr "Programme offensif qui frappe le corps charnel du decker et lui inflige -15 PV."
 
-#: /data/abilities/scorpyrine melee.ab:UIRep:description
-#: /data/abilities/firedrake
+#: /data/abilities/scorpyrine melee.ab:UIRep:description /data/abilities/firedrake
 msgid "A powerful talon swipe"
 msgstr "Une frappe puissante avec les serres"
 
@@ -1719,9 +1499,7 @@ msgstr "Violente attaque de griffe infligeant -16 PV."
 msgid "Deluxe Knight Errant Drone"
 msgstr "Drone Knight Errant haut de gamme"
 
-#: /data/items/berlin_errant_mid_drone.item:UIRep:description
-#: /data/items/berlin_errant_high_drone.item:UIRep:description
-#: /data/items/berlin_errant_low_drone.item:UIRep:description
+#: /data/items/berlin_errant_mid_drone.item:UIRep:description /data/items/berlin_errant_high_drone.item:UIRep:description /data/items/berlin_errant_low_drone.item:UIRep:description
 msgid "A basic combat drone carried by KE riggers."
 msgstr "Un drone de combat basique transporté par les riggers Knight Errant."
 
@@ -1730,9 +1508,7 @@ msgid "Tailored Pheromones (Bioware)"
 msgstr "Phéromones sur mesure (Bioware)"
 
 #: /data/items/berlin_tailored pheromones (bioware).item:UIRep:description
-msgid ""
-"Influences others subconsciously, granting the user a subtle edge. Adds +1 "
-"Charisma."
+msgid "Influences others subconsciously, granting the user a subtle edge. Adds +1 Charisma."
 msgstr "Influence les autres subliminalement, donnant à l'utilisateur un léger avantage. Confère +1 en Charisme."
 
 #: /data/items/berlin_idolgreatmother.item:UIRep:name
@@ -1740,9 +1516,7 @@ msgid "Great Mother Idol"
 msgstr "Idole de la Grande Mère"
 
 #: /data/items/berlin_idolgreatmother.item:UIRep:description
-msgid ""
-"The power of the Great Mother heals all friends within 3 tiles of their most "
-"recent wound."
+msgid "The power of the Great Mother heals all friends within 3 tiles of their most recent wound."
 msgstr "Le pouvoir de la Grande Mère soigne la blessure la plus récente de tous les alliés dans un rayon de 3 cases."
 
 #: /data/abilities/headshot (single sniper).ab:UIRep:name
@@ -1758,17 +1532,14 @@ msgid "Toxin Exhaler"
 msgstr "Exhalateur de toxines"
 
 #: /data/items/toxin exhaler (head).item:UIRep:description
-msgid ""
-"Bioware. Implants a genetically tailored toxin sac above the larynx. Popular "
-"among assassins. Grants a close-range poison attack. 10 DMG, 4 ongoing."
+msgid "Bioware. Implants a genetically tailored toxin sac above the larynx. Popular among assassins. Grants a close-range poison attack. 10 DMG, 4 ongoing."
 msgstr "Bioware. Implante une poche à toxines génétiquement conçue sur mesure au-dessus du larynx. Populaire chez les assassins. Offre une attaque de poison à courte portée. 10 dégâts et 4 dégâts continus."
 
 #: /data/items/toxin exhaler (head).item:UIRep:name
 msgid "Toxin: HP -4 per RND"
 msgstr "Toxine : PV -4 par tour"
 
-#: /data/items/berlin_esp assassinate 3.item:UIRep:name 2.item:UIRep:name
-#: 1.item:UIRep:name
+#: /data/items/berlin_esp assassinate 3.item:UIRep:name 2.item:UIRep:name 1.item:UIRep:name
 msgid "Assassinate"
 msgstr "Assassinat"
 
@@ -1789,9 +1560,7 @@ msgid "Ares Mono-Sword"
 msgstr "Épée mono d'Ares"
 
 #: /data/items/berlin_sword 3 jadesword.item:UIRep:description
-msgid ""
-"Melee: A more accurate sword with monofilament wire attached to the blade "
-"edges. Extremely sharp and unlikely to blunt."
+msgid "Melee: A more accurate sword with monofilament wire attached to the blade edges. Extremely sharp and unlikely to blunt."
 msgstr "Mêlée : une épée plus précise, avec un fil monofilament le long des tranchants. Extrêmement coupante et peu susceptible de s'émousser."
 
 #: /data/items/berlin_esp assassinate 2.item:UIRep:description
@@ -1823,29 +1592,23 @@ msgid "Ruger Thunderbolt (Smartlink)"
 msgstr "Ruger Thunderbolt (Smartlink)"
 
 #: /data/items/berlin_pi 3 ruger thunderbolt (smartlink).item:UIRep:description
-msgid ""
-"Pistol: Lone Star's favorite heavy pistol. Capable of a powerful burst fire "
-"mode. Includes an integral Smartlink system."
+msgid "Pistol: Lone Star's favorite heavy pistol. Capable of a powerful burst fire mode. Includes an integral Smartlink system."
 msgstr "Pistolet : le pistolet lourd préféré de Lone Star. Capable d'un puissant mode de tir en rafale. Inclut un système Smartlink intégré."
 
 #: /data/items/enemy_spell lightning bolt 2.item:UIRep:name
 msgid "Lightning Bolt 2"
 msgstr "Éclair de foudre 2"
 
-#: /data/items/enemy_spell lightning bolt 2.item:UIRep:description
-#: /data/items/berlin_spell 1.item:UIRep:description 3.item:UIRep:description
+#: /data/items/enemy_spell lightning bolt 2.item:UIRep:description /data/items/berlin_spell 1.item:UIRep:description 3.item:UIRep:description
 msgid "A bolt of lightning that targets a single enemy and also does -1 AP."
 msgstr "Cet éclair vise un seul ennemi et inflige -1 PA."
 
-#: /data/items/berlin_sword 1 machete (old).item:UIRep:name
-#: machete.item:UIRep:name
+#: /data/items/berlin_sword 1 machete (old).item:UIRep:name machete.item:UIRep:name
 msgid "Machete"
 msgstr "Machette"
 
 #: /data/items/berlin_sword 1 machete (old).item:UIRep:description
-msgid ""
-"Melee: This machete has seen you through a few runs, but it's starting to "
-"dull."
+msgid "Melee: This machete has seen you through a few runs, but it's starting to dull."
 msgstr "Mêlée : cette machette vous a accompagné sur quelques runs, mais elle commence à s'émousser."
 
 #: /data/items/berlin_ex 1 m203 (errant).item:UIRep:name
@@ -1873,9 +1636,7 @@ msgid "Ares Alpha"
 msgstr "Ares Alpha"
 
 #: /data/items/berlin_ar 3 ares alpha.item:UIRep:description
-msgid ""
-"Ares' top-of-the-line assault rifle. Its bullpup design allows for the "
-"accuracy of a long barrel in a small, lightweight package."
+msgid "Ares' top-of-the-line assault rifle. Its bullpup design allows for the accuracy of a long barrel in a small, lightweight package."
 msgstr "Le meilleur fusil d'assaut d'Ares. Son architecture bullpup permet la précision d'un long canon dans un ensemble petit et léger."
 
 #: /data/items/berlin_bound air spirit 4.item:UIRep:name
@@ -1899,10 +1660,8 @@ msgid "Celestial Mana Fist"
 msgstr "Poing de mana céleste"
 
 #: /data/items/berlin_celestial mana fist.item:UIRep:description
-msgid ""
-"A powerful magical 'punch' that pierces up to 8 Armor. Shares a cooldown "
-"with other Mana Fist spells."
-msgstr "Un « coup de poing » magique puissant qui perce jusqu'à 8 points d'Armure. Partage un cooldown avec les autres sorts de Poing de mana."
+msgid "A powerful magical 'punch' that pierces up to 8 Armor. Shares a cooldown with other Mana Fist spells."
+msgstr "Un « coup de poing » magique puissant qui perce jusqu'à 8 points d'Armure. Partage un temps de recharge avec les autres sorts de Poing de mana."
 
 #: /data/items/berlin_bound air spirit 3.item:UIRep:name
 msgid "Force 3 Air Elemental Fetish"
@@ -1941,9 +1700,7 @@ msgid "Laser Designator"
 msgstr "Désignateur laser"
 
 #: /data/items/berlin_laser designator.item:UIRep:description
-msgid ""
-"An eye-mounted laser that can designate a target, making it easier for your "
-"team to hit."
+msgid "An eye-mounted laser that can designate a target, making it easier for your team to hit."
 msgstr "Un laser monté sur l'œil qui peut désigner une cible, la rendant plus facile à toucher pour votre équipe."
 
 #: /data/items/berlin_spell deflect 3.item:UIRep:name
@@ -1963,9 +1720,7 @@ msgid "Industrious Line Jumpsuit"
 msgstr "Combinaison de la ligne Industrious"
 
 #: /data/items/berlin_player_outfit_tech2drone.item:UIRep:description
-msgid ""
-"Industrial-strength coveralls. Protects against dangers from accidents to "
-"paranormal critters. +1 Intelligence and +1 Drone Combat."
+msgid "Industrial-strength coveralls. Protects against dangers from accidents to paranormal critters. +1 Intelligence and +1 Drone Combat."
 msgstr "Une salopette renforcée pour l'industrie. Protège des dangers, des accidents aux créatures paranormales. +1 en Intelligence et +1 en Combat de drone."
 
 #: /data/items/berlin_player_outfit_tech3drone.item:UIRep:name
@@ -1973,9 +1728,7 @@ msgid "Victory Industrious Coverall"
 msgstr "Salopette Industrious Victory"
 
 #: /data/items/berlin_player_outfit_tech3drone.item:UIRep:description
-msgid ""
-"Top-of-the-line Industrious protective gear. Room for tools, too. Grants +1 "
-"Intelligence, +1 Drone Control, and +1 Drone Combat."
+msgid "Top-of-the-line Industrious protective gear. Room for tools, too. Grants +1 Intelligence, +1 Drone Control, and +1 Drone Combat."
 msgstr "L'équipement protecteur Industrious haut de gamme. De la place pour les outils, aussi. Confère +1 en Intelligence, +1 en Contrôle de drone et +1 en Combat de drone."
 
 #: /data/items/berlin_errant_high_drone.item:UIRep:name
@@ -1987,9 +1740,7 @@ msgid "Creator Idol"
 msgstr "Idole du Créateur"
 
 #: /data/items/berlin_idolcreator.item:UIRep:description
-msgid ""
-"Sets all spirits' under your control breakaway chance to 0% within three "
-"tiles of yourself."
+msgid "Sets all spirits' under your control breakaway chance to 0% within three tiles of yourself."
 msgstr "Fixe à 0 % les chances de fuite de tous les esprits sous votre contrôle dans un rayon de trois cases autour de vous."
 
 #: /data/items/berlin_idolcreator.item:UIRep:name
@@ -2001,9 +1752,7 @@ msgid "Defiance T-250 (Smartlink)"
 msgstr "Defiance T-250 (Smartlink)"
 
 #: /data/items/berlin_sh 3 defiance t-250 (smartlink).item:UIRep:description
-msgid ""
-"Shotgun: A top-of-the-line shotgun for those who like big damage, with an "
-"integral Smartlink system."
+msgid "Shotgun: A top-of-the-line shotgun for those who like big damage, with an integral Smartlink system."
 msgstr "Fusil à pompe : un fusil à pompe haut de gamme pour ceux qui aiment les gros dégâts, avec un système Smartlink intégré."
 
 #: /data/abilities/explode (location).ab:UIRep:name
@@ -2019,13 +1768,10 @@ msgid "Centurion Laser Axe"
 msgstr "Hache laser Centurion"
 
 #: /data/items/berlin_sword 3 laser axe.item:UIRep:description
-msgid ""
-"Melee: Has two welding lasers focused along the cutting edge, greatly "
-"improving its cutting effectiveness."
+msgid "Melee: Has two welding lasers focused along the cutting edge, greatly improving its cutting effectiveness."
 msgstr "Mêlée : possède deux lasers de soudure focalisés le long du tranchant, améliorant grandement son efficacité de coupe."
 
-#: /data/items/berlin_explosive barrel (fire).item:UIRep:name
-#: (toxic).item:UIRep:name (normal).item:UIRep:name
+#: /data/items/berlin_explosive barrel (fire).item:UIRep:name (toxic).item:UIRep:name (normal).item:UIRep:name
 msgid "Barrel Explode"
 msgstr "Explosion du baril"
 
@@ -2034,20 +1780,15 @@ msgid "Drone Auto Repair"
 msgstr "Auto-réparation du drone"
 
 #: /data/items/berlin_bumonadrone.item:UIRep:description
-msgid ""
-"Activates when a drone receives critical damage, initiates an emergency self "
-"repair."
+msgid "Activates when a drone receives critical damage, initiates an emergency self repair."
 msgstr "S'active quand un drone subit des dégâts critiques : déclenche une auto-réparation d'urgence."
 
-#: /data/abilities/activate auto-injector (hyper).ab:UIRep:name
-#: (bliss).ab:UIRep:name
+#: /data/abilities/activate auto-injector (hyper).ab:UIRep:name (bliss).ab:UIRep:name
 msgid "Activate Auto-Injector"
 msgstr "Activer l'auto-injecteur"
 
 #: /data/abilities/activate auto-injector (hyper).ab:UIRep:description
-msgid ""
-"The drug Hyper is pumped into the bloodstream. Accuracy increased by 6%, "
-"incoming damage increased by 3 for 3 RNDs of combat."
+msgid "The drug Hyper is pumped into the bloodstream. Accuracy increased by 6%, incoming damage increased by 3 for 3 RNDs of combat."
 msgstr "La drogue Hyper est injectée dans la circulation sanguine. Précision augmentée de 6 %, dégâts subis augmentés de 3 pendant 3 tours de combat."
 
 #: /data/items/berlin_ghoul low melee.item:UIRep:name mid high
@@ -2072,20 +1813,17 @@ msgstr "Visez deux ennemis puis ouvrez le feu sur les deux."
 
 #: /data/items/berlin_player_deckerfab.item:UIRep:name
 msgid "Slick Decker Outfit"
-msgstr "Uniforme de decker luxueux"
+msgstr "Tenue de decker classe"
 
 #: /data/items/berlin_player_deckerfab.item:UIRep:description
-msgid ""
-"Fuchi's line of urban wear used by street deckers. Grants +1 Intelligence "
-"and +1 Decking."
+msgid "Fuchi's line of urban wear used by street deckers. Grants +1 Intelligence and +1 Decking."
 msgstr "La ligne de vêtements urbains de Fuchi, portée par les deckers des rues. Confère +1 en Intelligence et +1 en Decking."
 
 #: /data/items/berlin_gargoyle death cloud.item:UIRep:name
 msgid "Noxious Cloud"
 msgstr "Nuage infect"
 
-#: /data/items/berlin_gargoyle death cloud.item:UIRep:description
-#: /data/items/berlin_explosive barrel (toxic).item:UIRep:description
+#: /data/items/berlin_gargoyle death cloud.item:UIRep:description /data/items/berlin_explosive barrel (toxic).item:UIRep:description
 msgid "Toxic explosion."
 msgstr "Explosion toxique."
 
@@ -2094,9 +1832,7 @@ msgid "Beretta Model 70 (Smartlink)"
 msgstr "Beretta Model 70 (Smartlink)"
 
 #: /data/items/berlin_smg 1 beretta model 70 (smartlink).item:UIRep:description
-msgid ""
-"SMG: A small submachine gun with big damage potential and an integral "
-"Smartlink system."
+msgid "SMG: A small submachine gun with big damage potential and an integral Smartlink system."
 msgstr "SMG : une petite mitraillette avec un gros potentiel de dégâts et un système Smartlink intégré."
 
 #: /data/abilities/shoot (shotgun scatter).ab:UIRep:name
@@ -2104,8 +1840,7 @@ msgid "Scatter Shot"
 msgstr "Tir dispersé"
 
 #: /data/abilities/shoot (shotgun scatter).ab:UIRep:description
-msgid ""
-"Imbalances targets, making them easier to hit on subsequent attacks by 6%."
+msgid "Imbalances targets, making them easier to hit on subsequent attacks by 6%."
 msgstr "Déséquilibre les cibles : +6 % de chances de les toucher lors des attaques suivantes."
 
 #: /data/chars/aaa_superheromage.ch_inst:CharacterInstance:char_name
@@ -2120,8 +1855,7 @@ msgstr "Munition Slug"
 msgid "One shot. Pierces up to 3 Armor. Cannot hit adjacent targets."
 msgstr "Un seul tir. Perce jusqu'à 3 points d'Armure. Ne peut pas toucher les cibles adjacentes."
 
-#: /data/items/berlin_ar 2 hk g12a3z (errant).item:UIRep:name
-#: (vanguard).item:UIRep:name g12a3z.item:UIRep:name
+#: /data/items/berlin_ar 2 hk g12a3z (errant).item:UIRep:name (vanguard).item:UIRep:name g12a3z.item:UIRep:name
 msgid "Heckler & Koch G12A3z"
 msgstr "Heckler & Koch G12A3z"
 
@@ -2134,9 +1868,7 @@ msgid "Platelet Factory"
 msgstr "Usine à plaquettes"
 
 #: /data/items/platelet factory (heal wound).item:UIRep:description
-msgid ""
-"Bioware. Increases thrombocyte production to a high level, lessening trauma "
-"from recent wounds."
+msgid "Bioware. Increases thrombocyte production to a high level, lessening trauma from recent wounds."
 msgstr "Bioware. Porte la production de thrombocytes à un niveau élevé, atténuant le trauma des blessures récentes."
 
 #: /data/items/berlin_bound fire spirit 5.item:UIRep:name
@@ -2176,9 +1908,8 @@ msgid "Sniffer Lvl 3"
 msgstr "Sniffer Niv. 3"
 
 #: /data/items/berlin_pr sniffer 3.item:UIRep:description
-msgid ""
-"Increases your chance to hit against enemy IC and deckers by 25% for 3 RNDS."
-msgstr "Augmente vos chances de toucher les CI et deckers ennemis de 25 % pendant 3 tours."
+msgid "Increases your chance to hit against enemy IC and deckers by 25% for 3 RNDS."
+msgstr "Augmente vos chances de toucher les IC et deckers ennemis de 25 % pendant 3 tours."
 
 #: /data/items/berlin_pr sniffer 3.item:UIRep:name
 msgid "Sniffer: Accuracy +25%"
@@ -2209,9 +1940,8 @@ msgid "Sniffer Lvl 2"
 msgstr "Sniffer Niv. 2"
 
 #: /data/items/berlin_pr sniffer 2.item:UIRep:description
-msgid ""
-"Increases your chance to hit against enemy IC and deckers by 20% for 3 RNDS."
-msgstr "Augmente vos chances de toucher les CI et deckers ennemis de 20 % pendant 3 tours."
+msgid "Increases your chance to hit against enemy IC and deckers by 20% for 3 RNDS."
+msgstr "Augmente vos chances de toucher les IC et deckers ennemis de 20 % pendant 3 tours."
 
 #: /data/items/berlin_pr sniffer 2.item:UIRep:name
 msgid "Sniffer: Accuracy +20%"
@@ -2239,16 +1969,15 @@ msgstr "Blaster Niv. 1"
 
 #: /data/items/berlin_pr blaster 1.item:UIRep:description
 msgid "An area-effect Matrix attack that deals -50 IP DMG to IC and deckers."
-msgstr "Une attaque de Matrice à zone d'effet qui inflige -50 PI de dégâts aux CI et aux deckers."
+msgstr "Une attaque de Matrice à zone d'effet qui inflige -50 PI de dégâts aux IC et aux deckers."
 
 #: /data/items/berlin_pr sniffer 1.item:UIRep:name
 msgid "Sniffer Lvl 1"
 msgstr "Sniffer Niv. 1"
 
 #: /data/items/berlin_pr sniffer 1.item:UIRep:description
-msgid ""
-"Increases your chance to hit against enemy IC and deckers by 15% for 3 RNDS."
-msgstr "Augmente vos chances de toucher les CI et deckers ennemis de 15 % pendant 3 tours."
+msgid "Increases your chance to hit against enemy IC and deckers by 15% for 3 RNDS."
+msgstr "Augmente vos chances de toucher les IC et deckers ennemis de 15 % pendant 3 tours."
 
 #: /data/items/berlin_pr sniffer 1.item:UIRep:name
 msgid "Sniffer: Accuracy +15%"
@@ -2259,9 +1988,7 @@ msgid "Ingram Smartgun (Smartlink)"
 msgstr "Ingram Smartgun (Smartlink)"
 
 #: /data/items/berlin_smg 2 ingram smartgun (smartlink).item:UIRep:description
-msgid ""
-"SMG: The professional street samurai's weapon of choice, with an integral "
-"Smartlink System."
+msgid "SMG: The professional street samurai's weapon of choice, with an integral Smartlink System."
 msgstr "SMG : l'arme de prédilection des samouraïs de rue professionnels, avec système Smartlink intégré."
 
 #: /data/items/berlin_sh 2 remington 990.item:UIRep:name
@@ -2278,7 +2005,7 @@ msgstr "Blaster Niv. 3"
 
 #: /data/items/berlin_pr blaster 3.item:UIRep:description
 msgid "An area-effect Matrix attack that deals -100 IP DMG to IC and deckers."
-msgstr "Une attaque de Matrice à zone d'effet qui inflige -100 PI de dégâts aux CI et aux deckers."
+msgstr "Une attaque de Matrice à zone d'effet qui inflige -100 PI de dégâts aux IC et aux deckers."
 
 #: /data/items/berlin_ghoul mid melee.item:UIRep:description
 msgid "A poison fist that does DMG and then causes -4 HP for 1 RND."
@@ -2293,9 +2020,7 @@ msgid "Air Barrier 1"
 msgstr "Barrière d'air 1"
 
 #: /data/items/berlin_air barrier 3.item:UIRep:description
-msgid ""
-"Set 3 Light Cover barriers that last 3 RNDS. Anyone that enters takes -1 AP "
-"DMG."
+msgid "Set 3 Light Cover barriers that last 3 RNDS. Anyone that enters takes -1 AP DMG."
 msgstr "Dresse 3 barrières de Couverture légère qui durent 3 tours. Quiconque les franchit subit -1 PA."
 
 #: /data/items/berlin_pr blaster 2.item:UIRep:name
@@ -2304,7 +2029,7 @@ msgstr "Blaster Niv. 2"
 
 #: /data/items/berlin_pr blaster 2.item:UIRep:description
 msgid "An area-effect Matrix attack that deals -75 IP DMG to IC and deckers."
-msgstr "Une attaque de Matrice à zone d'effet qui inflige -75 PI de dégâts aux CI et aux deckers."
+msgstr "Une attaque de Matrice à zone d'effet qui inflige -75 PI de dégâts aux IC et aux deckers."
 
 #: /data/items/berlin_errant_low_drone.item:UIRep:name
 msgid "Basic Knight Errant Drone"
@@ -2315,9 +2040,7 @@ msgid "Air Barrier"
 msgstr "Barrière d'air"
 
 #: /data/items/berlin_air barrier 5.item:UIRep:description
-msgid ""
-"Set 5 Light Cover barriers that last 3 RNDS. Anyone that enters takes -1 AP "
-"DMG."
+msgid "Set 5 Light Cover barriers that last 3 RNDS. Anyone that enters takes -1 AP DMG."
 msgstr "Dresse 5 barrières de Couverture légère qui durent 3 tours. Quiconque les franchit subit -1 PA."
 
 #: /data/chars/aaa_superherorigger.ch_inst:CharacterInstance:char_name
@@ -2329,9 +2052,7 @@ msgid "Air Barrier 2"
 msgstr "Barrière d'air 2"
 
 #: /data/items/berlin_air barrier 4.item:UIRep:description
-msgid ""
-"Set 4 Light Cover barriers that last 3 RNDS. Anyone that enters takes -1 AP "
-"DMG."
+msgid "Set 4 Light Cover barriers that last 3 RNDS. Anyone that enters takes -1 AP DMG."
 msgstr "Dresse 4 barrières de Couverture légère qui durent 3 tours. Quiconque les franchit subit -1 PA."
 
 #: /data/items/berlin_player_riggertrenchcoat.item:UIRep:name
@@ -2339,9 +2060,7 @@ msgid "Stealth Rigger"
 msgstr "Rigger Furtif"
 
 #: /data/items/berlin_player_riggertrenchcoat.item:UIRep:description
-msgid ""
-"For that professional rigger look. Grants +1 Drone Combat and +1 Drone "
-"Control."
+msgid "For that professional rigger look. Grants +1 Drone Combat and +1 Drone Control."
 msgstr "Pour l'allure du rigger professionnel. Confère +1 en Combat de drone et +1 en Contrôle de drone."
 
 #: /data/abilities/shoot (grenade launcher).ab:UIRep:name
@@ -2349,9 +2068,7 @@ msgid "Shoot Grenade"
 msgstr "Tir de grenade"
 
 #: /data/abilities/shoot (grenade launcher).ab:UIRep:description
-msgid ""
-"Fires an explosive shell that can damage adjacent targets. May miss and skew "
-"to a nearby tile."
+msgid "Fires an explosive shell that can damage adjacent targets. May miss and skew to a nearby tile."
 msgstr "Tire un obus explosif qui peut endommager les cibles adjacentes. Peut rater et dévier vers une case proche."
 
 #: /data/abilities/throw blade (pinning).ab:UIRep:name
@@ -2359,9 +2076,7 @@ msgid "Pinning Hit"
 msgstr "Impact immobilisant"
 
 #: /data/abilities/throw blade (pinning).ab:UIRep:description
-msgid ""
-"Pins the target, rendering them unable to move for 2 turns. HP DMG reduced "
-"by 2. Pierces up to 4 Armor."
+msgid "Pins the target, rendering them unable to move for 2 turns. HP DMG reduced by 2. Pierces up to 4 Armor."
 msgstr "Immobilise la cible, l'empêchant de bouger pendant 2 tours. Dégâts aux PV réduits de 2. Perce jusqu'à 4 points d'Armure."
 
 #: /data/abilities/throw blade (pinning).ab:UIRep:name
@@ -2405,9 +2120,7 @@ msgid "Uzi III (Smartlink)"
 msgstr "Uzi III (Smartlink)"
 
 #: /data/items/berlin_smg 1 uzi iii (smartlink).item:UIRep:description
-msgid ""
-"SMG: The most popular submachine gun in the world, with a built-in Smartlink "
-"system."
+msgid "SMG: The most popular submachine gun in the world, with a built-in Smartlink system."
 msgstr "SMG : la mitraillette la plus populaire au monde, avec un système Smartlink intégré."
 
 #: /data/items/berlin_bound fire spirit 6.item:UIRep:name
@@ -2431,14 +2144,10 @@ msgid "Flame Breath"
 msgstr "Souffle de feu"
 
 #: /data/items/berlin_hellhound low flame breath.item:UIRep:description
-msgid ""
-"A breath of fire that causes -8 HP DMG and does -4 HP DMG that last for 2 "
-"RNDS."
+msgid "A breath of fire that causes -8 HP DMG and does -4 HP DMG that last for 2 RNDS."
 msgstr "Un souffle de feu qui inflige -8 PV, puis -4 PV par tour pendant 2 tours."
 
-#: /data/items/berlin_hellhound low flame breath.item:UIRep:name
-#: /data/items/berlin_grenade (phosphorus).item:UIRep:name mid
-#: /data/abilities/shoot (shotgun inferno).ab:UIRep:name
+#: /data/items/berlin_hellhound low flame breath.item:UIRep:name /data/items/berlin_grenade (phosphorus).item:UIRep:name mid /data/abilities/shoot (shotgun inferno).ab:UIRep:name
 msgid "On Fire: HP -4 per RND"
 msgstr "En feu : PV -4 par tour"
 
@@ -2503,9 +2212,7 @@ msgid "Ranger Arms SM-3"
 msgstr "Ranger Arms SM-3"
 
 #: /data/items/berlin_sr 3 ranger arms sm-3.item:UIRep:description
-msgid ""
-"Rifle: Extremely powerful, and with a variable-magnification scope. Pierces "
-"up to 1 Armor."
+msgid "Rifle: Extremely powerful, and with a variable-magnification scope. Pierces up to 1 Armor."
 msgstr "Fusil : extrêmement puissant, avec une lunette à grossissement variable. Perce jusqu'à 1 point d'Armure."
 
 #: /data/items/berlin_bound nature spirit 4.item:UIRep:name
@@ -2536,12 +2243,8 @@ msgstr "Trench doublé Kevlar"
 msgid "Pure Body protection with a touch of class. Grants +1 Body."
 msgstr "Une pure protection du corps avec une touche de classe. Confère +1 en Constitution."
 
-#: /data/chars/errant_lv6_rigger.ch_inst:CharacterInstance:char_name
-#: /data/chars/errant_lv4_rigger.ch_inst:CharacterInstance:char_name
-#: /data/chars/errant_lv2_rigger.ch_inst:CharacterInstance:char_name
-#: /data/chars/errant_lv1_rigger.ch_inst:CharacterInstance:char_name
-#: /data/chars/errant_lv5_rigger.ch_inst:CharacterInstance:char_name
-#: /data/chars/errant_lv3_rigger.ch_inst:CharacterInstance:char_name
+#: /data/chars/errant_lv6_rigger.ch_inst:CharacterInstance:char_name /data/chars/errant_lv4_rigger.ch_inst:CharacterInstance:char_name /data/chars/errant_lv2_rigger.ch_inst:CharacterInstance:char_name
+#: /data/chars/errant_lv1_rigger.ch_inst:CharacterInstance:char_name /data/chars/errant_lv5_rigger.ch_inst:CharacterInstance:char_name /data/chars/errant_lv3_rigger.ch_inst:CharacterInstance:char_name
 msgid "Knight Errant Rigger"
 msgstr "Rigger Knight Errant"
 
@@ -2554,8 +2257,7 @@ msgid "Acid Bolt II"
 msgstr "Trait d'acide II"
 
 #: /data/items/berlin_spell toxic bolt 2.item:UIRep:description
-msgid ""
-"A conjurer's intermediate acid bolt. Does damage over time to the target."
+msgid "A conjurer's intermediate acid bolt. Does damage over time to the target."
 msgstr "Le trait d'acide intermédiaire du conjurateur. Inflige des dégâts continus à la cible."
 
 #: /data/items/berlin_spell toxic bolt 2.item:UIRep:name
@@ -2583,21 +2285,15 @@ msgid "Manaball III"
 msgstr "Boule de mana III"
 
 #: /data/items/berlin_spell manaball 3.item:UIRep:description
-msgid ""
-"A magical explosion that pierces up to 3 Armor. Does ongoing 10 HP DMG for 2 "
-"RNDS. Ongoing DMG ignores armor."
+msgid "A magical explosion that pierces up to 3 Armor. Does ongoing 10 HP DMG for 2 RNDS. Ongoing DMG ignores armor."
 msgstr "Une explosion magique qui perce jusqu'à 3 points d'Armure. Inflige 10 PV de dégâts continus pendant 2 tours. Les dégâts continus ignorent l'armure."
 
 #: /data/items/berlin_spell manaball 3.item:UIRep:name 2.item:UIRep:name
 msgid "Mana Burn: HP -10 per RND"
 msgstr "Brûlure de mana : PV -10 par tour"
 
-#: /data/chars/errant_lv6_captain.ch_inst:CharacterInstance:char_name
-#: /data/chars/errant_lv3_captain.ch_inst:CharacterInstance:char_name
-#: /data/chars/errant_lv2_captain.ch_inst:CharacterInstance:char_name
-#: /data/chars/errant_lv5_captain.ch_inst:CharacterInstance:char_name
-#: /data/chars/errant_lv4_captain.ch_inst:CharacterInstance:char_name
-#: /data/chars/errant_lv1_captain.ch_inst:CharacterInstance:char_name
+#: /data/chars/errant_lv6_captain.ch_inst:CharacterInstance:char_name /data/chars/errant_lv3_captain.ch_inst:CharacterInstance:char_name /data/chars/errant_lv2_captain.ch_inst:CharacterInstance:char_name
+#: /data/chars/errant_lv5_captain.ch_inst:CharacterInstance:char_name /data/chars/errant_lv4_captain.ch_inst:CharacterInstance:char_name /data/chars/errant_lv1_captain.ch_inst:CharacterInstance:char_name
 msgid "Knight Errant Captain"
 msgstr "Capitaine Knight Errant"
 
@@ -2606,20 +2302,15 @@ msgid "Manaball II"
 msgstr "Boule de mana II"
 
 #: /data/items/berlin_spell manaball 2.item:UIRep:description
-msgid ""
-"A magical explosion that pierces up to 2 Armor. Does ongoing 10 HP DMG for 1 "
-"RND. Ongoing DMG ignores armor."
+msgid "A magical explosion that pierces up to 2 Armor. Does ongoing 10 HP DMG for 1 RND. Ongoing DMG ignores armor."
 msgstr "Une explosion magique qui perce jusqu'à 2 points d'Armure. Inflige 10 PV de dégâts continus pendant 1 tour. Les dégâts continus ignorent l'armure."
 
 #: /data/items/berlin_pi 1 ceska black scorpion (smartlink).item:UIRep:name
 msgid "Ceska Black Scorpion (Smartlink)"
 msgstr "Ceska Black Scorpion (Smartlink)"
 
-#: /data/items/berlin_pi 1 ceska black scorpion
-#: (smartlink).item:UIRep:description
-msgid ""
-"A common machine pistol. Has limited stopping power but fires bursts from a "
-"large clip. Has a Smartlink for greater accuracy."
+#: /data/items/berlin_pi 1 ceska black scorpion (smartlink).item:UIRep:description
+msgid "A common machine pistol. Has limited stopping power but fires bursts from a large clip. Has a Smartlink for greater accuracy."
 msgstr "Un pistolet-mitrailleur courant. Faible pouvoir d'arrêt, mais il tire en rafales depuis un chargeur de grande capacité. Possède un Smartlink pour plus de précision."
 
 #: /data/items/berlin_spell toxic bolt 1.item:UIRep:name
@@ -2635,20 +2326,15 @@ msgid "Ceska Black Scorpion"
 msgstr "Ceska Black Scorpion"
 
 #: /data/items/berlin_pi 1 ceska black scorpion.item:UIRep:description
-msgid ""
-"Pistol: A common machine pistol. Has limited stopping power but fires bursts "
-"from a large clip."
+msgid "Pistol: A common machine pistol. Has limited stopping power but fires bursts from a large clip."
 msgstr "Pistolet : un pistolet-mitrailleur courant. Faible pouvoir d'arrêt, mais il tire en rafales depuis un chargeur de grande capacité."
 
 #: /data/items/berlin_pi 1 fichetti security 500 (smartlink).item:UIRep:name
 msgid "Fichetti Security 500 (Smartlink)"
 msgstr "Fichetti Security 500 (Smartlink)"
 
-#: /data/items/berlin_pi 1 fichetti security 500
-#: (smartlink).item:UIRep:description
-msgid ""
-"A cheap, common pistol. Mass-produced to keep the cost low, this model "
-"includes a Smartlink, which reduces range penalties."
+#: /data/items/berlin_pi 1 fichetti security 500 (smartlink).item:UIRep:description
+msgid "A cheap, common pistol. Mass-produced to keep the cost low, this model includes a Smartlink, which reduces range penalties."
 msgstr "Un pistolet bon marché et courant. Produit en masse pour limiter les coûts, ce modèle inclut un Smartlink, qui réduit les malus de portée."
 
 #: /data/abilities/flame (location).ab:UIRep:name
@@ -2667,8 +2353,7 @@ msgstr "Flash BrightLight"
 msgid "Temporarily overload a target's optic nerves."
 msgstr "Surcharge temporairement les nerfs optiques d'une cible."
 
-#: /data/abilities/brightlight.ab:UIRep:name /data/items/berlin_spell
-#: blindness.item:UIRep:name
+#: /data/abilities/brightlight.ab:UIRep:name /data/items/berlin_spell blindness.item:UIRep:name
 msgid "Blinded"
 msgstr "Aveuglé"
 
@@ -2682,13 +2367,11 @@ msgstr "Le membre de remplacement basique de Silver Technology, qui confère +6 
 
 #: /data/items/berlin_healthpack_hi.item:UIRep:name
 msgid "Premium Medkit"
-msgstr "MédiKit premium"
+msgstr "Medkit premium"
 
 #: /data/items/berlin_healthpack_hi.item:UIRep:description
-msgid ""
-"The premium medkit that heals you or any team member. Consumed when used. "
-"Can be used outside of combat."
-msgstr "Le médiKit premium qui soigne son porteur ou n'importe quel membre de l'équipe. Consommé à l'usage. Utilisable hors combat."
+msgid "The premium medkit that heals you or any team member. Consumed when used. Can be used outside of combat."
+msgstr "Le medkit premium qui soigne son porteur ou n'importe quel membre de l'équipe. Consommé à l'usage. Utilisable hors combat."
 
 #: /data/items/berlin_sr 1 ruger 100-s.item:UIRep:name
 msgid "Ruger 100-S"
@@ -2703,9 +2386,7 @@ msgid "Aztechnology Cyberleg (Basic)"
 msgstr "Jambe cybernétique Aztechnology (Basique)"
 
 #: /data/items/berlin_obvious cyberleg.item:UIRep:description
-msgid ""
-"Basic yet powerful metal machine replacement for your leg. Adds +8 HP and +1 "
-"Quickness."
+msgid "Basic yet powerful metal machine replacement for your leg. Adds +8 HP and +1 Quickness."
 msgstr "Un remplacement de jambe en métal, basique mais puissant. Confère +8 PV et +1 en Rapidité."
 
 #: /data/items/berlin_player_samuraitrenchcoat.item:UIRep:name
@@ -2749,9 +2430,7 @@ msgid "Salish Pendant"
 msgstr "Pendentif Salish"
 
 #: /data/items/berlin_player_shamanpendant.item:UIRep:description
-msgid ""
-"Keeps up your tribal roots while working the shadows. Grants +1 Charisma and "
-"+1 Spirit Summoning."
+msgid "Keeps up your tribal roots while working the shadows. Grants +1 Charisma and +1 Spirit Summoning."
 msgstr "Garde vos racines tribales tout en travaillant dans les ombres. Confère +1 en Charisme et +1 en Invocation d'Esprits."
 
 #: /data/items/berlin_pi 2 browning max-power.item:UIRep:name
@@ -2759,9 +2438,7 @@ msgid "Browning Max-Power"
 msgstr "Browning Max-Power"
 
 #: /data/items/berlin_pi 2 browning max-power.item:UIRep:description
-msgid ""
-"A powerful heavy pistol and primary rival to the Ares Predator. Slightly "
-"more cost-effective, but slightly less capable."
+msgid "A powerful heavy pistol and primary rival to the Ares Predator. Slightly more cost-effective, but slightly less capable."
 msgstr "Un pistolet lourd puissant, le rival principal de l'Ares Predator. Légèrement plus rentable, mais légèrement moins performant."
 
 #: /data/items/berlin_player_outfit_combat25ranged.item:UIRep:name
@@ -2769,9 +2446,7 @@ msgid "Secure Long Coat"
 msgstr "Long manteau renforcé"
 
 #: /data/items/berlin_player_outfit_combat25ranged.item:UIRep:description
-msgid ""
-"A heavy coat with protective lining. Good protection without restrictive "
-"armored plates. Grants +1 Ranged Combat and +5 HP."
+msgid "A heavy coat with protective lining. Good protection without restrictive armored plates. Grants +1 Ranged Combat and +5 HP."
 msgstr "Un manteau lourd à doublure protectrice. Bonne protection sans plaques blindées contraignantes. Confère +1 en Combat à distance et +5 PV."
 
 #: /data/items/berlin_spell lightning bolt 1.item:UIRep:name
@@ -2783,9 +2458,7 @@ msgid "Quick Strike"
 msgstr "Frappe rapide"
 
 #: /data/items/berlin_quick strike.item:UIRep:description
-msgid ""
-"The adept gains a 0 AP cost attack that does 8 DMG to the target. Pierces up "
-"to 2 Armor."
+msgid "The adept gains a 0 AP cost attack that does 8 DMG to the target. Pierces up to 2 Armor."
 msgstr "L'adepte gagne une attaque à 0 PA qui inflige 8 dégâts à la cible. Perce jusqu'à 2 points d'Armure."
 
 #: /data/items/berlin_sword 2 katanaforged.item:UIRep:name
@@ -2793,8 +2466,7 @@ msgid "Hand-Forged Katana"
 msgstr "Katana forgé à la main"
 
 #: /data/items/berlin_sword 2 katanaforged.item:UIRep:description
-msgid ""
-"Melee: A deadly weapon and a work of art. May do AP DMG on a critical hit."
+msgid "Melee: A deadly weapon and a work of art. May do AP DMG on a critical hit."
 msgstr "Mêlée : une arme mortelle et une œuvre d'art. Peut infliger des dégâts PA sur les coups critiques."
 
 #: /data/abilities/activate hydraulic jack.ab:UIRep:name
@@ -2810,23 +2482,19 @@ msgid "Kamikaze"
 msgstr "Kamikaze"
 
 #: /data/items/berlin_kamikaze.item:UIRep:description
-msgid ""
-"Combat stim that adds +2 Body, +1 Strength, and +1 Willpower for 5 RNDS."
+msgid "Combat stim that adds +2 Body, +1 Strength, and +1 Willpower for 5 RNDS."
 msgstr "Stimulant de combat qui confère +2 en Constitution, +1 en Force et +1 en Volonté pendant 5 tours."
 
 #: /data/items/berlin_kamikaze.item:UIRep:name
 msgid "Kamikaze: Body +2, Strength +1, Willpower +1"
 msgstr "Kamikaze : Constitution +2, Force +1, Volonté +1"
 
-#: /data/items/berlin_player_outfit_magic3cha.item:UIRep:name
-#: /data/items/berlin_player_shamantotemcoat.item:UIRep:name
+#: /data/items/berlin_player_outfit_magic3cha.item:UIRep:name /data/items/berlin_player_shamantotemcoat.item:UIRep:name
 msgid "Totem Coat"
 msgstr "Manteau Totem"
 
 #: /data/items/berlin_player_outfit_magic3cha.item:UIRep:description
-msgid ""
-"Lets others know that your totem is power. Grants +1 Spellcasting, +1 "
-"Conjuring, and +1 Spirit Control."
+msgid "Lets others know that your totem is power. Grants +1 Spellcasting, +1 Conjuring, and +1 Spirit Control."
 msgstr "Fait savoir aux autres que votre totem est la puissance. Confère +1 en Sorcellerie, +1 en Conjuration et +1 en Contrôle d'esprits."
 
 #: /data/items/berlin_sh 2 mossberg cmdt.item:UIRep:name
@@ -2842,8 +2510,7 @@ msgid "Benelli Raffaello (Smartlink)"
 msgstr "Benelli Raffaello (Smartlink)"
 
 #: /data/items/berlin_sh 1 benelli raffaello (smartlink).item:UIRep:description
-msgid ""
-"Shotgun: A low-end, all-purpose shotgun, with an attached Smartlink system."
+msgid "Shotgun: A low-end, all-purpose shotgun, with an attached Smartlink system."
 msgstr "Fusil à pompe : un fusil à pompe bas de gamme et polyvalent, avec un système Smartlink attaché."
 
 #: /data/items/berlin_grenade (phosphorus).item:UIRep:name
@@ -2851,9 +2518,7 @@ msgid "Phosphorus Grenade"
 msgstr "Grenade au phosphore"
 
 #: /data/items/berlin_grenade (phosphorus).item:UIRep:description
-msgid ""
-"Packed with phosphorus, this grenade causes an additional -4 HP for 3 RNDS. "
-"Strips 3 Armor from affected targets."
+msgid "Packed with phosphorus, this grenade causes an additional -4 HP for 3 RNDS. Strips 3 Armor from affected targets."
 msgstr "Bourrée de phosphore, cette grenade inflige aussi -4 PV continus pendant 3 tours. Retire 3 Armure aux cibles touchées."
 
 #: /data/items/berlin_spell lightning bolt 3.item:UIRep:name
@@ -2869,19 +2534,15 @@ msgid "First Nation Armor"
 msgstr "Armure Premières Nations"
 
 #: /data/items/berlin_player_shamanurban.item:UIRep:description
-msgid ""
-"The tribal uniform of the urban shaman. Grants +1 Charisma and +1 Spirit "
-"Control."
-msgstr "L'uniforme tribal du shaman urbain. Confère +1 en Charisme et +1 en Contrôle d'esprits."
+msgid "The tribal uniform of the urban shaman. Grants +1 Charisma and +1 Spirit Control."
+msgstr "L'uniforme tribal du chaman urbain. Confère +1 en Charisme et +1 en Contrôle d'esprits."
 
 #: /data/items/berlin_player_outfit_magic2cha.item:UIRep:name
 msgid "Summoner's Guard Armor"
 msgstr "Armure de garde d'invocateur"
 
 #: /data/items/berlin_player_outfit_magic2cha.item:UIRep:description
-msgid ""
-"Adds some physical protection but maximizes assistance to summoners in "
-"ritual summonings. Grants +1 Charisma and +1 Spirit Control."
+msgid "Adds some physical protection but maximizes assistance to summoners in ritual summonings. Grants +1 Charisma and +1 Spirit Control."
 msgstr "Ajoute un peu de protection physique, mais maximise l'assistance aux invocateurs lors des invocations rituelles. Confère +1 en Charisme et +1 en Contrôle d'esprits."
 
 #: /data/items/berlin_spell lightning bolt 2.item:UIRep:name
@@ -2937,20 +2598,15 @@ msgid "Basic clothing for a shadowrunner."
 msgstr "Vêtements de base pour un shadowrunner."
 
 #: /data/items/berlin_player_outfit_magic3chi.item:UIRep:description
-msgid ""
-"The ultimate adept outfit for the ultimate adept. Grants +1 Willpower, +1 "
-"Move Speed, and +1 Dodge."
+msgid "The ultimate adept outfit for the ultimate adept. Grants +1 Willpower, +1 Move Speed, and +1 Dodge."
 msgstr "La tenue d'adepte ultime pour l'adepte ultime. Confère +1 en Volonté, +1 en Vitesse de déplacement et +1 en Esquive."
 
 #: /data/items/berlin_pi 3 ruger super warhawk (smartlink).item:UIRep:name
 msgid "Ruger Super Warhawk (Smartlink)"
 msgstr "Ruger Super Warhawk (Smartlink)"
 
-#: /data/items/berlin_pi 3 ruger super warhawk
-#: (smartlink).item:UIRep:description
-msgid ""
-"Pistol: A modern revolver. Sacrifices ammo capacity and combat options for "
-"massive stopping power. Has a Smartlink for accuracy."
+#: /data/items/berlin_pi 3 ruger super warhawk (smartlink).item:UIRep:description
+msgid "Pistol: A modern revolver. Sacrifices ammo capacity and combat options for massive stopping power. Has a Smartlink for accuracy."
 msgstr "Pistolet : un revolver moderne. Sacrifie la capacité de munitions et les options de combat pour un pouvoir d'arrêt massif. Possède un Smartlink pour la précision."
 
 #: /data/items/berlin_fist 1 spiked fist.item:UIRep:name
@@ -2958,9 +2614,7 @@ msgid "Spiked Fist"
 msgstr "Poing à pointes"
 
 #: /data/items/berlin_fist 1 spiked fist.item:UIRep:description
-msgid ""
-"Unarmed: Causes minor bleeding to target on impact, with DMG of your "
-"Strength + 1. May do AP DMG on critical hits."
+msgid "Unarmed: Causes minor bleeding to target on impact, with DMG of your Strength + 1. May do AP DMG on critical hits."
 msgstr "Mains nues : cause des saignements légers à la cible à l'impact, avec des dégâts égaux à votre Force + 1. Peut infliger des dégâts PA sur les coups critiques."
 
 #: /data/items/berlin_fist 1 spiked fist.item:UIRep:name
@@ -2972,8 +2626,7 @@ msgid "Nitro"
 msgstr "Nitro"
 
 #: /data/items/berlin_nitro.item:UIRep:description
-msgid ""
-"Adds Strength and Willpower +2 but -2 Charisma and Intelligence for 5 RNDS."
+msgid "Adds Strength and Willpower +2 but -2 Charisma and Intelligence for 5 RNDS."
 msgstr "Confère +2 en Force et en Volonté, mais -2 en Charisme et en Intelligence pendant 5 tours."
 
 #: /data/items/berlin_nitro.item:UIRep:name
@@ -2985,9 +2638,7 @@ msgid "Ranger Arms SM-3 (Smartlink)"
 msgstr "Ranger Arms SM-3 (Smartlink)"
 
 #: /data/items/berlin_sr 3 ranger arms sm-3 (smartlink).item:UIRep:description
-msgid ""
-"Rifle: Extremely powerful, with a variable-magnification scope. Includes an "
-"integral Smartlink system. Pierces up to 1 Armor."
+msgid "Rifle: Extremely powerful, with a variable-magnification scope. Includes an integral Smartlink system. Pierces up to 1 Armor."
 msgstr "Fusil : extrêmement puissant, avec une lunette à grossissement variable. Inclut un système Smartlink intégré. Perce jusqu'à 1 point d'Armure."
 
 #: /data/items/berlin_pi 2 pulsar.item:UIRep:name
@@ -2995,20 +2646,15 @@ msgid "Yamaha Pulsar"
 msgstr "Yamaha Pulsar"
 
 #: /data/items/berlin_pi 2 pulsar.item:UIRep:description
-msgid ""
-"Taser: The Pulsar has a higher capacity and range than the standard taser."
+msgid "Taser: The Pulsar has a higher capacity and range than the standard taser."
 msgstr "Taser : le Pulsar a une capacité et une portée supérieures à celles du taser standard."
 
-#: /data/items/berlin_pi 2 cavalier deputy.item:UIRep:name deputy
-#: (errant).item:UIRep:name
+#: /data/items/berlin_pi 2 cavalier deputy.item:UIRep:name deputy (errant).item:UIRep:name
 msgid "Cavalier Deputy"
 msgstr "Cavalier Deputy"
 
-#: /data/items/berlin_pi 2 cavalier deputy.item:UIRep:description deputy
-#: (errant).item:UIRep:description
-msgid ""
-"Pistol: An old-school revolver that gives increased damage but fewer combat "
-"options."
+#: /data/items/berlin_pi 2 cavalier deputy.item:UIRep:description deputy (errant).item:UIRep:description
+msgid "Pistol: An old-school revolver that gives increased damage but fewer combat options."
 msgstr "Pistolet : un revolver à l'ancienne qui offre plus de dégâts mais moins d'options de combat."
 
 #: /data/chars/vanguard_lv6_mage.ch_inst:CharacterInstance:char_name
@@ -3016,9 +2662,7 @@ msgid "Vanguard Mage"
 msgstr "Mage de l'avant-garde"
 
 #: /data/items/berlin_hellhound high flame breath.item:UIRep:description
-msgid ""
-"A breath of fire that causes -12 HP DMG and does -5 HP DMG that last for 2 "
-"RNDS."
+msgid "A breath of fire that causes -12 HP DMG and does -5 HP DMG that last for 2 RNDS."
 msgstr "Un souffle de feu qui inflige -12 PV, puis -5 PV par tour pendant 2 tours."
 
 #: /data/items/berlin_hellhound high flame breath.item:UIRep:name
@@ -3035,7 +2679,7 @@ msgstr "Fusil à pompe : un fusil à pompe haut de gamme pour ceux qui aiment le
 
 #: /data/items/berlin_spell haste 4.item:UIRep:name
 msgid "Haste IV"
-msgstr "Précipitation IV"
+msgstr "Célérité IV"
 
 #: /data/items/berlin_spell haste 4.item:UIRep:description
 msgid "Increases the friendly target's AP by 2 for 3 RNDS."
@@ -3043,16 +2687,14 @@ msgstr "Augmente les PA de la cible alliée de 2 pendant 3 tours."
 
 #: /data/items/berlin_spell haste 4.item:UIRep:name
 msgid "Haste: AP +2"
-msgstr "Précipitation : PA +2"
+msgstr "Célérité : PA +2"
 
 #: /data/items/berlin_killing hands.item:UIRep:name
 msgid "Killing Hands"
 msgstr "Mains meurtrières"
 
 #: /data/items/berlin_killing hands.item:UIRep:description
-msgid ""
-"Passive: Unarmed DMG increased by 3. Active: Unarmed DMG increased by a "
-"further 4 for 3 RNDS."
+msgid "Passive: Unarmed DMG increased by 3. Active: Unarmed DMG increased by a further 4 for 3 RNDS."
 msgstr "Passif : dégâts à mains nues augmentés de 3. Actif : dégâts à mains nues augmentés de 4 supplémentaires pendant 3 tours."
 
 #: /data/items/berlin_killing hands.item:UIRep:name
@@ -3061,46 +2703,39 @@ msgstr "Mains meurtrières : Dégâts +7"
 
 #: /data/items/berlin_spell haste 3.item:UIRep:name
 msgid "Haste III"
-msgstr "Précipitation III"
+msgstr "Célérité III"
 
 #: /data/items/berlin_spell haste 3.item:UIRep:description
 msgid "Increases the friendly target's AP by 1 for 4 RNDS."
 msgstr "Augmente les PA de la cible alliée de 1 pendant 4 tours."
 
-#: /data/items/berlin_spell haste 3.item:UIRep:name 2.item:UIRep:name
-#: 1.item:UIRep:name
+#: /data/items/berlin_spell haste 3.item:UIRep:name 2.item:UIRep:name 1.item:UIRep:name
 msgid "Haste: AP +1"
-msgstr "Précipitation : PA +1"
+msgstr "Célérité : PA +1"
 
 #: /data/abilities/shoot (single sniper).ab:UIRep:description
 msgid "One bullet. Single target."
 msgstr "Une balle. Cible unique."
 
-#: /data/items/berlin_player_outfit_magic2wil.item:UIRep:name
-#: /data/items/berlin_player_magedark.item:UIRep:name
+#: /data/items/berlin_player_outfit_magic2wil.item:UIRep:name /data/items/berlin_player_magedark.item:UIRep:name
 msgid "Occult Robes"
 msgstr "Vêtements occultes"
 
 #: /data/items/berlin_player_outfit_magic2wil.item:UIRep:description
-msgid ""
-"From knowledge comes magic, from magic comes power, and from power comes yet "
-"greater knowledge. Adds +1 Willpower and +1 Spellcasting."
+msgid "From knowledge comes magic, from magic comes power, and from power comes yet greater knowledge. Adds +1 Willpower and +1 Spellcasting."
 msgstr "Du savoir vient la magie, de la magie vient le pouvoir, et du pouvoir vient un savoir encore plus grand. Confère +1 en Volonté et +1 en Sorcellerie."
 
 #: /data/items/berlin_spell heal wound.item:UIRep:name
 msgid "Heal Wound I"
 msgstr "Guérison de blessure I"
 
-#: /data/items/berlin_spell heal wound.item:UIRep:description wound
-#: 2.item:UIRep:description
-msgid ""
-"Heals all of the damage from the most recent attack. Shares a cooldown with "
-"other Heal Wound spells."
-msgstr "Soigne tous les dégâts infligés par l'attaque la plus récente. Partage un cooldown avec les autres sorts Guérison de blessure."
+#: /data/items/berlin_spell heal wound.item:UIRep:description wound 2.item:UIRep:description
+msgid "Heals all of the damage from the most recent attack. Shares a cooldown with other Heal Wound spells."
+msgstr "Soigne tous les dégâts infligés par l'attaque la plus récente. Partage un temps de recharge avec les autres sorts Guérison de blessure."
 
 #: /data/items/berlin_spell haste 2.item:UIRep:name
 msgid "Haste II"
-msgstr "Précipitation II"
+msgstr "Célérité II"
 
 #: /data/items/berlin_spell haste 2.item:UIRep:description
 msgid "Increases the friendly target's AP by 1 for 3 RNDS."
@@ -3112,7 +2747,7 @@ msgstr "La précision augmente de 10 %."
 
 #: /data/items/berlin_spell haste 1.item:UIRep:name
 msgid "Haste I"
-msgstr "Précipitation I"
+msgstr "Célérité I"
 
 #: /data/items/berlin_spell haste 1.item:UIRep:description
 msgid "Increases the friendly target's AP by 1 for 2 RNDS."
@@ -3131,9 +2766,7 @@ msgid "Shred Armor"
 msgstr "Lacérer l'armure"
 
 #: /data/abilities/shoot (shotgun shred).ab:UIRep:description
-msgid ""
-"Accuracy -5%, DMG -3. Strips 3 Armor. Can hit adjacent targets at ranges of "
-"6 or greater."
+msgid "Accuracy -5%, DMG -3. Strips 3 Armor. Can hit adjacent targets at ranges of 6 or greater."
 msgstr "Précision -5 %, dégâts -3. Retire 3 Armure. Peut toucher les cibles adjacentes à une portée de 6 ou plus."
 
 #: /data/items/berlin_spell distraction 3.item:UIRep:name
@@ -3146,16 +2779,14 @@ msgstr "Réduit les chances de toucher de la cible de 18 %. Dure 3 tours."
 
 #: /data/items/berlin_spell distraction 3.item:UIRep:name
 msgid "Distracted: Accuracy -18%"
-msgstr "Distrait : Précision -18 %"
+msgstr "Distrait : Précision -18%"
 
 #: /data/items/berlin_spell fog.item:UIRep:name
 msgid "Fog"
 msgstr "Brume"
 
 #: /data/items/berlin_spell fog.item:UIRep:description
-msgid ""
-"An area effect spell that reduces the chance to target someone by 15%. Lasts "
-"for 3 RNDS."
+msgid "An area effect spell that reduces the chance to target someone by 15%. Lasts for 3 RNDS."
 msgstr "Sort de zone qui réduit de 15 % les chances de toucher une cible. Cet effet dure 3 tours."
 
 #: /data/items/berlin_spell fog.item:UIRep:name
@@ -3167,9 +2798,7 @@ msgid "Rip Armor"
 msgstr "Arracher l'armure"
 
 #: /data/abilities/punch (rip armor).ab:UIRep:description
-msgid ""
-"An unarmed attack that does +1 AP DMG, and strips 2 Armor from the target. "
-"Accuracy -5%."
+msgid "An unarmed attack that does +1 AP DMG, and strips 2 Armor from the target. Accuracy -5%."
 msgstr "Une attaque à mains nues qui inflige +1 dégât PA et retire 2 Armure à la cible. Précision -5 %."
 
 #: /data/items/berlin_sr 2 walther ma-2100 (smartlink).item:UIRep:name
@@ -3177,9 +2806,7 @@ msgid "Walther MA-2100 (Smartlink)"
 msgstr "Walther MA-2100 (Smartlink)"
 
 #: /data/items/berlin_sr 2 walther ma-2100 (smartlink).item:UIRep:description
-msgid ""
-"Rifle: The official sniper rifle of the CSA, effective at long range. "
-"Includes an integral Smartlink system. Pierces up to 1 Armor."
+msgid "Rifle: The official sniper rifle of the CSA, effective at long range. Includes an integral Smartlink system. Pierces up to 1 Armor."
 msgstr "Fusil : le fusil de sniper officiel de la CSA, efficace à longue portée. Inclut un système Smartlink intégré. Perce jusqu'à 1 point d'Armure."
 
 #: /data/items/berlin_player_magecasual.item:UIRep:name
@@ -3187,9 +2814,7 @@ msgid "Urban Mystic Outfit"
 msgstr "Tenue de Mystique urbain"
 
 #: /data/items/berlin_player_magecasual.item:UIRep:description
-msgid ""
-"Aztechnology clothing for street mages. Grants +1 Willpower and +1 "
-"Spellcasting."
+msgid "Aztechnology clothing for street mages. Grants +1 Willpower and +1 Spellcasting."
 msgstr "Vêtements Aztechnology pour les mages de rue. Confère +1 en Volonté et +1 en Sorcellerie."
 
 #: /data/items/berlin_spell distraction 2.item:UIRep:name
@@ -3209,9 +2834,7 @@ msgid "Semopal vz/88V (Smartlink)"
 msgstr "Semopal vz/88V (Smartlink)"
 
 #: /data/items/berlin_ar 1 semopal vz88v (smartlink).item:UIRep:description
-msgid ""
-"Rifle: A basic assault rifle that is surprisingly good, with an integral "
-"Smartlink system."
+msgid "Rifle: A basic assault rifle that is surprisingly good, with an integral Smartlink system."
 msgstr "Fusil : un fusil d'assaut basique étonnamment bon, avec un système Smartlink intégré."
 
 #: /data/items/berlin_sh 1 ganger shotgun.item:UIRep:name
@@ -3232,25 +2855,23 @@ msgstr "Réduit les chances de toucher de la cible de 12 %. Dure 1 tour."
 
 #: /data/items/berlin_spell distraction 1.item:UIRep:name
 msgid "Distracted: Accuracy -12%"
-msgstr "Distrait : Précision -12 %"
+msgstr "Distrait : Précision -12%"
 
 #: /data/items/berlin_bumonabasic.item:UIRep:name
 msgid "BuMoNa Trauma Kit"
-msgstr "Kit Trauma BuMoNa"
+msgstr "Trousse de traumatologie BuMoNa"
 
 #: /data/items/berlin_bumonabasic.item:UIRep:description
-msgid ""
-"Restores a teammate to life with 25% of their total health. Consumed when "
-"used or on death."
+msgid "Restores a teammate to life with 25% of their total health. Consumed when used or on death."
 msgstr "Ranime un coéquipier avec 25 % de sa santé totale. Consommé à l'usage ou au décès."
 
 #: /data/items/berlin_bumonabasic.item:UIRep:name
 msgid "BuMoNA Basic Trauma Kit"
-msgstr "Kit Trauma de base BuMoNA"
+msgstr "Trousse de traumatologie de base BuMoNa"
 
 #: /data/abilities/activate platelet factory.ab:UIRep:name
 msgid "Activate Platelet Factory"
-msgstr "Activer l'usine plaquettaire"
+msgstr "Activer l'usine à plaquettes"
 
 #: /data/abilities/activate platelet factory.ab:UIRep:description
 msgid "Heals the last wound taken by self."
@@ -3261,8 +2882,7 @@ msgid "Milspec Flight Suit"
 msgstr "Costume de vol aux normes militaires"
 
 #: /data/items/berlin_player_riggerflightsuit.item:UIRep:description
-msgid ""
-"Made for the UCAS military. Grants +1 Intelligence and +1 Drone Control."
+msgid "Made for the UCAS military. Grants +1 Intelligence and +1 Drone Control."
 msgstr "Conçu pour l'armée des UCAS. Confère +1 en Intelligence et +1 en Contrôle de Drone."
 
 #: /data/items/berlin_sh 3 enfield as-7.item:UIRep:name
@@ -3278,9 +2898,7 @@ msgid "Bliss"
 msgstr "Bliss"
 
 #: /data/items/berlin_bliss.item:UIRep:description
-msgid ""
-"A tranquilizing narcotic. Incoming DMG reduced by 4 for 5 RNDS of combat. "
-"Strength reduced by 1."
+msgid "A tranquilizing narcotic. Incoming DMG reduced by 4 for 5 RNDS of combat. Strength reduced by 1."
 msgstr "Un narcotique tranquillisant. Dégâts subis réduits de 4 pendant 5 tours de combat. Force réduite de 1."
 
 #: /data/items/berlin_bliss.item:UIRep:name
@@ -3289,7 +2907,7 @@ msgstr "Bliss : Dégâts subis -4, Force -1"
 
 #: /data/items/berlin_spell heal wound 2.item:UIRep:name
 msgid "Heal Wound II"
-msgstr "Soigner la blessure II"
+msgstr "Guérison de blessure II"
 
 #: /data/items/berlin_smg 1 beretta model 70.item:UIRep:name
 msgid "Beretta Model 70"
@@ -3303,8 +2921,7 @@ msgstr "SMG : une petite mitraillette avec un gros potentiel de dégâts."
 msgid "Tiffani Self-Defender"
 msgstr "Tiffani Self-Defender"
 
-#: /data/items/berlin_pi 1 tiffani self-defender.item:UIRep:description 2
-#: self-defender ii.item:UIRep:description
+#: /data/items/berlin_pi 1 tiffani self-defender.item:UIRep:description 2 self-defender ii.item:UIRep:description
 msgid "Pistol: An elegant weapon, perfect security for the woman about town."
 msgstr "Pistolet : une arme élégante, la sécurité parfaite pour la femme du monde."
 
@@ -3321,9 +2938,7 @@ msgid "Noxious Breath"
 msgstr "Souffle infect"
 
 #: /data/items/berlin_gargoyle high noxious breath.item:UIRep:description
-msgid ""
-"A venom spray that does -14 HP DMG and does ongoing -1 AP DMG that lasts for "
-"2 RNDS."
+msgid "A venom spray that does -14 HP DMG and does ongoing -1 AP DMG that lasts for 2 RNDS."
 msgstr "Une pulvérisation de venin qui inflige -14 PV, puis -1 PA continu pendant 2 tours."
 
 #: /data/items/berlin_gargoyle high noxious breath.item:UIRep:name
@@ -3335,9 +2950,7 @@ msgid "Auto-Injector (Bliss)"
 msgstr "Auto-injecteur (Bliss)"
 
 #: /data/items/berlin_auto-injector (bliss).item:UIRep:description
-msgid ""
-"When triggered, incoming DMG reduced by 3 and Strength reduced by 1 for 4 "
-"RNDS of combat."
+msgid "When triggered, incoming DMG reduced by 3 and Strength reduced by 1 for 4 RNDS of combat."
 msgstr "Une fois déclenché, dégâts subis réduits de 3 et Force réduite de 1 pendant 4 tours de combat."
 
 #: /data/items/berlin_auto-injector (bliss).item:UIRep:name
@@ -3346,7 +2959,7 @@ msgstr "Bliss : Dégâts subis -3, Force -1"
 
 #: /data/items/berlin_pi 2 savalette guardian.item:UIRep:name
 msgid "Savalette Guardian"
-msgstr "Savalette Guardian"
+msgstr "Gardien Savalette"
 
 #: /data/items/berlin_pi 2 savalette guardian.item:UIRep:description
 msgid "Pistol: This popular heavy pistol can fire a three-round burst."
@@ -3360,8 +2973,7 @@ msgstr "Hyper"
 msgid "Accuracy is increased by 6% and incoming DMG by 3 for 5 RNDS of combat."
 msgstr "La précision augmente de 6 % et les dégâts subis de 3 pendant 5 tours de combat."
 
-#: /data/items/berlin_hyper.item:UIRep:name /data/items/berlin_auto-injector
-#: (hyper).item:UIRep:name
+#: /data/items/berlin_hyper.item:UIRep:name /data/items/berlin_auto-injector (hyper).item:UIRep:name
 msgid "Hyper: Accuracy +6%, Incoming DMG +3"
 msgstr "Hyper : Précision +6 %, Dégâts subis +3"
 
@@ -3370,13 +2982,10 @@ msgid "Tar Bomb Lvl 1"
 msgstr "Bombe à goudron Niv. 1"
 
 #: /data/items/berlin_esp tar bomb 1.item:UIRep:description
-msgid ""
-"An area-effect matrix attack that deals -25 IP DMG to IC and deckers, and "
-"roots them in place for 1 RND."
-msgstr "Une attaque de Matrice à zone d'effet qui inflige -25 PI de dégâts aux CI et aux deckers, et les immobilise pendant 1 tour."
+msgid "An area-effect matrix attack that deals -25 IP DMG to IC and deckers, and roots them in place for 1 RND."
+msgstr "Une attaque de Matrice à zone d'effet qui inflige -25 PI de dégâts aux IC et aux deckers, et les immobilise pendant 1 tour."
 
-#: /data/items/berlin_esp tar bomb 1.item:UIRep:name 3.item:UIRep:name
-#: 2.item:UIRep:name
+#: /data/items/berlin_esp tar bomb 1.item:UIRep:name 3.item:UIRep:name 2.item:UIRep:name
 msgid "Tar: Cannot Move"
 msgstr "Goudron : Ne peut pas bouger"
 
@@ -3385,17 +2994,12 @@ msgid "Sawed-Off Benelli"
 msgstr "Benelli à canon scié"
 
 #: /data/items/berlin_sh 1 benelli (sawed off).item:UIRep:description
-msgid ""
-"Shotgun: A low-end, all-purpose shotgun, with the last few inches of the "
-"barrel sawed off."
+msgid "Shotgun: A low-end, all-purpose shotgun, with the last few inches of the barrel sawed off."
 msgstr "Fusil à pompe : un fusil à pompe bas de gamme et polyvalent, avec les derniers centimètres du canon sciés."
 
-#: /data/chars/errant_lv3_human_pistol.ch_inst:CharacterInstance:char_name
-#: /data/chars/errant_lv5_human_pistol.ch_inst:CharacterInstance:char_name
-#: /data/chars/errant_lv2_human_pistol.ch_inst:CharacterInstance:char_name
-#: /data/chars/errant_lv4_human_pistol.ch_inst:CharacterInstance:char_name
-#: /data/chars/errant_lv6_human_pistol.ch_inst:CharacterInstance:char_name
-#: /data/chars/errant_lv1_human_pistol.ch_inst:CharacterInstance:char_name
+#: /data/chars/errant_lv3_human_pistol.ch_inst:CharacterInstance:char_name /data/chars/errant_lv5_human_pistol.ch_inst:CharacterInstance:char_name
+#: /data/chars/errant_lv2_human_pistol.ch_inst:CharacterInstance:char_name /data/chars/errant_lv4_human_pistol.ch_inst:CharacterInstance:char_name
+#: /data/chars/errant_lv6_human_pistol.ch_inst:CharacterInstance:char_name /data/chars/errant_lv1_human_pistol.ch_inst:CharacterInstance:char_name
 msgid "Knight Errant Guard"
 msgstr "Garde Knight Errant"
 
@@ -3420,20 +3024,15 @@ msgid "Corp Mage"
 msgstr "Mage corporatiste"
 
 #: /data/items/berlin_player_mageslick.item:UIRep:description
-msgid ""
-"Made for CorpSec but can be found on the street. Grants +1 Spellcasting, +1 "
-"Willpower, and +5 HP."
+msgid "Made for CorpSec but can be found on the street. Grants +1 Spellcasting, +1 Willpower, and +5 HP."
 msgstr "Fait pour CorpSec mais trouvable dans la rue. Confère +1 en Sorcellerie, +1 en Volonté et +5 PV."
 
-#: /data/items/berlin_ex 2 armtech mgl-6.item:UIRep:name mgl-6
-#: (errant).item:UIRep:name
+#: /data/items/berlin_ex 2 armtech mgl-6.item:UIRep:name mgl-6 (errant).item:UIRep:name
 msgid "ArmTech MGL-6"
 msgstr "ArmTech MGL-6"
 
-#: /data/items/berlin_ex 2 armtech mgl-6.item:UIRep:description mgl-6
-#: (errant).item:UIRep:description
-msgid ""
-"Launcher: Portable grenade launcher that fires mini-grenades. 2 AP to reload."
+#: /data/items/berlin_ex 2 armtech mgl-6.item:UIRep:description mgl-6 (errant).item:UIRep:description
+msgid "Launcher: Portable grenade launcher that fires mini-grenades. 2 AP to reload."
 msgstr "Lance-grenades : un lance-grenades portable qui tire des mini-grenades. 2 PA pour recharger."
 
 #: /data/items/berlin_droneattackc_doberman.item:UIRep:name
@@ -3441,9 +3040,7 @@ msgid "Doberman"
 msgstr "Doberman"
 
 #: /data/items/berlin_droneattackc_doberman.item:UIRep:description
-msgid ""
-"A basic combat drone that every rigger should own at least once in their "
-"shadow career."
+msgid "A basic combat drone that every rigger should own at least once in their shadow career."
 msgstr "Un drone de combat basique que tout rigger devrait posséder au moins une fois dans sa carrière dans les ombres."
 
 #: /data/items/berlin_player_mageredridinghood.item:UIRep:name
@@ -3451,8 +3048,7 @@ msgid "Alley Mage Outfit"
 msgstr "Tenue de mage de rue"
 
 #: /data/items/berlin_player_mageredridinghood.item:UIRep:description
-msgid ""
-"Magewear for those who live on the streets. Grants +1 Willpower and +5 HP."
+msgid "Magewear for those who live on the streets. Grants +1 Willpower and +5 HP."
 msgstr "Des vêtements de mage pour ceux qui vivent dans la rue. Confère +1 en Volonté et +5 PV."
 
 #: /data/items/berlin_esp tar bomb 3.item:UIRep:name
@@ -3460,19 +3056,15 @@ msgid "Tar Bomb Lvl 3"
 msgstr "Bombe à goudron Niv. 3"
 
 #: /data/items/berlin_esp tar bomb 3.item:UIRep:description
-msgid ""
-"An area-effect Matrix attack that deals -75 IP DMG to IC and deckers, and "
-"roots them in place for 1 RND."
-msgstr "Une attaque de Matrice à zone d'effet qui inflige -75 PI de dégâts aux CI et aux deckers, et les immobilise pendant 1 tour."
+msgid "An area-effect Matrix attack that deals -75 IP DMG to IC and deckers, and roots them in place for 1 RND."
+msgstr "Une attaque de Matrice à zone d'effet qui inflige -75 PI de dégâts aux IC et aux deckers, et les immobilise pendant 1 tour."
 
 #: /data/items/berlin_obvious cyberarm 2.item:UIRep:name
 msgid "Yamatetsu Cyberarm (Alphaware)"
 msgstr "Bras cybernétique de Yamatetsu (Alphaware)"
 
 #: /data/items/berlin_obvious cyberarm 2.item:UIRep:description
-msgid ""
-"Yamatetsu's alpha cyberlimbs are flesh-friendly replacements. Adds +1 "
-"Strength and +5 HP."
+msgid "Yamatetsu's alpha cyberlimbs are flesh-friendly replacements. Adds +1 Strength and +5 HP."
 msgstr "Les cybermembres alpha de Yamatetsu sont des prothèses bien tolérées par le corps. Confèrent +1 en Force et +5 PV."
 
 #: /data/items/berlin_hellstorm barrier 5.item:UIRep:name
@@ -3480,15 +3072,11 @@ msgid "Hellstorm Barrier"
 msgstr "Barrière Hellstorm"
 
 #: /data/items/berlin_hellstorm barrier 5.item:UIRep:description
-msgid ""
-"Set 5 Heavy Cover barriers that last 3 RNDS. Anyone that enters takes -12 HP "
-"and -1 AP DMG."
+msgid "Set 5 Heavy Cover barriers that last 3 RNDS. Anyone that enters takes -12 HP and -1 AP DMG."
 msgstr "Dresse 5 barrières de Couverture lourde qui durent 3 tours. Quiconque les franchit subit -12 PV et -1 PA."
 
 #: /data/items/berlin_hellhound mid flame breath.item:UIRep:description
-msgid ""
-"A breath of fire that causes -10 HP DMG and does -4 HP DMG that last for 2 "
-"RNDS."
+msgid "A breath of fire that causes -10 HP DMG and does -4 HP DMG that last for 2 RNDS."
 msgstr "Un souffle de feu qui inflige -10 PV, puis -4 PV par tour pendant 2 tours."
 
 #: /data/items/berlin_esp tar bomb 2.item:UIRep:name
@@ -3496,19 +3084,15 @@ msgid "Tar Bomb Lvl 2"
 msgstr "Bombe à goudron Niv. 2"
 
 #: /data/items/berlin_esp tar bomb 2.item:UIRep:description
-msgid ""
-"An area-effect Matrix attack that deals -50 IP DMG to IC and deckers, and "
-"roots them in place for 1 RND."
-msgstr "Une attaque de Matrice à zone d'effet qui inflige -50 PI de dégâts aux CI et aux deckers, et les immobilise pendant 1 tour."
+msgid "An area-effect Matrix attack that deals -50 IP DMG to IC and deckers, and roots them in place for 1 RND."
+msgstr "Une attaque de Matrice à zone d'effet qui inflige -50 PI de dégâts aux IC et aux deckers, et les immobilise pendant 1 tour."
 
 #: /data/items/berlin_hellstorm barrier 4.item:UIRep:name
 msgid "Hellstorm Barrier 2"
 msgstr "Barrière Hellstorm 2"
 
 #: /data/items/berlin_hellstorm barrier 4.item:UIRep:description
-msgid ""
-"Set 4 Heavy Cover barriers that last 3 RNDS. Anyone that enters takes -10 HP "
-"and -1 AP DMG."
+msgid "Set 4 Heavy Cover barriers that last 3 RNDS. Anyone that enters takes -10 HP and -1 AP DMG."
 msgstr "Dresse 4 barrières de Couverture lourde qui durent 3 tours. Quiconque les franchit subit -10 PV et -1 PA."
 
 #: /data/items/berlin_player_riggerhawaiianshirt.item:UIRep:name
@@ -3516,9 +3100,7 @@ msgid "The Tourist Look"
 msgstr "Un air de touriste"
 
 #: /data/items/berlin_player_riggerhawaiianshirt.item:UIRep:description
-msgid ""
-"Just toss it on and head on out. Perfect for working in the shop. Grants +1 "
-"Intelligence."
+msgid "Just toss it on and head on out. Perfect for working in the shop. Grants +1 Intelligence."
 msgstr "Il suffit de l'enfiler et de sortir. Parfait pour travailler à l'atelier. Confère +1 en Intelligence."
 
 #: /data/items/berlin_hellstorm barrier 3.item:UIRep:name
@@ -3526,9 +3108,7 @@ msgid "Hellstorm Barrier 1"
 msgstr "Barrière Hellstorm 1"
 
 #: /data/items/berlin_hellstorm barrier 3.item:UIRep:description
-msgid ""
-"Set 3 Heavy Cover barriers that last 3 RNDS. Anyone that enters takes -10 HP "
-"and -1 AP DMG."
+msgid "Set 3 Heavy Cover barriers that last 3 RNDS. Anyone that enters takes -10 HP and -1 AP DMG."
 msgstr "Dresse 3 barrières de Couverture lourde qui durent 3 tours. Quiconque les franchit subit -10 PV et -1 PA."
 
 #: /data/items/berlin_pi 2 ares predator (smartlink).item:UIRep:name
@@ -3536,9 +3116,7 @@ msgid "Ares Predator (Smartlink)"
 msgstr "Ares Predator (Smartlink)"
 
 #: /data/items/berlin_pi 2 ares predator (smartlink).item:UIRep:description
-msgid ""
-"Pistol: An Ares classic considered the premier heavy pistol on the streets. "
-"Has a Smartlink system for increased accuracy."
+msgid "Pistol: An Ares classic considered the premier heavy pistol on the streets. Has a Smartlink system for increased accuracy."
 msgstr "Pistolet : un classique d'Ares considéré comme le meilleur pistolet lourd des rues. Possède un système Smartlink pour plus de précision."
 
 #: /data/items/berlin_player_outfit_tech3deck.item:UIRep:name
@@ -3546,9 +3124,7 @@ msgid "Matrix Echo"
 msgstr "Écho de la Matrice"
 
 #: /data/items/berlin_player_outfit_tech3deck.item:UIRep:description
-msgid ""
-"Keeps that pesky 'real' world at bay, while you get down to the good stuff. "
-"Grants +1 Intelligence, +1 Decking, and +1 ESP Control."
+msgid "Keeps that pesky 'real' world at bay, while you get down to the good stuff. Grants +1 Intelligence, +1 Decking, and +1 ESP Control."
 msgstr "Tient à distance ce fichu monde « réel », le temps de passer aux choses sérieuses. Confère +1 en Intelligence, +1 en Decking et +1 en Contrôle d'ESP."
 
 #: /data/items/berlin_mystic armor.item:UIRep:name
@@ -3556,9 +3132,7 @@ msgid "Mystic Armor"
 msgstr "Armure mystique"
 
 #: /data/items/berlin_mystic armor.item:UIRep:description
-msgid ""
-"Passive: The adept has +2 Armor. Active: The adept gains a further +2 Armor "
-"for 3 RNDS."
+msgid "Passive: The adept has +2 Armor. Active: The adept gains a further +2 Armor for 3 RNDS."
 msgstr "Passif : l'adepte bénéficie de +2 en Armure. Actif : il gagne +2 en Armure supplémentaires pendant 3 tours."
 
 #: /data/items/berlin_mystic armor.item:UIRep:name
@@ -3590,9 +3164,7 @@ msgid "Ares High-Explosive Grenade"
 msgstr "Grenade hautement explosive d'Ares"
 
 #: /data/items/berlin_grenade 3 (frag).item:UIRep:description
-msgid ""
-"The top of the line is Ares' military spec high-explosive grenade. Strips 1 "
-"Armor from affected targets."
+msgid "The top of the line is Ares' military spec high-explosive grenade. Strips 1 Armor from affected targets."
 msgstr "Le haut de gamme, c'est la grenade hautement explosive aux normes militaires d'Ares. Retire 1 Armure aux cibles touchées."
 
 #: /data/items/berlin_bound greater form spirit.item:UIRep:name
@@ -3600,9 +3172,7 @@ msgid "Bound Greater Form Spirit Fetish"
 msgstr "Fétiche d'esprit de Grande Forme lié"
 
 #: /data/items/berlin_bound greater form spirit.item:UIRep:description
-msgid ""
-"Summons a Greater Form Spirit with powerful spellcasting abilities. The "
-"fetish is consumed when used."
+msgid "Summons a Greater Form Spirit with powerful spellcasting abilities. The fetish is consumed when used."
 msgstr "Invoque un esprit de Grande Forme doté de puissants pouvoirs de sorcellerie. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/berlin_bound earth spirit 5.item:UIRep:name
@@ -3637,8 +3207,7 @@ msgstr "Marquer la cible ++"
 msgid "Marks enemy, causing them to become easier to hit. Enemy loses 2 Armor."
 msgstr "Marque l'ennemi, le rendant plus facile à toucher. L'ennemi perd 2 Armure."
 
-#: /data/abilities/decker mark target 3 (armor strip).ab:UIRep:name
-#: /data/abilities/designate target.ab:UIRep:name
+#: /data/abilities/decker mark target 3 (armor strip).ab:UIRep:name /data/abilities/designate target.ab:UIRep:name
 msgid "Marked Target"
 msgstr "Cible marquée"
 
@@ -3662,15 +3231,12 @@ msgstr "Brûlure de sang I"
 msgid "An ancient blood magic that also does ongoing -3 HP for 2 RNDs."
 msgstr "Une magie du sang ancienne qui inflige aussi -3 PV continus pendant 2 tours."
 
-#: /data/items/berlin_spell blood burn 1.item:UIRep:name
-#: /data/items/berlin_fist 3 cestus.item:UIRep:name
+#: /data/items/berlin_spell blood burn 1.item:UIRep:name /data/items/berlin_fist 3 cestus.item:UIRep:name
 msgid "Bleeding: HP -3 per RND"
 msgstr "Saignement : PV -3 par tour"
 
 #: /data/abilities/activate auto-injector (bliss).ab:UIRep:description
-msgid ""
-"The drug Bliss is pumped into the bloodstream. Incoming DMG reduced by 3 and "
-"Strength reduced by 1 for 4 RNDS of combat."
+msgid "The drug Bliss is pumped into the bloodstream. Incoming DMG reduced by 3 and Strength reduced by 1 for 4 RNDS of combat."
 msgstr "La drogue Bliss est injectée dans la circulation sanguine. Dégâts subis réduits de 3 et Force réduite de 1 pendant 4 tours de combat."
 
 #: /data/items/berlin_player_outfit_combat2rangeddodge.item:UIRep:name
@@ -3678,9 +3244,7 @@ msgid "SecureTech Ultra Vest"
 msgstr "Gilet Ultra SecureTech"
 
 #: /data/items/berlin_player_outfit_combat2rangeddodge.item:UIRep:description
-msgid ""
-"Protective Kevlar vest of lightweight material. Provides excellent mobility "
-"and protection. Grants +1 Quickness and +1 Dodge."
+msgid "Protective Kevlar vest of lightweight material. Provides excellent mobility and protection. Grants +1 Quickness and +1 Dodge."
 msgstr "Un gilet protecteur en Kevlar et matériaux légers. Offre une excellente mobilité et protection. Confère +1 en Rapidité et +1 en Esquive."
 
 #: /data/items/berlin_bound earth spirit 4.item:UIRep:name
@@ -3699,8 +3263,7 @@ msgstr "Lance-flammes"
 msgid "Direct fire attack with a fire trail"
 msgstr "Attaque de feu directe avec un sillage de flammes"
 
-#: /data/chars/aaa_superhero.ch_inst:CharacterInstance:char_name
-#: /data/chars/aaa_superheroadept.ch_inst:CharacterInstance:char_name
+#: /data/chars/aaa_superhero.ch_inst:CharacterInstance:char_name /data/chars/aaa_superheroadept.ch_inst:CharacterInstance:char_name
 msgid "Superhero"
 msgstr "Superhéros"
 
@@ -3717,9 +3280,7 @@ msgid "Enhanced Articulation"
 msgstr "Articulation améliorée"
 
 #: /data/items/enhanced articulation.item:UIRep:description
-msgid ""
-"Bioware. Coats and lubricates joint surfaces of the legs to provide extreme "
-"fluidity of motion. +1 Dodge, +1 Quickness."
+msgid "Bioware. Coats and lubricates joint surfaces of the legs to provide extreme fluidity of motion. +1 Dodge, +1 Quickness."
 msgstr "Bioware. Enduit et lubrifie les surfaces articulaires des jambes pour une fluidité de mouvement extrême. +1 Esquive, +1 Rapidité."
 
 #: /data/items/berlin_spell blood burn 2.item:UIRep:name
@@ -3739,9 +3300,7 @@ msgid "Light Security Armor"
 msgstr "Armure de sécurité légère"
 
 #: /data/items/berlin_player_outfit_combat2tank.item:UIRep:description
-msgid ""
-"Integrated full-body protective armor. Styled for intimidation and "
-"protection. Used by security forces worldwide. Grants +10 HP."
+msgid "Integrated full-body protective armor. Styled for intimidation and protection. Used by security forces worldwide. Grants +10 HP."
 msgstr "Une armure corporelle intégrée. Conçue pour intimider et protéger. Utilisée par les forces de sécurité du monde entier. Confère +10 PV."
 
 #: /data/chars/creature_lv1_feralghoul.ch_inst:CharacterInstance:char_name
@@ -3752,8 +3311,7 @@ msgstr "Goule sauvage"
 msgid "Pistol: A cheap, common pistol. Mass-produced to keep the cost minimal."
 msgstr "Pistolet : un pistolet bon marché et courant. Produit en masse pour limiter les coûts."
 
-#: /data/items/berlin_esp explode 3.item:UIRep:name 2.item:UIRep:name
-#: 1.item:UIRep:name
+#: /data/items/berlin_esp explode 3.item:UIRep:name 2.item:UIRep:name 1.item:UIRep:name
 msgid "Bomb"
 msgstr "Bombe"
 
@@ -3761,8 +3319,7 @@ msgstr "Bombe"
 msgid "Explodes self. Does -150 IP DMG and on-going -25 IP DMG."
 msgstr "Explose. Inflige -150 PI et -25 PI continus."
 
-#: /data/items/berlin_esp explode 3.item:UIRep:name 2.item:UIRep:name
-#: 1.item:UIRep:name
+#: /data/items/berlin_esp explode 3.item:UIRep:name 2.item:UIRep:name 1.item:UIRep:name
 msgid "Data Burn: IP -25 per RND"
 msgstr "Destruction de données : PI -25 par tour"
 
@@ -3775,17 +3332,14 @@ msgid "Cestus"
 msgstr "Ceste"
 
 #: /data/items/berlin_fist 3 cestus.item:UIRep:description
-msgid ""
-"Unarmed: Causes heavy bleeding to target on impact, with DMG of your "
-"Strength + 3. May do AP DMG on critical hits."
+msgid "Unarmed: Causes heavy bleeding to target on impact, with DMG of your Strength + 3. May do AP DMG on critical hits."
 msgstr "Mains nues : cause des saignements importants à la cible à l'impact, avec des dégâts égaux à votre Force + 3. Peut infliger des dégâts PA sur les coups critiques."
 
 #: /data/items/berlin_esp explode 1.item:UIRep:description
 msgid "Explodes self. Does -75 IP DMG and on-going -25 IP DMG."
 msgstr "Explose. Inflige -75 PI et -25 PI continus."
 
-#: /data/items/berlin_knight errant soldier.item:UIRep:name soldier
-#: disguise.item:UIRep:name
+#: /data/items/berlin_knight errant soldier.item:UIRep:name soldier disguise.item:UIRep:name
 msgid "Knight Errant Soldier"
 msgstr "Soldat Knight Errant"
 
@@ -3805,8 +3359,7 @@ msgstr "Boule de feu I"
 msgid "A fiery explosion that also does ongoing -10 HP for 1 RND."
 msgstr "Une explosion de flammes qui inflige aussi -10 PV continus pendant 1 tour."
 
-#: /data/items/berlin_spell fireball 1.item:UIRep:name 3.item:UIRep:name
-#: 2.item:UIRep:name
+#: /data/items/berlin_spell fireball 1.item:UIRep:name 3.item:UIRep:name 2.item:UIRep:name
 msgid "On Fire: HP -10 per RND"
 msgstr "En feu : PV -10 par tour"
 
@@ -3815,57 +3368,47 @@ msgid "Wolfhound"
 msgstr "Wolfhound"
 
 #: /data/items/berlin_dronesupports_wolfhound.item:UIRep:description
-msgid ""
-"The best support drone in the biz. It will drop a grenade or medkit and even "
-"fight."
-msgstr "Le meilleur drone de soutien du métier. Il larguera une grenade ou un médiKit, et ira même au combat."
+msgid "The best support drone in the biz. It will drop a grenade or medkit and even fight."
+msgstr "Le meilleur drone de soutien du métier. Il larguera une grenade ou un medkit, et ira même au combat."
 
 #: /data/items/berlin_cyberdecksony.item:UIRep:name
 msgid "Sony CTY-360"
 msgstr "Sony CTY-360"
 
 #: /data/items/berlin_cyberdecksony.item:UIRep:description
-msgid ""
-"The first deck made for shadowrunners. Simple, street ready, and nearly "
-"indestructible."
+msgid "The first deck made for shadowrunners. Simple, street ready, and nearly indestructible."
 msgstr "Le premier deck conçu pour les shadowrunners. Simple, prêt pour la rue et quasi indestructible."
 
 #: /data/items/berlin_pr firewall 3.item:UIRep:name
 msgid "Firewall Lvl 3"
-msgstr "Mur de feu Niv. 3"
+msgstr "Pare-feu Niv. 3"
 
 #: /data/items/berlin_pr firewall 3.item:UIRep:description
-msgid ""
-"Conjures five squares of firewall that cause -50 IP when moving through it."
-msgstr "Dresse un mur de feu sur 5 cases qui inflige -50 PI à quiconque le franchit."
+msgid "Conjures five squares of firewall that cause -50 IP when moving through it."
+msgstr "Dresse un pare-feu sur 5 cases qui inflige -50 PI à quiconque le franchit."
 
 #: /data/items/berlin_pi 3 ruger super warhawk.item:UIRep:name
 msgid "Ruger Super Warhawk"
 msgstr "Ruger Super Warhawk"
 
 #: /data/items/berlin_pi 3 ruger super warhawk.item:UIRep:description
-msgid ""
-"Pistol: A modern revolver that sacrifices ammo capacity and combat options "
-"in exchange for massive stopping power."
+msgid "Pistol: A modern revolver that sacrifices ammo capacity and combat options in exchange for massive stopping power."
 msgstr "Pistolet : un revolver moderne qui sacrifie la capacité de munitions et les options de combat en échange d'un pouvoir d'arrêt massif."
 
 #: /data/items/berlin_pr firewall 2.item:UIRep:name
 msgid "Firewall Lvl 2"
-msgstr "Mur de feu Niv. 2"
+msgstr "Pare-feu Niv. 2"
 
 #: /data/items/berlin_pr firewall 2.item:UIRep:description
-msgid ""
-"Creates five squares of firewall that cause -25 IP when moving through it."
-msgstr "Dresse un mur de feu sur 5 cases qui inflige -25 PI à quiconque le franchit."
+msgid "Creates five squares of firewall that cause -25 IP when moving through it."
+msgstr "Dresse un pare-feu sur 5 cases qui inflige -25 PI à quiconque le franchit."
 
 #: /data/items/berlin_pi 2 cavalier deputy (smartlink).item:UIRep:name
 msgid "Cavalier Deputy (Smartlink)"
 msgstr "Cavalier Deputy (Smartlink)"
 
 #: /data/items/berlin_pi 2 cavalier deputy (smartlink).item:UIRep:description
-msgid ""
-"Pistol: An old-school revolver with more damage but fewer combat options. "
-"Includes a Smartlink, which reduces range penalties."
+msgid "Pistol: An old-school revolver with more damage but fewer combat options. Includes a Smartlink, which reduces range penalties."
 msgstr "Pistolet : un revolver à l'ancienne avec plus de dégâts mais moins d'options de combat. Inclut un Smartlink, qui réduit les malus de portée."
 
 #: /data/items/berlin_spell confusion.item:UIRep:name
@@ -3885,26 +3428,22 @@ msgid "Fuchi VirtuaX"
 msgstr "Fuchi VirtuaX"
 
 #: /data/items/berlin_cyberdeckvirtuax.item:UIRep:description
-msgid ""
-"Fuchi created the VirtuaX for employees. Now deckers love to use it against "
-"them."
+msgid "Fuchi created the VirtuaX for employees. Now deckers love to use it against them."
 msgstr "Fuchi a créé le VirtuaX pour ses employés. Désormais, les deckers adorent l'utiliser contre eux."
 
 #: /data/items/berlin_pr firewall 1.item:UIRep:name
 msgid "Firewall Lvl 1"
-msgstr "Mur de feu Niv. 1"
+msgstr "Pare-feu Niv. 1"
 
 #: /data/items/berlin_pr firewall 1.item:UIRep:description
-msgid ""
-"Creates four squares of firewall that cause -25 IP when moving through it."
-msgstr "Dresse un mur de feu sur 4 cases qui inflige -25 PI à quiconque le franchit."
+msgid "Creates four squares of firewall that cause -25 IP when moving through it."
+msgstr "Dresse un pare-feu sur 4 cases qui inflige -25 PI à quiconque le franchit."
 
 #: /data/items/berlin_spell fireball 3.item:UIRep:name
 msgid "Fireball III"
 msgstr "Boule de feu III"
 
-#: /data/items/berlin_spell fireball 3.item:UIRep:description
-#: 2.item:UIRep:description
+#: /data/items/berlin_spell fireball 3.item:UIRep:description 2.item:UIRep:description
 msgid "A fiery explosion that also does ongoing -10 HP for 2 RNDS."
 msgstr "Une explosion ardente qui inflige aussi -10 PV continus pendant 2 tours."
 
@@ -3912,10 +3451,8 @@ msgstr "Une explosion ardente qui inflige aussi -10 PV continus pendant 2 tours.
 msgid "Fireball II"
 msgstr "Boule de feu II"
 
-#: /data/abilities/shoot (minigun burst).ab:UIRep:description burst)
-#: audranintro.ab:UIRep:description
-msgid ""
-"Two attacks in one action that increases chance of critical. Uses 5 bullets."
+#: /data/abilities/shoot (minigun burst).ab:UIRep:description burst) audranintro.ab:UIRep:description
+msgid "Two attacks in one action that increases chance of critical. Uses 5 bullets."
 msgstr "Deux attaques en une action qui augmentent les chances de coup critique. Utilise 5 balles."
 
 #: /data/items/berlin_player_outfit_combat25melee.item:UIRep:name
@@ -3923,9 +3460,7 @@ msgid "Armored Vest with Plates"
 msgstr "Gilet pare-balles à plaques"
 
 #: /data/items/berlin_player_outfit_combat25melee.item:UIRep:description
-msgid ""
-"Protective Kevlar vest with armored plate inserts. Adds weight but keeps the "
-"arms free for combat. Grants +1 Close Combat and +5 HP."
+msgid "Protective Kevlar vest with armored plate inserts. Adds weight but keeps the arms free for combat. Grants +1 Close Combat and +5 HP."
 msgstr "Un gilet protecteur en Kevlar avec inserts de plaques blindées. Ajoute du poids mais garde les bras libres pour le combat. Confère +1 en Combat rapproché et +5 PV."
 
 #: /data/abilities/dc steady shot (sniper).ab:UIRep:name
@@ -3941,9 +3476,7 @@ msgid "Kunai Ninja Suit"
 msgstr "Costume ninja avec kunai"
 
 #: /data/items/berlin_player_adeptkunai.item:UIRep:description
-msgid ""
-"A Renraku-made suit that is a street favorite. Grants +1 Throwing Weapons "
-"and +1 Movement."
+msgid "A Renraku-made suit that is a street favorite. Grants +1 Throwing Weapons and +1 Movement."
 msgstr "Une combinaison de Renraku qui fait fureur dans la rue. Confère +1 en Armes de lancer et +1 en Mouvement."
 
 #: /data/items/berlin_esp kamikaze.item:UIRep:name
@@ -3987,9 +3520,7 @@ msgid "Heckler & Koch HK227 (Smartlink)"
 msgstr "Heckler & Koch HK227 (Smartlink)"
 
 #: /data/items/berlin_smg 3 hk hk227 (smartlink).item:UIRep:description
-msgid ""
-"SMG: The high-end submachine gun that serves both security and "
-"shadowrunners, with an integral Smartlink."
+msgid "SMG: The high-end submachine gun that serves both security and shadowrunners, with an integral Smartlink."
 msgstr "SMG : la mitraillette haut de gamme qui sert autant la sécurité que les shadowrunners, avec un Smartlink intégré."
 
 #: /data/items/berlin_mg 2 vindicator.item:UIRep:name
@@ -4005,9 +3536,7 @@ msgid "Punching Dagger"
 msgstr "Poignard de poing"
 
 #: /data/items/berlin_fist 2 punching dagger.item:UIRep:description
-msgid ""
-"Unarmed: Causes moderate bleeding to target on impact, with DMG of your "
-"Strength + 2. May do AP DMG on critical hits."
+msgid "Unarmed: Causes moderate bleeding to target on impact, with DMG of your Strength + 2. May do AP DMG on critical hits."
 msgstr "Mains nues : cause des saignements modérés à la cible à l'impact, avec des dégâts égaux à votre Force + 2. Peut infliger des dégâts PA sur les coups critiques."
 
 #: /data/items/berlin_fist 2 punching dagger.item:UIRep:name
@@ -4035,9 +3564,7 @@ msgid "Dragon's Breath Round"
 msgstr "Munition souffle du dragon"
 
 #: /data/abilities/shoot (shotgun inferno).ab:UIRep:description
-msgid ""
-"-5% accuracy. Target is ignited and takes 4 ongoing DMG for 2 RNDs. Strips 1 "
-"Armor from the target. Cannot hit adjacent targets."
+msgid "-5% accuracy. Target is ignited and takes 4 ongoing DMG for 2 RNDs. Strips 1 Armor from the target. Cannot hit adjacent targets."
 msgstr "-5 % de précision. La cible s'enflamme et subit 4 dégâts continus pendant 2 tours. Retire 1 Armure à la cible. Ne peut pas toucher les cibles adjacentes."
 
 #: /data/items/berlin_tb 1 knife.item:UIRep:name
@@ -4049,9 +3576,7 @@ msgid "Low tech opens up so many possibilities."
 msgstr "Le low-tech ouvre tant de possibilités."
 
 #: /data/items/berlin_sword 1 machete.item:UIRep:description
-msgid ""
-"Melee: Basically, a sharp piece of metal with a handle. May do AP DMG on a "
-"critical hit."
+msgid "Melee: Basically, a sharp piece of metal with a handle. May do AP DMG on a critical hit."
 msgstr "Mêlée : en gros, un morceau de métal aiguisé avec un manche. Peut infliger des dégâts PA sur les coups critiques."
 
 #: /data/items/berlin_grenade 2 (frag).item:UIRep:name
@@ -4067,20 +3592,16 @@ msgid "Mana Fist"
 msgstr "Poing de mana"
 
 #: /data/items/berlin_mana fist.item:UIRep:description
-msgid ""
-"A powerful magical 'punch' that pierces up to 4 Armor. Shares a cooldown "
-"with other Mana Fist spells."
-msgstr "Un « coup de poing » magique puissant qui perce jusqu'à 4 points d'Armure. Partage un cooldown avec les autres sorts de Poing de mana."
+msgid "A powerful magical 'punch' that pierces up to 4 Armor. Shares a cooldown with other Mana Fist spells."
+msgstr "Un « coup de poing » magique puissant qui perce jusqu'à 4 points d'Armure. Partage un temps de recharge avec les autres sorts de Poing de mana."
 
 #: /data/items/berlin_magic resistance 3.item:UIRep:name
 msgid "Martial Defense II"
 msgstr "Défense martiale II"
 
 #: /data/items/berlin_magic resistance 3.item:UIRep:description
-msgid ""
-"Active: The adept gains a Medium Cover bonus against incoming attacks for 4 "
-"RNDs Cooldown: 6"
-msgstr "Actif : l'adepte gagne un bonus de Couverture moyenne contre les attaques subies pendant 4 tours. Cooldown : 6"
+msgid "Active: The adept gains a Medium Cover bonus against incoming attacks for 4 RNDs Cooldown: 6"
+msgstr "Actif : l'adepte gagne un bonus de Couverture moyenne contre les attaques subies pendant 4 tours. Recharge : 6"
 
 #: /data/items/berlin_magic resistance 3.item:UIRep:name
 msgid "Defense: Medium Cover"
@@ -4090,11 +3611,8 @@ msgstr "Défense : Couverture moyenne"
 msgid "Browning Max-Power (Smartlink)"
 msgstr "Browning Max-Power (Smartlink)"
 
-#: /data/items/berlin_pi 2 browning max-power
-#: (smartlink).item:UIRep:description
-msgid ""
-"Pistol: A powerful heavy pistol and primary rival to the Ares Predator. "
-"Includes a Smartlink to increase accuracy."
+#: /data/items/berlin_pi 2 browning max-power (smartlink).item:UIRep:description
+msgid "Pistol: A powerful heavy pistol and primary rival to the Ares Predator. Includes a Smartlink to increase accuracy."
 msgstr "Pistolet : un pistolet lourd puissant, le rival principal de l'Ares Predator. Inclut un Smartlink pour augmenter la précision."
 
 #: /data/items/berlin_player_outfit_magic2.item:UIRep:name
@@ -4102,9 +3620,7 @@ msgid "Traditional Mage Robes"
 msgstr "Robes de mage traditionnelles"
 
 #: /data/items/berlin_player_outfit_magic2.item:UIRep:description
-msgid ""
-"Robes to enhance magical abilities, but with limited physical protection. "
-"Grants +1 Willpower and +1 Charisma."
+msgid "Robes to enhance magical abilities, but with limited physical protection. Grants +1 Willpower and +1 Charisma."
 msgstr "Des robes qui amplifient les capacités magiques, mais avec une protection physique limitée. Confèrent +1 en Volonté et +1 en Charisme."
 
 #: /data/items/berlin_pr erosion 3.item:UIRep:name
@@ -4112,12 +3628,10 @@ msgid "Erosion Lvl 3"
 msgstr "Érosion Niv. 3"
 
 #: /data/items/berlin_pr erosion 3.item:UIRep:description
-msgid ""
-"Erodes integrity points of IC. Does -100 IP, with ongoing -25 IP for 2 RNDS."
-msgstr "Érode les points d'intégrité des CI. Inflige -100 PI et -25 PI continus pendant 2 tours."
+msgid "Erodes integrity points of IC. Does -100 IP, with ongoing -25 IP for 2 RNDS."
+msgstr "Érode les points d'intégrité des IC. Inflige -100 PI et -25 PI continus pendant 2 tours."
 
-#: /data/items/berlin_pr erosion 3.item:UIRep:name 2.item:UIRep:name
-#: 1.item:UIRep:name
+#: /data/items/berlin_pr erosion 3.item:UIRep:name 2.item:UIRep:name 1.item:UIRep:name
 msgid "Erosion: IP -25 per RND"
 msgstr "Érosion : PI -25 par tour"
 
@@ -4126,10 +3640,8 @@ msgid "Martial Defense I"
 msgstr "Défense martiale I"
 
 #: /data/items/berlin_magic resistance 2.item:UIRep:description
-msgid ""
-"Active: The adept gains a Light Cover bonus against incoming attacks for 4 "
-"RNDs. Cooldown: 6"
-msgstr "Actif : l'adepte gagne un bonus de Couverture légère contre les attaques subies pendant 4 tours. Cooldown : 6"
+msgid "Active: The adept gains a Light Cover bonus against incoming attacks for 4 RNDs. Cooldown: 6"
+msgstr "Actif : l'adepte gagne un bonus de Couverture légère contre les attaques subies pendant 4 tours. Recharge : 6"
 
 #: /data/items/berlin_magic resistance 2.item:UIRep:name
 msgid "Defense: Light Cover"
@@ -4148,9 +3660,7 @@ msgid "Apprentice's Outfit"
 msgstr "Tenue d'apprenti"
 
 #: /data/items/berlin_player_outfit_magic1.item:UIRep:description
-msgid ""
-"Often provided to apprentice magic users by their mentors as a reward. "
-"Grants +1 Willpower and +1 Charisma."
+msgid "Often provided to apprentice magic users by their mentors as a reward. Grants +1 Willpower and +1 Charisma."
 msgstr "Souvent offerte à l'apprenti mage par son mentor en guise de récompense. Confère +1 en Volonté et +1 en Charisme."
 
 #: /data/items/berlin_pr erosion 2.item:UIRep:name
@@ -4158,9 +3668,8 @@ msgid "Erosion Lvl 2"
 msgstr "Érosion Niv. 2"
 
 #: /data/items/berlin_pr erosion 2.item:UIRep:description
-msgid ""
-"Erodes integrity points of IC. Does -75 IP, with ongoing -25 IP for 2 RNDS."
-msgstr "Érode les points d'intégrité des CI. Inflige -75 PI et -25 PI continus pendant 2 tours."
+msgid "Erodes integrity points of IC. Does -75 IP, with ongoing -25 IP for 2 RNDS."
+msgstr "Érode les points d'intégrité des IC. Inflige -75 PI et -25 PI continus pendant 2 tours."
 
 #: /data/items/berlin_ar 2 hk g12a3z.item:UIRep:description
 msgid "Rifle: Smaller than most assault rifles, yet just as deadly."
@@ -4179,9 +3688,7 @@ msgid "Fairlight Excalibur"
 msgstr "Fairlight Excalibur"
 
 #: /data/items/berlin_cyberdeckexcalibur.item:UIRep:description
-msgid ""
-"The deck that every decker dreams of owning. It's the Holy Grail of "
-"cyberdecks."
+msgid "The deck that every decker dreams of owning. It's the Holy Grail of cyberdecks."
 msgstr "Le deck dont tout decker rêve. C'est le Saint Graal des cyberdecks."
 
 #: /data/abilities/designate target.ab:UIRep:name
@@ -4197,18 +3704,15 @@ msgid "Erosion Lvl 1"
 msgstr "Érosion Niv. 1"
 
 #: /data/items/berlin_pr erosion 1.item:UIRep:description
-msgid ""
-"Erodes integrity points of IC. Does -50 IP, with ongoing -25 IP for 2 RNDS."
-msgstr "Érode les points d'intégrité des CI. Inflige -50 PI et -25 PI continus pendant 2 tours."
+msgid "Erodes integrity points of IC. Does -50 IP, with ongoing -25 IP for 2 RNDS."
+msgstr "Érode les points d'intégrité des IC. Inflige -50 PI et -25 PI continus pendant 2 tours."
 
 #: /data/items/berlin_pi 2 remington roomsweeper.item:UIRep:name
 msgid "Remington Roomsweeper"
 msgstr "Remington Roomsweeper"
 
 #: /data/items/berlin_pi 2 remington roomsweeper.item:UIRep:description
-msgid ""
-"Pistol: A Remington favorite. Shotgun punch and spread in a heavy-pistol-"
-"sized package. Short range but wide spread."
+msgid "Pistol: A Remington favorite. Shotgun punch and spread in a heavy-pistol-sized package. Short range but wide spread."
 msgstr "Pistolet : un favori de Remington. Le punch et la dispersion d'un fusil à pompe dans un format pistolet lourd. Portée courte mais large dispersion."
 
 #: /data/items/berlin_synthetic cyberskull.item:UIRep:name
@@ -4216,9 +3720,7 @@ msgid "Cyberskull (Synthetic)"
 msgstr "Crâne cybernétique (synthétique)"
 
 #: /data/items/berlin_synthetic cyberskull.item:UIRep:description
-msgid ""
-"This complete replacement for a user's skull grants added protection. Adds "
-"+1 Armor."
+msgid "This complete replacement for a user's skull grants added protection. Adds +1 Armor."
 msgstr "Ce remplacement complet du crâne de l'utilisateur offre une protection accrue. Confère +1 en Armure."
 
 #: /data/items/berlin_player_riggertoolbelt.item:UIRep:name
@@ -4226,9 +3728,7 @@ msgid "The Mechanic"
 msgstr "Le Mécanicien"
 
 #: /data/items/berlin_player_riggertoolbelt.item:UIRep:description
-msgid ""
-"When the most important thing is drones. Grants +1 Drone Control and +1 "
-"Drone Combat."
+msgid "When the most important thing is drones. Grants +1 Drone Control and +1 Drone Combat."
 msgstr "Quand le plus important, ce sont les drones. Confère +1 en Contrôle de Drone et +1 en Combat de Drone."
 
 #: /data/items/berlin_smg 3 hk hk227.item:UIRep:name
@@ -4236,8 +3736,7 @@ msgid "Heckler & Koch HK227"
 msgstr "Heckler & Koch HK227"
 
 #: /data/items/berlin_smg 3 hk hk227.item:UIRep:description
-msgid ""
-"SMG: The high-end submachine gun that serves both security and shadowrunners."
+msgid "SMG: The high-end submachine gun that serves both security and shadowrunners."
 msgstr "SMG : la mitraillette haut de gamme qui sert autant la sécurité que les shadowrunners."
 
 #: /data/items/berlin_smg 3 sck model 100 (smartlink).item:UIRep:name
@@ -4245,9 +3744,7 @@ msgid "SCK Model 100 (Smartlink)"
 msgstr "SCK Model 100 (Smartlink)"
 
 #: /data/items/berlin_smg 3 sck model 100 (smartlink).item:UIRep:description
-msgid ""
-"SMG: The submachine gun made famous by the Renraku Red Samurai. Includes an "
-"integral Smartlink system."
+msgid "SMG: The submachine gun made famous by the Renraku Red Samurai. Includes an integral Smartlink system."
 msgstr "SMG : La mitraillette rendue célèbre par le Renraku Red Samurai. Comprend un système Smartlink intégré."
 
 #: /data/items/berlin_player_outfit_combat2melee.item:UIRep:name
@@ -4255,9 +3752,7 @@ msgid "Armor Jacket"
 msgstr "Veste blindée"
 
 #: /data/items/berlin_player_outfit_combat2melee.item:UIRep:description
-msgid ""
-"Available in a wide range of styles. Provides good protection discreetly. "
-"Grants +1 Strength and +5 HP."
+msgid "Available in a wide range of styles. Provides good protection discreetly. Grants +1 Strength and +5 HP."
 msgstr "Disponible dans une large gamme de styles. Offre une bonne protection, discrètement. Confère +1 en Force et +5 PV."
 
 #: /data/items/berlin_sh 2 remington 990 (smartlink).item:UIRep:name
@@ -4265,9 +3760,7 @@ msgid "Remington 990 (Smartlink)"
 msgstr "Remington 990 (Smartlink)"
 
 #: /data/items/berlin_sh 2 remington 990 (smartlink).item:UIRep:description
-msgid ""
-"Shotgun: A shotgun seemingly made for shadowrunners, with an integral "
-"Smartlink system."
+msgid "Shotgun: A shotgun seemingly made for shadowrunners, with an integral Smartlink system."
 msgstr "Fusil à pompe : un fusil à pompe qui semble fait pour les shadowrunners, avec un système Smartlink intégré."
 
 #: /data/abilities/shoot (glory chainshot).ab:UIRep:name
@@ -4275,19 +3768,15 @@ msgid "Hail of Bullets"
 msgstr "Pluie de balles"
 
 #: /data/abilities/shoot (glory chainshot).ab:UIRep:description
-msgid ""
-"Target up to 4 enemies and then open fire on all of them. -5% Accuracy. Must "
-"have at least three targets. Cooldown: 5"
-msgstr "Visez jusqu'à 4 ennemis puis ouvrez le feu sur tous. -5 % de précision. Au moins trois cibles sont nécessaires. Cooldown : 5"
+msgid "Target up to 4 enemies and then open fire on all of them. -5% Accuracy. Must have at least three targets. Cooldown: 5"
+msgstr "Visez jusqu'à 4 ennemis puis ouvrez le feu sur tous. -5 % de précision. Au moins trois cibles sont nécessaires. Recharge : 5"
 
 #: /data/items/berlin_sr 2 walther ma-2100.item:UIRep:name
 msgid "Walther MA-2100"
 msgstr "Walther MA-2100"
 
 #: /data/items/berlin_sr 2 walther ma-2100.item:UIRep:description
-msgid ""
-"Rifle: The official sniper rifle of the CSA, effective at long range. "
-"Pierces up to 1 Armor."
+msgid "Rifle: The official sniper rifle of the CSA, effective at long range. Pierces up to 1 Armor."
 msgstr "Fusil : le fusil de sniper officiel de la CSA, efficace à longue portée. Perce jusqu'à 1 point d'Armure."
 
 #: /data/items/berlin_spell quiet bomb 1.item:UIRep:name
@@ -4295,9 +3784,7 @@ msgid "Quiet Bomb"
 msgstr "Bombe silencieuse"
 
 #: /data/items/berlin_spell quiet bomb 1.item:UIRep:description
-msgid ""
-"An area effect spell that reduces any sound made in it to 0. Lasts for 4 "
-"RNDS."
+msgid "An area effect spell that reduces any sound made in it to 0. Lasts for 4 RNDS."
 msgstr "Un sort de zone qui absorbe entièrement tous les sons produits alentour. Son effet dure 4 tours."
 
 #: /data/chars/spiritgreaterform.ch_inst:CharacterInstance:char_name
@@ -4313,9 +3800,7 @@ msgid "Dragonslayer Idol"
 msgstr "Idole du Tueur de dragons"
 
 #: /data/items/berlin_idoldragonslayer.item:UIRep:description
-msgid ""
-"The power of the Dragonslayer aids all friends within a three-tile range, "
-"with Incoming DMG reduced by 3. Lasts 3 RNDS."
+msgid "The power of the Dragonslayer aids all friends within a three-tile range, with Incoming DMG reduced by 3. Lasts 3 RNDS."
 msgstr "La puissance du Tueur de dragons aide tous les alliés dans un rayon de trois cases, avec des dégâts subis réduits de 3. Dure 3 tours."
 
 #: /data/items/berlin_idoldragonslayer.item:UIRep:name
@@ -4327,10 +3812,8 @@ msgid "Armor I"
 msgstr "Armure I"
 
 #: /data/items/berlin_spell armor 1.item:UIRep:description
-msgid ""
-"Target gains +2 Armor, up to the maximum Armor of 10. Lasts until combat "
-"ends. Shares a cooldown with other Armor spells."
-msgstr "La cible gagne +2 en Armure, dans la limite maximale de 10. Dure jusqu'à la fin du combat. Partage un cooldown avec les autres sorts d'Armure."
+msgid "Target gains +2 Armor, up to the maximum Armor of 10. Lasts until combat ends. Shares a cooldown with other Armor spells."
+msgstr "La cible gagne +2 en Armure, dans la limite maximale de 10. Dure jusqu'à la fin du combat. Partage un temps de recharge avec les autres sorts d'Armure."
 
 #: /data/items/berlin_spell armor 1.item:UIRep:name 2.item:UIRep:name
 msgid "Protected: Armor +2"
@@ -4341,8 +3824,7 @@ msgid "Degrade Lvl 3"
 msgstr "Dégradation Niv. 3"
 
 #: /data/items/berlin_pr degrade 3.item:UIRep:description
-msgid ""
-"Hostile target will take 75 additional DMG from incoming attacks for 3 RNDS."
+msgid "Hostile target will take 75 additional DMG from incoming attacks for 3 RNDS."
 msgstr "La cible ennemie subit 75 dégâts supplémentaires par attaque reçue pendant 3 tours."
 
 #: /data/items/berlin_pr degrade 3.item:UIRep:name
@@ -4362,8 +3844,7 @@ msgid "Degrade Lvl 2"
 msgstr "Dégradation Niv. 2"
 
 #: /data/items/berlin_pr degrade 2.item:UIRep:description
-msgid ""
-"Hostile target will take 50 additional DMG from incoming attacks for 3 RNDS."
+msgid "Hostile target will take 50 additional DMG from incoming attacks for 3 RNDS."
 msgstr "La cible ennemie subit 50 dégâts supplémentaires par attaque reçue pendant 3 tours."
 
 #: /data/items/berlin_pr degrade 2.item:UIRep:name
@@ -4375,8 +3856,7 @@ msgid "Steel Lynx"
 msgstr "Steel Lynx"
 
 #: /data/items/berlin_droneattacka_steellynx.item:UIRep:description
-msgid ""
-"Offers ground-based firepower. 'It's like having another runner on the team.'"
+msgid "Offers ground-based firepower. 'It's like having another runner on the team.'"
 msgstr "Offre une puissance de feu au sol. « C'est comme avoir un autre runner dans l'équipe. »"
 
 #: /data/items/berlin_obvious cyberarm reloader.item:UIRep:name
@@ -4392,9 +3872,7 @@ msgid "Enfield AS-7 (Smartlink)"
 msgstr "Enfield AS-7 (Smartlink)"
 
 #: /data/items/berlin_sh 3 enfield as-7 (smartlink).item:UIRep:description
-msgid ""
-"Shotgun: An assault shotgun that has a burst fire option, with an integral "
-"Smartlink system."
+msgid "Shotgun: An assault shotgun that has a burst fire option, with an integral Smartlink system."
 msgstr "Fusil à pompe : un fusil à pompe d'assaut avec une option de tir en salve, avec un système Smartlink intégré."
 
 #: /data/items/berlin_grenade 1 (frag).item:UIRep:name
@@ -4410,10 +3888,8 @@ msgid "Armor III"
 msgstr "Armure III"
 
 #: /data/items/berlin_spell armor 3.item:UIRep:description
-msgid ""
-"Target gains +6 Armor, up to the maximum Armor of 10. Lasts until combat "
-"ends. Shares a cooldown with other Armor spells."
-msgstr "La cible gagne +6 en Armure, dans la limite maximale de 10. Dure jusqu'à la fin du combat. Partage un cooldown avec les autres sorts d'Armure."
+msgid "Target gains +6 Armor, up to the maximum Armor of 10. Lasts until combat ends. Shares a cooldown with other Armor spells."
+msgstr "La cible gagne +6 en Armure, dans la limite maximale de 10. Dure jusqu'à la fin du combat. Partage un temps de recharge avec les autres sorts d'Armure."
 
 #: /data/items/berlin_spell armor 3.item:UIRep:name
 msgid "Protected: Armor +3"
@@ -4436,8 +3912,7 @@ msgid "Degrade Lvl 1"
 msgstr "Dégradation Niv. 1"
 
 #: /data/items/berlin_pr degrade 1.item:UIRep:description
-msgid ""
-"Hostile target will take 25 additional DMG from incoming attacks for 3 RNDS."
+msgid "Hostile target will take 25 additional DMG from incoming attacks for 3 RNDS."
 msgstr "La cible ennemie subit 25 dégâts supplémentaires par attaque reçue pendant 3 tours."
 
 #: /data/items/berlin_pr degrade 1.item:UIRep:name
@@ -4449,9 +3924,7 @@ msgid "FirePower Round"
 msgstr "Munition FirePower"
 
 #: /data/abilities/firepower round (pistol).ab:UIRep:description
-msgid ""
-"Loads a single Fire Power round. Does an additional 2 DMG and pierces up to "
-"2 Armor."
+msgid "Loads a single Fire Power round. Does an additional 2 DMG and pierces up to 2 Armor."
 msgstr "Charge une seule munition FirePower. Inflige 2 dégâts supplémentaires et perce jusqu'à 2 points d'Armure."
 
 #: /data/items/berlin_spell armor 2.item:UIRep:name
@@ -4459,10 +3932,8 @@ msgid "Armor II"
 msgstr "Armure II"
 
 #: /data/items/berlin_spell armor 2.item:UIRep:description
-msgid ""
-"Target gains +4 Armor, up to the maximum Armor of 10. Lasts until combat "
-"ends. Shares a cooldown with other Armor spells."
-msgstr "La cible gagne +4 en Armure, dans la limite maximale de 10. Dure jusqu'à la fin du combat. Partage un cooldown avec les autres sorts d'Armure."
+msgid "Target gains +4 Armor, up to the maximum Armor of 10. Lasts until combat ends. Shares a cooldown with other Armor spells."
+msgstr "La cible gagne +4 en Armure, dans la limite maximale de 10. Dure jusqu'à la fin du combat. Partage un temps de recharge avec les autres sorts d'Armure."
 
 #: /data/chars/creature_lv6_gargoyle.ch_inst:CharacterInstance:char_name
 msgid "Gargoyle"
@@ -4472,8 +3943,7 @@ msgstr "Gargouille"
 msgid "Powerbolt III"
 msgstr "Trait de puissance III"
 
-#: /data/items/berlin_spell powerbolt 3.item:UIRep:description
-#: 2.item:UIRep:description 4.item:UIRep:description 1.item:UIRep:description
+#: /data/items/berlin_spell powerbolt 3.item:UIRep:description 2.item:UIRep:description 4.item:UIRep:description 1.item:UIRep:description
 msgid "The most basic spell every mage knows and always has ready."
 msgstr "Le sort le plus élémentaire que chaque mage connaît et garde toujours prêt."
 
@@ -4482,9 +3952,7 @@ msgid "Datajack"
 msgstr "Datajack"
 
 #: /data/items/berlin_datajack.item:UIRep:description
-msgid ""
-"A requirement for riggers, deckers, and those that want to use a Smartlink "
-"weapon."
+msgid "A requirement for riggers, deckers, and those that want to use a Smartlink weapon."
 msgstr "Un prérequis pour les riggers, les deckers, et tous ceux qui veulent utiliser une arme à Smartlink."
 
 #: /data/items/berlin_wired reflexes.item:UIRep:name
@@ -4492,9 +3960,7 @@ msgid "Wired Reflexes With Reflex Trigger"
 msgstr "Réflexes câblés avec déclenchement réflexe"
 
 #: /data/items/berlin_wired reflexes.item:UIRep:description
-msgid ""
-"Adds +1 Movement. When triggered, you will dodge the first attack against "
-"you each round. Lasts 3 RNDS."
+msgid "Adds +1 Movement. When triggered, you will dodge the first attack against you each round. Lasts 3 RNDS."
 msgstr "Confère +1 en Mouvement. Une fois déclenché, vous esquivez la première attaque portée contre vous à chaque tour. Dure 3 tours."
 
 #: /data/items/berlin_wired reflexes.item:UIRep:name
@@ -4510,9 +3976,7 @@ msgid "Counterstrike"
 msgstr "Contre-attaque"
 
 #: /data/items/berlin_counterstrike 1.item:UIRep:description
-msgid ""
-"The adept ends their turn, but will counterattack with their current weapon "
-"when attacked. Maximum of 3 counter-attacks per turn."
+msgid "The adept ends their turn, but will counterattack with their current weapon when attacked. Maximum of 3 counter-attacks per turn."
 msgstr "L'adepte met fin à son tour, mais ripostera avec son arme actuelle en cas d'attaque. Maximum de 3 ripostes par tour."
 
 #: /data/abilities/firepower round ii (pistol).ab:UIRep:name
@@ -4520,9 +3984,7 @@ msgid "HighEx Round"
 msgstr "Munition HighEx"
 
 #: /data/abilities/firepower round ii (pistol).ab:UIRep:description
-msgid ""
-"Loads a single HighEx round. Does an additional 2 DMG and pierces up to 2 "
-"Armor. Strips 3 Armor from the target."
+msgid "Loads a single HighEx round. Does an additional 2 DMG and pierces up to 2 Armor. Strips 3 Armor from the target."
 msgstr "Charge une seule munition HighEx. Inflige 2 dégâts supplémentaires et perce jusqu'à 2 points d'Armure. Retire 3 Armure à la cible."
 
 #: /data/items/berlin_lightning barrier 5.item:UIRep:name
@@ -4530,9 +3992,7 @@ msgid "Lightning Barrier"
 msgstr "Barrière d'éclair"
 
 #: /data/items/berlin_lightning barrier 5.item:UIRep:description
-msgid ""
-"Set 5 Medium Cover barriers that last 3 RNDS. Anyone that enters takes -7 HP "
-"and -1 AP DMG."
+msgid "Set 5 Medium Cover barriers that last 3 RNDS. Anyone that enters takes -7 HP and -1 AP DMG."
 msgstr "Dresse 5 barrières de Couverture moyenne qui durent 3 tours. Quiconque les franchit subit -7 PV et -1 PA."
 
 #: /data/items/berlin_lightning barrier 4.item:UIRep:name
@@ -4540,9 +4000,7 @@ msgid "Lightning Barrier 2"
 msgstr "Barrière d'éclair 2"
 
 #: /data/items/berlin_lightning barrier 4.item:UIRep:description
-msgid ""
-"Set 4 Medium Cover barriers that last 3 RNDS. Anyone that enters takes -6 HP "
-"and -1 AP DMG."
+msgid "Set 4 Medium Cover barriers that last 3 RNDS. Anyone that enters takes -6 HP and -1 AP DMG."
 msgstr "Dresse 4 barrières de Couverture moyenne qui durent 3 tours. Quiconque les franchit subit -6 PV et -1 PA."
 
 #: /data/items/berlin_spell powerbolt 4.item:UIRep:name
@@ -4566,15 +4024,11 @@ msgid "Lightning Barrier 1"
 msgstr "Barrière d'éclair 1"
 
 #: /data/items/berlin_lightning barrier 3.item:UIRep:description
-msgid ""
-"Set 3 Medium Cover barriers that last 3 RNDS. Anyone that enters takes -6 HP "
-"and -1 AP DMG."
+msgid "Set 3 Medium Cover barriers that last 3 RNDS. Anyone that enters takes -6 HP and -1 AP DMG."
 msgstr "Dresse 3 barrières de Couverture moyenne qui durent 3 tours. Quiconque les franchit subit -6 PV et -1 PA."
 
 #: /data/items/berlin_player_riggergolden.item:UIRep:description
-msgid ""
-"Comfortable, with pockets for all your tools. Grants +1 Intelligence and +1 "
-"Drone Combat."
+msgid "Comfortable, with pockets for all your tools. Grants +1 Intelligence and +1 Drone Combat."
 msgstr "Confortable, avec des poches pour tous vos outils. Confère +1 en Intelligence et +1 en Combat de Drone."
 
 #: /data/items/berlin_spell powerbolt 1.item:UIRep:name
@@ -4586,9 +4040,7 @@ msgid "Cerebral Booster"
 msgstr "Booster cérébral"
 
 #: /data/items/cerebral booster.item:UIRep:description
-msgid ""
-"Bioware. Introduces additional convolutions and gyri into the frontal lobes "
-"of the cerebellum, boosting intelligence by 1."
+msgid "Bioware. Introduces additional convolutions and gyri into the frontal lobes of the cerebellum, boosting intelligence by 1."
 msgstr "Bioware. Introduit des circonvolutions et des gyrus supplémentaires dans les lobes frontaux du cervelet, augmentant l'Intelligence de 1."
 
 #: /data/items/berlin_pr shield 2.item:UIRep:name /data/items/berlin_esp
@@ -4624,9 +4076,7 @@ msgid "Mana Charge I"
 msgstr "Charge de mana I"
 
 #: /data/items/berlin_spell mana charge 1.item:UIRep:description
-msgid ""
-"Concentrates mana from the surrounding area to provide an effect similar to "
-"a small leyline. Lasts for 2 RNDS."
+msgid "Concentrates mana from the surrounding area to provide an effect similar to a small leyline. Lasts for 2 RNDS."
 msgstr "Concentre le mana des alentours pour produire un effet similaire à une petite ligne de ley. Dure 2 tours."
 
 #: /data/items/berlin_spell mana charge 1.item:UIRep:name
@@ -4642,8 +4092,7 @@ msgid "Shield: All Incoming DMG -20"
 msgstr "Bouclier : Tous les dégâts reçus -20"
 
 #: /data/items/berlin_player_outfit_tech1.item:UIRep:description
-msgid ""
-"For those who dress for inside the Matrix and out. Grants +1 Intelligence."
+msgid "For those who dress for inside the Matrix and out. Grants +1 Intelligence."
 msgstr "Pour ceux qui s'habillent autant pour la Matrice que pour l'extérieur. Confère +1 en Intelligence."
 
 #: /data/items/berlin_pi 3 colt manhunter (smartlink).item:UIRep:name
@@ -4651,9 +4100,7 @@ msgid "Colt Manhunter (Smartlink)"
 msgstr "Colt Manhunter (Smartlink)"
 
 #: /data/items/berlin_pi 3 colt manhunter (smartlink).item:UIRep:description
-msgid ""
-"Pistol: A heavy pistol created to perform under the most extreme situations. "
-"Includes a Smartlink for greater accuracy."
+msgid "Pistol: A heavy pistol created to perform under the most extreme situations. Includes a Smartlink for greater accuracy."
 msgstr "Pistolet : un pistolet lourd conçu pour performer dans les situations les plus extrêmes. Inclut un Smartlink pour plus de précision."
 
 #: /data/items/berlin_player_riggerstarter.item:UIRep:name
@@ -4662,16 +4109,14 @@ msgstr "Tenue de rigger renforcée"
 
 #: /data/items/berlin_player_riggerstarter.item:UIRep:description
 msgid "Basic clothing for the shadowrunning rigger."
-msgstr "Vêtements de base pour le rigger du shadowrunning."
+msgstr "Vêtements de base pour le rigger qui court les ombres."
 
 #: /data/items/berlin_player_outfit_magic3spell.item:UIRep:name
 msgid "Sorcerer's Robes"
 msgstr "Robes de sorcier"
 
 #: /data/items/berlin_player_outfit_magic3spell.item:UIRep:description
-msgid ""
-"Enchanted to act as focus for the wearer's magical abilities. Grants +1 "
-"Willpower, +1 Charisma, and +1 Spellcasting."
+msgid "Enchanted to act as focus for the wearer's magical abilities. Grants +1 Willpower, +1 Charisma, and +1 Spellcasting."
 msgstr "Enchantées pour servir de focalisateur aux capacités magiques de celui qui les porte. Confèrent +1 en Volonté, +1 en Charisme et +1 en Sorcellerie."
 
 #: /data/items/berlin_player_outfit_tech2deck.item:UIRep:name
@@ -4679,9 +4124,7 @@ msgid "Fuchi Tech Savvy"
 msgstr "Fuchi Tech Savvy"
 
 #: /data/items/berlin_player_outfit_tech2deck.item:UIRep:description
-msgid ""
-"Fuchi line favored by many deckers, with integrated connections for most "
-"common cyberdecks. Grants +1 Intelligence and +1 Decking."
+msgid "Fuchi line favored by many deckers, with integrated connections for most common cyberdecks. Grants +1 Intelligence and +1 Decking."
 msgstr "La ligne Fuchi prisée par de nombreux deckers, avec des connecteurs intégrés pour la plupart des cyberdecks courants. Confère +1 en Intelligence et +1 en Decking."
 
 #: /data/items/berlin_sh 2 mossberg cmdt (smartlink).item:UIRep:name
@@ -4689,24 +4132,19 @@ msgid "Mossberg CMDT (Smartlink)"
 msgstr "Mossberg CMDT (Smartlink)"
 
 #: /data/items/berlin_sh 2 mossberg cmdt (smartlink).item:UIRep:description
-msgid ""
-"Shotgun: The favorite shotgun of CorpSec worldwide, with an integral "
-"Smartlink system."
+msgid "Shotgun: The favorite shotgun of CorpSec worldwide, with an integral Smartlink system."
 msgstr "Fusil à pompe : le fusil à pompe préféré de CorpSec dans le monde entier, avec un système Smartlink intégré."
 
 #: /data/items/berlin_spell manabolt 1.item:UIRep:name
 msgid "Manabolt I"
 msgstr "Éclair de mana I"
 
-#: /data/items/berlin_spell manabolt 1.item:UIRep:description
-#: 2.item:UIRep:description
+#: /data/items/berlin_spell manabolt 1.item:UIRep:description 2.item:UIRep:description
 msgid "A powerful magical bolt that pierces up to 2 Armor."
 msgstr "Un éclair magique puissant qui perce jusqu'à 2 points d'Armure."
 
 #: /data/items/berlin_player_shamantotemcoat.item:UIRep:description
-msgid ""
-"Lets others know that your totem is power. Grants +1 Charisma, +1 Spirit "
-"Summoning, and +1 Spirit Control."
+msgid "Lets others know that your totem is power. Grants +1 Charisma, +1 Spirit Summoning, and +1 Spirit Control."
 msgstr "Fait savoir aux autres que votre totem est la puissance. Confère +1 en Charisme, +1 en Invocation d'Esprits et +1 en Contrôle d'esprits."
 
 #: /data/abilities/reloadall.ab:UIRep:name
@@ -4738,9 +4176,7 @@ msgid "Auto-Injector (Hyper)"
 msgstr "Auto-injecteur (Hyper)"
 
 #: /data/items/berlin_auto-injector (hyper).item:UIRep:description
-msgid ""
-"When triggered, Accuracy is increased by 6%, and incoming DMG is increased "
-"by 3 for 3 RNDS of combat."
+msgid "When triggered, Accuracy is increased by 6%, and incoming DMG is increased by 3 for 3 RNDS of combat."
 msgstr "Une fois déclenché, la précision augmente de 6 % et les dégâts subis de 3 pendant 3 tours de combat."
 
 #: /data/items/berlin_esp shield 2.item:UIRep:description
@@ -4756,9 +4192,7 @@ msgid "Ares Dermal Plating (Alpha)"
 msgstr "Armure dermique d'Ares (Alpha)"
 
 #: /data/items/berlin_dermal plating mk 2.item:UIRep:description
-msgid ""
-"Ares' unique hi-tech dermal armor plating implants. Adds +2 Armor and +1 "
-"Body."
+msgid "Ares' unique hi-tech dermal armor plating implants. Adds +2 Armor and +1 Body."
 msgstr "Les implants d'armure dermique haute technologie exclusifs d'Ares. Confèrent +2 en Armure et +1 en Constitution."
 
 #: /data/items/berlin_spell mana charge 2.item:UIRep:name
@@ -4766,9 +4200,7 @@ msgid "Mana Charge II"
 msgstr "Charge de mana II"
 
 #: /data/items/berlin_spell mana charge 2.item:UIRep:description
-msgid ""
-"Concentrates mana from the surrounding area to provide an effect similar to "
-"a medium leyline. Lasts for 3 RNDS."
+msgid "Concentrates mana from the surrounding area to provide an effect similar to a medium leyline. Lasts for 3 RNDS."
 msgstr "Concentre le mana des alentours pour produire un effet similaire à une ligne de ley moyenne. Dure 3 tours."
 
 #: /data/items/berlin_spell mana charge 2.item:UIRep:name
@@ -4788,9 +4220,7 @@ msgid "Ganger Mask"
 msgstr "Masque de ganger"
 
 #: /data/items/berlin_player_samuraibunny.item:UIRep:description
-msgid ""
-"Taken off a dead ganger, which seemed like a good idea at the time. Grants "
-"+1 Quickness and +5 HP."
+msgid "Taken off a dead ganger, which seemed like a good idea at the time. Grants +1 Quickness and +5 HP."
 msgstr "Récupéré sur un ganger mort, ce qui semblait être une bonne idée à l'époque. Confère +1 en Rapidité et +5 PV."
 
 #: /data/items/berlin_ar 2 hk g12a3z (smartlink).item:UIRep:name
@@ -4798,9 +4228,7 @@ msgid "Heckler & Koch G12A3z (Smartlink)"
 msgstr "Heckler & Koch G12A3z (Smartlink)"
 
 #: /data/items/berlin_ar 2 hk g12a3z (smartlink).item:UIRep:description
-msgid ""
-"Rifle: Smaller than most assault rifles, yet with a powerful punch. Further "
-"improved with the addition of a Smartlink system."
+msgid "Rifle: Smaller than most assault rifles, yet with a powerful punch. Further improved with the addition of a Smartlink system."
 msgstr "Fusil : plus petit que la plupart des fusils d'assaut, mais avec un punch puissant. Encore amélioré par l'ajout d'un système Smartlink."
 
 #: /data/items/berlin_player_adeptcombatvest.item:UIRep:name
@@ -4808,8 +4236,7 @@ msgid "Street Brawler Set"
 msgstr "Kit du bagarreur de rue"
 
 #: /data/items/berlin_player_adeptcombatvest.item:UIRep:description
-msgid ""
-"Combines the best parts from the best armor. Grants +1 Dodge and +2 Movement."
+msgid "Combines the best parts from the best armor. Grants +1 Dodge and +2 Movement."
 msgstr "Combine les meilleures pièces de la meilleure armure. Confère +1 en Esquive et +2 en Mouvement."
 
 #: /data/items/berlin_pi 3 ruger thunderbolt.item:UIRep:name
@@ -4817,9 +4244,7 @@ msgid "Ruger Thunderbolt"
 msgstr "Ruger Thunderbolt"
 
 #: /data/items/berlin_pi 3 ruger thunderbolt.item:UIRep:description
-msgid ""
-"Pistol: Lone Star's favorite heavy pistol. Capable of a powerful burst fire "
-"mode."
+msgid "Pistol: Lone Star's favorite heavy pistol. Capable of a powerful burst fire mode."
 msgstr "Pistolet : le pistolet lourd préféré de Lone Star. Capable d'un puissant mode de tir en rafale."
 
 #: /data/items/berlin_spell manabolt 3.item:UIRep:name
@@ -4835,9 +4260,8 @@ msgid "RoboDoc"
 msgstr "RoboDoc"
 
 #: /data/items/berlin_dronesupportb_robodoc.item:UIRep:description
-msgid ""
-"A medkit on wheels. It's a runner's best friend in the heat of a firefight."
-msgstr "Un médiKit sur roues. Le meilleur ami d'un runner en plein échange de coups de feu."
+msgid "A medkit on wheels. It's a runner's best friend in the heat of a firefight."
+msgstr "Un medkit sur roues. Le meilleur ami d'un runner en plein échange de coups de feu."
 
 #: /data/items/berlin_spell manabolt 2.item:UIRep:name
 msgid "Manabolt II"
@@ -4856,9 +4280,7 @@ msgid "Defiance Super Shock"
 msgstr "Defiance Super Shock"
 
 #: /data/items/berlin_pi 1 taser.item:UIRep:description
-msgid ""
-"Taser: A popular weapon with law enforcement. Its darts trail a wire, "
-"allowing a powerful shock to be delivered."
+msgid "Taser: A popular weapon with law enforcement. Its darts trail a wire, allowing a powerful shock to be delivered."
 msgstr "Taser : une arme populaire chez les forces de l'ordre. Ses fléchettes restent reliées par un fil, permettant de délivrer un puissant choc."
 
 #: /data/items/berlin_dronerepairkit_med.item:UIRep:name
@@ -4870,9 +4292,7 @@ msgid "An advanced drone repair kit that repairs a minimum of 20 HP."
 msgstr "Un kit de réparation avancé pour les drones, réparant au moins 20 PV."
 
 #: /data/items/berlin_player_magedark.item:UIRep:description
-msgid ""
-"Robes showing that the mystic arts mean real power. Grants +1 Willpower and "
-"+10 HP."
+msgid "Robes showing that the mystic arts mean real power. Grants +1 Willpower and +10 HP."
 msgstr "Des robes qui montrent que les arts mystiques sont un vrai pouvoir. Confèrent +1 en Volonté et +10 PV."
 
 #: /data/items/berlin_sh 1 street sweeper.item:UIRep:name
@@ -4896,9 +4316,7 @@ msgid "Orthoskin"
 msgstr "Orthoskin"
 
 #: /data/items/orthoskin.item:UIRep:description
-msgid ""
-"Bioware. Weaves grafts of synthagen, an energy-diffusing material, under the "
-"skin. Adds +1 Armor."
+msgid "Bioware. Weaves grafts of synthagen, an energy-diffusing material, under the skin. Adds +1 Armor."
 msgstr "Bioware. Tisse des greffes de synthagène, un matériau diffusant l'énergie, sous la peau. Confère +1 en Armure."
 
 #: /data/items/berlin_player_outfit_combat1tank.item:UIRep:name
@@ -4906,7 +4324,5 @@ msgid "SecureTech Armored Clothing"
 msgstr "Vêtements blindés SecureTech"
 
 #: /data/items/berlin_player_outfit_combat1tank.item:UIRep:description
-msgid ""
-"SecureTech's armored clothing line. Kevlar is woven into the fabric, "
-"providing protection from most small arms. Grants +5 HP."
+msgid "SecureTech's armored clothing line. Kevlar is woven into the fabric, providing protection from most small arms. Grants +5 HP."
 msgstr "La ligne de vêtements blindés de SecureTech. Le Kevlar est tissé dans l'étoffe, offrant une protection contre la plupart des armes de petit calibre. Confère +5 PV."
