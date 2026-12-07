@@ -2,28 +2,25 @@
 
 ## Description de la traduction
 
-Traduction française complète de *Shadowrun: Dragonfall – Director's Cut* : 18 566 entrées de campagne, 100 % traduites, plus le pack de contenu `berlin` (1 073 entrées : objets, sorts, capacités, libellés d'interface).
+Traduction française complète de *Shadowrun: Dragonfall – Director's Cut* : la campagne (18 566 entrées, 100 % traduites) et le pack de contenu `berlin` (1 073 entrées : objets, sorts, capacités, libellés d'interface).
 
-Le dépôt contient :
+S'y ajoutent quelques fichiers de jeu directement patchés, impossibles à traduire via les catalogues : les étiquettes d'interacteurs des cartes (« Se brancher », « Pirater le nœud », « Sortir »…) et l'écran de chargement d'arrivée au Kreuzbasar.
 
-| Fichier | Contenu | Utilisation |
-|---|---|---|
-| `game/Dragonfall_Data/StreamingAssets/ContentPacks/DragonfallExtended/data/loc/fr/DragonfallExtended.po` / `.mo` | Campagne Dragonfall Director's Cut (18 566 entrées) | Le `.mo` est le fichier utilisé par le jeu |
-| `berlin.po` / `berlin.mo` | Pack de contenu `berlin` (1 073 entrées) | Le `.mo` est le fichier utilisé par le jeu |
-| `game/Dragonfall_Data/StreamingAssets/ContentPacks/DragonfallExtended/data/maps/` et `.../data/scenes/` | Fichiers de jeu patchés : étiquettes d'interacteurs des cartes, écran de chargement du Kreuzbasar | À copier tels quels dans le dossier du jeu |
-| `GLOSSAIRE.md` | Choix de traduction terme par terme | Documentation |
-| `METHODOLOGIE_PATCHS.md`, `INSTALL.md`, `docs/`, `tools/` | Documentation complète de la chaîne de traduction et scripts | Outillage |
-
-Les `.mo` sont déjà compilés et prêts à l'emploi. Les `.po` sont les sources : à ouvrir dans Poedit si vous voulez relire ou modifier la traduction.
+`GLOSSAIRE.md` documente les choix de traduction terme par terme. Les `.mo` sont les fichiers lus par le jeu ; les `.po` sont les sources, à ouvrir dans Poedit pour relire ou modifier la traduction.
 
 ## Installation
 
-Le plus simple est de télécharger le dépôt (bouton *Code* → *Download ZIP*) et de copier le contenu du dossier `game\` vers `Shadowrun Dragonfall Director's Cut\`, en fusionnant les arborescences (tout est détaillé dans `INSTALL.md`, sauvegarde des fichiers d'origine incluse) :
+Le dépôt reflète directement l'arborescence du jeu : chaque fichier se trouve à l'emplacement exact où il doit vivre dans votre installation.
 
-1. `game\Dragonfall_Data\StreamingAssets\ContentPacks\DragonfallExtended\data\` : traduction de la campagne (`loc\fr\DragonfallExtended.mo` et sa source `.po`), cartes et scène patchées (`maps\`, `scenes\`)
-2. `berlin.mo` : à copier dans `ContentPacks\berlin\data\loc\fr\` (créez l'arborescence si besoin)
+1. Téléchargez le dépôt (bouton *Code* → *Download ZIP*).
+2. Copiez le dossier `Dragonfall_Data\` du dépôt vers votre dossier `Shadowrun Dragonfall Director's Cut\` (fusion des arborescences, remplacez les fichiers quand Windows le demande).
 
-Si vous préférez compiler vous-même les `.mo` à partir des sources `.po` (avec Poedit, ou `python3 tools/compile_mo.py DragonfallExtended.po DragonfallExtended.mo`), remplacez le `.mo` correspondant au même endroit.
+C'est tout : la campagne, le pack berlin et les fichiers patchés s'installent en une seule copie. Si vous préférez compiler vous-même les `.mo` depuis les `.po` (Poedit, ou `msgfmt`), remplacez-les aux mêmes emplacements.
+
+Quelques remarques :
+
+- sauvegardez vos fichiers d'origine avant remplacement si vous voulez pouvoir revenir en arrière ; après un « Vérifier l'intégrité des fichiers » Steam, les fichiers du dépôt sont rétablis en anglais, il suffit de les recopier ;
+- les écrans de chargement du hub sont figés dans les sauvegardes au moment où ils s'affichent : une sauvegarde antérieure à l'installation peut encore afficher un écran anglais ; rejouez la scène concernée puis sauvegardez pour la figer en français.
 
 ### Passer le jeu en français
 
@@ -42,9 +39,9 @@ Les menus devraient alors s'afficher en français. Attention : quand vous créez
 
 - passe de finitions relevées en jeu : intitulés des salaires des équipiers, « credstick » harmonisé en « créditube » partout (55 occurrences), tutoiement de Blitz harmonisé, formulations raides débloquées
 - relecture complète de l'introduction et du manoir Harfeld ; « Opérations matricielles » et « Hacker la porte de X » alignés sur le glossaire
-- écran de chargement d'arrivée au Kreuzbasar traduit directement dans le fichier de scène (patch « iso-longueur », méthode documentée dans `METHODOLOGIE_PATCHS.md`)
+- écran de chargement d'arrivée au Kreuzbasar traduit directement dans le fichier de scène
 - étiquettes d'interacteurs des cartes traduites et complétées : « Se brancher », « Se déconnecter », « Pirater le nœud », « Sortir », « Bouche d'aération », « Ouvrir », « Inspecter », « Prendre », « Utiliser »
-- nouvelle arborescence installable : le dépôt reflète l'arborescence du jeu dans `game/` (copier tel quel), avec documentation complète (`METHODOLOGIE_PATCHS.md`, `INSTALL.md`, `docs/`) et scripts de la chaîne (`tools/`)
+- le dépôt reflète désormais directement l'arborescence du jeu : installation en une seule copie du dossier `Dragonfall_Data\`
 
 ### 06/12/2026 — v75-v81 : passe de relecture en jeu (207 répliques revues)
 
