@@ -4,7 +4,7 @@
 
 Traduction française complète de *Shadowrun: Dragonfall – Director's Cut* : la campagne (18 566 entrées, 100 % traduites) et le pack de contenu `berlin` (1 073 entrées : objets, sorts, capacités, libellés d'interface).
 
-L'ancien fichier de traduction (`.po`/`.mo`) ne couvre pas tout : certains textes sont compilés en anglais directement dans les fichiers du moteur, et restaient affichés tels quels à l'écran — écrans de chargement, étiquettes des objets interactifs des cartes, codes de saisie. Cette version complète intègre le travail mené fichier par fichier pour les inclure :
+L'ancien fichier de traduction (`.po`/`.mo`) ne couvre pas tout ! Certains textes sont compilés en anglais directement dans les fichiers du moteur, et restaient affichés tels quels à l'écran — écrans de chargement, étiquettes des objets interactifs des cartes, codes de saisie. Cette version complète intègre le travail mené fichier par fichier pour les inclure :
 
 - **patchs chirurgicaux dans les fichiers binaires du jeu** : des phrases compilées par le moteur ont été modifiées à l'octet près, sans casser les structures internes des fichiers. L'exemple le plus visible est l'écran de chargement du Kreuzbasar, le hub du jeu, d'autant plus délicat que son texte est modifié dynamiquement par le moteur ;
 - **interacteurs des cartes** : « Se brancher », « Se déconnecter », « Pirater », « Sortir », « Ouvrir », « Inspecter », « Prendre »… Du texte a été ajouté au survol des objets génériques qui n'en affichaient pas ;
