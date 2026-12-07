@@ -4,7 +4,13 @@
 
 Traduction française complète de *Shadowrun: Dragonfall – Director's Cut* : la campagne (18 566 entrées, 100 % traduites) et le pack de contenu `berlin` (1 073 entrées : objets, sorts, capacités, libellés d'interface).
 
-S'y ajoutent quelques fichiers de jeu directement patchés, impossibles à traduire via les catalogues : les étiquettes d'interacteurs des cartes (« Se brancher », « Pirater le nœud », « Sortir »…) et l'écran de chargement d'arrivée au Kreuzbasar.
+Le fichier de traduction (`.po`, ou sa version compilée `.mo`) ne couvre malheureusement pas l'ensemble du jeu : beaucoup de textes restaient manquants, en anglais à l'écran — les écrans de chargement, les étiquettes des objets interactifs des cartes, etc. Cette version complète de la traduction inclut tout : le catalogue, et la traduction directe de ces éléments dans les fichiers du jeu :
+
+- l'écran de chargement d'arrivée au Kreuzbasar (traduit dans le fichier de scène) ;
+- les étiquettes d'interacteurs des cartes : « Se brancher », « Se déconnecter », « Pirater le nœud », « Sortir », « Bouche d'aération », « Ouvrir », « Inspecter », « Prendre », « Utiliser »… ;
+- les codes de saisie des claviers en jeu : indices, emails et cartes affichent désormais le code réel à taper.
+
+Les écrans de chargement restants suivront dans une prochaine version.
 
 `GLOSSAIRE.md` documente les choix de traduction terme par terme. Les `.mo` sont les fichiers lus par le jeu ; les `.po` sont les sources, à ouvrir dans Poedit pour relire ou modifier la traduction.
 
