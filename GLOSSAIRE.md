@@ -80,6 +80,38 @@
 - **Nerps** : antidouleur largement médiatisé et à la mode (absent du PO à ce jour).
 - **Nuyen** : monnaie (PO conforme, ¥/nuyen).
 
+### 2.7 Interactions et interacteurs (libellés d'interaction — PRIORITÉ HAUTE)
+
+> Libellés affichés au survol des interacteurs des maps (.srm, champ 31 « Roll Over Text »)
+> et actions de dialogue équivalentes. Termes GÉNÉRIQUES et FIGÉS : à réutiliser tels quels
+> sur toute future map, scène ou traduction, SANS réinvention locale.
+
+**Termes génériques d'interacteur (champ 31, français canonique) :**
+
+| Anglais / comportement moteur | Français figé | Note |
+| --- | --- | --- |
+| Matrix entry (interacteur f30==1) | **Se brancher** | TERME GÉNÉRIQUE, décision HawK-EyE 07/12. En vanille le moteur affiche « Jack In » ; ne JAMAIS libeller un point d'entrée Matrice « Utiliser » (masque la fonction). À poser sur tout interacteur f30==1. |
+| Jack Out (sortie Matrice) | Se déconnecter | |
+| Hack Node (nœud de contrôle) | Pirater le nœud | |
+| Open (porte/contenant) | Ouvrir | |
+| Inspect (examen) | Inspecter | |
+| Take (objets au sol) | Prendre | ex. équipement van |
+| Vent (f30==9) | Bouche d'aération | |
+| Elevator (hotspot) | Ascenseur | |
+| Enter X (portail de zone) | Entrer dans X | ex. « Entrer dans le manoir » (Enter Manor) |
+| « Terminal » (SecurityTerminal) | Terminal | inchangé |
+
+**Conventions d'action dans le PO (dialogues et tests de compétence) :**
+
+- « Override (the) (X) door lock » → **« Hacker la porte (de X). »** — convention figée, la
+  serrure est sous-entendue ; jamais « Déverrouiller la serrure de la porte » (pompeux).
+- « Matrix Operations » (salle) → **« Opérations matricielles »** (canon SR6 VF, attesté
+  Seattle Cité d'Émeraude).
+- Entrée Matrice dans les dialogues : « Se brancher » partout ; l'ancien « Se connecter. »
+  restant dans le PO est à harmoniser (« Jack in. », test Decking).
+- RÈGLE TECHNIQUE : un interacteur d'entrée Matrice (f30==1) sans champ 31 laisse le moteur
+  afficher « Jack In » (anglais brut). Toujours poser explicitement « Se brancher ».
+
 ## 3. Glossaire EN → FR : règles figées
 
 ### Multi-contexte (abilities +autre)
