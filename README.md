@@ -4,11 +4,11 @@
 
 Traduction française complète de *Shadowrun: Dragonfall – Director's Cut* : la campagne (18 566 entrées, 100 % traduites) et le pack de contenu `berlin` (1 073 entrées : objets, sorts, capacités, libellés d'interface).
 
-Le fichier de traduction (`.po`, ou sa version compilée `.mo`) ne couvre malheureusement pas l'ensemble du jeu : beaucoup de textes restaient manquants, en anglais à l'écran — les écrans de chargement, les étiquettes des objets interactifs des cartes, etc. Cette version complète de la traduction inclut tout : le catalogue, et la traduction directe de ces éléments dans les fichiers du jeu :
+L'ancien fichier de traduction (`.po`/`.mo`) ne couvre pas tout : certains textes sont compilés en anglais directement dans les fichiers du moteur, et restaient affichés tels quels à l'écran — écrans de chargement, étiquettes des objets interactifs des cartes, codes de saisie. Cette version complète intègre le travail mené fichier par fichier pour les inclure :
 
-- l'écran de chargement d'arrivée au Kreuzbasar (traduit dans le fichier de scène) ;
-- les étiquettes d'interacteurs des cartes : « Se brancher », « Se déconnecter », « Pirater le nœud », « Sortir », « Bouche d'aération », « Ouvrir », « Inspecter », « Prendre », « Utiliser »… ;
-- les codes de saisie des claviers en jeu : indices, emails et cartes affichent désormais le code réel à taper.
+- **patchs chirurgicaux dans les fichiers binaires du jeu** : des phrases compilées par le moteur ont été modifiées à l'octet près, sans casser les structures internes des fichiers. L'exemple le plus visible est l'écran de chargement du Kreuzbasar, le hub du jeu, d'autant plus délicat que son texte est modifié dynamiquement par le moteur ;
+- **interacteurs des cartes** : « Se brancher », « Se déconnecter », « Pirater », « Sortir », « Ouvrir », « Inspecter », « Prendre »… Du texte a été ajouté au survol des objets génériques qui n'en affichaient pas ;
+- **codes de saisie des claviers en jeu** : indices, emails et cartes montrent désormais le code réel à taper.
 
 Les écrans de chargement restants suivront dans une prochaine version.
 
@@ -23,7 +23,8 @@ Le dépôt reflète directement l'arborescence du jeu : chaque fichier se trouve
 
 C'est tout : la campagne, le pack berlin et les fichiers patchés s'installent en une seule copie. Si vous préférez compiler vous-même les `.mo` depuis les `.po` (Poedit, ou `msgfmt`), remplacez-les aux mêmes emplacements.
 
-Quelques remarques :
+Quelques remarq
+ues :
 
 - sauvegardez vos fichiers d'origine avant remplacement si vous voulez pouvoir revenir en arrière ; après un « Vérifier l'intégrité des fichiers » Steam, les fichiers du dépôt sont rétablis en anglais, il suffit de les recopier ;
 - les écrans de chargement du hub sont figés dans les sauvegardes au moment où ils s'affichent : une sauvegarde antérieure à l'installation peut encore afficher un écran anglais ; rejouez la scène concernée puis sauvegardez pour la figer en français.
@@ -45,7 +46,8 @@ Les menus devraient alors s'afficher en français. Attention : quand vous créez
 - **06/12/2026 — v81** : grande passe de relecture en jeu (207 répliques) : grammaire, registres tu/vous, calques corrigés, codes de saisie des claviers, terminologie alignée sur SR6 VF.
 - **05/12/2026 — v74** : coquilles et reformulations relevées en jeu, terminologie SR6 (ork, Matrice, fixer…), tutoiement de Blitz harmonisé.
 - **05/12/2026 — v72** : harmonisation tutoiement/vouvoiement, nettoyage typographique, réparations de jetons et de chaînes cassées.
-- **03/12/2026 — v63** : pack de contenu `berlin` traduit (1 073 entrées), correctifs de la campagne, publication du glossaire.
+- **03/12/2026 — v63** : pack de contenu `berlin` traduit (1 073 entrées), correctifs de la campagne, publicatio
+n du glossaire.
 - **30/11/2026 — v1** : refonte complète de la traduction : les 18 566 entrées relues une à une, terminologie arbitrée d'après les sources officielles.
 
 ## Remerciements et suite
