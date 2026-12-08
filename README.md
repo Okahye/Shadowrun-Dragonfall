@@ -2,7 +2,7 @@
 
 ## Description de la traduction
 
-Traduction française complète de *Shadowrun: Dragonfall – Director's Cut* : la campagne (18 566 entrées, 100 % traduites) et le pack de contenu `berlin` (1 073 entrées : objets, sorts, capacités, libellés d'interface).
+Traduction française complète de *Shadowrun: Dragonfall – Director's Cut* : la campagne (18 565 entrées, 100 % traduites) et le pack de contenu `berlin` (1 073 entrées : objets, sorts, capacités, libellés d'interface).
 
 L'ancien fichier de traduction (`.po`/`.mo`) ne couvre pas tout ! Certains textes sont compilés en anglais directement dans les fichiers du moteur, et restaient affichés tels quels à l'écran — écrans de chargement, étiquettes des objets interactifs des cartes, codes de saisie. Cette version complète intègre le travail mené fichier par fichier pour les inclure :
 
@@ -23,8 +23,7 @@ Le dépôt reflète directement l'arborescence du jeu : chaque fichier se trouve
 
 C'est tout : la campagne, le pack berlin et les fichiers patchés s'installent en une seule copie. Si vous préférez compiler vous-même les `.mo` depuis les `.po` (Poedit, ou `msgfmt`), remplacez-les aux mêmes emplacements.
 
-Quelques remarq
-ues :
+Quelques remarques :
 
 - sauvegardez vos fichiers d'origine avant remplacement si vous voulez pouvoir revenir en arrière ; après un « Vérifier l'intégrité des fichiers » Steam, les fichiers du dépôt sont rétablis en anglais, il suffit de les recopier ;
 - les écrans de chargement du hub sont figés dans les sauvegardes au moment où ils s'affichent : une sauvegarde antérieure à l'installation peut encore afficher un écran anglais ; rejouez la scène concernée puis sauvegardez pour la figer en français.
@@ -42,12 +41,13 @@ Les menus devraient alors s'afficher en français. Attention : quand vous créez
 
 ## Changelog
 
+- **08/12/2026 — v89** : relecture complète de la carte de l'hôtel Das Kesselhaus : écran de chargement traduit, 205 coquilles corrigées en jeu ; tutoiement harmonisé dans les deux sens pour les PNJ qui tutoient le joueur (Silke, la fêtarde du night-club, Blitz au téléphone) ; journal intime : emphase en astérisques, on feuillette des *pages* ; « là-dehors » pour "out there" ; 54 libellés d'interacteurs ajoutés dans l'hôtel (portes, ordinateurs personnels, objets à ramasser, créditubes) et libellés du hub actualisés.
+- **07/12/2026 — v84** : coquilles relevées en jeu (Cafe Cezve, chewing-gum, « un run »), libellés d'interacteurs des cartes du Kreuzbasar, du labo abandonné et de la mission de confiance d'Eiger.
 - **07/12/2026 — v83** : finitions de relecture en jeu, écran de chargement du Kreuzbasar, étiquettes d'interacteurs des cartes ; le dépôt reflète désormais l'arborescence du jeu (installation en une seule copie).
 - **06/12/2026 — v81** : grande passe de relecture en jeu (207 répliques) : grammaire, registres tu/vous, calques corrigés, codes de saisie des claviers, terminologie alignée sur SR6 VF.
 - **05/12/2026 — v74** : coquilles et reformulations relevées en jeu, terminologie SR6 (ork, Matrice, fixer…), tutoiement de Blitz harmonisé.
 - **05/12/2026 — v72** : harmonisation tutoiement/vouvoiement, nettoyage typographique, réparations de jetons et de chaînes cassées.
-- **03/12/2026 — v63** : pack de contenu `berlin` traduit (1 073 entrées), correctifs de la campagne, publicatio
-n du glossaire.
+- **03/12/2026 — v63** : pack de contenu `berlin` traduit (1 073 entrées), correctifs de la campagne, publication du glossaire.
 - **30/11/2026 — v1** : refonte complète de la traduction : les 18 566 entrées relues une à une, terminologie arbitrée d'après les sources officielles.
 
 ## Remerciements et suite

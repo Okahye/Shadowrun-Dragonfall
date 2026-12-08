@@ -18819,7 +18819,7 @@ msgid ""
 msgstr ""
 "{{GM}}Amsel asquiese.{{/GM}}\n"
 "\n"
-"Un créditube crypté, oui. 10,000 nuyen. Alice ne se montrera pas pour moi que ça.\n"
+"Un créditube crypté, oui. 10 000 nuyen. Alice ne se montrera pas pour moins.\n"
 "\n"
 "Ça représente le reste de mes économies, $(l.name). Fais en sorte que cette entrevue soit utile."
 
@@ -18829,7 +18829,7 @@ msgstr "Où est-ce-que je dois aller ?"
 
 #: /data/convos/5266eef4663661b825002e69.convo:ConversationLink:responsetext
 msgid "10,000 nuyen? Just to talk to her?"
-msgstr "10,000 nuyen ? Juste pour lui parler ?"
+msgstr "10 000 nuyen ? Juste pour lui parler ?"
 
 #: /data/convos/5266eef4663661b825002e69.convo:ConversationLink:responsetext
 msgid "Sounds like a fair trade to me. I'll take care of it."
@@ -36329,7 +36329,7 @@ msgstr ""
 
 #: /data/convos/525c3d08303031d410005d43.convo:ConversationLink:responsetext
 msgid "{{CC}}¥1,000{{/CC}} {{GM}}Pay the gangers.{{/GM}} I've got your payment right here. No need for bloodshed... we pay you, and you let us cross. Deal?"
-msgstr "{{CC}}¥1,000{{/CC}} {{GM}}Payer les gangsters.{{/GM}} J'ai votre paiement juste là. Pas besoin d'effusion de sang... nous vous payons, et vous nous laissez traverser. Marché conclu ?"
+msgstr "{{CC}}1 000 ¥{{/CC}} {{GM}}Payer les gangsters.{{/GM}} J'ai votre paiement juste là. Pas besoin d'effusion de sang... nous vous payons, et vous nous laissez traverser. Marché conclu ?"
 
 #: /data/convos/525c3d08303031d410005d43.convo:ConversationLink:responsetext
 msgid "{{CC}}Charisma: $(story.Global_Skillcheck_Medium){{/CC}} Here's the deal. You let us cross for 750 nuyen. That includes the return trip. We renegotiate for future crossings."
@@ -58637,7 +58637,7 @@ msgid ""
 "{{GM}}She bites her lip and swallows hard.{{/GM}}\n"
 "\n"
 "...Hurry back, okay? Room 304, don't forget. I could really, REALLY use that money."
-msgstr "D'accord. Ouais, ça marche. Mais, euh... \n\n{{GM}}Elle se mord la lèvre et déglutit avec difficulté.{{/GM}}\n\n...Dépêchez-vous de revenir, d'accord ? Chambre 304, n'oubliez pas. J'aurais vraiment, VRAIMENT besoin de cet argent."
+msgstr "D'accord. Ouais, ça marche. Mais, euh... \n\n{{GM}}Elle se mord la lèvre et déglutit avec difficulté.{{/GM}}\n\n...Reviens vite, d'accord ? Chambre 304, n'oublie pas. J'aurais vraiment, VRAIMENT besoin de cet argent."
 
 #, #: /data/convos/52604be06361341023004911.convo:ConversationNode:text
 msgid ""
@@ -58655,11 +58655,11 @@ msgid ""
 "Leave me alone, okay?\n"
 "\n"
 "I've got problems to deal with."
-msgstr "{{GM}}Silke lève les yeux vers vous, une misère abjecte plaquée sur le visage.{{/GM}}\n\nLaissez-moi tranquille, d'accord ?\n\nJ'ai des problèmes à régler."
+msgstr "{{GM}}Silke lève les yeux vers vous, une misère abjecte plaquée sur le visage.{{/GM}}\n\nLaisse-moi tranquille, d'accord ?\n\nJ'ai des problèmes à régler."
 
 #, #: /data/convos/52604be06361341023004911.convo:ConversationLink:responsetext
 msgid "Sounds like the \"new management\" stole your property. Answer some questions for me, and I'll help you get it back."
-msgstr "On dirait que la « nouvelle direction » vous a volé vos affaires. Répondez à quelques questions pour moi, et je vous aiderai à les récupérer."
+msgstr "On dirait que la « nouvelle direction » t'a volé tes affaires. Si tu réponds à quelques questions, je t'aide à le récupérer."
 
 #, #: /data/convos/52604be06361341023004911.convo:ConversationLink:responsetext
 msgid "Kroner is a drekstain. I'll hook you up with some cram, free of charge."
@@ -58697,31 +58697,31 @@ msgid ""
 "Well, you know.\n"
 "\n"
 "I'll be waiting right here when you get back down."
-msgstr "Mes affaires doivent être en chambre 304. C'est là qu'on logeait, Nadja, Sara et moi, jusqu'à...\n\nEnfin, vous savez.\n\nJe vous attendrai juste ici, à votre descente."
+msgstr "Mes affaires doivent être en chambre 304. C'est là qu'on logeait, Nadja, Sara et moi, jusqu'à...\n\nEnfin, tu sais.\n\nJe t'attendrai juste ici, à ta descente."
 
 #, #: /data/convos/52604be06361341023004911.convo:ConversationNode:text
 msgid "So, uh, what did you need to know?"
-msgstr "Alors, euh, qu'aviez-vous besoin de savoir ?"
+msgstr "Alors, euh, qu'avais-tu besoin de savoir ?"
 
 #, #: /data/convos/52604be06361341023004911.convo:ConversationLink:responsetext
 msgid "I need to get up to the hotel. Any idea who I'd talk to about that?"
-msgstr "Il me faut monter à l'hôtel. Vous auriez une idée de la personne à voir pour ça ?"
+msgstr "Il me faut monter à l'hôtel. Tu aurais une idée de la personne à voir pour ça ?"
 
 #, #: /data/convos/52604be06361341023004911.convo:ConversationLink:responsetext
 msgid "Tell me whatever you can about the gang that's taken over the hotel."
-msgstr "Dites-m'en le maximum sur le gang qui a pris l'hôtel."
+msgstr "Dis-m'en le maximum sur le gang qui a pris l'hôtel."
 
 #, #: /data/convos/52604be06361341023004911.convo:ConversationLink:responsetext
 msgid "Have you heard of a guy named Green Winters?"
-msgstr "Vous avez entendu parler d'un gars nommé Green Winters ?"
+msgstr "Tu as entendu parler d'un gars nommé Green Winters ?"
 
 #, #: /data/convos/52604be06361341023004911.convo:ConversationLink:responsetext
 msgid "What can you tell me about the layout of the hotel?"
-msgstr "Que pouvez-vous me dire sur la configuration de l'hôtel ?"
+msgstr "Que peux-tu me dire sur la configuration de l'hôtel ?"
 
 #, #: /data/convos/52604be06361341023004911.convo:ConversationLink:responsetext
 msgid "Thanks, you've been very helpful."
-msgstr "Merci, vous avez été très utile."
+msgstr "Merci, tu as été très utile."
 
 #, #: /data/convos/52604be06361341023004911.convo:ConversationNode:text
 msgid ""
@@ -58755,7 +58755,7 @@ msgid ""
 "{{GM}}She steals a glance over her shoulder at Kroner, a scowl on her face.{{/GM}}\n"
 "\n"
 "I shouldn't have to tell you why."
-msgstr "C'est à peu près tout ce qui me vient. J'évite les nouveaux quand je peux.\n\n{{GM}}Elle jette un coup d'œil par-dessus son épaule vers Kroner, une grimace au visage.{{/GM}}\n\nPas besoin de vous expliquer pourquoi."
+msgstr "C'est à peu près tout ce qui me vient. J'évite les nouveaux quand je peux.\n\n{{GM}}Elle jette un coup d'œil par-dessus son épaule vers Kroner, une grimace au visage.{{/GM}}\n\nPas besoin de t'expliquer pourquoi."
 
 #, #: /data/convos/52604be06361341023004911.convo:ConversationNode:text
 msgid ""
@@ -58809,7 +58809,7 @@ msgid ""
 "{{GM}}From her body language, you can tell that Silke is agitated - she looks like she can't decide whether to slap you or break down crying.{{/GM}}\n"
 "\n"
 "If this is how it's gonna be, you can keep your favors to yourself."
-msgstr "Eh bien, alors pourquoi diable avoir proposé ?\n\n{{GM}}À son langage corporel, vous voyez que Silke est agitée - on dirait qu'elle hésite entre vous gifler et s'effondrer en larmes.{{/GM}}\n\nSi c'est comme ça que ça va se passer, vous pouvez garder vos faveurs pour vous."
+msgstr "Eh bien, alors pourquoi diable avoir proposé ?\n\n{{GM}}À son langage corporel, vous voyez que Silke est agitée - on dirait qu'elle hésite entre vous gifler et s'effondrer en larmes.{{/GM}}\n\nSi c'est comme ça que ça va se passer, tu peux garder tes faveurs pour toi."
 
 #, #: /data/convos/52604be06361341023004911.convo:ConversationNode:text
 msgid ""
@@ -58851,7 +58851,7 @@ msgid ""
 "You know that I can't pay you for this, right? I mean, not with money.\n"
 "\n"
 "And if you're tryin' to make me the same \"deal\" that Kroner was, you can forget it."
-msgstr "Vous savez que je ne peux pas vous payer pour ça, hein ? Je veux dire, pas en argent.\n\nEt si vous essayez de me faire le même « deal » que Kroner, vous pouvez oublier."
+msgstr "Tu sais que je ne peux pas te payer pour ça, hein ? Je veux dire, pas en argent.\n\nEt si tu essayes de me faire le même « deal » que Kroner, tu peux oublier."
 
 #, #: /data/convos/52604be06361341023004911.convo:ConversationNode:text
 msgid ""
@@ -58862,11 +58862,11 @@ msgid ""
 "...'Cause if you're tryin' to make the same offer that HE just did...\n"
 "\n"
 "{{GM}}She shudders.{{/GM}}"
-msgstr "{{GM}}La jeune femme vous adresse un regard méfiant.{{/GM}}\n\nOù est le piège ?\n\n...Parce que si vous essayez de me faire la même offre que LUI vient de me faire...\n\n{{GM}}Elle frissonne.{{/GM}}"
+msgstr "{{GM}}La jeune femme vous adresse un regard méfiant.{{/GM}}\n\nOù est le piège ?\n\n...Parce que si tu essayes de me faire la même offre que LUI vient de me faire...\n\n{{GM}}Elle frissonne.{{/GM}}"
 
 #, #: /data/convos/52604be06361341023004911.convo:ConversationLink:responsetext
 msgid "Nothing like that. All I need is information. You tell me about the hotel, I get you some cram."
-msgstr "Rien de tel. Tout ce qu'il me faut, c'est de l'information. Vous me parlez de l'hôtel, je vous ramène du cram."
+msgstr "Rien de tel. Tout ce qu'il me faut, c'est de l'information. Tu me parles de l'hôtel, je te ramène du cram."
 
 #, #: /data/convos/52604be06361341023004911.convo:ConversationLink:responsetext
 msgid "I'm not that desperate."
@@ -58883,14 +58883,14 @@ msgid ""
 "{{GM}}The girl's mood visibly brightens, and the tremor in her lower lip disappears.{{/GM}}\n"
 "\n"
 "Well, sure. Yeah, I'll tell you whatever you need!"
-msgstr "C'est tout ce que vous voulez ? Que je vous parle de l'hôtel ?\n\n{{GM}}L'humeur de la fille s'éclaircit visiblement, et le tremblement de sa lèvre inférieure disparaît.{{/GM}}\n\nEh bien, sûr. Ouais, je vous dirai tout ce qu'il vous faut !"
+msgstr "C'est tout ce que tu veux ? Que je te parle de l'hôtel ?\n\n{{GM}}L'humeur de la fille s'éclaircit visiblement, et le tremblement de sa lèvre inférieure disparaît.{{/GM}}\n\nEh bien, sûr. Ouais, je te dirai tout ce qu'il te faut !"
 
 #, #: /data/convos/52604be06361341023004911.convo:ConversationNode:text
 msgid ""
 "The, uh, the cram... it's 150 nuyen.\n"
 "\n"
 "That's what Kroner charges. Go ahead and ask him if you don't believe me."
-msgstr "Le, euh, le cram... c'est 150 nuyen.\n\nC'est ce que facture Kroner. Allez lui demander si vous ne me croyez pas."
+msgstr "Le, euh, le cram... c'est 150 nuyen.\n\nC'est ce que facture Kroner. Va lui demander si tu ne me crois pas."
 
 #, #: /data/convos/52604be06361341023004911.convo:ConversationLink:responsetext
 msgid "{{CC}}Cram{{/CC}} {{GM}}Hook her up.{{/GM}} Screw Kroner. I've got my own supply."
@@ -58898,7 +58898,7 @@ msgstr "{{CC}}Cram{{/CC}} {{GM}}La brancher.{{/GM}} Kroner peut aller se faire v
 
 #, #: /data/convos/52604be06361341023004911.convo:ConversationLink:responsetext
 msgid "{{CC}}¥150{{/CC}} I believe you. Here's the money."
-msgstr "{{CC}}¥150{{/CC}} Je vous crois. Voilà l'argent."
+msgstr "{{CC}}¥150{{/CC}} Je te crois. Voilà l'argent."
 
 #, #: /data/convos/52604be06361341023004911.convo:ConversationLink:responsetext
 msgid "Too rich for my blood."
@@ -58920,7 +58920,7 @@ msgid ""
 "Okay. So now I guess that I need to tell you about the hotel.\n"
 "\n"
 "I mean, fair's fair, right?"
-msgstr "D'accord. Alors maintenant, je suppose que je dois vous parler de l'hôtel.\n\nJe veux dire, un marché est un marché, non ?"
+msgstr "D'accord. Alors maintenant, je suppose que je dois te parler de l'hôtel.\n\nJe veux dire, un marché est un marché, non ?"
 
 #, #: /data/convos/52604be06361341023004911.convo:ConversationNode:text
 msgid ""
@@ -58929,7 +58929,7 @@ msgid ""
 "{{GM}}Silke's hands clench and unclench. She looks agitated.{{/GM}}\n"
 "\n"
 "If cram were *cheap,* I wouldn't BE in this mess."
-msgstr "Quoi, vous pensiez que ça allait être gratuit ?\n\n{{GM}}Les mains de Silke se crispent et se desserrent. Elle a l'air agitée.{{/GM}}\n\nSi le cram était *pas cher,* je ne serais PAS dans ce merdier."
+msgstr "Quoi, tu pensais que ça allait être gratuit ?\n\n{{GM}}Les mains de Silke se crispent et se desserrent. Elle a l'air agitée.{{/GM}}\n\nSi le cram était *pas cher,* je ne serais PAS dans ce merdier."
 
 #, #: /data/convos/52604be06361341023004911.convo:ConversationNode:text
 msgid ""
@@ -58940,7 +58940,7 @@ msgid ""
 "Come back!\n"
 "\n"
 "...Please?"
-msgstr "Non ! Attendez ! J'ai toujours vraiment besoin de votre aide !\n\n{{GM}}Quand vous vous retournez pour partir, elle se laisse retomber contre le bar. Sa voix est pathétique et toute petite.{{/GM}}\n\nRevenez !\n\n...S'il vous plaît ?"
+msgstr "Non ! Attends ! J'ai toujours vraiment besoin de ton aide !\n\n{{GM}}Quand vous vous retournez pour partir, elle se laisse retomber contre le bar. Sa voix est pathétique et toute petite.{{/GM}}\n\nReviens !\n\n...S'il te plaît ?"
 
 #, #: /data/convos/52604be06361341023004911.convo:ConversationNode:text
 msgid ""
@@ -58949,11 +58949,11 @@ msgid ""
 "{{GM}}The junkie's face floods with a mixture of surprise and relief.{{/GM}}\n"
 "\n"
 "...So then, like, what DO you want?"
-msgstr "Oh... d'accord...\n\n{{GM}}Le visage de la toxico est inondé d'un mélange de surprise et de soulagement.{{/GM}}\n\n...Alors, euh, qu'est-ce que vous voulez, alors ?"
+msgstr "Oh... d'accord...\n\n{{GM}}Le visage de la toxico est inondé d'un mélange de surprise et de soulagement.{{/GM}}\n\n...Alors, euh, qu'est-ce que tu veux, alors ?"
 
 #, #: /data/convos/52604be06361341023004911.convo:ConversationLink:responsetext
 msgid "I've got some questions about Das Kesselhaus-Hotel. I'm hoping that you've got some answers."
-msgstr "J'ai des questions sur le Das Kesselhaus-Hôtel. J'espère que vous avez des réponses."
+msgstr "J'ai des questions sur le Das Kesselhaus-Hôtel. J'espère que tu as des réponses."
 
 #, #: /data/convos/52604be06361341023004911.convo:ConversationNode:text
 msgid "Figures."
@@ -67474,7 +67474,7 @@ msgstr ""
 "\n"
 "Ouvrir la porte du club de danse du rez-de-chaussée, c'est comme se cogner la tête contre un mur sonore. Les lumières clignotantes vous poignardent les yeux et l'air est parfumé avec du synthohol bon marché et de la graisse moteur. Tout ici est réglé au maximum. Un terrain de jeu pour les engourdis.\n"
 "\n"
-"Green Winters est quelque part dans ce bâtiment. Vous vous endurcissez pour l'assaut sensoriel et entrez à l'intérieur. L'équipe vérifie rapidement ses armes et vous suit dans Das Kesselhaus. "
+"Green Winters est quelque part dans ce bâtiment. Vous vous préparez au vacarme et poussez la porte. L'équipe vérifie rapidement ses armes et vous suit dans Das Kesselhaus. "
 
 #: /data/scenes/a1_hotel_s1.srt:TsCall:Display Text at Screen Position:text
 msgid "DAS KESSELHAUS CLUB & HOTEL. Last known location of Monika's client, Green Winters."
@@ -68007,7 +68007,7 @@ msgid ""
 "I'VE seen eddie's room, the dude never cleened A DAY IN HIS LIFE. i'm gonna follow him tomorrow and figure out WHAT HIS DEAL IS. \n"
 "\n"
 "Maybe he's just selling MOUTHWASH to the HOBOS a block down at the OLD BUS DEPOT hahaha."
-msgstr "OK OK OK. Je sais qu'Eddie prépare quelque chose. STYLE, je l'ai entendu aujourd'hui parler au type qui travaille à la cuisine, lui demandant où se trouvaient les produits de nettoyage. \n\nJ'AI vu la chambre d'Eddie, le mec n'a pas nettoyé UN SEUL JOUR DE SA VIE. je vais le suivre demain et découvrir CE QU'IL MANIGANCE. \n\nPeut-être qu'il revend juste du BAIN DE BOUCHE aux CLOCHARDS un pâté de maisons plus loin, au VIEUX DÉPÔT DE BUS hahaha."
+msgstr "OK OK OK. Je sais qu'Eddie prépare quelque chose. *Style*, je l'ai entendu aujourd'hui parler au type qui travaille à la cuisine, lui demandant où se trouvaient les produits de nettoyage. \n\nJ'ai vu la chambre d'Eddie, le mec n'a pas nettoyé *un seul jour de sa vie*. je vais le suivre demain et découvrir *ce qu'il manigance*. \n\nPeut-être qu'il revend juste du *bain de bouche* aux *clochards* un pâté de maisons plus loin, au *vieux dépôt de bus* hahaha."
 
 #: /data/convos/5258307a663661b41f002272.convo:ConversationNode:text
 msgid ""
@@ -70155,7 +70155,7 @@ msgstr "{{GM}}Transférer 50 000 ¥ sur le créditube sécurisé d'Alice en paie
 
 #: /data/convos/527abf9e636134b83400302e.convo:ConversationLink:responsetext
 msgid "{{GM}}Deposit ¥5,000 from your wallet into the Alice Fund.{{/GM}}"
-msgstr "{{GM}}Déposez 5,000¥ de votre portefeuille au fond pour Alice.{{/GM}}"
+msgstr "{{GM}}Déposez 5 000 ¥ de votre portefeuille au fond pour Alice.{{/GM}}"
 
 #: /data/convos/527abf9e636134b83400302e.convo:ConversationNode:text
 msgid ""
@@ -70337,11 +70337,11 @@ msgid ""
 "\n"
 "Payment transfer complete."
 msgstr ""
-"PAIEMENT DU CLIENT : 36,000¥\n"
-"DÉDUCTIONS POUR LE SALAIRE DES ÉQUIPIERS : -9,600¥\n"
-"FRAIS DE MUNITIONS ET DE RÉPARTITION : -2,400¥\n"
-"DÉDUCTION AUTOMATIQUE POUR LE FOND D'ALICE : -18,000¥\n"
-"RESTE ENVOYÉ AU COMPTE DE $++(l.name) : 6,000¥\n"
+"PAIEMENT DU CLIENT : 36 000 ¥\n"
+"DÉDUCTIONS POUR LE SALAIRE DES ÉQUIPIERS : -9 600 ¥\n"
+"FRAIS DE MUNITIONS ET DE RÉPARTITION : -2 400 ¥\n"
+"DÉDUCTION AUTOMATIQUE POUR LE FOND D'ALICE : -18 000 ¥\n"
+"RESTE ENVOYÉ AU COMPTE DE $++(l.name) : 6 000 ¥\n"
 "\n"
 "Transfert de paiement terminé."
 
@@ -70475,10 +70475,10 @@ msgid ""
 "\n"
 "Payment transfer complete."
 msgstr ""
-"PAIEMENT DU CLIENT : 15,000¥\n"
-"DÉDUCTIONS POUR LE SALAIRE DES ÉQUIPIERS : -4,000¥\n"
-"FRAIS DE MUNITIONS ET DE RÉCUPÉRATION : -1,000¥\n"
-"RESTE ENVOYÉ AU COMPTE DE $++(l.name) : 10,000¥\n"
+"PAIEMENT DU CLIENT : 15 000 ¥\n"
+"DÉDUCTIONS POUR LE SALAIRE DES ÉQUIPIERS : -4 000 ¥\n"
+"FRAIS DE MUNITIONS ET DE RÉCUPÉRATION : -1 000 ¥\n"
+"RESTE ENVOYÉ AU COMPTE DE $++(l.name) : 10 000 ¥\n"
 "\n"
 "Transfert de paiement terminé."
 
@@ -70491,10 +70491,10 @@ msgid ""
 "\n"
 "Payment transfer complete."
 msgstr ""
-"PAIEMENT TRANSFÉRÉ : 15,000¥\n"
-"DÉDUCTIONS POUR LE SALAIRE DES ÉQUIPIERS : -4,000¥\n"
-"FRAIS DE MUNITIONS ET DE RÉCUPÉRATION : -1,000¥\n"
-"RESTE ENVOYÉ AU COMPTE DE $++(l.name) : 10,000¥\n"
+"PAIEMENT TRANSFÉRÉ : 15 000 ¥\n"
+"DÉDUCTIONS POUR LE SALAIRE DES ÉQUIPIERS : -4 000 ¥\n"
+"FRAIS DE MUNITIONS ET DE RÉCUPÉRATION : -1 000 ¥\n"
+"RESTE ENVOYÉ AU COMPTE DE $++(l.name) : 10 000 ¥\n"
 "\n"
 "Transfert de paiement terminé."
 
@@ -72747,7 +72747,7 @@ msgstr "J'ai ce qu'il vous faut.\n\n{{GM}}Il vous détaille du regard, les yeux 
 
 #: /data/convos/528555166261647c0b004de7.convo:ConversationLink:responsetext
 msgid "{{CC}}¥1,000{{/CC}} All right, here you go."
-msgstr "{{CC}}1,000¥{{/CC}} D'accord, c'est parti."
+msgstr "{{CC}}1 000 ¥{{/CC}} D'accord, c'est parti."
 
 #, #: /data/convos/528555166261647c0b004de7.convo:ConversationLink:responsetext
 msgid "A thousand? Can't you cut me a deal?"
@@ -72911,7 +72911,7 @@ msgstr "Ouais ? Vous avez mes mille nuyen ?"
 
 #: /data/convos/528555166261647c0b004de7.convo:ConversationLink:responsetext
 msgid "{{CC}}¥1,000{{/CC}} Got it. A thousand, just like we agreed."
-msgstr "{{CC}}1,000¥{{/CC}} OK. mille, comme nous l'avions convenu."
+msgstr "{{CC}}1 000 ¥{{/CC}} OK. mille, comme nous l'avions convenu."
 
 #, #: /data/convos/528555166261647c0b004de7.convo:ConversationNode:text
 msgid ""
@@ -73352,11 +73352,11 @@ msgid ""
 "While the underlying structure is reinforced with steel support struts, you can see signs of rust and metal fatigue everywhere.\n"
 "\n"
 "The entire wall looks like it could give way if enough force were applied."
-msgstr "Alors que la structure sous-jacente est renforcée par des entretoises d'acier, vous voyez des signes de rouille et de fatigue du métal partout.\n\nLe mur entier donne l'impression de pouvoir céder si on lui appliquait une force suffisante."
+msgstr "La structure est certes renforcée par des entretoises d'acier, mais la rouille et l'usure du métal sont visibles partout.\n\nLe mur entier donne l'impression qu'un choc assez fort suffirait à le faire céder."
 
 #: /data/convos/525724956636613008004dd8.convo:ConversationLink:responsetext
 msgid "{{CC}}Strength: 3{{/CC}}{{GM}}Shoulder check the wall.{{/GM}}"
-msgstr "{{CC}}Force : 3{{/CC}}{{GM}}Cogner dans le mur avec l'épaule.{{/GM}}"
+msgstr "{{CC}}Force : 3{{/CC}}{{GM}}Donner un coup d'épaule dans le mur.{{/GM}}"
 
 #: /data/convos/525724956636613008004dd8.convo:ConversationLink:responsetext
 msgid "{{GM}}Get your muscle to slam on the wall.{{/GM}}"
@@ -76778,7 +76778,7 @@ msgstr "{{GM}}Lui donner un flacon de cram.{{/GM}} Bien sûr, pourquoi pas ? C'e
 
 #, #: /data/convos/5261d0f96361348409001bcb.convo:ConversationLink:responsetext
 msgid "Sorry, I'm not carrying any."
-msgstr "Désolé, je n'en porte pas."
+msgstr "Désolé, je n'en ai pas."
 
 #, #: /data/convos/5261d0f96361348409001bcb.convo:ConversationNode:text
 msgid ""
@@ -90774,7 +90774,7 @@ msgstr "naperville"
 
 #: /data/convos/525d7598663661ac04001e51.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: 2{{/CC}}{{GM}}Bypass the security protocol.{{/GM}}"
-msgstr "{{CC}}Decking : 2{{/CC}} {{GM}}Contournez le protocole de sécurité.{{/GM}}"
+msgstr "{{CC}}Decking : 2{{/CC}} {{GM}}Hacker le mot de passe.{{/GM}}"
 
 #: /data/convos/525d7598663661ac04001e51.convo:ConversationNode:text
 msgid "Safe Unlocked!"

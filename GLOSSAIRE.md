@@ -1,7 +1,7 @@
 # Glossaire de traduction — Shadowrun: Dragonfall (Français)
 
-> Document de référence consolidant la totalité du travail de traduction réalisé (versions v53b à v63, publiées sur GitHub).
-> Statut : publié sur GitHub (Okahye/Shadowrun-Dragonfall, 03/12/2026).
+> Document de référence consolidant la totalité du travail de traduction réalisé (versions v53b à v89, publiées sur GitHub).
+> Statut : publié sur GitHub (Okahye/Shadowrun-Dragonfall, 08/12/2026).
 > Format bilingue : terme anglais → traduction française canonique, avec justification.
 
 ## 0. Philosophie d'adaptation (maxime)
@@ -27,7 +27,13 @@
 - **Vouvoiement** entre le joueur et les PNJ ; **tutoiement** entre le joueur et ses coéquipiers (Glory, Dietrich, Eiger, Blitz...), ainsi qu'entre coéquipiers.
 - **Narration {{GM}}** : toujours adressée au « vous » (deuxième personne du pluriel), même en dialogue tutoyé.
 - **Glory est une femme** : accords au féminin dans toutes ses répliques et narrations.
-- Ton familier/argot des rues conservé (chummer, drek, slot, geek) ; registre soutenu pour les corporations et PNJ formels.
+- Ton familier/argot des rues conservé (chummer, drek, slot, geek, **trog** — confirmé SR6 : Livre de base « trog *n.* (vulgaire) ork-e ou troll-e », pluriel « trogs », Streetpedia/Compagnon/30 Nuits à l'identique) ; registre soutenu pour les corporations et PNJ formels.
+- **Dietrich tutoie le joueur et l'appelle « patron »** ; **Blitz dit « chef »** (convention des relectures en jeu, v77).
+- **« run » masculin** (règle SR6 VF, Livre de base 2020 : exclusivement masculin) : un run, le run, ce run, du run.
+- **PNJ qui tutoie le joueur** : dès qu'un PNJ tutoie le joueur (intimité narrative établie, ex. Silke, la fêtarde du Kesselhaus, Blitz au téléphone), harmoniser TOUT son convo en tutoiement, ET les répliques/responsetext du joueur qui le vouvoient encore. Les blocs de narration {{GM}} restent au « vous ».
+- **Entry (d'un journal intime)** → **Page** (CQ-203) : « Lire la première page. » On feuillette les pages d'un journal ; « entrée » est le calque technique de "entry". Alternative possible : « note ».
+- **Out there** → **Là-dehors** (CQ-204) : « Il y a encore des gangers, là-dehors. » Jamais un « dehors » pelé en fin de phrase : c'est un calque sec. « dehors » seul reste acceptable si réellement « outside » (sortir dehors) ; pour "out there" spatial/idiomatique → « là-dehors ».
+- **CAPS d'emphase de l'EN → astérisques en FR** (CQ-199) : quand l'anglais crie un mot en MAJUSCULES pour l'emphase (ex. « LIKE », « MOUTHWASH »), le FR n'agrandit pas : *style*, *bain de bouche*. Ne s'applique pas aux acronymes, sigles, noms propres en MAJUSCULES légitimes, ni aux acclamations (« OK OK OK », « hahaha »). Ne s'applique PAS non plus aux écrans de terminaux/UI : le tout-caps y est le style légitime des interfaces (CONTRÔLE, ERREUR, ACCÈS...) — la règle vise uniquement la PROSE (journaux intimes, lettres, dialogues).
 
 ### 2.2 Terminologie magique (décision SR6, arbitrée par HawK-EyE)
 - **Spellcasting → Sorcellerie** (les mages lancent des **sortilèges** via Sorcellerie).
@@ -70,7 +76,7 @@
 - **Choc d'éjection** : désorientation résultant d'une éjection forcée de la Matrice (absent du PO Dragonfall à ce jour).
 - **CI** : contre-mesure d'intrusion, argot pour logiciel de sécurité (déjà figé v73, féminin).
 - **CI Noire** : programme défensif de la Matrice, capable de causer des dégâts physiques voire la mort d'un decker hors Matrice (accord féminin déjà figé v73).
-- **Créditube** : petit cylindre en plastique contenant des nuYens, pouvant aussi contenir des IDs → LE terme FR canonique du « credstick ». ⚠ HARMONISATION EN ATTENTE : le PO mélange « credstick » (124) et « créditube » (21) ; la mise en conformité totale (credstick → créditube) est consignée en CQ et attend le feu vert de HawK-EyE.
+- **Créditube** : petit cylindre en plastique contenant des nuYens, pouvant aussi contenir des IDs → LE terme FR canonique du « credstick ». ⚠ HARMONISATION EN COURS : le PO mélange « credstick » (124) et « créditube » (21). Première application (v89) : les libellés d'interacteurs des cartes (Credstick → Créditube, champ 31). La mise en conformité du reste du PO attend le feu vert de HawK-EyE.
 - **Cyberdeck** : conservé EN (PO conforme). **Cyberware** : conservé EN.
 - **Fixer** : revendeur d'objets volés → conservé EN (figé v73).
 - **Jack** : un datajack, généralement implanté dans le crâne, pour entrer dans la Matrice. **Jackpoint** : point physique d'accès à la Matrice (PO conforme, 13 occurrences).
@@ -101,6 +107,8 @@
 | Enter X (portail de zone) | Entrer dans X | ex. « Entrer dans le manoir » (Enter Manor) |
 | « Terminal » (SecurityTerminal) | Terminal | inchangé |
 | Exit (portail de sortie de map) | Sortir | générique, ex. sortie de secours fin du run d'intro (WarpDoorTurnBased, a1_intro_s2) |
+| Personal Computer / Personal Terminal (f31, behavior=inspect) | **Ordinateur personnel** | décision HawK-EyE 08/12 ; ne JAMAIS libeller « Utiliser » |
+| Credstick (f31, behavior=pickup) | **Créditube** | canon SR6 VF ; objet ramassable (v89, a1_hotel) |
 
 **Conventions d'action dans le PO (dialogues et tests de compétence) :**
 
@@ -112,6 +120,9 @@
   restant dans le PO est à harmoniser (« Jack in. », test Decking).
 - RÈGLE TECHNIQUE : un interacteur d'entrée Matrice (f30==1) sans champ 31 laisse le moteur
   afficher « Jack In » (anglais brut). Toujours poser explicitement « Se brancher ».
+- RÈGLE PAR COMPORTEMENT (v89) : le libellé f31 doit suivre le **comportement** de l'interacteur
+  (inspect/pickup/door/matrix), pas son nom d'objet : un terminal à inspecter = « Ordinateur
+  personnel », un credstick à ramasser = « Créditube », une porte = « Ouvrir », etc.
 
 ## 3. Glossaire EN → FR : règles figées
 
@@ -254,7 +265,7 @@
   - _Exemple_ : « {{CC}}Étiquette: Sécurité{{/CC}} Ne vous inquiétez pas, je l'ai déjà scanné. Et n'oubliez pas de pointer avant de partir... Vous savez comment le Cent »
 - **Etiquette Street** → **Étiquette: Rue** (8 occurrences)
   - _Justification_ : Règle figée antérieure (7 étiquettes).
-  - _Exemple_ : « {{CC}}Étiquette: Rue{{/CC}} Pas besoin de parler en code, je ne balancerais rien sur vous. Parlez-moi de ces "autres options." »
+  - _Exemple_ : « {{CC}}Étiquette: Rue{{/CC}} Pas besoin de parler en code, je ne balancerais rien sur vous. Parlez-moi de ces \"autres options.\" »
 - **Executive Wing** → **Aile de la Direction** (11 occurrences)
   - _Justification_ : Règle figée antérieure.
   - _Exemple_ : « Ces produits contrefaits ont été commandés par un investisseur extérieur, et avaient été transférés dans un entrepôt frigorifique dans l'aile des cadr »
@@ -316,7 +327,7 @@
   - _Exemple_ : « Dernier locataire: Findler-Man. »
 - **Wednesday** → **mercredi** (4 occurrences)
   - _Justification_ : Standard.
-  - _Exemple_ : « "Mercredi." »
+  - _Exemple_ : « \"Mercredi.\" »
 
 ### Multi-contexte (convos + scenes)
 
