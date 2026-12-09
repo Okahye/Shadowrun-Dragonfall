@@ -42,7 +42,7 @@
 
 ### 2.3 Germanismes et noms propres
 - Noms propres allemands **non traduits** : Kreuzbasar, Feuerstelle, Kreuzritter, Saeder-Krupp, Diehl Defense, Flux, etc.
-- Termes du lore laissés en anglais (jargon Shadowrun) : **APEX** (sans article), **decker**, **credstick**, **kiez**, **burnout** (sans majuscule), **Harrow**, etc.
+- Termes du lore laissés en anglais (jargon Shadowrun) : **APEX** (sans article), **decker**, **kiez**, **burnout** (sans majuscule), **Harrow**, etc.
 
 ### 2.4 Typographie et format
 - Ponctuation française : espace (insécable en jeu) avant « ! ? : ; », guillemets français « ».
@@ -76,7 +76,7 @@
 - **Choc d'éjection** : désorientation résultant d'une éjection forcée de la Matrice (absent du PO Dragonfall à ce jour).
 - **CI** : contre-mesure d'intrusion, argot pour logiciel de sécurité (déjà figé v73, féminin).
 - **CI Noire** : programme défensif de la Matrice, capable de causer des dégâts physiques voire la mort d'un decker hors Matrice (accord féminin déjà figé v73).
-- **Créditube** : petit cylindre en plastique contenant des nuYens, pouvant aussi contenir des IDs → LE terme FR canonique du « credstick ». ⚠ HARMONISATION EN COURS : le PO mélange « credstick » (124) et « créditube » (21). Première application (v89) : les libellés d'interacteurs des cartes (Credstick → Créditube, champ 31). La mise en conformité du reste du PO attend le feu vert de HawK-EyE.
+- **Créditube** : petit cylindre en plastique contenant des nuYens, pouvant aussi contenir des IDs → LE terme FR canonique du « credstick », appliqué partout (dialogues, fiches, objets, libellés des interacteurs) ; « credstick » ne subsiste qu'en anglais dans les sources.
 - **Cyberdeck** : conservé EN (PO conforme). **Cyberware** : conservé EN.
 - **Fixer** : revendeur d'objets volés → conservé EN (figé v73).
 - **Jack** : un datajack, généralement implanté dans le crâne, pour entrer dans la Matrice. **Jackpoint** : point physique d'accès à la Matrice (PO conforme, 13 occurrences).
@@ -97,7 +97,7 @@
 | Anglais / comportement moteur | Français figé | Note |
 | --- | --- | --- |
 | Matrix entry (interacteur f30==1) | **Se brancher** | TERME GÉNÉRIQUE, décision HawK-EyE 07/12. En vanille le moteur affiche « Jack In » ; ne JAMAIS libeller un point d'entrée Matrice « Utiliser » (masque la fonction). À poser sur tout interacteur f30==1. |
-| Jack Out (sortie Matrice) | Se déconnecter | |
+| Jack Out (sortie Matrice) | Se débrancher | Décision HawK-EyE 09/12 (bouton sortie matrice a2_pharma v6) ; remplace « Se déconnecter », symétrie avec « Se brancher ». |
 | Hack Node (nœud de contrôle) | Pirater le nœud | |
 | Open (porte/contenant) | Ouvrir | |
 | Inspect (examen) | Inspecter | |
@@ -125,6 +125,19 @@
   personnel », un credstick à ramasser = « Créditube », une porte = « Ouvrir », etc.
 
 ## 3. Glossaire EN → FR : règles figées
+
+### RÈGLES FIGÉES v90/v93 (harmonisation SR6 des bonus compagnons, 09/12/2026)
+
+- **Flashbang Grenade** → **Grenade assourdissante** (terme d'équipement officiel SR6, Black Book Éditions). Partout, y compris déclinaisons marques : « Grenade assourdissante Esprit / Knight Errant / Renraku ».
+- **Adrenal Pump** → **Pompe à adrénaline** (équipement SR6). Partout (objets, capacités, descriptions de Glory). Ne pas confondre avec **Adrenal Contractor** → « Glande surrénale » ni **Enhanced Adrenals** → « Glandes surrénales améliorées » (termes de lore, conservés).
+- **Hail of Bullets** → **Pluie de balles** (texte de règle SR6 « pluie de balles »).
+- **Razor Specialist I/II** (avancements de Glory) → **Spécialiste des griffes I/II** (harmonisé ; « Rasoirs »/« rasoirs rétractables » reste le terme SR6 pour les implants dans les descriptions).
+- **Blade Specialist I** (avancement de Dietrich, compétence Thrown Weapons) → **Spécialiste des armes de jet I**.
+- **Thrown Weapons** → **Armes de jet** (catégorie officielle SR6 « Armes de jet, armes de trait » ; remplace « Armes de lancer » pour la compétence).
+- **Hydraulic Jack** → **Vérins hydrauliques** (pluriel, équipement SR6).
+- **Fray Armor** (capacité de Glory) → **Arracher l'armure**.
+- **Compound Attack** → **Attaque Composite**.
+- Confirmés SR6 à ne pas retoucher : Réflexes câblés, grenade à fragmentation, Tueur de dragons (esprit mentor), fétiche, Smartlink, esprits/élémentaires liés, Decking (conservé EN).
 
 ### Multi-contexte (abilities +autre)
 
@@ -212,9 +225,10 @@
 
 ### Multi-contexte (chars +scenes)
 
-- **Crew** → **équipe** (6 occurrences)
-  - _Justification_ : Contextuel : 'l'équipe' (les runners du Kreuzbasar).
-  - _Exemple_ : « Equipage: Decker »
+- **Crew** → **compagnons / équipe** (RÈGLE FIGÉE v91, 08/12/2026)
+  - _Justification_ : Terme absent de SR6 VF (qui n'emploie que « équipe » au sens run team) et de la traduction officielle SRR. DÉCISION v91 : les crew members (les PNJ qui vous accompagnent, au Kreuzbasar) se disent **« compagnons »**, terme de jeu vidéo générique et éprouvé (Baldur's Gate, Dragon Age). « Équipe » reste réservé au sens « l'équipe en run / la team » quand le contexte désigne le groupe actif de shadowrunners. ATTENTION selon le contexte : analyser chaque occurrence de « crew » pour trancher compagnons vs équipe.
+  - _Conséquence UI_ : « Crew Advancement » → **« Avancement des compagnons »** (remplace « Avancement d'équipage », v90).
+  - _Exemple_ : « Avancement des compagnons disponible » ; « vos compagnons continuent d'évoluer »
 - **Gear** → **équipement** (6 occurrences)
   - _Justification_ : Standard SR6 FR (catalogue d'équipement).
   - _Exemple_ : « Gain Équipement: Fusil de précision modifié »
@@ -227,6 +241,13 @@
 
 ### Dialogues (conversations)
 
+- **lapdog** (insulte, sbire corpo) → **larbin** (RÈGLE FIGÉE, convo Corpo 09/12) : « Ce n'est pas à vous de juger mon intégrité, larbin. » Jamais « chien de poche » (calque). NB : l'occurrence « her lapdog » (dévoué de l'Aile de Feu) reste « toutou », mépris attendri voulu.
+- **tie up loose ends** → **faire le ménage** (RÈGLE FIGÉE, convo Enstad 09/12) : écho direct du titre de mission « FAIRE LE MÉNAGE » (LOOSE ENDS). Jamais « régler des détails pendus » (calque).
+- **hung out to dry** → **laisser en plan** (RÈGLE FIGÉE, convo Enstad 09/12) : « sa mauvaise info qui m'a laissé en plan ». Jamais « mis en fiche ».
+- **No dice** → **Pas question** (RÈGLE FIGÉE, convo Enstad 09/12). Jamais « Pas de dés » (calque).
+- **make it worth my while** → **ça en vaudra la peine** (RÈGLE FIGÉE, convo Enstad 09/12) ; le rappel du joueur cite la phrase d'Enstad entre guillemets.
+- **You don't know me from Adam** → **Vous ne savez rien de moi** (RÈGLE FIGÉE, convo Enstad 09/12). Jamais le calque biblique « me connaissez pas d'Adam ».
+- **where I'm coming from** → **de quoi je parle** (RÈGLE FIGÉE, convo Enstad 09/12). Jamais « d'où je parle ».
 - **Academic** → **Universitaire** (5 occurrences)
   - _Justification_ : À ARBITRER : sujet de connaissance en dehors de l'étiquette. | Validé HawK-EyE. Sujet de connaissance -> 'Universitaire' ; l'étiquette reste 'Chercheur (Academic)'.
   - _Exemple_ : « {{CC}}Étiquette: Académique{{/CC}} Dr Vauclair, je pense que votre obsession des dragons a pris le dessus au point que vous n'êtes plus capable de mai »
@@ -673,9 +694,8 @@ Faux termes issus du découpage statistique (mots courants, fragments de phrase,
 - YOU
 - YOUR
 
-## 7. Sources et traçabilité
+## 7. Sources
 
-- Base : glossaire d'arbitrage « Glossaire Dragonfall - Arbitrage » (297 lignes, Drive), arbitrages validés par HawK-EyE (28-30/11/2026).
-- Terminologie officielle : PDFs Shadowrun 6 FR officiels (Aides de jeu), traduction officielle SRR (srr_officiel_decompile.csv).
-- Traductions applicables : campagne DragonfallExtended.po/.mo v63 (md5 ffbb5e78d30e28d26a80256b45b9c283 / a81a59f6f13a1fd5ca65f1bb43500433) et pack de contenu berlin.po/.mo v4 (md5 e2da1383233b6ba25d958399db5ddd26 / 66399bd3aa74abc3cc6c9ebd5e290940), publiés sur GitHub (Okahye/Shadowrun-Dragonfall).
-- Historique complet des versions : fichier « finitions_suivi.md » (Drive).
+- Terminologie officielle : Shadowrun 6e édition en français (Black Book Éditions) — livre de base, extensions et Aides de Jeu.
+- Traduction officielle VF de Shadowrun Returns pour les termes propres aux jeux.
+- Toute décision de ce glossaire prime en cas de divergence avec une source externe non officielle.

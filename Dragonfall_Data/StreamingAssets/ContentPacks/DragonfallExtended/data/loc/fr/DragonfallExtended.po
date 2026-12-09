@@ -22,7 +22,7 @@ msgstr "Une fois déclenché, vous gagnez +1 PA mais subissez +2 DÉG par attaqu
 
 #: /data/items/adrenal pump (bio).item:UIRep:name
 msgid "Adrenal Pump: AP +1, incoming DMG +2"
-msgstr "Pompe surrénale : PA+1, DÉG+2 par blessure reçue"
+msgstr "Pompe à adrénaline : PA+1, DÉG+2 par blessure reçue"
 
 #: /data/convos/52d41d4d3030312414000d16.convo:ConversationNode:text
 msgid ""
@@ -13551,7 +13551,7 @@ msgstr ""
 
 #: /data/items/adrenal pump (glory) (extended).item:UIRep:name
 msgid "Adrenal Pump"
-msgstr "Pompe surrénale"
+msgstr "Pompe à adrénaline"
 
 #: /data/items/adrenal pump (glory).item:UIRep:description
 msgid "When triggered, gain +1 AP. Lasts 3 RNDS."
@@ -13559,7 +13559,7 @@ msgstr "+1 PA si déclenché. Dure 3 tours."
 
 #: /data/items/adrenal pump (glory) (extended).item:UIRep:name
 msgid "Adrenal Pump: AP +1"
-msgstr "Pompe surrénale : PA +1"
+msgstr "Pompe à adrénaline : PA +1"
 
 #: /data/abilities/activate adrenal pump (bio).ab:UIRep:name
 msgid "Activate Adrenal Contractor"
@@ -13567,7 +13567,7 @@ msgstr "Activer la glande surrénale"
 
 #: /data/abilities/activate adrenal pump (bio).ab:UIRep:description
 msgid "Contracts the adrenal glands. The user gains +1 AP  and takes +2 DMG from all sources for 3 RNDS."
-msgstr "Contrats les glandes surrénales. L'utilisateur gagne +1 PA et subit DÉG+2 pour chaque blessure pendant 3 tours."
+msgstr "Contracte les glandes surrénales. L'utilisateur gagne +1 PA et subit DÉG+2 pour chaque blessure pendant 3 tours."
 
 #: /data/convos/53c5d1433030319002001611.convo:ConversationNode:text
 msgid ""
@@ -17803,7 +17803,7 @@ msgstr "Retour au Kreuzbasar ?"
 
 #: /data/scenes/a2_pharma_s1.srt:SceneDef:scene_title
 msgid "LOOSE ENDS"
-msgstr "DES DÉTAILS À RÉGLER"
+msgstr "FAIRE LE MÉNAGE"
 
 #: /data/scenes/a2_pharma_s1.srt:SceneDef:scene_synopsis
 msgid ""
@@ -17811,9 +17811,9 @@ msgid ""
 "\n"
 "Your job is simple: kick in the door, find the operative, and put a bullet in his guts before he can spill them."
 msgstr ""
-"Votre client vous a engagé pour \"régler les derniers détails\" sur un site d'une opération de-cape-et-d'épée bâclée. L'un des agents de la mission a échoué et a été capturé par les forces de sécurité de Knight Errant. C'est seulement une question de temps avant qu'il parle\n"
+"Votre client vous a engagé pour \"faire le ménage\" sur le site d'une opération clandestine bâclée. L'un des agents de la mission a échoué et a été capturé par les forces de sécurité de Knight Errant. Ce n'est qu'une question de temps avant qu'il ne parle.\n"
 "\n"
-"Votre tâche est simple : Entrez de force, trouvez l'agent, et collez-lui une balle dans la bouche avant qu'il ne l'ouvre."
+"Votre tâche est simple : forcez la porte, trouvez l'agent, et collez-lui une balle dans la tronche avant qu'il n'ouvre la bouche."
 
 #: /data/scenes/a2_pharma_s1.srt:TsCall:Display Text over Actor:text
 msgid "Drek, they're back! Intruders!"
@@ -26549,7 +26549,7 @@ msgstr "Je ne peux pas travailler si je me fais tirer dessus ! S'il te plaît, o
 
 #: /data/items/eiger_grenade 2 (flashbang).item:UIRep:name
 msgid "Knight Errant Flashbang Grenade"
-msgstr "Grenade Flashbang Knight Errant"
+msgstr "Grenade assourdissante Knight Errant"
 
 #: /data/items/eiger_grenade 2 (flashbang).item:UIRep:description
 msgid "An effective shock grenade. Does -2 AP to everyone hit by its blast. Makes targets easier to hit."
@@ -31032,7 +31032,7 @@ msgstr ""
 
 #: /data/items/eiger_grenade 3 (flashbang).item:UIRep:name
 msgid "Renraku Flashbang Grenade"
-msgstr "Grenade Flashbang Renraku"
+msgstr "Grenade assourdissante Renraku"
 
 #: /data/items/eiger_grenade 3 (flashbang).item:UIRep:description
 msgid "Renraku's top-of-the-line flash grenade. Does -3 AP to everyone hit by its blast. Makes targets easier to hit."
@@ -43870,11 +43870,11 @@ msgstr "Cible unique."
 
 #: /data/abilities/fray armor (hand razors).ab:UIRep:name
 msgid "Fray Armor"
-msgstr "Armure de Fray"
+msgstr "Arracher l'armure"
 
 #: /data/abilities/fray armor (hand razors).ab:UIRep:description
 msgid "A two-hit combo with the hand-razors. Each hit strips 2 Armor from the target."
-msgstr "Un combo de deux coups avec les main-rasoirs. Chaque coup retire 2 points d'armure à la cible."
+msgstr "Un combo de deux coups avec les rasoirs. Chaque coup retire 2 points d'armure à la cible."
 
 #: /data/convos/53fbd8fb303031c00a004c8f.convo:ConversationNode:text
 msgid ""
@@ -54285,7 +54285,7 @@ msgstr "Guérit la dernière blessure subie par la cible."
 
 #: /data/abilities/double attack (hand razors).ab:UIRep:name
 msgid "Compound Attack"
-msgstr "Attaque combinée"
+msgstr "Attaque Composite"
 
 #: /data/abilities/double attack (hand razors).ab:UIRep:description
 msgid "A slash followed up by a kick. Pierces up to 1 Armor. May do AP DMG."
@@ -58680,7 +58680,7 @@ msgid ""
 "{{GM}}Her lips struggle upward into a facsimile of a smile.{{/GM}}\n"
 "\n"
 "I really need that money, and I left some things in there, too. Y'know, personal stuff."
-msgstr "Vraiment ? Ce serait... eh bien, ce serait incroyable.\n\n{{GM}}Ses lèvres se débattent pour esquisser une pâle copie de sourire.{{/GM}}\n\nJ'ai vraiment besoin de cet argent, et j'ai laissé des trucs là-bas aussi. Vous savez, des affaires personnelles."
+msgstr "Vraiment ? Ce serait... eh bien, ce serait incroyable.\n\n{{GM}}Ses lèvres se débattent pour esquisser une pâle copie de sourire.{{/GM}}\n\nJ'ai vraiment besoin de cet argent, et j'ai laissé des trucs là-bas aussi. Tu sais, des affaires personnelles."
 
 #, #: /data/convos/52604be06361341023004911.convo:ConversationLink:responsetext
 msgid "I can be very discreet."
@@ -58730,7 +58730,7 @@ msgid ""
 "{{GM}}She points to the north end of the club.{{/GM}}\n"
 "\n"
 "He's over there, on the VIP balcony. See the greasy jackass in the oversized suit? The one drooling all over that table dancer? That's Frank."
-msgstr "Vous pouvez parler à Frank. C'est le responsable d'étage. Il devrait avoir une clé d'ascenseur.\n\n{{GM}}Elle désigne l'extrémité nord du club.{{/GM}}\n\nIl est là-bas, sur le balcon VIP. Vous voyez le crétin dégoulinant dans le costume trop grand ? Celui qui bave sur la danseuse de table ? C'est Frank."
+msgstr "Tu peux parler à Frank. C'est le responsable d'étage. Il devrait avoir une clé d'ascenseur.\n\n{{GM}}Elle désigne l'extrémité nord du club.{{/GM}}\n\nIl est là-bas, sur le balcon VIP. Tu vois le crétin dégoulinant dans le costume trop grand ? Celui qui bave sur la danseuse de table ? C'est Frank."
 
 #, #: /data/convos/52604be06361341023004911.convo:ConversationNode:text
 msgid ""
@@ -58764,7 +58764,7 @@ msgid ""
 "Oh, wait, yeah. I bumped into him here a few days ago.\n"
 "\n"
 "I remember because his name sounds like a kind of chewing gum."
-msgstr "Non, je ne pense pas...\n\nOh, attendez, ouais. Je l'ai croisé ici il y a quelques jours.\n\nJe m'en souviens parce que son nom ressemble à une marque de chewing-gum."
+msgstr "Non, je ne pense pas...\n\nOh, attends, ouais. Je l'ai croisé ici il y a quelques jours.\n\nJe m'en souviens parce que son nom ressemble à une marque de chewing-gum."
 
 #, #: /data/convos/52604be06361341023004911.convo:ConversationNode:text
 msgid ""
@@ -58778,7 +58778,7 @@ msgid ""
 "Well, um. It's a nice enough place. Y'know, for a factory.\n"
 "\n"
 "Let's see... well, okay. The second floor is a security station. Lots of high-tech stuff up there."
-msgstr "Eh bien, euh. C'est un endroit assez sympa. Vous savez, pour une usine.\n\nVoyons voir... eh bien, d'accord. Le deuxième étage, c'est un poste de sécurité. Plein de matériel high-tech là-haut."
+msgstr "Eh bien, euh. C'est un endroit assez sympa. Tu sais, pour une usine.\n\nVoyons voir... eh bien, d'accord. Le deuxième étage, c'est un poste de sécurité. Plein de matériel high-tech là-haut."
 
 #, #: /data/convos/52604be06361341023004911.convo:ConversationNode:text
 msgid ""
@@ -58800,7 +58800,7 @@ msgid ""
 "Sure thing. Just hurry back with that stuff, okay?\n"
 "\n"
 "I really, really need it."
-msgstr "Pas de problème. Mais revenez vite avec mes affaires, d'accord ?\n\nJ'en ai vraiment, vraiment besoin."
+msgstr "Pas de problème. Mais reviens vite avec mes affaires, d'accord ?\n\nJ'en ai vraiment, vraiment besoin."
 
 #, #: /data/convos/52604be06361341023004911.convo:ConversationNode:text
 msgid ""
@@ -67472,7 +67472,7 @@ msgid ""
 msgstr ""
 "Das Kesselhaus-Hotel & Discothèque. Joyau de la couronne de Drogenkippe, le plus sale kiez de Berlin.\n"
 "\n"
-"Ouvrir la porte du club de danse du rez-de-chaussée, c'est comme se cogner la tête contre un mur sonore. Les lumières clignotantes vous poignardent les yeux et l'air est parfumé avec du synthohol bon marché et de la graisse moteur. Tout ici est réglé au maximum. Un terrain de jeu pour les engourdis.\n"
+"Ouvrir la porte du club de danse du rez-de-chaussée, c'est comme se cogner la tête contre un mur sonore. Les lumières clignotantes vous poignardent les yeux et l'air embaume le synthohol bon marché et la graisse de moteur. Tout ici est poussé au maximum. Un terrain de jeu pour les anesthésiés.\n"
 "\n"
 "Green Winters est quelque part dans ce bâtiment. Vous vous préparez au vacarme et poussez la porte. L'équipe vérifie rapidement ses armes et vous suit dans Das Kesselhaus. "
 
@@ -67530,7 +67530,7 @@ msgstr "Hé ! Hé, ma belle, par ici !"
 
 #: /data/scenes/a1_hotel_s1.srt:TsCall:Display Text over Actor:text
 msgid "Come party with me!"
-msgstr "Venez faire la fête avec moi !"
+msgstr "Viens faire la fête avec moi !"
 
 #: /data/scenes/a1_hotel_s1.srt:TsCall:Display Text over Actor:text
 msgid "Well, frag me. There IS a giant bug here."
@@ -67994,11 +67994,11 @@ msgstr "Le feuilletage des pages du livre ne révèle que quelques entrées. \n\
 
 #: /data/convos/5258307a663661b41f002272.convo:ConversationLink:responsetext
 msgid "{{GM}}Read the first entry.{{/GM}}"
-msgstr "{{GM}}Lire la première entrée.{{/GM}}"
+msgstr "{{GM}}Lire la première page.{{/GM}}"
 
 #: /data/convos/5258307a663661b41f002272.convo:ConversationLink:responsetext
 msgid "{{GM}}Read the second entry.{{/GM}}"
-msgstr "{{GM}}Lire la deuxième entrée.{{/GM}}"
+msgstr "{{GM}}Lire la deuxième page.{{/GM}}"
 
 #: /data/convos/5258307a663661b41f002272.convo:ConversationNode:text
 msgid ""
@@ -68016,7 +68016,7 @@ msgid ""
 "SO he came up and went over to the out-of-order latrine. he punched in the code. DIDNT KNOW I WAS WATCHING DIDJA EDDIE? \n"
 "\n"
 "well i AINT SO STUPID. he put in 2 4 7 8 and i'm gonna STAY UP and FIND OUT WHAT HES DOING IN THERE."
-msgstr "Je le savais. PUTAIN D'EDDIE, je l'ai vu, hier j'étais au 3ÈME étage parce que le distributeur en bas était en rupture de soykaf. \n\nALORS il est monté et s'est dirigé vers la latrine hors service. il a tapé le code. TU NE SAVAIS PAS QUE JE REGARDAIS, HEIN EDDIE ? \n\nben je suis PAS SI BÊTE. il a tapé 2 4 7 8 et je vais RESTER ÉVEILLÉ et DÉCOUVRIR CE QU'IL FABRIQUE LÀ-DEDANS."
+msgstr "Je le savais. *Putain d'Eddie*, je l'ai vu, hier j'étais au *3ème étage* parce que le distributeur en bas était en rupture de soykaf. \n\n*Alors* il est monté et s'est dirigé vers la latrine hors service. il a tapé le code. *Tu ne savais pas que je regardais, hein Eddie ?* \n\nben je suis *pas si bête*. il a tapé 2 4 7 8 et je vais *rester éveillé* et *découvrir ce qu'il fabrique là-dedans*."
 
 #: /data/items/a2_subwayslums_s1_quorinskey.item:UIRep:name
 msgid "Quorin's Keys"
@@ -72447,7 +72447,7 @@ msgstr "Glory. Notre énigme abîmée. Cela fait bientôt cinq ans que je la con
 
 #: /data/convos/527abf9e636134b83400302e.convo:ConversationNode:text
 msgid "On an operational level, Glory's solid. That chrome of hers may be old, but it gets the job done. I've seen her take a troll apart with her hand razors, and when her adrenal pump is running, she moves faster than anyone I've ever seen."
-msgstr "Sur le plan opérationnel, Glory est solide. Ce chrome qu'elle porte est peut-être vieux, mais il fait le boulot. Je l'ai vue démonter un troll à mains nues avec ses lames rétractiles, et quand sa pompe adrénaline tourne, elle se déplace plus vite que quiconque j'aie jamais vu."
+msgstr "Sur le plan opérationnel, Glory est solide. Ce chrome qu'elle porte est peut-être vieux, mais il fait le boulot. Je l'ai vue démonter un troll à mains nues avec ses lames rétractiles, et quand sa pompe à adrénaline tourne, elle se déplace plus vite que quiconque j'aie jamais vu."
 
 #: /data/convos/527abf9e636134b83400302e.convo:ConversationNode:text
 msgid ""
@@ -81711,7 +81711,7 @@ msgstr "Injection d'adrénaline"
 
 #: /data/abilities/activate adrenal revive (glory).ab:UIRep:description
 msgid "Glory can use her adrenal pump on a downed ally to revive them."
-msgstr "Glory peut utiliser sa pompe surrénalienne sur un allié à terre pour le ranimer."
+msgstr "Glory peut utiliser sa pompe à adrénaline sur un allié à terre pour le ranimer."
 
 #: /data/abilities/activate adrenal revive (glory).ab:UIRep:name
 msgid "Adrenal Revive"
@@ -84926,11 +84926,11 @@ msgstr "Une œuvre d'art et une arme mortelle. Peut infliger 1 dégât PA sur un
 
 #: /data/convos/5256e175636134002a002945.convo:ConversationNode:text
 msgid "Hey there, chief. Don't hang up - I've got a proposition for ya."
-msgstr "Salut, chef. Ne raccroche pas - j'ai une proposition pour vous."
+msgstr "Salut, chef. Ne raccroche pas - j'ai une proposition pour toi."
 
 #: /data/convos/5256e175636134002a002945.convo:ConversationLink:responsetext
 msgid "Who are you, and how did you know I was in this room?"
-msgstr "Qui êtes-vous et comment avez-vous su que j'étais dans cette pièce ?"
+msgstr "Qui es-tu et comment as-tu su que j'étais dans cette pièce ?"
 
 #: /data/convos/5256e175636134002a002945.convo:ConversationLink:responsetext
 msgid "This isn't the best time, friend. I'm a little busy."
@@ -84944,7 +84944,7 @@ msgid ""
 "\n"
 "Wave hi. I'm on the other side of 'em."
 msgstr ""
-"Vous voyez les caméras dans le coin de la pièce ?\n"
+"Tu vois les caméras dans le coin de la pièce ?\n"
 "\n"
 "{{GM}}En levant les yeux, vous remarquez une paire de caméras de sécurité. Ce sont de petites choses, leurs boitiers sont colorées pour se fondre dans le papier peint terne... faciles à rater si vous ne saviez pas les chercher.{{/GM}}\n"
 "\n"
@@ -84956,9 +84956,9 @@ msgid ""
 "\n"
 "And judging by the fresh corpses that I'm seeing strewn all over the hotel, I'm gonna guess that you don't like the new guys any better than I do."
 msgstr ""
-"Vous avez probablement remarqué que ce bâtiment est sous une nouvelle direction, non ?\n"
+"Tu as probablement remarqué que ce bâtiment est sous une nouvelle direction, non ?\n"
 "\n"
-"Et à en juger par les cadavres que je vois éparpillés partout dans l'hôtel, je suppose que vous n'appréciez pas plus que moi les nouveaux venus."
+"Et à en juger par les cadavres que je vois éparpillés partout dans l'hôtel, je suppose que tu n'apprécies pas plus que moi les nouveaux venus."
 
 #: /data/convos/5256e175636134002a002945.convo:ConversationNode:text
 msgid "Well, I'd like to make you an offer. You help cover my escape, and I'll get you into a secure vault on the top floor. Belonged to the leader of the gang that used to run this place."
@@ -84973,15 +84973,15 @@ msgstr "Crois-moi, il est toujours sécurisé... J'ai moi-même mis en place les
 
 #: /data/convos/5256e175636134002a002945.convo:ConversationLink:responsetext
 msgid "You're a decker, then?"
-msgstr "Vous êtes decker, alors ?"
+msgstr "Tu es decker, alors ?"
 
 #: /data/convos/5256e175636134002a002945.convo:ConversationLink:responsetext
 msgid "Tell me about the gang that used to run the hotel."
-msgstr "Parlez-moi du gang qui tenait autrefois l'hôtel."
+msgstr "Parle-moi du gang qui tenait autrefois l'hôtel."
 
 #: /data/convos/5256e175636134002a002945.convo:ConversationLink:responsetext
 msgid "You've got my attention. What's in the vault?"
-msgstr "Vous avez toute mon attention. Qu'y a-t-il dans le coffre-fort ?"
+msgstr "Tu as toute mon attention. Qu'y a-t-il dans le coffre-fort ?"
 
 #: /data/convos/5256e175636134002a002945.convo:ConversationNode:text
 msgid ""
@@ -85030,11 +85030,11 @@ msgstr "C'est quoi le problème avec le nouveau gang ?"
 
 #: /data/convos/5256e175636134002a002945.convo:ConversationLink:responsetext
 msgid "Why are you in this hotel, and how do you have access to the security system?"
-msgstr "Pourquoi êtes-vous dans cet hôtel, et comment avez-vous accès au système de sécurité ?"
+msgstr "Pourquoi es-tu dans cet hôtel, et comment as-tu accès au système de sécurité ?"
 
 #: /data/convos/5256e175636134002a002945.convo:ConversationLink:responsetext
 msgid "{{CC}}Etiquette: Gang{{/CC}} There's something about this that you're not telling us."
-msgstr "{{CC}}Étiquette : Gang{{/CC}} Il y a quelque chose que vous ne nous dites pas, là-dessus."
+msgstr "{{CC}}Étiquette : Gang{{/CC}} Il y a quelque chose que tu ne nous dis pas, là-dessus."
 
 #: /data/convos/5256e175636134002a002945.convo:ConversationLink:responsetext
 msgid "Let's get back to business. What's in the vault?"
@@ -85073,7 +85073,7 @@ msgid ""
 "If you set up the Matrix security for the vault upstairs, you must have been a member of Schwarze Herzen. That's not the kind of job that a street gang would hire a contractor for. \n"
 "\n"
 "They'd use someone that they knew they could trust."
-msgstr "Si vous avez configuré la sécurité de la Matrice pour le coffre-fort à l'étage, c'est que vous deviez être membre des Schwarze Herzen. Ce n'est pas le genre de mission pour laquelle un gang de rue engage un contractuel. \n\nIls utiliseraient quelqu'un dont ils savaient qu'ils pouvaient faire confiance."
+msgstr "Si tu as configuré la sécurité de la Matrice pour le coffre-fort à l'étage, c'est que tu devais être membre des Schwarze Herzen. Ce n'est pas le genre de mission pour laquelle un gang de rue engage un contractuel. \n\nIls utiliseraient quelqu'un dont ils savaient qu'ils pouvaient faire confiance."
 
 #: /data/convos/5256e175636134002a002945.convo:ConversationNode:text
 msgid ""
@@ -85091,7 +85091,7 @@ msgstr "C'est là que les nouveaux sont arrivés... je suppose qu'ils ont senti 
 
 #: /data/convos/5256e175636134002a002945.convo:ConversationLink:responsetext
 msgid "That's quite an omission. I wonder what else you're not telling me."
-msgstr "Jolie omission. Je me demande ce que vous ne me dites pas d'autre."
+msgstr "Jolie omission. Je me demande ce que tu ne me dis pas d'autre."
 
 #: /data/convos/5256e175636134002a002945.convo:ConversationNode:text
 msgid ""
@@ -85113,11 +85113,11 @@ msgstr "De l'équipement. De l'argent. Tu sais, plein de bonnes choses."
 
 #: /data/convos/5256e175636134002a002945.convo:ConversationLink:responsetext
 msgid "I'm gonna need some specific examples if you want me to help you."
-msgstr "Il va me falloir des exemples précis si vous voulez que je vous aide."
+msgstr "Il va me falloir des exemples précis si tu veux que je t'aide."
 
 #: /data/convos/5256e175636134002a002945.convo:ConversationLink:responsetext
 msgid "You don't know, do you?"
-msgstr "Vous n'en savez rien, n'est-ce pas ?"
+msgstr "Tu n'en sais rien, n'est-ce pas ?"
 
 #: /data/convos/5256e175636134002a002945.convo:ConversationLink:responsetext
 msgid "Well, I am a fan of good stuff."
@@ -85168,14 +85168,14 @@ msgid ""
 "You've probably noticed that this building is under new management, right?\n"
 "\n"
 "And judging by the way you've been tiptoeing around since you showed up, I'm gonna guess that you don't wanna tangle with the new guys any more than I do."
-msgstr "Vous aurez probablement remarqué que cet immeuble est sous une nouvelle direction, non ?\n\nEt à vous voir vous faufiler depuis votre arrivée, je parierais que vous n'avez pas plus envie que moi de vous frotter aux nouveaux."
+msgstr "Tu as probablement remarqué que cet immeuble est sous une nouvelle direction, non ?\n\nEt à te voir te faufiler depuis ton arrivée, je parierais que tu n'as pas plus envie que moi de te frotter aux nouveaux."
 
 #: /data/convos/5256e175636134002a002945.convo:ConversationNode:text
 msgid ""
 "Yeah, I get that... from what I'm seeing on my monitors, you've had a busy day.\n"
 "\n"
 "You'll wanna hear me out, all the same. Trust me on this."
-msgstr "Ouais, je vois le tableau... d'après ce que je vois sur mes écrans, vous avez eu une journée bien remplie.\n\nVous voudrez quand même m'écouter jusqu'au bout. Croyez-moi là-dessus."
+msgstr "Ouais, je vois le tableau... d'après ce que je vois sur mes écrans, tu as eu une journée bien remplie.\n\nTu voudras quand même m'écouter jusqu'au bout. Croyez-moi là-dessus."
 
 #: /data/items/jolt.item:UIRep:name
 msgid "Jolt"
@@ -93905,7 +93905,7 @@ msgstr "{{GM}}L'Homme de la compagnie inspecte le cadavre du rigger avec une exp
 
 #: /data/convos/52af8c8a6261642819001448.convo:ConversationLink:responsetext
 msgid "{{CC}}Etiquette: Shadowrunner{{/CC}} It isn't your place to judge my integrity, lapdog. Leave that to Herr Fuchs."
-msgstr "{{CC}}Étiquette : Shadowrunner{{/CC}} Ce n'est pas à vous de juger mon intégrité, chien de poche. Laissez ça à Herr Fuchs."
+msgstr "{{CC}}Étiquette : Shadowrunner{{/CC}} Ce n'est pas à vous de juger mon intégrité, larbin. Laissez ça à Herr Fuchs."
 
 #: /data/convos/52af8c8a6261642819001448.convo:ConversationLink:responsetext
 msgid "I told you. I honor my deals."
@@ -94262,15 +94262,15 @@ msgstr "{{GM}}Laisser le contrôle de porte tranquille.{{/GM}}"
 
 #: /data/chars/eiger_focus_2_b.cvf:CharacterVariant:name
 msgid "Flashbang Grenade"
-msgstr "Grenade Flashbang"
+msgstr "Grenade assourdissante"
 
 #: /data/chars/eiger_focus_2_b.cvf:CharacterVariant:short_desc
 msgid "Gain Gear: Flashbang Grenade."
-msgstr "Équipement gagné : grenade flashbang."
+msgstr "Équipement gagné : grenade assourdissante."
 
 #: /data/chars/eiger_focus_2_b.cvf:CharacterVariant:long_desc
 msgid "Eiger now carries a Knight Errant Flashbang grenade on each mission, which does 2 AP DMG and makes affected targets easier to hit."
-msgstr "Eiger porte désormais une grenade Knight Errant Flashbang à chaque mission, qui fait 2 PA DÉG et rend les cibles affectées plus faciles à toucher."
+msgstr "Eiger porte désormais une grenade assourdissante Knight Errant à chaque mission, qui fait 2 PA DÉG et rend les cibles affectées plus faciles à toucher."
 
 #: /data/chars/eiger_focus_2_a.cvf:CharacterVariant:name
 msgid "Frag Grenade Boost"
@@ -94553,11 +94553,11 @@ msgstr "Glandes surrénales améliorées"
 
 #: /data/chars/glory_focus_4_a.cvf:CharacterVariant:short_desc
 msgid "Augment Cyberware: Adrenal Pump."
-msgstr "Améliorer le cyberware : Pompe surrénalienne."
+msgstr "Améliorer le cyberware : Pompe à adrénaline."
 
 #: /data/chars/glory_focus_4_a.cvf:CharacterVariant:long_desc
 msgid "Glory's Adrenal Pump lasts one additional round, for a total of 4 RNDs. Cooldown: 5."
-msgstr "La pompe surrénalienne de Glory dure un tour de plus, pour un total de 4 tours. Recharge : 5."
+msgstr "La pompe à adrénaline de Glory dure un tour de plus, pour un total de 4 tours. Recharge : 5."
 
 #: /data/convos/523f4fca303031540c003c69.convo:ConversationNode:text
 msgid ""
@@ -94653,7 +94653,7 @@ msgstr "Capacité gagnée : Ranimer."
 
 #: /data/chars/glory_focus_4_b.cvf:CharacterVariant:long_desc
 msgid "Glory can use her adrenal pump on a downed ally to revive them at 25% HP. Shares a cooldown with her regular Adrenal Pump ability. Cooldown: 5."
-msgstr "Glory peut utiliser sa pompe surrénalienne sur un allié à terre pour le ranimer avec 25 % de ses PV. Partage sa recharge avec sa capacité Pompe surrénalienne habituelle. Recharge : 5."
+msgstr "Glory peut utiliser sa pompe à adrénaline sur un allié à terre pour le ranimer avec 25 % de ses PV. Partage sa recharge avec sa capacité Pompe à adrénaline habituelle. Recharge : 5."
 
 #: /data/convos/525ccb07626164e02600603b.convo:ConversationNode:text
 msgid ">>MKVI CYBERZOMBIE PROTOTYPE CONTROL CONSOLE<<"
@@ -95208,7 +95208,7 @@ msgid ""
 "The door slides open, and the stench of stale sweat assaults your nostrils.\n"
 "\n"
 "Enstad steps forward, his bloody lips curled into a smile. The soles of his boots squeak on the polished tile floor."
-msgstr "La porte coulisse et s'ouvre, et une puanteur de sueur rance vous prend à la gorge.\n\nEnstad s'avance, ses lèvres ensanglantées ourlées d'un sourire. Les semelles de ses bottes crissent sur le sol de carrelage lustré."
+msgstr "La porte coulisse, et une puanteur de sueur rance vous prend aux narines.\n\nEnstad s'avance, les lèvres ensanglantées, esquisse un sourire. Les semelles de ses bottes crissent sur le sol de carrelage lustré."
 
 #, #: /data/convos/52532b32626164681700018f.convo:ConversationNode:text
 msgid ""
@@ -95217,11 +95217,11 @@ msgid ""
 "{{GM}}His smile widens into a sickly grin. Tar-stained teeth shine wetly in the light.{{/GM}}\n"
 "\n"
 "Didn't think I'd warrant a rescue. Whoever sent you, thank 'em for me."
-msgstr "Enfin libre. Dieu merci.\n\n{{GM}}Son sourire s'élargit en un rictus malsain. Des dents tachées de goudron luisent dans la lumière.{{/GM}}\n\nJ'pensais pas mériter un sauvetage. Quoi que celui qui vous envoie, remerciez-le pour moi."
+msgstr "Enfin libre. Dieu merci.\n\n{{GM}}Son sourire s'élargit en un rictus malsain. Des dents tachées de goudron luisent dans la lumière.{{/GM}}\n\nJ'pensais pas mériter un sauvetage. Remerciez celui qui vous envoie, de ma part."
 
 #, #: /data/convos/52532b32626164681700018f.convo:ConversationLink:responsetext
 msgid "Afraid you're wrong about that. I was sent here to tie up loose ends... namely, you."
-msgstr "Désolé de vous contredire. On m'a envoyé ici pour régler des détails pendus... à savoir, vous."
+msgstr "Désolé de vous contredire. On m'a envoyé ici pour faire le ménage... en commençant par vous."
 
 #, #: /data/convos/52532b32626164681700018f.convo:ConversationLink:responsetext
 msgid "{{GM}}Draw your weapon.{{/GM}} Herr Fuchs is disappointed in you."
@@ -95244,18 +95244,18 @@ msgstr "Il nous en a dit assez."
 
 #, #: /data/convos/52532b32626164681700018f.convo:ConversationLink:responsetext
 msgid "He said that your team botched a run. Went loud too early, and got a lot of people killed."
-msgstr "Il a dit que votre équipe avait bâclé un run. Trop tourné au bruit, et fait tuer beaucoup de monde."
+msgstr "Il a dit que votre équipe avait bâclé un run. Fait trop de bruit, trop tôt, et laissé beaucoup de monde sur le carreau."
 
 #, #: /data/convos/52532b32626164681700018f.convo:ConversationLink:responsetext
 msgid "Doesn't matter what he told us. The contract says that we have to put you down."
-msgstr "Peu importe ce qu'il nous a dit. Le contrat stipule qu'on doit vous abattre."
+msgstr "Peu importe ce qu'il nous a dit. Le contrat dit qu'on doit vous abattre."
 
 #, #: /data/convos/52532b32626164681700018f.convo:ConversationNode:text
 msgid ""
 "Did he... did he tell you that we did exactly what he told us to?\n"
 "\n"
 "Did he tell you that it was *his* bad intel that got me hung out to dry like this?"
-msgstr "Il vous a... il vous a dit qu'on avait fait exactement ce qu'il nous avait demandé ?\n\nIl vous a dit que c'est *sa* mauvaise info qui m'a mis en fiche comme ça ?"
+msgstr "Il vous a... il vous a dit qu'on avait fait exactement ce qu'il nous avait demandé ?\n\nIl vous a dit que c'est *sa* mauvaise info qui m'a laissé en plan comme ça ?"
 
 #, #: /data/convos/52532b32626164681700018f.convo:ConversationNode:text
 msgid "Sounds familiar..."
@@ -95266,7 +95266,7 @@ msgid ""
 "Please, hear me out.\n"
 "\n"
 "I promise, I'll make it worth your while if you do."
-msgstr "Pitié, écoutez-moi jusqu'au bout.\n\nJe vous jure, ça en vaudra la peine si vous le faites."
+msgstr "Écoutez-moi jusqu'au bout, s'il vous plaît.\n\nJe vous jure, ça en vaudra la peine si vous le faites."
 
 #, #: /data/convos/52532b32626164681700018f.convo:ConversationNode:text
 msgid "Couldn't hurt to hear what he has to say..."
@@ -95292,11 +95292,11 @@ msgstr "Allez-y. Parlez."
 
 #, #: /data/convos/52532b32626164681700018f.convo:ConversationLink:responsetext
 msgid "You'll \"make it worth my while,\" huh? Tell me more."
-msgstr "Vous allez me le « faire valoir la peine », hein ? J'écoute."
+msgstr "Votre « ça en vaudra la peine », là ? Je vous écoute."
 
 #, #: /data/convos/52532b32626164681700018f.convo:ConversationLink:responsetext
 msgid "Our contract says that we have to kill you. That's all that I need to know."
-msgstr "Notre contrat stipule qu'on doit vous tuer. C'est tout ce que j'ai besoin de savoir."
+msgstr "Notre contrat dit qu'on doit vous tuer. C'est tout ce que j'ai besoin de savoir."
 
 #, #: /data/convos/52532b32626164681700018f.convo:ConversationNode:text
 msgid ""
@@ -95310,7 +95310,7 @@ msgid ""
 "Well, the bastard forgot to mention that Pharma had a Knight Errant security contract for the place.\n"
 "\n"
 "*He* told *us* that there would be \"little, if any, resistance.\" So imagine our surprise when a KE response team kicked in the door and unloaded on us."
-msgstr "Eh bien, ce bâtard a oublié de mentionner que Pharma avait un contrat de sécurité Knight Errant pour le coin.\n\n*C'est lui* qui a dit à *tout le monde* qu'il y aurait « peu ou pas de résistance ». Alors imaginez notre surprise quand une équipe d'intervention de KE a défoncé la porte et a ouvert le feu sur nous."
+msgstr "Eh bien, ce bâtard a oublié de mentionner que Pharma avait un contrat de sécurité Knight Errant pour le coin.\n\n*C'est lui* qui nous avait dit qu'il y aurait « peu ou pas de résistance ». Alors imaginez notre surprise quand une équipe d'intervention de KE a défoncé la porte et a ouvert le feu sur nous."
 
 #, #: /data/convos/52532b32626164681700018f.convo:ConversationLink:responsetext
 msgid "{{CC}}Etiquette: Shadowrunner{{/CC}} Quit trying to shift the blame. Adapting to unanticipated situations is part of a shadowrunner's job description."
@@ -95329,14 +95329,14 @@ msgid ""
 "Oh, for Christ's sake. What were we supposed to do? Thanks to Fuchs' bad intel, we left all the heavy ordinance at home. \"No collateral damage,\" he told us.\n"
 "\n"
 "Funny how little KE seemed to share his concern. Took 'em all of two seconds before they started lobbin' grenades at us."
-msgstr "Oh, pour l'amour du ciel. On était censés faire quoi ? Grâce aux mauvaises infos de Fuchs, on avait laissé tout l'armement lourd à la maison. « Pas de dégâts collatéraux », il nous avait dit.\n\nDrôle comme KE semblait peu partager son scrupule. Il leur a fallu deux secondes pour commencer à nous balancer des grenades."
+msgstr "Oh, nom de Dieu. On était censés faire quoi ? Grâce aux mauvaises infos de Fuchs, on avait laissé tout l'armement lourd à la maison. « Pas de dégâts collatéraux », il nous avait dit.\n\nIronie du sort : KE s'en souciait encore moins. Deux secondes chrono, et ils nous balançaient des grenades."
 
 #, #: /data/convos/52532b32626164681700018f.convo:ConversationNode:text
 msgid ""
 "You know where I'm coming from, pal... I can see it in your eyes. You've been on jobs that went south before.\n"
 "\n"
 "The only difference between you and me is that you were lucky enough not to get caught."
-msgstr "Vous savez d'où je parle, mon pote... je le vois dans vos yeux. Vous avez déjà fait des boulots qui ont dérapé.\n\nLa seule différence entre vous et moi, c'est que vous avez eu la chance de pas vous faire choper."
+msgstr "Vous savez de quoi je parle, mon pote... je le vois dans vos yeux. Vous avez déjà fait des boulots qui ont dérapé.\n\nLa seule différence entre vous et moi, c'est que vous avez eu la chance de pas vous faire choper."
 
 #, #: /data/convos/52532b32626164681700018f.convo:ConversationNode:text
 msgid "That's bullshit! *They* attacked *us*! And then Knight Errant showed up, and everything went to hell."
@@ -95347,7 +95347,7 @@ msgid ""
 "Look. I can see that you're skeptical... I get that. Can't blame you for it, either. You don't know me from Adam.\n"
 "\n"
 "But I know one thing that you *will* understand. I'd like to offer you a trade."
-msgstr "Écoutez. Je vois bien que vous êtes sceptique... je le comprends. Et je peux pas vous en vouloir. Vous ne me connaissez pas d'Adam.\n\nMais je sais une chose que vous *comprendrez*. J'aimerais vous proposer un marché."
+msgstr "Écoutez. Je vois bien que vous êtes sceptique... je le comprends. Et je peux pas vous en vouloir. Vous ne savez rien de moi.\n\nMais je sais une chose que vous *comprendrez*. J'aimerais vous proposer un marché."
 
 #, #: /data/convos/52532b32626164681700018f.convo:ConversationNode:text
 msgid ""
@@ -95356,7 +95356,7 @@ msgid ""
 "{{GM}}He shakes his head.{{/GM}}\n"
 "\n"
 "Yeah. I can tell from that look in your eyes that you have. I'm no different than you are, pal... I just had the bad luck to take a job from the wrong client."
-msgstr "Oh, pour l'amour du ciel. Vous avez *jamais* eu un boulot qui part de travers, vous ?\n\n{{GM}}Il secoue la tête.{{/GM}}\n\nOuais. Je le vois à votre regard que oui. Je suis pas différent de vous, mon pote... j'ai juste eu la poisse de prendre un boulot auprès du mauvais client."
+msgstr "Oh, nom de Dieu. Vous avez *jamais* vu un boulot partir en vrille, vous ?\n\n{{GM}}Il secoue la tête.{{/GM}}\n\nOuais. Je le vois à vos yeux que oui. Je suis pas différent de vous, mon pote... j'ai juste eu la poisse de prendre un boulot auprès du mauvais client."
 
 #, #: /data/convos/52532b32626164681700018f.convo:ConversationNode:text
 msgid ""
@@ -95369,7 +95369,7 @@ msgstr "{{GM}}Il s'humecte les lèvres de sa langue épaisse et pâle, et s'écl
 
 #, #: /data/convos/52532b32626164681700018f.convo:ConversationLink:responsetext
 msgid "You're rambling. Get to the point."
-msgstr "Vous divaguez. Venez-en au fait."
+msgstr "Vous racontez votre vie. Venez-en au fait."
 
 #: /data/convos/52532b32626164681700018f.convo:ConversationNode:text
 msgid ""
@@ -95377,20 +95377,20 @@ msgid ""
 "\n"
 "My own design, totally one-of-a-kind. I call it a \"Pain Inducer.\" Grade-A fun for the runner who has everything, and I guarantee that you'll never find another."
 msgstr ""
-"J'ai un petit jouet caché... j'ai réussi à le planquer avant que ces gerbants de Knight Errant ne me prennent.\n"
+"J'ai un petit jouet caché... j'ai réussi à le planquer avant que ces pourritures de Knight Errant me chopent.\n"
 "\n"
-"Mon propre conception, totalement unique en son genre. Je l'appelle un \"inducteur de douleur\". Amusement de niveau A pour le runner qui a tout, et je vous garantis que vous n'en trouverez jamais un autre."
+"De ma propre conception, unique au monde. Je l'appelle l'« Inducteur de douleur ». Le cadeau rêvé pour le runner qui a déjà tout, et je vous garantis que vous n'en trouverez jamais un autre."
 
 #, #: /data/convos/52532b32626164681700018f.convo:ConversationNode:text
 msgid ""
 "You let me live, and it's all yours. I'll put a fucking ribbon on it for you.\n"
 "\n"
 "Then I'll disappear, never bother any of you again. Scout's honor."
-msgstr "Vous me laissez en vie, et tout ça est à vous. Je vous y mettrai un putain de ruban, si vous voulez.\n\nEnsuite je disparais, et je vous embêterai plus jamais. Foi de scout."
+msgstr "Vous me laissez en vie, et tout ça est à vous. Je vous mettrai même un putain de ruban dessus.\n\nEnsuite je disparais, je vous embête plus jamais. Foi de scout."
 
 #, #: /data/convos/52532b32626164681700018f.convo:ConversationLink:responsetext
 msgid "Sorry. I can't justify giving up a fifteen-thousand-nuyen payday for a trinket."
-msgstr "Désolé. Je peux pas justifier de laisser filer un pactole de quinze mille nuyens pour un bibelot."
+msgstr "Désolé. Je peux pas laisser filer une prime de quinze mille nuyens pour un bibelot."
 
 #: /data/convos/52532b32626164681700018f.convo:ConversationNode:text
 msgid ""
@@ -95411,7 +95411,7 @@ msgid ""
 "{{GM}}She turns back to Enstad, staring him down.{{/GM}}\n"
 "\n"
 "...Did you honestly think that we'd sacrifice our professional integrity AND a fifteen thousand nuyen payday for a trinket?"
-msgstr "{{GM}}Elle se retourne vers Enstad et le toise.{{/GM}}\n\n...Vous pensiez honnêtement qu'on sacrifierait notre intégrité professionnelle ET un pactole de quinze mille nuyens pour un bibelot ?"
+msgstr "{{GM}}Elle se retourne vers Enstad et le toise.{{/GM}}\n\n...Vous pensiez vraiment qu'on sacrifierait notre intégrité ET une prime de quinze mille nuyens pour un bibelot ?"
 
 #, #: /data/convos/52532b32626164681700018f.convo:ConversationNode:text
 msgid ""
@@ -95420,15 +95420,15 @@ msgid ""
 "Fifteen, huh? I... I can match that. You let me live, and I'll pay your wage. *Plus* the inducer.\n"
 "\n"
 "Hell, you could even tell your client I'm dead and bill him, too. *Double* your earnings. Whaddaya think about that?"
-msgstr "{{GM}}Il hoche lentement la tête.{{/GM}}\n\nQuinze, hein ? Je... je peux aligner ça. Vous me laissez en vie, et je paie votre salaire. *Plus* l'inducteur.\n\nBon sang, vous pourriez même dire à votre client que je suis mort et le facturer aussi. *Doubler* vos gains. Qu'est-ce que vous en dites ?"
+msgstr "{{GM}}Il hoche lentement la tête.{{/GM}}\n\nQuinze, hein ? Je... je peux aligner ça. Vous me laissez en vie, et je vous verse la prime. *Plus* l'inducteur.\n\nMieux encore : vous dites à votre client que je suis mort, et vous lui facturez le contrat quand même. Gains *doubles*. Qu'est-ce que vous en dites ?"
 
 #, #: /data/convos/52532b32626164681700018f.convo:ConversationLink:responsetext
 msgid "How'd you come by the fifteen grand?"
-msgstr "Vous avez réuni les quinze mille comment ?"
+msgstr "Les quinze mille, ils sortent d'où ?"
 
 #: /data/convos/52532b32626164681700018f.convo:ConversationLink:responsetext
 msgid "What does this \"Pain Inducer\" do, exactly?"
-msgstr "Que fait exactement cet \"Inducteur de douleur\"?"
+msgstr "Que fait exactement cet « Inducteur de douleur » ?"
 
 #, #: /data/convos/52532b32626164681700018f.convo:ConversationLink:responsetext
 msgid "{{GM}}Holster your weapon.{{/GM}} Deal. Let's get you out of here."
@@ -95436,14 +95436,14 @@ msgstr "{{GM}}Ranger votre arme.{{/GM}} Marché conclu. Sortons d'ici."
 
 #, #: /data/convos/52532b32626164681700018f.convo:ConversationLink:responsetext
 msgid "{{GM}}Kill him.{{/GM}} No dice. Time to die."
-msgstr "{{GM}}Le tuer.{{/GM}} Pas de dés. C'est l'heure de mourir."
+msgstr "{{GM}}Le tuer.{{/GM}} Pas question. C'est l'heure de mourir."
 
 #, #: /data/convos/52532b32626164681700018f.convo:ConversationNode:text
 msgid ""
 "I hit a big payday a while back. Put the extra cash in my rainy-day fund.\n"
 "\n"
 "Trust me, pal. I can pay you the money. You help me out, and I'll transfer it to you myself... we just need to get back to the room where I stashed my PDA."
-msgstr "J'ai touché un gros pactole il y a quelque temps. J'ai mis le surplus dans mon fonds de secours.\n\nCroyez-moi, mon pote. Je peux vous payer. Vous m'aidez, et je vous transfère l'argent moi-même... il faut juste retourner à la pièce où j'ai caché mon PDA."
+msgstr "J'ai touché un gros pactole il y a quelque temps. J'ai mis le surplus de côté, pour les jours de pluie.\n\nCroyez-moi, mon pote. Je peux vous payer. Vous m'aidez, et je vous transfère l'argent moi-même... il suffit de retourner dans la salle où j'ai planqué mon PDA."
 
 #, #: /data/convos/52532b32626164681700018f.convo:ConversationNode:text
 msgid ""
@@ -95454,7 +95454,7 @@ msgid ""
 "It's a narrow-band microwave projector. Causes debilitating pain in a target, and screws with the electrical systems of drones and the like.\n"
 "\n"
 "Think of it like a taser, only easier to use, and meaner, and a whole LOT more fun."
-msgstr "Inflige de la douleur.\n\n{{GM}}Il ricane.{{/GM}}\n\nC'est un projecteur micro-ondes à bande étroite. Il provoque une douleur invalidante chez une cible, et sabote les systèmes électriques des drones et autres.\n\nVoyez ça comme un taser, mais plus simple d'emploi, plus méchant, et beaucoup, BEAUCOUP plus fun."
+msgstr "Inflige de la douleur.\n\n{{GM}}Il ricane.{{/GM}}\n\nC'est un projecteur micro-ondes à bande étroite. Il provoque une douleur invalidante chez une cible, et sabote les systèmes électriques des drones et autres.\n\nVoyez ça comme un taser, mais plus simple d'emploi, plus méchant, et *beaucoup* plus fun."
 
 #: /data/convos/52532b32626164681700018f.convo:ConversationNode:text
 msgid ""
@@ -95471,7 +95471,7 @@ msgid ""
 "Eiger holds her tongue, but her body language speaks volumes: tight lips, rigid pose, slight color in her pale cheeks.\n"
 "\n"
 "You've seen it before. She's furious."
-msgstr "Eiger garde sa langue, mais son langage corporel en dit long : lèvres pincées, pose rigide, une légère couleur sur ses joues pâles.\n\nVous avez déjà vu ça. Elle est furieuse."
+msgstr "Eiger reste bouche cousue, mais son corps en dit long : lèvres pincées, posture raide, une pointe de rose sur ses joues pâles.\n\nVous avez déjà vu ça. Elle est furieuse."
 
 #, #: /data/convos/52532b32626164681700018f.convo:ConversationNode:text
 msgid ""
@@ -95492,7 +95492,7 @@ msgid ""
 "Forget the trinket, $(l.name). We need the money.\n"
 "\n"
 "Fifteen thousand nuyen is a lot to give up, and the hit to our reputation will be even worse."
-msgstr "Oublie le bibelot, $(l.name). On a besoin de l'argent.\n\nQuinze mille nuyens, c'est énorme à abandonner, et le coup porté à notre réputation sera encore pire."
+msgstr "Oublie le bibelot, $(l.name). On a besoin du fric.\n\nLaisser filer quinze mille nuyens, c'est déjà dur, mais pour notre réputation, ce serait encore pire."
 
 #, #: /data/convos/52532b32626164681700018f.convo:ConversationNode:text
 msgid "He nods, eyes wide, and licks his lips again."
@@ -95510,7 +95510,7 @@ msgid ""
 "P... please! Just hear me out!\n"
 "\n"
 "I can help you... whatever you're getting paid, I can give you something better!"
-msgstr "P... pitié ! Écoutez-moi, juste !\n\nJe peux vous aider... quoi qu'on vous paie, je peux vous donner quelque chose de mieux !"
+msgstr "P... pitié ! Écoutez-moi, juste !\n\nJe peux vous aider... quoi qu'on vous paie, je peux vous donner mieux !"
 
 #, #: /data/convos/52532b32626164681700018f.convo:ConversationLink:responsetext
 msgid "All right. You've got ten seconds. Convince me."
@@ -95540,7 +95540,7 @@ msgid ""
 msgstr ""
 "C'est un runner, $(l.name).\n"
 "\n"
-"Je suggère que nous l'écoutions au moins. "
+"Je propose qu'on l'écoute, au moins. "
 
 #, #: /data/convos/52532b32626164681700018f.convo:ConversationNode:text
 msgid ""
@@ -95563,15 +95563,15 @@ msgid ""
 "Yeah, but... did he tell you that we did exactly what he told us to?\n"
 "\n"
 "Did he tell you that it was *his* bad intel that got me hung out to dry like this?"
-msgstr "{{GM}}Ses yeux s'écarquillent et sa voix devient stridente.{{/GM}}\n\nOuais, mais... il vous a dit qu'on avait fait exactement ce qu'il nous avait dit ?\n\nIl vous a dit que c'était *sa* mauvaise info qui m'avait mis en fiche comme ça ?"
+msgstr "{{GM}}Ses yeux s'écarquillent et sa voix devient stridente.{{/GM}}\n\nOuais, mais... il vous a dit qu'on avait fait exactement ce qu'il nous avait dit ?\n\nIl vous a dit que c'était *sa* mauvaise info qui m'avait laissé en plan comme ça ?"
 
 #: /data/abilities/activate adrenal pump (glory) (extended).ab:UIRep:name
 msgid "Activate Adrenal Pump"
-msgstr "Activer la pompe surrénalienne"
+msgstr "Activer la pompe à adrénaline"
 
 #: /data/abilities/activate adrenal pump (glory).ab:UIRep:description
 msgid "Contracts the adrenal glands, pumping the body full of adrenaline and noradrenaline. The user gains +1 AP for 3 RNDS."
-msgstr "Contrats les glandes surrénales, le pompage du corps plein d'adrénaline et de la noradrénaline. L'utilisateur gagne +1 PA pour 3 RNDS."
+msgstr "Contracte les glandes surrénales, inondant du corps plein d'adrénaline et de la noradrénaline. L'utilisateur gagne +1 PA pour 3 RNDS."
 
 #: /data/items/melee 3 spirit razor (glory).item:UIRep:description
 msgid "Causes additional magical damage over time to target upon impact. Base damage is your Strength + 4."
@@ -96836,7 +96836,7 @@ msgstr "Spécialiste du pistolet II"
 
 #: /data/chars/glory_focus_3_b.cvf:CharacterVariant:short_desc
 msgid "Gain Ability: Hail of Bullets"
-msgstr "Capacité gagnée : Grêle de balles."
+msgstr "Capacité gagnée : Pluie de balles."
 
 #: /data/chars/glory_focus_3_b.cvf:CharacterVariant:long_desc
 msgid "Glory gains a pistol attack that targets up to 4 enemies and then opens fire on all of them. -5% Accuracy. Must have at least three targets. Cost: 2 AP. Cooldown: 5."
@@ -108935,11 +108935,11 @@ msgstr "Attendez ! Vous m'aiderez à sortir d'ici, n'est-ce pas ?\n\nEnfin, vous
 
 #, #: /data/convos/525822ac6636614c17004db9.convo:ConversationLink:responsetext
 msgid "There're still gangers out there. You'd be safer in here."
-msgstr "Il y a encore des gangers dehors. Vous seriez plus en sécurité ici."
+msgstr "Il y a encore des gangers, là-dehors. Vous seriez plus en sécurité ici."
 
 #, #: /data/convos/525822ac6636614c17004db9.convo:ConversationLink:responsetext
 msgid "Quit whining. I'm the one who's actually getting shot at out there."
-msgstr "Arrêtez de geindre. C'est sur moi qu'on tire dessus, dehors."
+msgstr "Arrêtez de geindre. C'est sur moi qu'on tire, là-dehors."
 
 #, #: /data/convos/525822ac6636614c17004db9.convo:ConversationLink:responsetext
 msgid "You're in a kitchen. You have plenty of fresh food and water. You're not going to die."
