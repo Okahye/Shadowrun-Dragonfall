@@ -29279,7 +29279,7 @@ msgstr "Pas beaucoup. Je ne fais pas vraiment attention à la politique."
 
 #: /data/convos/523bfbe4346238e41d007f96.convo:ConversationLink:responsetext
 msgid "They're an anti-metahuman hate group."
-msgstr "C'est un groupe de haine anti-métahuman."
+msgstr "C'est un groupe de haine anti-métahumains."
 
 #: /data/convos/523bfbe4346238e41d007f96.convo:ConversationLink:responsetext
 msgid "They're monsters."

@@ -41,6 +41,7 @@ Les menus devraient alors s'afficher en français. Attention : quand vous créez
 
 ## Changelog
 
+- **10/12/2026 — v95** : correctif matrice de la pharmacie : le portail d'entrée/sortie affiche désormais « Se débrancher » au lieu de « Se brancher » ; coquille corrigée dans le dialogue de Samuel Beckenbauer (« groupe de haine anti-métahumains »).
 - **09/12/2026 — v94** : mission de la pharmacie (interacteurs : portes, panneau de l'ascenseur, sorties, cadavre) ; écran de fin de mission et compteur des renforts Knight Errant traduits ; nom de la « Porte de sécurité renforcée » au survol ; écrans d'avancement des compagnons (38 fichiers bonus) ; popups de tutoriel du hub ; relecture du dialogue d'Enstad et « chien de poche » → « larbin ».
 - **08/12/2026 — v89** : relecture complète de la carte de l'hôtel Das Kesselhaus : écran de chargement traduit, 205 coquilles corrigées en jeu ; tutoiement harmonisé dans les deux sens pour les PNJ qui tutoient le joueur (Silke, la fêtarde du night-club, Blitz au téléphone) ; journal intime : emphase en astérisques, on feuillette des *pages* ; « là-dehors » pour "out there" ; 54 libellés d'interacteurs ajoutés dans l'hôtel (portes, ordinateurs personnels, objets à ramasser, créditubes) et libellés du hub actualisés.
 - **07/12/2026 — v84** : coquilles relevées en jeu (Cafe Cezve, chewing-gum, « un run »), libellés d'interacteurs des cartes du Kreuzbasar, du labo abandonné et de la mission de confiance d'Eiger.
