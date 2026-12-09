@@ -22047,7 +22047,7 @@ msgid ""
 msgstr ""
 "Ouais, m'en parlez pas. Le pire c'est que je ne sais même pas ce que les données qu'elle a volé *contenaient*.\n"
 "\n"
-"Le dossier était chiffré à mort, et je n'ai jamais pu l'ouvrir."
+"Le dossier était crypté à mort, et je n'ai jamais pu l'ouvrir."
 
 #: /data/convos/52336c1638336110170073fa.convo:ConversationNode:text
 msgid ""
@@ -22071,7 +22071,7 @@ msgid ""
 msgstr ""
 "Le pire dans tout ce gâchis, c'est que je ne sais même pas ce que les données qu'elle a volé *contenaient*.\n"
 "\n"
-"Le dossier était chiffré à mort, et je n'ai jamais pu l'ouvrir."
+"Le dossier était crypté à mort, et je n'ai jamais pu l'ouvrir."
 
 #: /data/convos/52336c1638336110170073fa.convo:ConversationNode:text
 msgid ""
@@ -35453,43 +35453,43 @@ msgstr "C'est une boîte à fusibles. Rien ne semble en panne."
 
 #: /data/convos/52a79a5f6636617011006e6c.convo:ConversationLink:responsetext
 msgid "{{GM}}Try swapping the old fuse that is in BTHRM to TRACK.{{/GM}}"
-msgstr "{{GM}}Essayez de remplacer l'ancien fusible de SALLE DE BAINS par CIRCUIT.{{/GM}}"
+msgstr "{{GM}}Essayez de déplacer l'ancien fusible de TOILETTES vers RAILS.{{/GM}}"
 
 #: /data/convos/52a79a5f6636617011006e6c.convo:ConversationLink:responsetext
 msgid "{{GM}}Swap the old fuse back from TRACK to BTHRM.{{/GM}}"
-msgstr "{{GM}}Remplacer l'ancien fusible de CIRCUIT par SALLE DE BAINS.{{/GM}}"
+msgstr "{{GM}}Remettre l'ancien fusible de RAILS dans TOILETTES.{{/GM}}"
 
 #: /data/convos/52a79a5f6636617011006e6c.convo:ConversationLink:responsetext
 msgid "{{CC}}Item: Fuse{{/CC}} {{GM}}Add an extra fuse to BTHRM.{{/GM}}"
-msgstr "{{CC}}Objet : Fusible{{/CC}} {{GM}}Ajoutez un fusible supplémentaire à SALLE DE BAINS.{{/GM}}"
+msgstr "{{CC}}Objet : Fusible{{/CC}} {{GM}}Ajouter un fusible supplémentaire à TOILETTES.{{/GM}}"
 
 #: /data/convos/52a79a5f6636617011006e6c.convo:ConversationLink:responsetext
 msgid "{{CC}}Item: Fuse{{/CC}} {{GM}}Add an extra fuse to TRACK.{{/GM}}"
-msgstr "{{CC}}Objet : Fusible{{/CC}} {{GM}}Ajoutez un fusible supplémentaire à CIRCUIT.{{/GM}}"
+msgstr "{{CC}}Objet : Fusible{{/CC}} {{GM}}Ajouter un fusible supplémentaire à RAILS.{{/GM}}"
 
 #: /data/convos/52a79a5f6636617011006e6c.convo:ConversationLink:responsetext
 msgid "{{GM}}Remove the extra fuse from BTHRM.{{/GM}}"
-msgstr "{{GM}}Retirer le fusible supplémentaire de SALLE DE BAINS.{{/GM}}"
+msgstr "{{GM}}Retirer le fusible supplémentaire de TOILETTES.{{/GM}}"
 
 #: /data/convos/52a79a5f6636617011006e6c.convo:ConversationLink:responsetext
 msgid "{{GM}}Remove the extra fuse from TRACK.{{/GM}}"
-msgstr "{{GM}}Retirer le fusible supplémentaire de CIRCUIT.{{/GM}}"
+msgstr "{{GM}}Retirer le fusible supplémentaire de RAILS.{{/GM}}"
 
 #: /data/convos/52a79a5f6636617011006e6c.convo:ConversationNode:text
 msgid "The lights in the bathroom go out. The status light next to \"TRACK\" $(scene.str_RedOrGreen)."
-msgstr "Les lumières de la salle de bain s'éteignent. Le voyant d'état à côté de « CIRCUIT » passe à $(scene.str_RedOrGreen)."
+msgstr "Les lumières des toilettes s'éteignent. Le voyant d'état à côté de « RAILS » $(scene.str_RedOrGreen)."
 
 #: /data/convos/52a79a5f6636617011006e6c.convo:ConversationNode:text
 msgid "The lights in the bathroom come back on. The status light next to \"TRACK\" $(scene.str_RedOrGreen)."
-msgstr "Les lumières de la salle de bain reviennent. Le voyant d'état à côté de « CIRCUIT » passe à $(scene.str_RedOrGreen)."
+msgstr "Les lumières des toilettes se rallument. Le voyant d'état à côté de « RAILS » $(scene.str_RedOrGreen)."
 
 #: /data/convos/52a79a5f6636617011006e6c.convo:ConversationNode:text
 msgid "You place the extra fuse into a socket next to BTHRM. The status light next to \"TRACK\" $(scene.str_RedOrGreen)."
-msgstr "Vous placez le fusible supplémentaire dans une prise à côté de SALLE DE BAINS. Le voyant d'état à côté de « CIRCUIT » passe à $(scene.str_RedOrGreen)."
+msgstr "Vous placez le fusible supplémentaire dans une prise à côté de « TOILETTES ». Le voyant d'état à côté de « RAILS » $(scene.str_RedOrGreen)."
 
 #: /data/convos/52a79a5f6636617011006e6c.convo:ConversationNode:text
 msgid "You place the extra fuse into a socket next to TRACK. The status light next to \"TRACK\" $(scene.str_RedOrGreen)."
-msgstr "Vous placez le fusible supplémentaire dans une prise à côté de CIRCUIT. Le voyant d'état à côté de « CIRCUIT » passe à $(scene.str_RedOrGreen)."
+msgstr "Vous placez le fusible supplémentaire dans une prise à côté de « RAILS ». Le voyant d'état à côté de « RAILS » $(scene.str_RedOrGreen)."
 
 #: /data/convos/52a79a5f6636617011006e6c.convo:ConversationNode:text
 msgid "You remove the extra fuse and pocket it."
@@ -62657,7 +62657,7 @@ msgstr "{{GM}}Amsel marque une pause, puis hoche brièvement la tête.{{/GM}}\n\
 
 #: /data/convos/523b948f346238e41d007555.convo:ConversationLink:responsetext
 msgid "{{GM}}Hand over the Encrypted PDA.{{/GM}} One of the attackers dropped this."
-msgstr "{{GM}}Remettre le PDA chiffré.{{/GM}} L'un des attaquants a laissé tomber ceci."
+msgstr "{{GM}}Remettre le PDA crypté.{{/GM}} L'un des attaquants a laissé tomber ceci."
 
 #: /data/convos/523b948f346238e41d007555.convo:ConversationNode:text
 msgid ""
@@ -63141,7 +63141,7 @@ msgstr "Je vois. Et ces... idiots... ont-ils laissé tomber quelque chose d'util
 
 #: /data/convos/523b948f346238e41d007555.convo:ConversationLink:responsetext
 msgid "{{GM}}Hand over the Encrypted PDA.{{/GM}} One of them dropped this."
-msgstr "{{GM}}Remettre le PDA chiffré.{{/GM}} L'un d'eux a laissé tomber ceci."
+msgstr "{{GM}}Remettre le PDA crypté.{{/GM}} L'un d'eux a laissé tomber ceci."
 
 #: /data/convos/523b948f346238e41d007555.convo:ConversationNode:text
 msgid ""
@@ -116375,3 +116375,13 @@ msgstr "Produits chimiques"
 
 msgid "Security Cameras"
 msgstr "Caméras de sécurité"
+
+#: ajout-vf CQ-215 (noms de props .srm, loc par valeur, a2_lightsout_s1)
+msgid "Subway Door 01"
+msgstr "Porte du wagon 01"
+
+msgid "Flashing Red Light"
+msgstr "Lumière rouge clignotante"
+
+msgid "Generator Light"
+msgstr "Lumière du générateur"

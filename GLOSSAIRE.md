@@ -139,6 +139,13 @@
 - **Compound Attack** → **Attaque Composite**.
 - Confirmés SR6 à ne pas retoucher : Réflexes câblés, grenade à fragmentation, Tueur de dragons (esprit mentor), fétiche, Smartlink, esprits/élémentaires liés, Decking (conservé EN).
 
+### RÈGLES FIGÉES v100 (harmonisation « crypté », 10/12/2026)
+
+- **encrypted** → **crypté** (partout : objets, objectifs, dialogues, libellés de carte). Jamais « chiffré ».
+  - _Justification_ : Décision arbitrale Daniel 10/12 (CQ-217) : « crypté » est le terme établi du projet (11 occurrences d'origine : PDA crypté, Créditube crypté d'Amsel, Créditube crypté de Silke, messages cryptés, données cryptées, fichier crypté) ; « chiffré », français académiquement plus correct, n'était que 4 occurrences isolées, harmonisées en v100. Règle étendue aux libellés f31 des cartes (PDA crypté).
+  - _Exemple_ : « {{GM}}Remettre le PDA crypté.{{/GM}} L'un des attaquants a laissé tomber ceci. »
+  - _Ne pas confondre_ : **decrypt/déchiffrer** reste « déchiffrer/déchiffrable » (verbe consacré, inchangé).
+
 ### Multi-contexte (abilities +autre)
 
 - **Heal** → **soigner (contextuel)** (4 occurrences)
