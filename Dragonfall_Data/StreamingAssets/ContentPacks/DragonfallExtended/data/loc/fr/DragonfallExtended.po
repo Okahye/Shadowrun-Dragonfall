@@ -8140,7 +8140,7 @@ msgid ""
 "TREACHEROUS FOOL! YOU PATHETIC SACKS OF MEAT!\n"
 "\n"
 "I SHOULD HAVE KNOWN THAT YOU COULD NOT BE TRUSTED."
-msgstr "{{GM}}La voix d'APEX rugit sur les haut-parleurs du bâtiment.{{/GM}}\n\nIMBÉCILES DE TRAITRES ! PATHÉTIQUES SACS DE VIANDE !\n\nJ'AURAIS DÛ SAVOIR QU'ON NE POUVAIT PAS VOUS FAIRE CONFIANCE."
+msgstr "{{GM}}La voix d'APEX rugit sur les haut-parleurs du bâtiment.{{/GM}}\n\nIMBÉCILES DE TRAÎTRES ! PATHÉTIQUES SACS DE VIANDE !\n\nJ'AURAIS DÛ SAVOIR QU'ON NE POUVAIT PAS VOUS FAIRE CONFIANCE."
 
 #: /data/convos/52d888ab373937f0430013b7.convo:ConversationNode:text
 msgid "Um. I think you pissed it off, chief."
@@ -12107,7 +12107,7 @@ msgid ""
 msgstr ""
 "Il y a un autre crépitement de parasites dans votre commlink.\n"
 "\n"
-"La voix de Blitz vous emplit les oreilles. Son ton est incroyablement suffisant."
+"La voix de Blitz résonne dans votre oreille, sur un ton incroyablement suffisant."
 
 #: /data/convos/535852dd373937e81a004a87.convo:ConversationNode:text
 msgid ""
@@ -23730,9 +23730,9 @@ msgid ""
 "\n"
 "Look who it is, everybody... the new hires have elected to grace us with their presence."
 msgstr ""
-"Eh bien, eh bien. Si ce n'est pas l'homme de main que Tuck nous avais promis.\n"
+"Eh bien, eh bien. Si ce n'est pas l'homme de main que Tuck nous avait promis.\n"
 "\n"
-"Tout le monde, regardez qui voilà... les nouvelles recrues que nous avons élus nous font grâce de leur présence."
+"Tout le monde, regardez qui voilà... les nouvelles recrues que nous avons élues nous font grâce de leur présence."
 
 #: /data/convos/5257431e3030318804002ee6.convo:ConversationNode:text
 msgid ""
@@ -23742,11 +23742,11 @@ msgid ""
 "\n"
 "You're late, chummer."
 msgstr ""
-"C'est gentil de vous joindre à nous.\n"
+"C'est gentil de te joindre à nous.\n"
 "\n"
-"{{GM}}Il regarde le PDA sur son poignet, puis vous regarde de nouveau. quand il reparle, sa voix est vive et dépourvue d'humour.{{/GM}}\n"
+"{{GM}}Il regarde le PDA sur son poignet, puis vous regarde de nouveau. Quand il reparle, sa voix est vive et dépourvue d'humour.{{/GM}}\n"
 "\n"
-"Vous êtes en retard, chummer."
+"Tu es en retard, chummer."
 
 #: /data/convos/5257431e3030318804002ee6.convo:ConversationLink:responsetext
 msgid "I'm here. That's all that matters."
@@ -23758,7 +23758,7 @@ msgstr "Change de comportement, ou tu peux rouler vers cette réunion sans moi."
 
 #: /data/convos/5257431e3030318804002ee6.convo:ConversationLink:responsetext
 msgid "Yeah, sorry about that. I got held up at the wall."
-msgstr "Ouais désolé, j'ai été retenu à la barricade."
+msgstr "Ouais, désolé, j'ai été retenu à la barricade."
 
 #: /data/convos/5257431e3030318804002ee6.convo:ConversationNode:text
 msgid ""
@@ -23769,12 +23769,12 @@ msgid ""
 msgstr ""
 "{{GM}}Il laisse échapper un soupir théâtral.{{/GM}}\n"
 "\n"
-"Bon. tu m'as été fortement recommandé, donc je suppose que je peux ignorer ce point.\n"
+"Bon. Tu m'as été fortement recommandé, donc je suppose que je peux ignorer ce point.\n"
 ""
 
 #: /data/convos/5257431e3030318804002ee6.convo:ConversationLink:responsetext
 msgid "If we run into trouble, you'll be glad to have me around. I guarantee it."
-msgstr "Si nous rencontrons des problèmes, tu seras heureux de m'avoir à tes cotés. Je te le garantis."
+msgstr "Si nous rencontrons des problèmes, tu seras heureux de m'avoir à tes côtés. Je te le garantis."
 
 #: /data/convos/5257431e3030318804002ee6.convo:ConversationLink:responsetext
 msgid "Look, do you wanna do this thing, or do you wanna stand around talking about it?"
@@ -23782,7 +23782,7 @@ msgstr "Écoute, tu veux faire cette chose, ou tu veux rester là à en parler ?
 
 #: /data/convos/5257431e3030318804002ee6.convo:ConversationLink:responsetext
 msgid "As you've already pointed out, we're running late. Shouldn't we get moving?"
-msgstr "Comme tu l'as déjà souligné nous sommes en retard. Ne devrions nous pas avancer ?"
+msgstr "Comme tu l'as déjà souligné, nous sommes en retard. Ne devrions-nous pas avancer ?"
 
 #: /data/convos/5257431e3030318804002ee6.convo:ConversationNode:text
 msgid ""
@@ -23800,9 +23800,9 @@ msgid ""
 "\n"
 "Pile in, people. And be ready... there's rough country between us and the meeting site. We might run into trouble along the way."
 msgstr ""
-"{{GM}}Sans un autre mot, il se tourne et tape sur le coté d'un van, un Bulldog. Un second van de même conception gronde en démarrant quelques mètres plus loin.{{/GM}}\n"
+"{{GM}}Sans un autre mot, il se tourne et tape sur le côté d'un van, un Bulldog. Un second van de même conception gronde en démarrant quelques mètres plus loin.{{/GM}}\n"
 "\n"
-"En voiture, les gars. Et préparez vous... il y a du pays entre ici et le lieu de la réunion. Nous pourrions avoir des problèmes le long du chemin."
+"En voiture, les gars. Et préparez-vous... il y a du pays entre ici et le lieu de la réunion. Nous pourrions avoir des problèmes le long du chemin."
 
 #: /data/convos/5257431e3030318804002ee6.convo:ConversationNode:text
 msgid ""
@@ -23826,11 +23826,11 @@ msgid ""
 "\n"
 "Pile in, people. And be ready... there's rough country between us and the meeting site. We might run into trouble along the way."
 msgstr ""
-"Oui. Bien sûr. tu as raison.\n"
+"Oui. Bien sûr. Tu as raison.\n"
 "\n"
-"{{GM}}Il tape sur le coté d'un van, un Bulldog. Un second van de même conception gronde en démarrant quelques mètres plus loin.{{/GM}}\n"
+"{{GM}}Il tape sur le côté d'un van, un Bulldog. Un second van de même conception gronde en démarrant quelques mètres plus loin.{{/GM}}\n"
 "\n"
-"En voiture, les gars. Et préparez vous... il y a du pays entre ici et le lieu de la réunion. Nous pourrions avoir des problèmes le long du chemin."
+"En voiture, les gars. Et préparez-vous... il y a du pays entre ici et le lieu de la réunion. Nous pourrions avoir des problèmes le long du chemin."
 
 #: /data/maps/a2_agchemie_s1.srm:InteractionBehaviorRoot:InteractionBehaviorInspect:inspecttext
 msgid ""
@@ -26565,7 +26565,7 @@ msgstr "Les yeux de Dietrich s'élargissent. Il fait un pas vers le tireur Human
 
 #: /data/convos/52606754303031cc10006e9a.convo:ConversationNode:text
 msgid "Alexander!"
-msgstr "Alexandrer !"
+msgstr "Alexander !"
 
 #: /data/convos/52606754303031cc10006e9a.convo:ConversationNode:text
 msgid ""
@@ -26573,7 +26573,7 @@ msgid ""
 "\n"
 "Uncle Dietrich?"
 msgstr ""
-"{{GM}}Le jeune sourcille de surprise. Il baisse à moitié son arme.{{/GM}}\n"
+"{{GM}}Le jeune homme cligne des yeux, surpris. Il baisse à moitié son arme.{{/GM}}\n"
 "\n"
 "Oncle Dietrich ?"
 
@@ -26587,7 +26587,7 @@ msgstr "Si tu dois loger une balle dans quelqu'un, c'est dans Stahl. C'est un mo
 
 #: /data/convos/52606754303031cc10006e9a.convo:ConversationNode:text
 msgid "The Humanis gunmen flanking Stahl exchange uncertain glances. One begins to raise her pistol, but hurriedly lowers it when the Humanis leader steps forward."
-msgstr "Les tireurs d'Humanis qui entourent Stahl échangent des regards incertains. Un commence à lever son fusil, mais se hâte de le rabaisser quand le leader d'Humanis fait pas en avant."
+msgstr "Les tireurs d'Humanis qui entourent Stahl échangent des regards incertains. Une commence à lever son pistolet, mais se hâte de le rabaisser quand le leader d'Humanis fait un pas en avant."
 
 #: /data/convos/52606754303031cc10006e9a.convo:ConversationNode:text
 msgid ""
@@ -26597,7 +26597,7 @@ msgid ""
 msgstr ""
 "{{GM}}Stahl fixe Alexander avec un regard sévère.{{/GM}}\n"
 "\n"
-"Tu nous a prêté un serment, Alexander ! Sois un homme et respecte-le !"
+"Tu nous as prêté un SERMENT, Alexander ! Sois un homme et RESPECTE-LE !"
 
 #: /data/convos/52606754303031cc10006e9a.convo:ConversationNode:text
 msgid "I..."
@@ -26605,11 +26605,11 @@ msgstr "Je..."
 
 #: /data/convos/52606754303031cc10006e9a.convo:ConversationLink:responsetext
 msgid "Don't let him pressure you, boy."
-msgstr "Ne le laisses pas faire pression sur toi, mon garçon."
+msgstr "Ne le laisse pas faire pression sur toi, mon garçon."
 
 #: /data/convos/52606754303031cc10006e9a.convo:ConversationLink:responsetext
 msgid "Make your choice, son. But make it fast."
-msgstr "Fait ton choix, fiston. Mais fait le vite."
+msgstr "Fais ton choix, fiston. Mais fais-le vite."
 
 #: /data/convos/52606754303031cc10006e9a.convo:ConversationLink:responsetext
 msgid "Listen to Dietrich, Alexander. He's a good man."
@@ -26621,7 +26621,7 @@ msgid ""
 "\n"
 "I owe Humanis. They took me in when nobody else would. Taught me to be *strong*."
 msgstr ""
-"Je ne suis plus un bébé ! Et il a raison... J'*ai* prété serment.\n"
+"Je ne suis plus un bébé ! Et il a raison... J'*ai* prêté serment.\n"
 "\n"
 "Je suis redevable à Humanis. Ils m'ont accepté quand personne d'autre ne voulait de moi. Ils m'ont appris à être *fort*."
 
@@ -26641,7 +26641,7 @@ msgid ""
 "\n"
 "If you listen to him, you will be BETRAYING YOUR PEOPLE!"
 msgstr ""
-"Ce TRAITRE est doublé d'une SALETÉ DE BATARD !\n"
+"Ce TRAÎTRE est doublé d'une SALETÉ DE BÂTARD !\n"
 "\n"
 "Si tu l'écoutes, tu trahiras TON PEUPLE !"
 
@@ -26657,7 +26657,7 @@ msgstr ""
 "\n"
 "{{GM}}Il se tourne vers Dietrich.{{/GM}}\n"
 "\n"
-"Mais évidement, *tu* le savais déjà, n'est-ce pas ? C'est *ton* frère."
+"Mais évidemment, *tu* le savais déjà, n'est-ce pas ? C'est *ton* frère."
 
 #: /data/convos/52606754303031cc10006e9a.convo:ConversationNode:text
 msgid ""
@@ -26691,7 +26691,7 @@ msgstr ""
 
 #: /data/convos/52606754303031cc10006e9a.convo:ConversationNode:text
 msgid "ALEXANDER! You will LISTEN TO ME AND OBEY YOUR OATH!"
-msgstr "ALEXANDRE ! Tu vas M'ÉcouteR ET RESPECTER TON SERMENT !"
+msgstr "ALEXANDER ! Tu vas M'ÉCOUTER ET RESPECTER TON SERMENT !"
 
 #: /data/convos/52606754303031cc10006e9a.convo:ConversationNode:text
 msgid ""
@@ -26705,7 +26705,7 @@ msgstr ""
 
 #: /data/convos/52606754303031cc10006e9a.convo:ConversationLink:responsetext
 msgid "If you side with Humanis, I'm going to have to kill you. I don't want to, but I will."
-msgstr "Si tu te range du côté d'Humanis, je vais devoir te tuer. Je ne le veux pas, mais je le ferai."
+msgstr "Si tu te ranges du côté d'Humanis, je vais devoir te tuer. Je ne le veux pas, mais je le ferai."
 
 #: /data/convos/52606754303031cc10006e9a.convo:ConversationLink:responsetext
 msgid "It's up to you, Alex. But you have to make a choice."
@@ -26727,7 +26727,7 @@ msgstr ""
 
 #: /data/convos/52606754303031cc10006e9a.convo:ConversationNode:text
 msgid "If you don't pull that trigger RIGHT NOW, we will PUT YOU DOWN with the rest of this filth!"
-msgstr "Si tu n'appuie pas sur la gâchette MAINTENANT, on va te DESCENDRE avec le reste de ces raclures !"
+msgstr "Si tu n'appuies pas sur la gâchette MAINTENANT, on va te DESCENDRE avec le reste de ces raclures !"
 
 #: /data/convos/52606754303031cc10006e9a.convo:ConversationNode:text
 msgid ""
@@ -26763,7 +26763,7 @@ msgid ""
 "\n"
 "...I'm sorry..."
 msgstr ""
-"{{GM}}Le canon du fusil tremble dans les mains d'Alexandre.{{/GM}}\n"
+"{{GM}}Le canon du fusil tremble dans les mains d'Alexander.{{/GM}}\n"
 "\n"
 "... Je suis désolé..."
 
@@ -26779,7 +26779,7 @@ msgstr ""
 
 #: /data/convos/52606754303031cc10006e9a.convo:ConversationNode:text
 msgid "Do it, you stupid boy. DO IT."
-msgstr "Fais-le, stupide gamin. FAIS LE."
+msgstr "Fais-le, stupide gamin. FAIS-LE."
 
 #: /data/convos/52606754303031cc10006e9a.convo:ConversationNode:text
 msgid ""
@@ -26844,7 +26844,7 @@ msgstr ""
 
 #: /data/convos/52606754303031cc10006e9a.convo:ConversationNode:text
 msgid "No! Alex! Don't do this!"
-msgstr "Non ! Alex ! Ne fait pas ça !"
+msgstr "Non ! Alex ! Ne fais pas ça !"
 
 #: /data/convos/52606754303031cc10006e9a.convo:ConversationNode:text
 msgid ""
@@ -26890,7 +26890,7 @@ msgstr ""
 
 #: /data/convos/53deb1db3030314805006d0d.convo:ConversationNode:text
 msgid ">>SCAN KEY OR ENTER OVERRIDE CODE:"
-msgstr ">> SCANNEZ LA CLÉ OU ENTRER LE CODE D'OUVERTURE :"
+msgstr ">> SCANNEZ LA CLÉ OU ENTREZ LE CODE D'OUVERTURE :"
 
 #: /data/convos/53deb1db3030314805006d0d.convo:ConversationNode:text
 msgid ">>"
@@ -28768,7 +28768,7 @@ msgstr "Mage d'Humanis"
 
 #: /data/scenes/a3_haven.srt:CharacterInstance:char_name
 msgid "Maxim"
-msgstr "Maxime"
+msgstr "Maxim"
 
 #: /data/scenes/a2_humanis_s1.srt:CharacterInstance:char_name
 msgid "Smuggler Mage"
@@ -29511,7 +29511,7 @@ msgstr ""
 "\n"
 "Excellent. Je suis soulagé.\n"
 "\n"
-"Je vais prendre les dispositions pour que vous entriez en contact avec les contrebandiers. Leur chef est un elfe qui s'appelle lui-même \"Maxime.\" Prennez le U-Bahn jusqu'à Schattennest et vous l'y trouverez."
+"Je vais prendre les dispositions pour que vous entriez en contact avec les contrebandiers. Leur chef est un elfe qui s'appelle lui-même \"Maxim.\" Prenez le U-Bahn jusqu'à Schattennest et vous l'y trouverez."
 
 #: /data/convos/523bfbe4346238e41d007f96.convo:ConversationNode:text
 msgid ""
@@ -30327,7 +30327,7 @@ msgid ""
 "\n"
 "According to Samuel, they should be expecting you."
 msgstr ""
-"Le U-Bahn crisse jusqu'à s'arrêter à la limite de Kreuzberg. Vous êtes à seulement quelques pâtés de maisons de Schattennest, le kiez que Maxime et ses contrebandiers appellent leur maison.\n"
+"Le U-Bahn crisse jusqu'à s'arrêter à la limite de Kreuzberg. Vous êtes à seulement quelques pâtés de maisons de Schattennest, le kiez que Maxim et ses contrebandiers appellent leur maison.\n"
 "\n"
 "D'après Samuel, ils devraient vous y attendre."
 
@@ -30353,7 +30353,7 @@ msgstr "Baril"
 
 #: /data/scenes/a2_humanis_s1.srt:CharacterInstance:char_name
 msgid "Rammbock Boss"
-msgstr "Patron du Rammbock"
+msgstr "Patronne du Rammbock"
 
 #: /data/scenes/a2_humanis_s1.srt:CharacterInstance:char_name
 msgid "Ganger Conjurer"
@@ -36088,7 +36088,7 @@ msgid ""
 msgstr ""
 "Vingt minutes après votre départ, le van s'arrête brutalement.\n"
 "\n"
-"Maxim presse son visage à travers la fenêtre passager. Dans un mélange de colère et de peur sur son visage, vous pouvez dire qu'il n'aime pas ce qu'il voit."
+"Maxim presse son visage à travers la fenêtre passager. Son visage mélange colère et effroi : il n'aime visiblement pas ce qu'il voit."
 
 #: /data/convos/525c3d08303031d410005d43.convo:ConversationNode:text
 msgid ""
@@ -36098,11 +36098,11 @@ msgid ""
 "\n"
 "Everybody pile out of the van. And get ready, $(l.name)... we're gonna need some muscle in a second."
 msgstr ""
-"Bordel. Je savais que cela allait arriver. Putain je le savais.\n"
+"Bordel. Je savais que cela allait arriver. Putain, je le savais.\n"
 "\n"
 "{{GM}}Il penche sa tête pour vous regarder dans les yeux.{{/GM}}\n"
 "\n"
-"Tout le monde, sortez du van . Et préparez-vous, $(l.name)... nous allons avoir besoin d'une demonstration de force dans une seconde."
+"Tout le monde, sortez du van. Et préparez-vous, $(l.name)... nous allons avoir besoin d'une démonstration de force dans une seconde."
 
 #: /data/convos/525c3d08303031d410005d43.convo:ConversationNode:text
 msgid ""
@@ -36116,7 +36116,7 @@ msgstr ""
 
 #: /data/convos/525c3d08303031d410005d43.convo:ConversationNode:text
 msgid "Sweeping your gaze over the gangers assembled before you, you identify the owner of the voice: a leathery woman with wild hair and a mirthless smile."
-msgstr "Vous balayez votre regard sur les gangsters assemblés devant vous, vous identifiez le propriétaire de la voix : une femme coriace avec des cheveux sauvages et un sourire sans joie."
+msgstr "Vous balayez votre regard sur les gangsters assemblés devant vous, vous identifiez la propriétaire de la voix : une femme coriace avec des cheveux sauvages et un sourire sans joie."
 
 #: /data/convos/525c3d08303031d410005d43.convo:ConversationNode:text
 msgid ""
@@ -36136,11 +36136,11 @@ msgid ""
 "\n"
 "You'd better clear on out of our way before they show up and force you out."
 msgstr ""
-"{{GM}}Maxim lèche ses lèvres, ses yeux balayant du regard la barricade assemblée à la hate par les gangsters.{{/GM}}\n"
+"{{GM}}Maxim lèche ses lèvres, ses yeux balayant du regard la barricade assemblée à la hâte par les gangsters.{{/GM}}\n"
 "\n"
 "Ce kiez appartient aux Surfturf, pourritures. Depuis des mois.\n"
 "\n"
-"Vous feriez mieux de dégager le chemin avant qu'ils n'apparaissent et vous force à partir."
+"Vous feriez mieux de dégager le chemin avant qu'ils n'apparaissent et vous forcent à partir."
 
 #: /data/convos/525c3d08303031d410005d43.convo:ConversationNode:text
 msgid ""
@@ -36166,9 +36166,9 @@ msgid ""
 msgstr ""
 "{{GM}}L'expression de Maxim se durcit, mais sa voix reste calme.{{/GM}}\n"
 "\n"
-"Félicitations pour votre victoire. Cependant vous avez du subir quelques pertes dans ce combat... Je parie que vous n'êtes pas à cent pour cent .\n"
+"Félicitations pour votre victoire. Cependant vous avez dû subir quelques pertes dans ce combat... Je parie que vous n'êtes pas à cent pour cent.\n"
 "\n"
-"Pourquoi ne pas nous laissez traverser le pont en paix ? Il n'y pas besoin d'effusion de sang aujourd'hui."
+"Pourquoi ne pas nous laisser traverser le pont en paix ? Il n'y pas besoin d'effusion de sang aujourd'hui."
 
 #: /data/convos/525c3d08303031d410005d43.convo:ConversationNode:text
 msgid ""
@@ -36178,7 +36178,7 @@ msgid ""
 msgstr ""
 "Tu sais quoi ? Tu as absolument raison. Nous n'avons pas besoin de nous battre.\n"
 "\n"
-"Paye nous juste une petite contribution, et nous serons plus qu'heureux de te laisser traverser notre pont. Je pense... disons... cinq cents nuyens par van."
+"Paye-nous juste une petite contribution, et nous serons plus qu'heureux de te laisser traverser notre pont. Je pense... disons... cinq cents nuyens par van."
 
 #: /data/convos/525c3d08303031d410005d43.convo:ConversationNode:text
 msgid ""
@@ -36190,7 +36190,7 @@ msgid ""
 msgstr ""
 "{{GM}}Sa voix devient froide.{{/GM}}\n"
 "\n"
-"Sinon, tu ferais mieux de trouver un autre chemin pour te rendre là ou tu veux aller. Parce que ce pont est à nous, et personne traverse sans payer la contribution.\n"
+"Sinon, tu ferais mieux de trouver un autre chemin pour te rendre là où tu veux aller. Parce que ce pont est à nous, et personne traverse sans payer la contribution.\n"
 "\n"
 "Personne."
 
@@ -36206,7 +36206,7 @@ msgstr ""
 "\n"
 "{{GM}}Maxim se tourne vers vous.{{/GM}}\n"
 "\n"
-"Préparez-vous à ventiler ces connards, $(l.name). Nous avons un emploi du temps à tenir."
+"Prépare-toi à ventiler ces connards, $(l.name). Nous avons un emploi du temps à tenir."
 
 #: /data/convos/525c3d08303031d410005d43.convo:ConversationLink:responsetext
 msgid "{{GM}}Help the smugglers.{{/GM}} Don't worry. We've got your back."
@@ -36238,7 +36238,7 @@ msgid ""
 msgstr ""
 "{{GM}}La voix de Maxim sort en un rugissement.{{/GM}}\n"
 "\n"
-"Abattez les, les gars ! OUVREZ LE FEU !"
+"Abattez-les, les gars ! OUVREZ LE FEU !"
 
 #: /data/convos/525c3d08303031d410005d43.convo:ConversationNode:text
 msgid ""
@@ -36248,7 +36248,7 @@ msgid ""
 msgstr ""
 "{{GM}}Les yeux de Maxim s'écarquillent, et il commence à faire un pas en arrière par rapport à vous.{{/GM}}\n"
 "\n"
-"Allez au diable. Que Dieu vous maudisse en enfer."
+"Va au diable. Que Dieu te maudisse en enfer."
 
 #: /data/convos/525c3d08303031d410005d43.convo:ConversationNode:text
 msgid ""
@@ -36258,11 +36258,11 @@ msgid ""
 "\n"
 "RAMMBOCK! KILL 'EM ALL!"
 msgstr ""
-"{{GM}}Le leader des Rammbock ricane.{{/GM}}\n"
+"{{GM}}La cheffe des Rammbock ricane.{{/GM}}\n"
 "\n"
 "Hé. Et moi qui pensais que la journée allait être ennuyeuse.\n"
 "\n"
-"RAMMBOCK ! TUEZ LES TOUS !"
+"RAMMBOCK ! TUEZ-LES TOUS !"
 
 #: /data/convos/525c3d08303031d410005d43.convo:ConversationNode:text
 msgid ""
@@ -36284,7 +36284,7 @@ msgid ""
 "\n"
 "Quiet the fuck down! You don't speak for me, and you don't speak for this organization!"
 msgstr ""
-"{{GM}}Maxim virevolte face à vous, son visage est un masque de fureur . Sa voix explose dans un murmure bruyant.{{/GM}}\n"
+"{{GM}}Maxim se retourne brusquement vers vous, son visage un masque de fureur. Sa voix éclate en un murmure rauque.{{/GM}}\n"
 "\n"
 "Baisse d'un putain de ton ! Tu ne parles pas pour moi, et tu ne parles pas pour cette organisation !"
 
@@ -36294,7 +36294,7 @@ msgstr "{{CC}}Étiquette : Gang{{/CC}} Soit cool, mec. Je peux nous sortir de l�
 
 #: /data/convos/525c3d08303031d410005d43.convo:ConversationLink:responsetext
 msgid "{{CC}}Willpower: $(story.Global_Skillcheck_Easy){{/CC}} {{GM}}Stare Maxim down.{{/GM}} I know what I'm doing. Let me speak."
-msgstr "{{CC}}Volonté : $(story.Global_Skillcheck_Easy){{/CC}} {{GM}}Défier Maxim du regard.{{/GM}} Je sais ce que je fais. Laisse moi parler."
+msgstr "{{CC}}Volonté : $(story.Global_Skillcheck_Easy){{/CC}} {{GM}}Défier Maxim du regard.{{/GM}} Je sais ce que je fais. Laisse-moi parler."
 
 #: /data/convos/525c3d08303031d410005d43.convo:ConversationLink:responsetext
 msgid "You're right. This is your show... my mistake."
@@ -36308,14 +36308,14 @@ msgid ""
 msgstr ""
 "{{GM}}Maxim vous dévisage, furieusement, mais il tient sa langue. Après quelques secondes, il hoche la tête.{{/GM}}\n"
 "\n"
-"Fais le. Mais tu ferai mieux de ne pas merder."
+"Fais-le. Mais tu ferais mieux de ne pas merder."
 
 #: /data/convos/525c3d08303031d410005d43.convo:ConversationNode:text
 msgid ""
 "{{GM}}Dietrich leans forward to whisper into your ear. His ubiquitous smile has disappeared.{{/GM}}\n"
 "\n"
 "This is a waste of time, boss. Let me fry these sons of bitches so that we can get back on task."
-msgstr "{{GM}}Dietrich se penche pour vous chuchoter à l'oreille. Son sourire omniprésent à disparu.{{/GM}}\n\nC'est une perte de temps, patron. Laisse-moi frire ces fils de pute pour qu'on puisse retourner à notre affaire."
+msgstr "{{GM}}Dietrich se penche pour vous chuchoter à l'oreille. Son sourire omniprésent a disparu.{{/GM}}\n\nC'est une perte de temps, patron. Laisse-moi frire ces fils de pute pour qu'on puisse retourner à notre affaire."
 
 #: /data/convos/525c3d08303031d410005d43.convo:ConversationNode:text
 msgid ""
@@ -36323,17 +36323,17 @@ msgid ""
 "\n"
 "The ganger boss stands there, hands on her hips, awaiting your response."
 msgstr ""
-"Maxim recule, il vous laisse négocier avec le chef des Rammbock.\n"
+"Maxim recule, il vous laisse négocier avec la cheffe des Rammbock.\n"
 "\n"
 "Le leader des gangsters se tient debout, mains sur les hanches, attendant votre réponse."
 
 #: /data/convos/525c3d08303031d410005d43.convo:ConversationLink:responsetext
 msgid "{{CC}}¥1,000{{/CC}} {{GM}}Pay the gangers.{{/GM}} I've got your payment right here. No need for bloodshed... we pay you, and you let us cross. Deal?"
-msgstr "{{CC}}1 000 ¥{{/CC}} {{GM}}Payer les gangsters.{{/GM}} J'ai votre paiement juste là. Pas besoin d'effusion de sang... nous vous payons, et vous nous laissez traverser. Marché conclu ?"
+msgstr "{{CC}}1 000 ¥{{/CC}} {{GM}}Payer les gangsters.{{/GM}} J'ai ton paiement juste là. Pas besoin d'effusion de sang... nous te payons, et tu nous laisses traverser. Marché conclu ?"
 
 #: /data/convos/525c3d08303031d410005d43.convo:ConversationLink:responsetext
 msgid "{{CC}}Charisma: $(story.Global_Skillcheck_Medium){{/CC}} Here's the deal. You let us cross for 750 nuyen. That includes the return trip. We renegotiate for future crossings."
-msgstr "{{CC}}Charisme : $(story.Global_Skillcheck_Medium){{/CC}} Voila le marché. Vous nous laissez traverser pour 750 nuyen. Cela inclut le voyage de retour. Nous renégocierons pour les traversées futures."
+msgstr "{{CC}}Charisme : $(story.Global_Skillcheck_Medium){{/CC}} Voilà le marché. Tu nous laisses traverser pour 750 nuyen. Cela inclut le voyage de retour. Nous renégocierons pour les traversées futures."
 
 #: /data/convos/525c3d08303031d410005d43.convo:ConversationNode:text
 msgid ""
@@ -36365,9 +36365,9 @@ msgid ""
 "\n"
 "You've got yourselves a deal!"
 msgstr ""
-"{{GM}}Il y a une brève pause, puis le leader des Rammbock vous crie une réponse.{{/GM}}\n"
+"{{GM}}Il y a une brève pause, puis la cheffe des Rammbock vous crie une réponse.{{/GM}}\n"
 "\n"
-"Considérez que vous avez fait une affaire !"
+"Tu as fait une bonne affaire !"
 
 #: /data/convos/525c3d08303031d410005d43.convo:ConversationNode:text
 msgid ""
@@ -36377,11 +36377,11 @@ msgid ""
 msgstr ""
 "{{GM}}Ses yeux s'écarquillent.{{/GM}}\n"
 "\n"
-"*Avez* vous même 750 nuyens ? Parce que ça ne viendra pas de notre part."
+"*As*-tu même 750 nuyens ? Parce que ça ne viendra pas de notre part."
 
 #: /data/convos/525c3d08303031d410005d43.convo:ConversationLink:responsetext
 msgid "{{CC}}¥750{{/CC}} {{GM}}Pay the gangers.{{/GM}} Yeah, I've got it. We can't risk getting shot up before the meet."
-msgstr "{{CC}}¥750{{/CC}} {{GM}}Payer les gangsters.{{/GM}} Ouais, je les ais. Nous ne pouvons pas risquer de se faire abattre avant la rencontre."
+msgstr "{{CC}}¥750{{/CC}} {{GM}}Payer les gangsters.{{/GM}} Ouais, je les ai. Nous ne pouvons pas risquer de nous faire abattre avant la rencontre."
 
 #: /data/convos/525c3d08303031d410005d43.convo:ConversationLink:responsetext
 msgid "Nope. But now we can catch 'em off guard."
@@ -36389,7 +36389,7 @@ msgstr "Non. Mais maintenant nous pouvons les prendre par surprise."
 
 #: /data/convos/525c3d08303031d410005d43.convo:ConversationLink:responsetext
 msgid "{{GM}}Turn on him.{{/GM}} Nah, I'm just screwing with you. We're gonna kill everybody and take the shipment for ourselves."
-msgstr "{{GM}}Se tourner vers lui.{{/GM}} Non, je vous fais juste marcher. Nous allons tous vous tuer et prendre la cargaison pour nous mêmes."
+msgstr "{{GM}}Se tourner vers lui.{{/GM}} Non, je vous fais juste marcher. Nous allons tous vous tuer et prendre la cargaison pour nous-mêmes."
 
 #: /data/convos/525c3d08303031d410005d43.convo:ConversationNode:text
 msgid ""
@@ -36409,7 +36409,7 @@ msgid ""
 "\n"
 "{{GM}}He draws his weapon, cocks it, and turns to face the rest of his crew.{{/GM}}"
 msgstr ""
-"{{GM}}Le froncement de sourcils de Maxime disparaît instantanément, au profit d'un large sourire.{{/GM}}\n"
+"{{GM}}Le froncement de sourcils de Maxim disparaît instantanément, au profit d'un large sourire.{{/GM}}\n"
 "\n"
 "Je t'aime bien, $(l.name). Tu vas aller loin dans ce business.\n"
 "\n"
@@ -36423,11 +36423,11 @@ msgid ""
 msgstr ""
 "Eh bien, alors, merde pourquoi tu nous fais perdre du temps ?\n"
 "\n"
-"Replie toi et prepare toi au combat. tu *peux* faire ça, non ?"
+"Replie-toi et prépare-toi au combat. Tu *peux* faire ça, non ?"
 
 #: /data/convos/525c3d08303031d410005d43.convo:ConversationNode:text
 msgid "You're god-damned right it is. Now, you gonna help us take these punks down, or not?"
-msgstr "Ta raison bordel. Maintenant, tu vas nous aider à abattre ces minables ou pas ?"
+msgstr "T'as raison, putain. Maintenant, tu vas nous aider à abattre ces minables ou pas ?"
 
 #: /data/convos/525c3d08303031d410005d43.convo:ConversationLink:responsetext
 msgid "{{GM}}Help the smugglers.{{/GM}} Yeah. We've got you covered."
@@ -38998,7 +38998,7 @@ msgid ""
 msgstr ""
 "{{GM}}Vauclair soupire. Il a l'air incroyablement fatigué.{{/GM}}\n"
 "\n"
-"Oui, Hermie. Tu as raison, évidement... Je ne dois pas compromettre ma crédibilité avec les masses."
+"Oui, Hermie. Tu as raison, évidemment... Je ne dois pas compromettre ma crédibilité avec les masses."
 
 #: /data/convos/5266f911663661b825003110.convo:ConversationNode:text
 msgid ""
@@ -53344,7 +53344,7 @@ msgstr ""
 
 #: /data/convos/525d7184303031bc0a007314.convo:ConversationLink:responsetext
 msgid "If they want their cargo, they will."
-msgstr "Si ils veulent leurs conteneurs, il le feront."
+msgstr "S'ils veulent leurs conteneurs, ils le feront."
 
 #: /data/convos/525d7184303031bc0a007314.convo:ConversationLink:responsetext
 msgid "They'll talk to me."
@@ -53362,7 +53362,7 @@ msgid ""
 msgstr ""
 "{{GM}}$+(s.he) hoche la tête doucement.{{/GM}}\n"
 "\n"
-"Ouais... Ouais, J'imagine que c'est vrai. Qu'ils vous aiment ou non, nous *avons* quelque chose qu'ils veulent."
+"Ouais... Ouais, j'imagine que c'est vrai. Qu'ils t'aiment ou non, nous *avons* quelque chose qu'ils veulent."
 
 #: /data/convos/525d7184303031bc0a007314.convo:ConversationNode:text
 msgid ""
@@ -53376,7 +53376,7 @@ msgstr ""
 "\n"
 "{{GM}}$+(s.he) crache sur le sol.{{/GM}}\n"
 "\n"
-"Alors ouais. ouais… J'imagine qu'ils le feront."
+"Alors ouais. Ouais... J'imagine qu'ils le feront."
 
 #: /data/convos/525d7184303031bc0a007314.convo:ConversationNode:text
 msgid ""
@@ -53386,11 +53386,11 @@ msgid ""
 msgstr ""
 "Je ne pense pas, mec. Tu n'es pas plus humain que je le suis.\n"
 "\n"
-"D'ailleurs, même si tu l'était, il te traiterait de traitre à ta race et d'abattrait en un clignement d'œil."
+"D'ailleurs, même si tu l'étais, il te traiterait de traître à ta race et t'abattrait en un clignement d'œil."
 
 #: /data/convos/525d7184303031bc0a007314.convo:ConversationLink:responsetext
 msgid "They don't have to like me. They just need to want what we've got in the trucks."
-msgstr "Ils n'ont pas besoin de m'aimer. Ils veulent juste ce qu'il y a l'intérieur de ces camions."
+msgstr "Ils n'ont pas besoin de m'aimer. Ils veulent juste ce qu'il y a à l'intérieur de ces camions."
 
 #: /data/convos/525d7184303031bc0a007314.convo:ConversationNode:text
 msgid ""
@@ -53404,11 +53404,11 @@ msgstr ""
 
 #: /data/convos/525d7184303031bc0a007314.convo:ConversationNode:text
 msgid "Hey, if you wanna try talking your way past 'em, be my guest. It's your funeral."
-msgstr "Hé, si tu veux vraiment essayer de les baratiner, je t'en prie. C'est tes funérailles."
+msgstr "Hé, si tu veux vraiment essayer de les baratiner, je t'en prie. Ce sont tes funérailles."
 
 #: /data/convos/525d7184303031bc0a007314.convo:ConversationLink:responsetext
 msgid "Let's get out of here. We have a job to do."
-msgstr "Tirons nous d'ici. Nous avons un travail à faire."
+msgstr "Tirons-nous d'ici. Nous avons un travail à faire."
 
 #: /data/convos/525d7184303031bc0a007314.convo:ConversationLink:responsetext
 msgid "Of course it is. Now get in the van. We've got a delivery to make."
@@ -53416,7 +53416,7 @@ msgstr "Bien sûr que ça va marcher. Maintenant monte dans ce van. Nous avons u
 
 #: /data/convos/525d7184303031bc0a007314.convo:ConversationLink:responsetext
 msgid "Come on, pal. Let's get this over with."
-msgstr "Allez, mec. Finissons en."
+msgstr "Allez, mec. Finissons-en."
 
 #: /data/convos/525d7184303031bc0a007314.convo:ConversationNode:text
 msgid "All right. Yeah. Let's do it."
@@ -69828,7 +69828,7 @@ msgid ""
 "\n"
 "He probably told you that I'm living at Samuel's, huh? Well, that's where I am. It's different, I'll give it that much."
 msgstr ""
-">>*Alexandre*\n"
+">>*Alexander*\n"
 ">>à : $(l.name)\n"
 "\n"
 "Hé, $(l.name). Oncle Dietrich m'a dit que je pourrais vous envoyer un message ici, alors j'ai pensé que je devais le faire.\n"
@@ -76252,15 +76252,15 @@ msgid ""
 "Your commlink buzzes. A quick glance at the screen tells you that Amsel is on the line.\n"
 "\n"
 "You pick up, and his voice fills your ear."
-msgstr "Votre commlink vibre. Un coup d'œil à l'écran vous apprend qu'Amsel est en ligne.\n\nVous décrochez, et sa voix vous emplit l'oreille."
+msgstr "Votre commlink vibre. Un coup d'œil à l'écran vous apprend qu'Amsel est en ligne.\n\nVous décrochez, et sa voix résonne dans votre oreille."
 
 #, #: /data/convos/52a65dfa6636619427000342.convo:ConversationNode:text
 msgid "$(l.name). I trust that I’m catching you at a good time?"
-msgstr "$(l.name). Je suppose que je vous attrape au bon moment ?"
+msgstr "$(l.name). J'espère vous joindre au bon moment ?"
 
 #, #: /data/convos/52a65dfa6636619427000342.convo:ConversationLink:responsetext
 msgid "As good a time as any. What’s up?"
-msgstr "C'est aussi bon moment qu'un autre. Quoi de neuf ?"
+msgstr "Autant maintenant que plus tard. Quoi de neuf ?"
 
 #, #: /data/convos/52a65dfa6636619427000342.convo:ConversationLink:responsetext
 msgid "Not really... it's loud in here. Can this wait?"
@@ -76268,7 +76268,7 @@ msgstr "Pas vraiment... c'est bruyant ici. Ça peut attendre ?"
 
 #, #: /data/convos/52a65dfa6636619427000342.convo:ConversationLink:responsetext
 msgid "Yeah, I'm on the train back to the Kreuzbasar."
-msgstr "Ouais, je suis dans le train retour vers le Kreuzbasar."
+msgstr "Ouais, je suis dans le train de retour vers le Kreuzbasar."
 
 #, #: /data/convos/52a65dfa6636619427000342.convo:ConversationNode:text
 msgid ""
@@ -76305,7 +76305,7 @@ msgid ""
 "We don’t, per se. But Frau Müller *did* tell me what she’s offering for the work.\n"
 "\n"
 "Thirty-six thousand nuyen."
-msgstr "Nous ne le savons pas, en soi. Mais Frau Müller m'a *bien* précisé ce qu'elle offrait pour ce travail.\n\nTrente-six mille nuyen."
+msgstr "Nous ne le savons pas, à vrai dire. Mais Frau Müller m'a bel et bien précisé ce qu'elle offrait pour ce travail.\n\nTrente-six mille nuyen."
 
 #, #: /data/convos/52a65dfa6636619427000342.convo:ConversationNode:text
 msgid ""
@@ -76316,19 +76316,19 @@ msgstr "Une somme impressionnante, $(l.name). Largement assez d'argent pour just
 
 #, #: /data/convos/52a65dfa6636619427000342.convo:ConversationLink:responsetext
 msgid "That’s a lot of money. All right, count me in."
-msgstr "C'est une belle somme. Très bien, comptez sur moi."
+msgstr "C'est une belle somme. Très bien, je suis de la partie."
 
 #, #: /data/convos/52a65dfa6636619427000342.convo:ConversationNode:text
 msgid "Very good. I will instruct her to come to the Kreuzbasar. Where would you like to meet?"
-msgstr "Très bien. Je lui indiquerai de venir au Kreuzbasar. Où souhaitez-vous la rencontrer ?"
+msgstr "Très bien. Je lui dirai de venir au Kreuzbasar. Où souhaitez-vous la rencontrer ?"
 
 #, #: /data/convos/52a65dfa6636619427000342.convo:ConversationLink:responsetext
 msgid "By the statue in the park. It’s public, but secluded enough to discuss business in."
-msgstr "Près de la statue, dans le parc. C'est public, mais assez isolé pour parler affaires."
+msgstr "Près de la statue, dans le parc. C'est un lieu public, mais assez à l'écart pour parler affaires."
 
 #, #: /data/convos/52a65dfa6636619427000342.convo:ConversationLink:responsetext
 msgid "No need for her to wander around. I'll meet her at the U-Bahn station."
-msgstr "Pas besoin qu'elle se promène. Je la retrouverai à la station de U-Bahn."
+msgstr "Pas la peine qu'elle se promène. Je la retrouverai à la station de U-Bahn."
 
 #: /data/convos/52a65dfa6636619427000342.convo:ConversationLink:responsetext
 msgid "Cafe Cezve. Altuğ’s going to find out about this anyway… might as well have this discussion in comfort."
@@ -76369,7 +76369,7 @@ msgid ""
 "In your absence, I've made contact with another prospective client. A rather elusive woman of Aztlaner descent.\n"
 "\n"
 "She calls herself “Frau Müller.”"
-msgstr "Bien. J'ai des nouvelles.\n\nEn votre absence, j'ai pris contact avec un nouveau client potentiel. Une femme plutôt insaisissable, d'origine aztlanienne.\n\nElle se fait appeler « Frau Müller »."
+msgstr "Bien. J'ai des nouvelles.\n\nPendant votre absence, j'ai pris contact avec un nouveau client potentiel. Une femme plutôt insaisissable, d'origine aztlanienne.\n\nElle se fait appeler « Frau Müller »."
 
 #, #: /data/convos/52a65dfa6636619427000342.convo:ConversationNode:text
 msgid ""
@@ -76387,7 +76387,7 @@ msgid ""
 "In a half an hour.\n"
 "\n"
 "If you're on the train back to the Kreuzbasar now, you should make it here with time to spare."
-msgstr "Dans une demi-heure.\n\nSi vous êtes déjà dans le train retour vers le Kreuzbasar, vous devriez arriver ici avec de la marge."
+msgstr "Dans une demi-heure.\n\nSi vous êtes déjà dans le train de retour vers le Kreuzbasar, vous devriez arriver ici avec un peu d'avance."
 
 #, #: /data/convos/52a65dfa6636619427000342.convo:ConversationNode:text
 msgid ""
@@ -98266,28 +98266,28 @@ msgid ""
 "You shoulder-check the door, and the crack of splintering plastic fills your ears.\n"
 "\n"
 "The door pops open."
-msgstr "Vous frappez la porte de l'épaule, et le craquement du plastique qui se fend remplit vos oreilles.\n\nLa porte s'ouvre en claquant."
+msgstr "Vous frappez la porte de l'épaule, et le craquement du plastique qui se fend résonne dans vos oreilles.\n\nLa porte s'ouvre en claquant."
 
 #: /data/convos/52a782ce663661581700075d.convo:ConversationNode:text
 msgid ""
 "Eiger shoulder-checks the door, and the crack of splintering plastic fills your ears.\n"
 "\n"
 "The door pops open."
-msgstr "Eiger frappe la porte de l'épaule, et le craquement du plastique qui se fend remplit vos oreilles.\n\nLa porte s'ouvre en claquant."
+msgstr "Eiger frappe la porte de l'épaule, et le craquement du plastique qui se fend résonne dans vos oreilles.\n\nLa porte s'ouvre en claquant."
 
 #: /data/convos/52a782ce663661581700075d.convo:ConversationNode:text
 msgid ""
 "Glory slams her cyber-arm against the door, and the crack of splintering plastic fills your ears.\n"
 "\n"
 "The door pops open."
-msgstr "Glory plaque son cyberbras contre la porte, et le craquement du plastique qui se fend remplit vos oreilles.\n\nLa porte s'ouvre en claquant."
+msgstr "Glory plaque son cyberbras contre la porte, et le craquement du plastique qui se fend résonne dans vos oreilles.\n\nLa porte s'ouvre en claquant."
 
 #: /data/convos/52a782ce663661581700075d.convo:ConversationNode:text
 msgid ""
 "Your runner shoulder-checks the door, and the crack of splintering plastic fills your ears.\n"
 "\n"
 "The door pops open."
-msgstr "Votre runner frappe la porte de l'épaule, et le craquement du plastique qui se fend remplit vos oreilles.\n\nLa porte s'ouvre en claquant."
+msgstr "Votre runner frappe la porte de l'épaule, et le craquement du plastique qui se fend résonne dans vos oreilles.\n\nLa porte s'ouvre en claquant."
 
 #: /data/chars/seekerspirit_lv5.ch_inst:CharacterInstance:char_name
 msgid "Seeker Spirit"
@@ -98416,7 +98416,7 @@ msgstr "Ouais, je vois le genre. On n'est jamais trop prudent."
 
 #: /data/convos/525d6f9e303031bc0a0072cd.convo:ConversationLink:responsetext
 msgid "You said it."
-msgstr "Vous l'avez dit."
+msgstr "Tu l'as dit."
 
 #: /data/convos/5234a9dd3030310c120041c6.convo:ConversationNode:text
 msgid ""
@@ -101350,7 +101350,7 @@ msgstr "{{GM}}Maxim s'essuie le visage avec un mouchoir. Le tissu en ressort tre
 
 #: /data/convos/525d6f9e303031bc0a0072cd.convo:ConversationLink:responsetext
 msgid "You tell me. You're the big-time smuggler. I'm just hired muscle, remember?"
-msgstr "À vous de me dire. Vous êtes le grand passeur. Moi, je suis juste le muscle à louer, vous vous souvenez ?"
+msgstr "À toi de me dire. Tu es le grand passeur. Moi, je suis juste la brute de service, tu te souviens ?"
 
 #: /data/convos/525d6f9e303031bc0a0072cd.convo:ConversationLink:responsetext
 msgid "Sad, but true."
@@ -101361,19 +101361,19 @@ msgid ""
 "I've gotta admit, $(l.name)... this attack has made me nervous. We're running late, we're low on ammo, and there's no time to call for reinforcements.\n"
 "\n"
 "Whichever way you slice it, we won't be going into this meet at our best."
-msgstr "Il faut que j'avoue, $(l.name)... cette attaque m'a mis la pressure. Nous sommes en retard, nous manquons de munitions, et il n'y a pas le temps d'appeler des renforts.\n\nQuoi qu'on en dise, nous n'aborderons pas cette rencontre au sommet de notre forme."
+msgstr "Je dois l'avouer, $(l.name)... cette attaque m'a rendu nerveux. Nous sommes en retard, nous manquons de munitions, et il n'y a pas le temps d'appeler des renforts.\n\nDe toute façon, on n'arrivera pas à cette rencontre au meilleur de notre forme."
 
 #: /data/convos/525d6f9e303031bc0a0072cd.convo:ConversationNode:text
 msgid "When we roll up on the meeting site, be ready. We may need the element of surprise if negotiations go south."
-msgstr "Lorsque nous arriverons sur le lieu de la réunion, soyez prêts. Nous aurons peut-être besoin de l'élément de surprise si les négociations tournent mal."
+msgstr "Quand on débarquera sur le lieu de la réunion, sois prêt. On aura peut-être besoin de l'élément de surprise si les négociations tournent mal."
 
 #: /data/convos/525d6f9e303031bc0a0072cd.convo:ConversationLink:responsetext
 msgid "Agreed. That ambush was more than a little convenient."
-msgstr "Je suis d'accord. Cette embuscade était plus qu'un peu commode."
+msgstr "Je suis d'accord. Cette embuscade était bien trop opportune."
 
 #: /data/convos/525d6f9e303031bc0a0072cd.convo:ConversationLink:responsetext
 msgid "You just worry about getting us paid. I can handle myself."
-msgstr "Occupez-vous juste de nous faire payer. Je sais me débrouiller."
+msgstr "Toi, occupe-toi juste de nous faire payer. Je sais me débrouiller."
 
 #: /data/convos/525d6f9e303031bc0a0072cd.convo:ConversationLink:responsetext
 msgid "Gotcha, Maxim. Good shooting back there, by the way."
@@ -101391,7 +101391,7 @@ msgid ""
 "Yeah, I can see that. And don't worry about it.\n"
 "\n"
 "You'll get what's coming to you."
-msgstr "Ouais, je vois. Et ne vous en faites pas.\n\nVous aurez votre dû."
+msgstr "Ouais, je vois. Et t'en fais pas.\n\nTu auras ton dû."
 
 #: /data/convos/525d6f9e303031bc0a0072cd.convo:ConversationNode:text
 msgid ""
@@ -101400,14 +101400,14 @@ msgid ""
 "{{GM}}He turns his back on you and begins walking back to the van.{{/GM}}\n"
 "\n"
 "Kiss-ass."
-msgstr "Merci.\n\n{{GM}}Il vous tourne le dos et se dirige vers la camionnette.{{/GM}}\n\nLèche-cul."
+msgstr "Merci.\n\n{{GM}}Il vous tourne le dos et se dirige vers le van.{{/GM}}\n\nLèche-cul."
 
 #: /data/convos/525d6f9e303031bc0a0072cd.convo:ConversationNode:text
 msgid ""
 "Yeah, well, trust me. It happens.\n"
 "\n"
 "I'm just glad that I had you here to cover me. Always good to have a competent $(l.man) at your back."
-msgstr "Ouais, eh bien, croyez-moi. Ça arrive.\n\nJe suis juste content que vous ayez été là pour me couvrir. C'est toujours bon d'avoir un $(l.man) compétent pour couvrir vos arrières."
+msgstr "Ouais, eh bien, crois-moi. Ça arrive.\n\nJe suis juste content que tu aies été là pour me couvrir. C'est toujours bon d'avoir un $(l.man) compétent dans son dos."
 
 #: /data/convos/525d6f9e303031bc0a0072cd.convo:ConversationNode:text
 msgid "Maxim pauses for a moment before continuing."
@@ -105303,7 +105303,7 @@ msgstr "{{GM}}Un nain à l'air bourru, bâti comme une borne d'incendie, vous te
 
 #, #: /data/convos/525733c73030318804002cf6.convo:ConversationLink:responsetext
 msgid "I've got business on the other side of your barricade. One way or another, that's where I'm going."
-msgstr "J'ai des affaires de l'autre côté de votre barricade. D'une manière ou d'une autre, c'est là que je vais."
+msgstr "J'ai des affaires de l'autre côté de ta barricade. D'une manière ou d'une autre, c'est là que je vais."
 
 #: /data/convos/525733c73030318804002cf6.convo:ConversationLink:responsetext
 msgid "You want trouble, dwarf? 'Cause unless you step out of my way, that's where you're headed."
@@ -105324,7 +105324,7 @@ msgstr "{{GM}}Il vous toise, un œil expert.{{/GM}}\n\nBon, t'as l'air de savoir
 
 #, #: /data/convos/525733c73030318804002cf6.convo:ConversationLink:responsetext
 msgid "Trust me. I've gone up against worse."
-msgstr "Croyez-moi. J'ai affronté pire."
+msgstr "Crois-moi. J'ai affronté pire."
 
 #, #: /data/convos/525733c73030318804002cf6.convo:ConversationLink:responsetext
 msgid "Well, then, I'll just have to skin them first."
@@ -105332,7 +105332,7 @@ msgstr "Eh bien, dans ce cas, c'est eux que j'écorcherai d'abord."
 
 #, #: /data/convos/525733c73030318804002cf6.convo:ConversationLink:responsetext
 msgid "Look, I don't have a choice. I need to get out there. If I don't, some punk gangs are gonna be the least of my problems."
-msgstr "Écoutez, je n'ai pas le choix. Il me faut sortir. Sinon, quelques gangs de punks seront le moindre de mes problèmes."
+msgstr "Écoute, je n'ai pas le choix. Il me faut sortir. Sinon, quelques gangs de punks seront le moindre de mes problèmes."
 
 #, #: /data/convos/525733c73030318804002cf6.convo:ConversationNode:text
 msgid ""
@@ -105343,7 +105343,7 @@ msgid ""
 "{{GM}}He gestures to the troll standing behind him.{{/GM}}\n"
 "\n"
 "Let 'em by, Sergej."
-msgstr "{{GM}}Il secoue la tête.{{/GM}}\n\nD'accord. Bon. Si c'est vraiment ce que vous voulez, on essaiera pas de vous en empêcher.\n\n{{GM}}Il fait signe au troll planté derrière lui.{{/GM}}\n\nLaisse-les passer, Sergej."
+msgstr "{{GM}}Il secoue la tête.{{/GM}}\n\nD'accord. Bon. Si c'est vraiment ce que tu veux, on essaiera pas de t'en empêcher.\n\n{{GM}}Il fait signe au troll planté derrière lui.{{/GM}}\n\nLaisse-les passer, Sergej."
 
 #, #: /data/convos/525733c73030318804002cf6.convo:ConversationNode:text
 msgid ""
@@ -105352,7 +105352,7 @@ msgid ""
 "All right. Be my guest. Go play with the torture-gangs.\n"
 "\n"
 "Something tells me you'd be a better fit out there anyway."
-msgstr "{{GM}}Il hausse les épaules.{{/GM}}\n\nD'accord. Faites comme chez vous. Allez jouer avec les gangs de tortionnaires.\n\nQuelque chose me dit que de toute façon, vous seriez plus à votre place dehors."
+msgstr "{{GM}}Il hausse les épaules.{{/GM}}\n\nD'accord. Fais comme chez toi. Va jouer avec les gangs de tortionnaires.\n\nQuelque chose me dit que de toute façon, tu serais plus à ta place dehors."
 
 #, #: /data/convos/525733c73030318804002cf6.convo:ConversationNode:text
 msgid ""
@@ -105386,11 +105386,11 @@ msgid ""
 "Look, we're not trying to be hardasses here. Our job is to keep the folks on *that* side of the wall *out.*\n"
 "\n"
 "If you really want to head out there, we're not gonna stop you."
-msgstr "{{GM}}Il croise les bras sur son torse de tonneau et tend le cou pour vous regarder dans les yeux.{{/GM}}\n\nÉcoutez, on cherche pas à jouer les durs ici. Notre boulot, c'est de garder *dehors* les gens de l'*autre* côté du mur.\n\nSi vous voulez vraiment y aller, on vous en empêchera pas."
+msgstr "{{GM}}Il croise les bras sur son torse de tonneau et tend le cou pour vous regarder dans les yeux.{{/GM}}\n\nÉcoute, on cherche pas à jouer les durs ici. Notre boulot, c'est de garder *dehors* les gens de l'*autre* côté du mur.\n\nSi tu veux vraiment y aller, on t'en empêchera pas."
 
 #, #: /data/convos/525733c73030318804002cf6.convo:ConversationNode:text
 msgid "But consider this a friendly warning: there's a reason why we're stationed here. There are gangs out there that'd skin you alive as soon as look at you."
-msgstr "Mais prenez ça comme un avertissement amical : si on est postés ici, y a une raison. Là-bas, y a des gangs qui vous écorcheraient vif sans même vous regarder deux fois."
+msgstr "Mais prends ça comme un avertissement amical : si on est postés ici, y a une raison. Là-bas, y a des gangs qui t'écorcheraient vif sans même te regarder deux fois."
 
 #, #: /data/convos/525733c73030318804002cf6.convo:ConversationNode:text
 msgid ""
@@ -105461,7 +105461,7 @@ msgid ""
 "{{GM}}He nods at you.{{/GM}}\n"
 "\n"
 "Be careful out there."
-msgstr "{{GM}}Il vous fait un signe de tête.{{/GM}}\n\nSoyez prudent là-bas."
+msgstr "{{GM}}Il vous fait un signe de tête.{{/GM}}\n\nSois prudent là-bas."
 
 #: /data/abilities/headshot (single sniper eiger).ab:UIRep:name
 msgid "Headshot"
@@ -106005,7 +106005,7 @@ msgid ""
 msgstr ""
 "Drogenkippe. Ce serait en haut de la liste des endroits à éviter, mais c'est là que vous vous dirigez... et vous y allez seul cette fois. La dernière fois que vous avez vu Blitz, il transportait son terminal portable au Café Cezve, probablement pour pouvoir faire sa terrasse dans l'environnement le plus confortable possible.\n"
 "\n"
-"Comme tout ce qui concerne Drogenkippe, le train U-Bahn qui le dessert est en mauvais état. La voiture dans laquelle vous conduisez pue comme une toilette chimique par une journée chaude. Sur le sol près de la porte, vous apercevez un morceau de fourrure en lambeaux piétiné ; plus vous le regardez, plus vous êtes convaincu que vous regardez les restes d'un écureuil mort depuis longtemps.\n"
+"Comme tout ce qui concerne Drogenkippe, le train U-Bahn qui le dessert est en mauvais état. Le wagon dans lequel vous voyagez pue comme une toilette chimique par une journée chaude. Sur le sol près de la porte, vous apercevez un morceau de fourrure en lambeaux piétiné ; plus vous le regardez, plus vous êtes convaincu que vous regardez les restes d'un écureuil mort depuis longtemps.\n"
 "\n"
 "Le train s'immobilise et les portes s'ouvrent. Il est temps d'en finir."
 
@@ -112625,7 +112625,7 @@ msgid ""
 "\n"
 "Halfway back to the Kreuzbasar, you are jolted out of your reverie by a buzzing sound. Your commlink. You’re receiving a call."
 msgstr ""
-"Votre voiture de métro est vide lors du retour au Kreuzbasar. Ce tronçon du vaste système de tunnels U-Bahn ne semble pas très fréquenté, semble-t-il. Du moins pas à cette heure.\n"
+"Votre wagon est vide lors du retour au Kreuzbasar. Ce tronçon du vaste système de tunnels U-Bahn ne semble pas très fréquenté. Du moins pas à cette heure.\n"
 "\n"
 "Alors que le train avance, vous vous retrouvez perdu dans vos pensées. De vieux souvenirs s'insinuent, spontanément, au premier plan de votre esprit. Des souvenirs de Monika autrefois et de l'équipage avec lequel vous aviez l'habitude de courir. Des souvenirs de succès et d'échec, de richesse et de pauvreté, de bons et de mauvais moments.\n"
 "\n"
@@ -116354,3 +116354,24 @@ msgstr ""
 "Incroyable. Nous avons un boulot à faire ici, et ce $(l.guy) veut nous virer avant d'avoir terminé.\n"
 "\n"
 "Ramène ton cul par ici, \"chef d'équipe.\" Nous avons toujours un penthouse à mettre sur écoute, tu te souviens ?"
+#: ajout-vf CQ-210 (noms de props .srm, loc par valeur, humanis s1/s2/s3)
+msgid "Armory Door"
+msgstr "Porte de l'armurerie"
+
+msgid "LeaderRoomDoor"
+msgstr "Porte du bureau du chef"
+
+msgid "LeaderDoor"
+msgstr "Porte du chef"
+
+msgid "Turret 1"
+msgstr "Tourelle 1"
+
+msgid "Turret 2"
+msgstr "Tourelle 2"
+
+msgid "Chemicals"
+msgstr "Produits chimiques"
+
+msgid "Security Cameras"
+msgstr "Caméras de sécurité"
