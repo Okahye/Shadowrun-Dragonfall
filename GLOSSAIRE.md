@@ -298,7 +298,7 @@
   - _Justification_ : Règle figée antérieure.
   - _Exemple_ : « Ces produits contrefaits ont été commandés par un investisseur extérieur, et avaient été transférés dans un entrepôt frigorifique dans l'aile des cadr »
 - **Firewing** → **Feuerschwinge (harmoniser)** (32 occurrences)
-  - _Justification_ : Firewing' est l'alias anglais de la dragonne dans les dialogues EN. RÈGLE : tout 'Firewing' -> 'Feuerschwinge' (cohérence avec la règle germanismes + 351 occ. déjà en Feuerschwinge). BLANCHES avec 'Firewing' -> changements rétroactifs.
+  - _Justification_ : Firewing' est l'alias anglais de la dragonne dans les dialogues EN. RÈGLE : tout 'Firewing' -> 'Feuerschwinge' (cohérence avec la règle germanismes + 351 occ. déjà en Feuerschwinge). BLANCHES avec 'Firewing' -> changements rétroactifs. v106 : harmonisation achevée (23 dernières lignes corrigées, accords au féminin du dragon — « Feuerschwinge était folle et dangereuse », « Feuerschwinge agit seule » —, coquille « Feuershcwinge » réparée, « Grand Dragon légendaire » aux majuscules du titre de lore).
   - _Exemple_ : « {{GM}}Amsel semble interloqué. Il prend un moment avant de répondre.{{/GM}} L’Aile de feu. C'est… inattendu. Pardonnez-moi… Ce nom ramène beauco »
 - **Ghost Rat** → **Ghost Rat (tel quel)** (4 occurrences)
   - _Justification_ : À ARBITRER : contrebandiers du SOX ('Ratte fantôme' dans une blanche). | Validé HawK-EyE : pas de traduction officielle SR6/SRR -> garder l'anglais 'Ghost Rat' (jamais 'Ratte fantôme' ni 'Rat fantôme'). Contrebandiers du SOX.
@@ -350,6 +350,9 @@
 - **Syndicate** → **syndicat** (4 occurrences)
   - _Justification_ : CONFIRMÉ SRR : 'un labo du syndicat Yakuza'.
   - _Exemple_ : « {{GM}}Eiger l'ignore. Son regard reste fixé sur le livre.{{/GM}} Ce n'est peut-être rien. Ou ça pourrait signifier qu'il est à nouveau de mèche ave »
+- **talismongeur** → **marchand de talismans** (4 occurrences, harmonisées v106)
+  - _Justification_ : terme canon SR6 VF (« marchand de talismans », attesté dans le corpus : « Le chaman rat Skeev a un marchand de talismans comme… », « à un marchand de talismans pour leur dégoter du cybe-… ») ; le calque « talismongeur » n'existe pas en français. v106 : harmonisation rétroactive des 4 lignes restantes, dont le libellé de scène « La boutique du marchand de talismans » (a3_haven.srt) et « le marchand de talismans, Aljernon ».
+  - _Exemple_ : « Y a-t-il un marchand de talismans correct dans le coin ? »
 - **Tenant** → **locataire** (7 occurrences)
   - _Justification_ : 7/7 blanches cohérentes ; majuscule si étiquette d'inventaire ('Dernier locataire').
   - _Exemple_ : « Dernier locataire: Findler-Man. »
