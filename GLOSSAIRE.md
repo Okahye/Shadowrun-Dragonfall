@@ -109,6 +109,7 @@
 | Exit (portail de sortie de map) | Sortir | générique, ex. sortie de secours fin du run d'intro (WarpDoorTurnBased, a1_intro_s2) |
 | Personal Computer / Personal Terminal (f31, behavior=inspect) | **Ordinateur personnel** | décision HawK-EyE 08/12 ; ne JAMAIS libeller « Utiliser » |
 | Credstick (f31, behavior=pickup) | **Créditube** | canon SR6 VF ; objet ramassable (v89, a1_hotel) |
+| Stairwell (caption f20 « stairwell ») | **Cage d'escalier** | v2 subwayslums (10/12) : le prop Inspect_Bathroom @220981 est libellé par sa CAPTION (« La cage d'escalier semble s'être complètement effondrée »), pas par son nom HBS trompeur. RÈGLE : le nom de prop HBS ne fait pas foi, la caption derrière fait foi. |
 
 **Conventions d'action dans le PO (dialogues et tests de compétence) :**
 
@@ -123,6 +124,12 @@
 - RÈGLE PAR COMPORTEMENT (v89) : le libellé f31 doit suivre le **comportement** de l'interacteur
   (inspect/pickup/door/matrix), pas son nom d'objet : un terminal à inspecter = « Ordinateur
   personnel », un credstick à ramasser = « Créditube », une porte = « Ouvrir », etc.
+- LIBELLÉS D'OBJET f31 (nom d'objet préféré au verbe quand l'objet est identifiable) :
+  Crate/Crates → « Caisse/Caisses », Scuff Marks → « Éraflures » (harmonisé PO),
+  Garbage → « Déchets », Dresser → « Commode », Ladder → « Échelle », Bathroom →
+  « Salle de bains », Garden → « Jardin » ; déplacements : Board Train → « Monter à bord
+  du train » (harmonisé PO), Climb Down/Go Downstairs → « Descendre », Climb Up/Go
+  Upstairs → « Monter » (subwayslums v1, 10/12).
 
 ## 3. Glossaire EN → FR : règles figées
 

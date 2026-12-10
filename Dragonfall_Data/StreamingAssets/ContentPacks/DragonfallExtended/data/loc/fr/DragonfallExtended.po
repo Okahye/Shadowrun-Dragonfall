@@ -26407,7 +26407,7 @@ msgid ""
 msgstr ""
 "{{GM}}Le coin de sa bouche se lève en un sourire.{{/GM}}\n"
 "\n"
-"Pousses-toi.\n"
+"Pousse-toi.\n"
 "\n"
 "Oh, et $(l.name)... je dois te demander : est-ce que l'écran de ton trid clignote sur minuit à la maison ?"
 
