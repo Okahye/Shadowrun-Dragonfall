@@ -23005,7 +23005,7 @@ msgstr ""
 
 #: /data/convos/53ea43c632343728430007bf.convo:ConversationLink:responsetext
 msgid "{{GM}}Swipe your Executive Clearance keycard.{{/GM}}"
-msgstr "{{GM}}Glissez votre carte de direction.{{/GM}}"
+msgstr "{{GM}}Glissez votre carte d’accès de la Direction.{{/GM}}"
 
 #: /data/convos/53ea43c632343728430007bf.convo:ConversationNode:text
 msgid "The key panel's light blips to a more pleasant hue, and the door unlocks."
@@ -42925,7 +42925,7 @@ msgid ""
 "{{GM}}The ragged lab tech fishes in his coat pocket with a bony hand, and produces a thin slip of plastic. He presents it to you with a flourish.{{/GM}}\n"
 "\n"
 "This is my most prized possession: the incomparable Keycard B."
-msgstr "Très bien, étranger. Si tu ne peux pas être dissuadé, je t'aiderai.\n\n{{GM}}Le technicien de laboratoire en haillons plonge sa main osseuse dans la poche de son manteau, et en sort un mince morceau de plastique. Il te le tend triomphalement.{{/GM}}\n\nCeci est mon bien le plus précieux : l'incomparable carte d'habilitation B."
+msgstr "Très bien, étranger. Si tu ne peux pas être dissuadé, je t'aiderai.\n\n{{GM}}Le technicien de laboratoire en haillons plonge sa main osseuse dans la poche de son manteau, et en sort un mince morceau de plastique. Il te le tend triomphalement.{{/GM}}\n\nCeci est mon bien le plus précieux : l'incomparable carte d'autorisation B."
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationNode:text
 msgid ""
@@ -64337,11 +64337,11 @@ msgid ""
 "This console seems to control the locking mechanism for the door in front of you. A keycard reader has been set into the front bezel of the console.\n"
 "\n"
 "Text on the screen reads \"KEYCARD ACCESS : CLEARANCE LEVEL B.\""
-msgstr "Cette console semble contrôler le mécanisme de verrouillage de la porte devant vous. Un lecteur de carte d'accès a été encastré dans le bandeau avant de la console.\n\nLe texte à l'écran indique « ACCÈS PAR CARTE : HABILITATION DE NIVEAU B. »"
+msgstr "Cette console semble contrôler le mécanisme de verrouillage de la porte devant vous. Un lecteur de carte d'accès a été encastré dans le bandeau avant de la console.\n\nLe texte à l'écran indique « ACCÈS PAR CARTE : AUTORISATION DE NIVEAU B. »"
 
 #: /data/convos/53e52e0f323437f43e003772.convo:ConversationLink:responsetext
 msgid "{{GM}}Swipe your Clearance B keycard.{{/GM}}"
-msgstr "{{GM}}Insérez votre carte d'habilitation B.{{/GM}}"
+msgstr "{{GM}}Insérez votre carte d'autorisation B.{{/GM}}"
 
 #: /data/convos/53e52e0f323437f43e003772.convo:ConversationNode:text
 msgid "The key panel's LED indicator blips to a more pleasant hue, and the door unlocks with a thunk."
@@ -64551,7 +64551,7 @@ msgid ""
 "OMNICRON ACCESS *ONLY.*\n"
 "\n"
 "Proceeding without clearance will result in IMMEDIATE TERMINATION."
-msgstr "ACCÈS OMNICRON *UNIQUEMENT.*\n\nContinuer sans habilitation entraînera une TERMINAISON IMMÉDIATE."
+msgstr "ACCÈS OMNICRON *UNIQUEMENT.*\n\nContinuer sans autorisation entraînera une TERMINAISON IMMÉDIATE."
 
 #: /data/convos/5258307a663661b41f002272.convo:ConversationNode:text
 msgid "Searching through the clutter on the desk, you find a small, synthleather-bound journal."
@@ -70031,7 +70031,7 @@ msgid ""
 "The door is maglocked shut, and it appears that someone in the not-too-distant past has smeared its surface with feces.\n"
 "\n"
 "The door's key-swipe access system has \"CLEARANCE B ACCESS ONLY\" printed on its case."
-msgstr "La porte est fermée par maglock, et il semblerait que quelqu'un, dans un passé pas si lointain, ait enduit sa surface d'excréments.\n\nLe système d'accès à glissement de clé de la porte l'inscription « ACCÈS HABILITATION B UNIQUEMENT » sur son boîtier."
+msgstr "La porte est fermée par maglock, et il semblerait que quelqu'un, dans un passé pas si lointain, ait enduit sa surface d'excréments.\n\nLe système d'accès à glissement de clé de la porte l'inscription « ACCÈS AUTORISATION B UNIQUEMENT » sur son boîtier."
 
 #: /data/convos/53ea446e32343728430007d0.convo:ConversationNode:text
 msgid "The key panel's LED indicator blips from red to green, and the lock thunks open."
@@ -94698,7 +94698,7 @@ msgstr "Pas de souci."
 
 #: /data/items/a2_abandonedlab_s1-keycard_executive.item:UIRep:name
 msgid "Executive Keycard"
-msgstr "Carte de direction"
+msgstr "Carte d’accès de la Direction"
 
 #: /data/items/a2_abandonedlab_s1-keycard_executive.item:UIRep:description
 msgid "Found in Billy's stomach. Grants access to executive level areas."
@@ -96295,7 +96295,7 @@ msgstr "{{GM}}L'esprit glousse.{{/GM}}\n\n<Votre souffrance ne fait que commence
 
 #: /data/items/a2_abandonedlab_s1-keycard_clearanceb.item:UIRep:name
 msgid "Clearance B Keycard"
-msgstr "Carte d'accès habilitation B"
+msgstr "Carte d'autorisation B"
 
 #: /data/items/a2_abandonedlab_s1-keycard_clearanceb.item:UIRep:description
 msgid "Found in the Sutterlin BioScience laboratory."
@@ -106333,7 +106333,7 @@ msgid ""
 "The door has been maglocked shut. A heavy coat of dust tells you that it hasn't been opened in months.\n"
 "\n"
 "A simple swipe-key access system has been mounted into the door frame. Block letters on the system's case read \"CLEARANCE B ACCESS ONLY.\""
-msgstr "La porte a été verrouillée par maglock. Une épaisse couche de poussière vous dit qu'elle n'a pas été ouverte depuis des mois.\n\nUn simple système d'accès à glissement de clé a été monté dans le cadre de la porte. Les capitales sur le boîtier du système indiquent « ACCÈS HABILITATION B UNIQUEMENT. »"
+msgstr "La porte a été verrouillée par maglock. Une épaisse couche de poussière vous dit qu'elle n'a pas été ouverte depuis des mois.\n\nUn simple système d'accès à glissement de clé a été monté dans le cadre de la porte. Les capitales sur le boîtier du système indiquent « ACCÈS AUTORISATION B UNIQUEMENT. »"
 
 #: /data/convos/521e67ef3030318416005fc7.convo:ConversationNode:text
 msgid ""
