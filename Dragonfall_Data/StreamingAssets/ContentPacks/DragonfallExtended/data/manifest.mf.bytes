@@ -2551,39 +2551,39 @@ B
  
 maps/a1_intro_s2.srm.bytes€”
 '
-!maps/a2_abandonedlab_s1.srm.bytes¡“
+!maps/a2_abandonedlab_s1.srm.byteså˜
 #
-maps/a2_agchemie_s1.srm.bytes®ë
+maps/a2_agchemie_s1.srm.bytesÑí
 #
-maps/a2_agchemie_s2.srm.bytesŒú
+maps/a2_agchemie_s2.srm.bytesµü
 $
-maps/a2_agchemies_s2.srm.bytesŒã
+maps/a2_agchemies_s2.srm.bytes‚æ
 +
-%maps/a2_aztechnologyraid_s1.srm.bytes€î
+%maps/a2_aztechnologyraid_s1.srm.bytes›ï
 +
-%maps/a2_aztechnologyraid_s2.srm.bytesí¯	
+%maps/a2_aztechnologyraid_s2.srm.bytesü°	
 +
-%maps/a2_aztechnologyraid_s3.srm.bytesäø
+%maps/a2_aztechnologyraid_s3.srm.bytesôú
 !
 maps/a2_earwig_s1.srm.bytes¿İ
 "
-maps/a2_humanis_s1.srm.bytesšø
+maps/a2_humanis_s1.srm.bytes£ø
 "
-maps/a2_humanis_s2.srm.bytesı
+maps/a2_humanis_s2.srm.bytes
 "
-maps/a2_humanis_s3.srm.bytes—­
+maps/a2_humanis_s3.srm.bytes ­
 $
 maps/a2_lightsout_s1.srm.bytes÷Í
  
 maps/a2_lodge_s1.srm.bytesÕ§
 !
-maps/a2_pharma_s1.srm.bytesè˜
+maps/a2_pharma_s1.srm.bytes—š
 !
-maps/a2_pharma_s2.srm.bytesô÷
+maps/a2_pharma_s2.srm.bytesıû
  
-maps/a2_sewer_s1.srm.bytes•Ê
+maps/a2_sewer_s1.srm.bytesªË
 &
- maps/a2_subwayslums_s1.srm.bytesö×
+ maps/a2_subwayslums_s1.srm.bytesñ×
 %
 maps/a3_apexrising_s1.srm.bytes‹•
 %
@@ -2658,17 +2658,17 @@ $modes/wound (hand razors).mode.bytes
 "
 scenes/a1_intro_s2.srt.bytesõ÷
 )
-#scenes/a2_abandonedlab_s1.srt.bytesıá
+#scenes/a2_abandonedlab_s1.srt.bytesçã
 %
 scenes/a2_agchemie_s1.srt.bytesçÀ
 %
-scenes/a2_agchemie_s2.srt.bytes‰
+scenes/a2_agchemie_s2.srt.bytesÈ„
 -
-'scenes/a2_aztechnologyraid_s1.srt.bytesœ•
+'scenes/a2_aztechnologyraid_s1.srt.bytes‡—
 -
-'scenes/a2_aztechnologyraid_s2.srt.bytes¤Ÿ
+'scenes/a2_aztechnologyraid_s2.srt.bytes’¡
 -
-'scenes/a2_aztechnologyraid_s3.srt.bytesÎœ
+'scenes/a2_aztechnologyraid_s3.srt.bytes¨Ÿ
 #
 scenes/a2_earwig_s1.srt.bytesç»
 $
@@ -2685,7 +2685,7 @@ $
 scenes/a2_pharma_s1.srt.bytesÇ¹
 
 "
-scenes/a2_sewer_s1.srt.bytes²
+scenes/a2_sewer_s1.srt.bytesÊ²
 (
 "scenes/a2_subwayslums_s1.srt.bytesã
 '

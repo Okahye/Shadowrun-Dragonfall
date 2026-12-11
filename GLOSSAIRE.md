@@ -46,6 +46,7 @@
 
 ### 2.4 Typographie et format
 - Ponctuation française : espace (insécable en jeu) avant « ! ? : ; », guillemets français « ».
+- TYPOGRAPHIE IN-GAME (10/12, suite 119) : les insécables sont réels et automatisés — OUTIL_insecables.py v1.1 insère U+00A0 (pas U+202F, meilleure compatibilité polices) devant ! ? ; : et », après «, et entre doubles ponctuations (!! ?? !?), balises/jetons protégés. Appliqué au PO une fois pour toutes (4 384 chaînes, suite 119) : les NOUVELLES traductions doivent être écrites avec espace simple, l'outil se réapplique idempotemment en fin de passe (ou réappliquer après chaque LOT). Jamais dans les patchs d'octets .srm (U+00A0 = 2 octets).
 - Balises de format préservées à l'identique : {{GM}}...{{/GM}} (narration), {{CC}}...{{/CC}} (choix/étiquettes), jetons $(l.name), $(l.freund), $(s.race), etc. — jamais traduits.
 - Les retours à la ligne du msgid doivent se retrouver à l'identique dans le msgstr (contrôle Poedit).
 - Abords mécaniques : « 5 dégâts PV », « 1 dégât PA », « 16 DÉG » (abrégé), « Recharge : N », « Coût : N PA », « Dure 3 tours ».
@@ -109,12 +110,26 @@
 | Exit (portail de sortie de map) | Sortir | générique, ex. sortie de secours fin du run d'intro (WarpDoorTurnBased, a1_intro_s2) |
 | Personal Computer / Personal Terminal (f31, behavior=inspect) | **Ordinateur personnel** | décision HawK-EyE 08/12 ; ne JAMAIS libeller « Utiliser » |
 | Credstick (f31, behavior=pickup) | **Créditube** | canon SR6 VF ; objet ramassable (v89, a1_hotel) |
+| Shipping Crate | **Caisse d'expédition** | v1 agchemie (10/12) ; cf. Crate/Caisse (subwayslums) |
+| Sign | **Panneau** | v1 agchemie (10/12) |
+| Medical Supplies | **Fournitures médicales** | v1 agchemie (10/12) |
+| Search Desk | **Fouiller le bureau** | v1 agchemie (10/12) ; comportement inspect nommé |
+| Summon Hearth Spirit | **Appeler l'esprit du foyer** | canon SR6 VF attesté (Noir Total) ; v1 agchemie (10/12) |
+| Console (Door/Maintenance/Observation/Elevator) | **Console de la porte / de maintenance / d'observation / d'ascenseur** | v1 agchemie (10/12) ; « Console de la porte » = msgid PO existant |
+| Bathroom (vraie pièce, interacteur) | **Toilettes** | v3 subwayslums (10/12) : « Salle de bains » est un FAUX-AMI (calque de Bathroom), BANNI du corpus. Signalement Daniel. |
 | Stairwell (caption f20 « stairwell ») | **Cage d'escalier** | v2 subwayslums (10/12) : le prop Inspect_Bathroom @220981 est libellé par sa CAPTION (« La cage d'escalier semble s'être complètement effondrée »), pas par son nom HBS trompeur. RÈGLE : le nom de prop HBS ne fait pas foi, la caption derrière fait foi. |
+| Climb Up (échelle/échafaudage) | **Monter** | v1 sewer (10/12) ; générique escalade |
+| Defuse Bomb | **Désamorcer la bombe** | v1 sewer (10/12), x3 |
+| Operations Control (console) | **Contrôle des opérations** | v1 sewer (10/12) |
+| Pump X Status Console | **Console d'état de la pompe X** | v1 sewer (10/12), pompe 1 et 2 |
+| Turbine Controls | **Commandes de la turbine** | v1 sewer (10/12) |
 
 **Conventions d'action dans le PO (dialogues et tests de compétence) :**
 
 - « Override (the) (X) door lock » → **« Hacker la porte (de X). »** — convention figée, la
   serrure est sous-entendue ; jamais « Déverrouiller la serrure de la porte » (pompeux).
+- « Bypass the (safety) protocols » → **« Hacker les protocoles de sécurité. »** — convention figée 10/12 (suite 109, signalement Daniel) : test Decking des consoles de pompe des égouts (convo 5272e376) ; jamais « Contourner » (fade pour une action Decking).
+- « (your) muscle » (le bagarreur de l'équipe) → **« (votre) gros bras »** — canon SR6 VF : archétype « Gros bras » (Feu Nourri, p. 144), attesté aussi Anarchy, Streetpedia, Compagnon du 6e Monde ; jamais « costaud » ni « colosse » (signalement Daniel 10/12, LOT gros bras). Variante : « tough guy » sarcastique en dialogue → **« mon petit dur »**.
 - « Matrix Operations » (salle) → **« Opérations matricielles »** (canon SR6 VF, attesté
   Seattle Cité d'Émeraude).
 - Entrée Matrice dans les dialogues : « Se brancher » partout ; l'ancien « Se connecter. »
@@ -127,7 +142,7 @@
 - LIBELLÉS D'OBJET f31 (nom d'objet préféré au verbe quand l'objet est identifiable) :
   Crate/Crates → « Caisse/Caisses », Scuff Marks → « Éraflures » (harmonisé PO),
   Garbage → « Déchets », Dresser → « Commode », Ladder → « Échelle », Bathroom →
-  « Salle de bains », Garden → « Jardin » ; déplacements : Board Train → « Monter à bord
+  « Toilettes » (v3, 10/12 : « Salle de bains » BANNI, faux-ami), Garden → « Jardin » ; déplacements : Board Train → « Monter à bord
   du train » (harmonisé PO), Climb Down/Go Downstairs → « Descendre », Climb Up/Go
   Upstairs → « Monter » (subwayslums v1, 10/12).
 
@@ -152,6 +167,34 @@
   - _Justification_ : Décision arbitrale Daniel 10/12 (CQ-217) : « crypté » est le terme établi du projet (11 occurrences d'origine : PDA crypté, Créditube crypté d'Amsel, Créditube crypté de Silke, messages cryptés, données cryptées, fichier crypté) ; « chiffré », français académiquement plus correct, n'était que 4 occurrences isolées, harmonisées en v100. Règle étendue aux libellés f31 des cartes (PDA crypté).
   - _Exemple_ : « {{GM}}Remettre le PDA crypté.{{/GM}} L'un des attaquants a laissé tomber ceci. »
   - _Ne pas confondre_ : **decrypt/déchiffrer** reste « déchiffrer/déchiffrable » (verbe consacré, inchangé).
+
+### RÈGLE FIGÉE keycard (standardisation v3, 10/12, CQ salve Ezkibel)
+
+- **keycard** → **carte d'accès** (partout : dialogues, objets, libellés de cartes). **Keycard Panel** → **Lecteur de carte** (libellés de cartes, raccourci volontaire).
+  - _Justification_ : décision Daniel 10/12 (« on remplace par carte d'accès ? ») : harmonisation totale. Canon SR6 VF attesté : Anarchy, Bazar de l'Hexagone, Compagnon du 6e Monde.
+  - _Bannis_ : « keycard » brut, « carte magnétique », « badge » pour keycard (badge non attesté SR6 pour ce sens). LOT 21 remplacements PO (md5 423f1df3, porte E) + cartes v3 abandonedlab_s1 / aztechnologyraid_s3.
+  - _Variantes_ : « keycard d'habilitation B » → « carte d'habilitation B » ; « ACCÈS KEYCARD : » → « ACCÈS PAR CARTE : » (écran, insecable) ; « lecteur de keycard » → « lecteur de carte d'accès ».
+  - _Exception mission (11/12, suite 152)_ : la « Executive Keycard » du labo abandonné est harmonisée sur **« Carte de direction »** (item PO + convo lecteur + pickup srm), cohérente avec « Carte d'autorisation B » ; le HUD « Élément de mission ajouté » affiche le bon nom. « carte d'accès » reste la règle générale partout ailleurs.
+
+### RÈGLE FIGÉE Panel (terminologie SR6, 10/12, v4 panneaux)
+
+- **Panel → trois termes selon la nature du dispositif** (le mot « panneau » n'existe JAMAIS au sens « terminal de contrôle » dans le corpus SR6 VF : uniquement idiomes et panneaux solaires) :
+  - **lecteur** : tout dispositif de contrôle d'accès qui lit une carte. **Clearance B Panel** → **Lecteur d'autorisation B**, **Executive Clearance Panel** → **Lecteur de direction**, **Keycard Panel** → **Lecteur de carte**.
+  - **console** : tout terminal de commande. **Generator Control Panel** → **Console de configuration du générateur**, **Explosive Control Panel** → **Console de configuration des explosifs**, **Turret Control Panel** → **Console de contrôle des tourelles**, **Control Panel** → **Console de contrôle**, **LTG Panel** → **Console LTG**, nœuds Matrix « Panel » → **Console**.
+  - **boîtier de commande** : les boîtes de commande de porte. **Door Panel** → **Boîtier de commande**, **Side Door Panel** → **Boîtier de commande latéral**, **Freight Elevator Door Panel** → **Boîtier de commande d'ascenseur de fret**.
+  - _Justification SR6_ : « Les maglocks sont des serrures électroniques... options de contrôle d'accès » ; « inséré dans le lecteur de cartes d'un maglock » ; « boîtier protégeant le mécanisme interne » du maglock ; console ×86 (console de commande pour rigger). Scanner déjà en place (Scanner biométrique).
+  - _Ne pas confondre_ : « panneau de comm » (interphone, physique) et « panneau publicitaire » restent valides en prose.
+
+### RÈGLE FIGÉE Executive (10/12, v134)
+
+- **Executive Wing → « Aile des managers »** ; **executive** (la personne) → **manager**. Décision Daniel 10/12 : « cadre » n'est plus utilisé dans les entreprises modernes, on dit managers/management.
+  - Variantes : « Senior Executive » → « manager senior » (ou « Manager senior : » sur les plaques), « Junior Executive » → « manager junior », « executive » générique → « manager ».
+  - _Conservés_ : les emplois ADJECTIFS « niveau exécutif », « carte d'accès exécutive » (idiomatiques), et tous les « cadre » non-entreprises : cadre de porte, encadrement, cadre photo, « dans le cadre de », hors-cadre (vidéo).
+  - Aucune carte (srm) concernée : les libellés concernés passent par le PO (déploiement porte E).
+
+### Registre des personnages (tutoiement/vouvoiement, 10/12, v133)
+
+- **Philip Rex** (le « Chevalier-Roi » du labo, convos 53cd96c1 et 53ebc364) : **tutoiement** intégral, ton sarcastique assumé (décision Daniel 10/12). Exception conservée : « Votre Majesté » comme titre royal (l'adresse protocolaire reste en vous). Dans le convo du lodge, la narration reste au vous (décision Daniel), seuls les dialogues sont en tutoiement, y compris l'actrice elfe qui tutoie « Titonius ».
 
 ### Multi-contexte (abilities +autre)
 
@@ -260,6 +303,8 @@
 - **hung out to dry** → **laisser en plan** (RÈGLE FIGÉE, convo Enstad 09/12) : « sa mauvaise info qui m'a laissé en plan ». Jamais « mis en fiche ».
 - **No dice** → **Pas question** (RÈGLE FIGÉE, convo Enstad 09/12). Jamais « Pas de dés » (calque).
 - **make it worth my while** → **ça en vaudra la peine** (RÈGLE FIGÉE, convo Enstad 09/12) ; le rappel du joueur cite la phrase d'Enstad entre guillemets.
+- **fingers in a lot of pies** → **tirer les ficelles de pas mal d'affaires** / **être impliqué dans plein d'affaires** (RÈGLE FIGÉE, signalement Daniel 10/12) : jamais « doigts dans les tartes » (calque rigolo mais littéral, 3 occurrences corrigées : Lucky Strike sur Monika, 2 variantes du conseil sur le notable du kiez, convo 5282c72d).
+- **put one's foot down** → **trancher (net) / couper court / imposer sa décision** (RÈGLE FIGÉE, signalement Daniel 10/12) : jamais « mettre le pied à terre » (en FR ça veut dire descendre de cheval/d'un véhicule, pas décider ; occurrence corrigée : Lucky Strike sur Monika, convo 534ea4d3).
 - **You don't know me from Adam** → **Vous ne savez rien de moi** (RÈGLE FIGÉE, convo Enstad 09/12). Jamais le calque biblique « me connaissez pas d'Adam ».
 - **where I'm coming from** → **de quoi je parle** (RÈGLE FIGÉE, convo Enstad 09/12). Jamais « d'où je parle ».
 - **Academic** → **Universitaire** (5 occurrences)
@@ -500,6 +545,15 @@
 ## 4. Faux positifs validés (cohérents, pas de règle active)
 
 - **CEO** → PDG — Décision arbitrale : les 9 occurrences (8 validées + 1 fuzzy) sont toutes traduites 'PDG', sans exception. Les candidats 'dragon'/'Lofwyr'/'Diehl' étaient des co-occurrences (Lofwyr = PDG-dragon de Saeder-Krupp dans le lore), pas des traductions. Fau…
+
+## 5. Registres PNJ (tutoiement / vouvoiement, action V · VOIEMENT)
+
+Règle transversale : la NARRATION reste toujours au « vous » (y compris les didascalies GM). Seul le registre PNJ ↔ joueur compte. La majorité des répliques du PNJ fait foi comme HYPOTHÈSE ; la décision de Daniel sur le registre voulu tranche toujours. Application : action V · VOIEMENT du WORKFLOW, outil OUTIL_voiement.py v1.0 (bidirectionnel tu ↔ vous, émet un lot OUTIL_lot, liste MANUEL pour les cas non convertibles).
+
+- Lucky Strike (convo 534ea4d3) : TUTOIE le joueur.
+- Gunari Mettbach (convo 523b9421) : TUTOIE le joueur. (Vouvoiement d'origine inversé le 10/12 à la demande de Daniel : registre voulu = tu, marchand de la rue familier. 42 entrées converties, narration {{GM}} maintenue au vous.)
+- Kami (convo 5282c72d, gamine espionne du Kreuzbasar) : TUTOIE le joueur, et LE JOUEUR LA TUTOIE (règle du 10/12 : PNJ enfant = tutoiement dans les deux sens ; 25 répliques joueur converties, suite 117).
+- Règle du 10/12 (suite 117) : le voiement se vérifie CROISÉ, pas seulement PNJ → joueur. Décision Daniel (10/12, suite 117) : « patron » en apostrophe au joueur reste TEL QUEL partout (~150 lignes, Dietrich etc., équivalent VO de « boss », convention acceptée) ; pas d'harmonisation en « chef »/« chummer ». La seule « patronne » apostrophant directement le joueur (Kami) est devenue « chef » ; les « patronne » désignant un PNJ précis comme Monika restent légitimes.
 
 ## 6. Artefacts exclus (ne pas réintroduire)
 

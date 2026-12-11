@@ -41,6 +41,11 @@ Les menus devraient alors s'afficher en français. Attention : quand vous créez
 
 ## Changelog
 
+- **11/12/2026 — v108 à v120** : les missions secondaires passées au fichier par fichier :
+  - **raid Aztlan** (Aztechnology) : 3 cartes traduites de bout en bout, écrans de chargement, objectifs, popups et barks patchés directement dans les fichiers du moteur ;
+  - **AG Chemie** (3 cartes), **égouts** et **pharmacie** (compléments + sous-sol de confinement) : interacteurs étiquetés, jackpoints et écrans de chargement ;
+  - **labo abandonné** (mission d'Ezkibel) : corruption ancienne du pack réparée, 81 interactions toutes étiquetées (plus aucun libellé anglais au survol), écran de fin absent du PO traduit à la main ;
+  - **PO v108 à v120** : espaces insécables appliqués partout (4 384 chaînes), standardisation « keycard » → « carte d'accès », terminologie des panneaux (lecteur / console / boîtier de commande), « aile des managers », « Carte de direction », harmonisations tu/vous (Kami, Philip Rex) et coquilles des sessions de test.
 - **10/12/2026 — v99 à v107** : journée complète sur la campagne :
   - **grand passage au crible du PO** : 50 corrections (Feuerschwinge partout, « Tueur de dragons » canon SR6, « Nuits de la Rage », marchand de talismans, smartlink, répliques et blocs restés en anglais, jetons et accords), 0 bloquant au crible automatique ;
   - **mission du Policlub Humanis** de bout en bout (interacteurs, survols, écran de chargement, relecture du climax) et **carte « En transit »** complète (fusibles, popup d'embuscade, plus aucun libellé anglais au survol) ;
