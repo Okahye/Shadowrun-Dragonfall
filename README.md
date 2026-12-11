@@ -41,6 +41,12 @@ Les menus devraient alors s'afficher en français. Attention : quand vous créez
 
 ## Changelog
 
+- **12/12/2026 — v124** : finitions du raid Aztechnology et de la mission OTK :
+  - **interacteurs du raid Aztechnology** (3 cartes) : les portes de cellule du labo Bloodline affichaient le libellé moteur « Open Door » au survol ; passe complète des étiquettes manquantes (portes de cellule « Ouvrir », « Caméras de sécurité », « Commandes de porte sécurisée », « Feu », camionnette, projecteurs) ;
+  - **mission OTK International** (plan d'Amsel) : carte jamais traitée, passée intégralement au français — 21 portes, serveurs (« Détruire le serveur », « Serveur détruit »), « Terminal de contrôle des drones », alarmes, bibliothèque, classeur, tableau blanc, blouse de laboratoire — et écran de fin du retour en U-Bahn traduit à la main (absent du fichier de traduction) ;
+  - **PO v124** : le calque plat « C'est juste » (calque de « Fair enough » et variantes) remplacé par un rendu naturel selon le locuteur dans 7 dialogues (« Ouais, d'accord, tu as raison », « Je te l'accorde », « Soit »…) ;
+  - **outillage** : l'outil de patching signale désormais les interactions actives sans libellé (classe exacte du risque « libellé moteur anglais »), ce qui a permis de traiter la mission OTK d'un seul geste.
+- **12/12/2026 — v123** : correction de style dans le dialogue du Dr Ezkibel (labo abandonné) : à la remise des échantillons de bioware, « C'est juste ici » devient « Les voici » (calque de l'anglais « It's right here » écarté).
 - **11/12/2026 (soir) — v122** : correctif de l'interacteur U-Bahn du labo abandonné et finitions :
   - **correctif interacteur U-Bahn** (retour Kreuzbasar) : le libellé « Monter dans le train » avait disparu au survol. Cause racine après bisection complète (vanilla → FR13 → srt) : les objectifs du fichier scène (`.srt`) sont des clés de liaison référencées par la carte (`.srm`) ; la traduction de l'objectif « Return to the Kreuzbasar » rompait le lien avec la prop de sortie. Correctif appliqué et validé en jeu ;
   - **« Bureaux de la Direction »** : le lecteur du niveau Direction du labo abandonné indique désormais sa destination ;

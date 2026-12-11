@@ -20666,7 +20666,7 @@ msgid ""
 "\n"
 "One advantage of being an old guy, I guess."
 msgstr ""
-"Ouais... ouais, c'est juste. Il a beaucoup d'expérience dans la planification de ce genre de chose.\n"
+"Ouais... ouais, tu as raison. Il a beaucoup d'expérience dans la planification de ce genre de chose.\n"
 "\n"
 "{{GM}}Il remue les pieds{{/GM}}\n"
 "\n"
@@ -26504,7 +26504,7 @@ msgstr "Tu sembles nerveuse, Jana. Combien de runs as-tu fait avant ?"
 
 #: /data/convos/53b3571c3030317402003d8a.convo:ConversationLink:responsetext
 msgid "Sounds about right. So where's the rest of the team?"
-msgstr "C'est juste. Alors, où est le reste de l'équipe ?"
+msgstr "C'est à peu près ça. Alors, où est le reste de l'équipe ?"
 
 #: /data/convos/53b3571c3030317402003d8a.convo:ConversationNode:text
 msgid ""
@@ -47021,7 +47021,7 @@ msgid ""
 msgstr ""
 "{{GM}}Glory fait une pause, réfléchit, puis hoche la tête.{{/GM}}\n"
 "\n"
-"C'est juste."
+"Je te l'accorde."
 
 #: /data/convos/52b9ead8643431e75a3c9ada.convo:ConversationNode:text
 msgid ""
@@ -54018,7 +54018,7 @@ msgid ""
 "{{GM}}She offers you a weak smile.{{/GM}}\n"
 "\n"
 "Sorry about the attitude. I haven't gotten much sleep lately, either. Between the hours here and a toddler at home, I'm pretty much a wreck."
-msgstr "{{GM}}La femme de ménage s'arrête une seconde pour réfléchir.{{/GM}}\n\nOuais, d'accord, c'est juste.\n\n{{GM}}Elle vous adresse un faible sourire.{{/GM}}\n\nPardon pour l'agacement. Je n'ai pas beaucoup dormi ces derniers temps non plus. Entre les horaires ici et un bambin à la maison, je suis quasiment une épave."
+msgstr "{{GM}}La femme de ménage s'arrête une seconde pour réfléchir.{{/GM}}\n\nOuais, d'accord, tu as raison.\n\n{{GM}}Elle vous adresse un faible sourire.{{/GM}}\n\nPardon pour l'agacement. Je n'ai pas beaucoup dormi ces derniers temps non plus. Entre les horaires ici et un bambin à la maison, je suis quasiment une épave."
 
 #: /data/convos/5232a5b5353165f00c005f96.convo:ConversationNode:text
 msgid ""
@@ -82011,7 +82011,7 @@ msgid ""
 "That's fair. I've given you reason to be concerned.\n"
 "\n"
 "In fact, it'd be foolish of you not to be."
-msgstr "{{GM}}Elle hoche la tête.{{/GM}}\n\nC'est juste. Je t'ai donné des raisons d'être inquiet.\n\nEn fait, tu serais stupide de ne pas l'être."
+msgstr "{{GM}}Elle hoche la tête.{{/GM}}\n\nTu as raison. Je t'ai donné des raisons d'être inquiet.\n\nEn fait, tu serais stupide de ne pas l'être."
 
 #: /data/convos/523cb4ff346238d026006513.convo:ConversationNode:text
 msgid ""
@@ -82448,7 +82448,7 @@ msgid ""
 "\n"
 "Fair enough. I guess that you've earned it.\n"
 ""
-msgstr "{{GM}}Elle hoche la tête.{{/GM}}\n\nC'est juste. Je dirais que tu l'as mérité.\n"
+msgstr "{{GM}}Elle hoche la tête.{{/GM}}\n\nJe te l'accorde. Je dirais que tu l'as mérité.\n"
 
 #: /data/convos/523cb4ff346238d026006513.convo:ConversationNode:text
 msgid ""
@@ -83396,7 +83396,7 @@ msgstr "Mais pourquoi ? Qu'est-ce qu'il t'a dit pour te pousser jusqu'à ce poi
 
 #: /data/convos/523cb4ff346238d026006513.convo:ConversationLink:responsetext
 msgid "{{GM}}Shrug.{{/GM}} Fair enough. I'm not questioning your professionalism, Eiger... as your team leader, I was concerned. If you say that I have no reason to worry, then I won't."
-msgstr "{{GM}}Haussement d'épaules.{{/GM}} C'est juste. Je ne remets pas en question ton professionnalisme, Eiger... en tant que leader de ton équipe, j'étais inquiet. Si tu dis que je n'ai pas de raison de l'être, alors je ne le serai pas."
+msgstr "{{GM}}Haussement d'épaules.{{/GM}} Soit. Je ne remets pas en question ton professionnalisme, Eiger... en tant que leader de ton équipe, j'étais inquiet. Si tu dis que je n'ai pas de raison de l'être, alors je ne le serai pas."
 
 #: /data/convos/523cb4ff346238d026006513.convo:ConversationNode:text
 msgid ""
@@ -110677,7 +110677,7 @@ msgstr "{{GM}}Le visage d'Ezkibel s'illumine quand il vous aperçoit.{{/GM}}\n\n
 
 #: /data/convos/527028b86636614822004e81.convo:ConversationLink:responsetext
 msgid "{{CC}}Bioware Samples{{/CC}} I do, in fact. It's right here."
-msgstr "{{CC}}Échantillons de bioware{{/CC}} Oui, en effet. C'est juste ici."
+msgstr "{{CC}}Échantillons de bioware{{/CC}} Oui, en effet. Les voici."
 
 #: /data/convos/527028b86636614822004e81.convo:ConversationLink:responsetext
 msgid "Afraid not... I haven't had the chance to go get it yet."

@@ -123,9 +123,16 @@
 | Operations Control (console) | **Contrôle des opérations** | v1 sewer (10/12) |
 | Pump X Status Console | **Console d'état de la pompe X** | v1 sewer (10/12), pompe 1 et 2 |
 | Turbine Controls | **Commandes de la turbine** | v1 sewer (10/12) |
+| Van (haven_vehicle_aztechVan01, generic) | **Camionnette** | v3 aztechnologyraid s1 (12/12) ; véhicule visible, generic sans f31 |
+| Floodlight (haven_lighting_floodLight, generic) | **Projecteur** | v3 aztechnologyraid s1/s3 (12/12) ; lampes visibles, generic sans f31 |
+| Security Cameras (generic, invisible hotspot) | **Caméras de sécurité** | v3 aztechnologyraid s2/s3 (12/12) |
+| Secure Door Controls (generic) | **Commandes de porte sécurisée** | v3 aztechnologyraid s2 (12/12) ; style glossaire 2.7 « Commandes de X » |
+| Cell Door (asylum_wall_bar01, generic sans f31) | **Ouvrir** | v3 aztechnologyraid s3 (12/12) ; PRÉCÉDENT du « Open Door » moteur signalé par Daniel ; convention Open→Ouvrir |
+| FireFX (f31 VIDE, fillf31) | **Feu** | v3 aztechnologyraid s3 (12/12) ; leçon FR8 : f31 vide = défaut moteur EN |
 
 **Conventions d'action dans le PO (dialogues et tests de compétence) :**
 
+- « Fair enough / That's fair / Fair point / Sounds about right » → **jamais « c'est juste »** (calque plat, signalement Daniel 12/12) : rendre l'idée selon le locuteur et le registre — « tu as raison », « je te l'accorde », « soit », « c'est à peu près ça ». Ex. concierge : « Ouais, d'accord, tu as raison. » ; Glory (« Fair point. ») : « Je te l'accorde. »
 - « Override (the) (X) door lock » → **« Hacker la porte (de X). »** — convention figée, la
   serrure est sous-entendue ; jamais « Déverrouiller la serrure de la porte » (pompeux).
 - « Bypass the (safety) protocols » → **« Hacker les protocoles de sécurité. »** — convention figée 10/12 (suite 109, signalement Daniel) : test Decking des consoles de pompe des égouts (convo 5272e376) ; jamais « Contourner » (fade pour une action Decking).
