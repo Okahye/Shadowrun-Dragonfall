@@ -79,6 +79,20 @@ Bonnes runs dans les ombres.
 - **v125** : nouvelle architecture 100 % additive — injecteur runtime 0.9.3,
   interface du moteur couverte, correctif du bug de lancement de campagne,
   fichier `.reg` d'installation.
+- **v124** : lot de session — le calque « C'est juste » rendu idiomatique
+  (« Fair enough » et sept variantes voisines).
+- **v122** : clôture totale du bug des interacteurs U-Bahn, confirmée en jeu.
+- **v115** : corrections de dialogues — « à l'air » ×3, doubles « déjà »,
+  accords au passage.
+- **v114** : corrections de dialogues — « d'elfes à combattre »,
+  accords du résumé de série.
+- **v113** : corrections de dialogues — accords et coquilles de conversation.
+- **v112** : corrections de dialogues — coquilles de conversation,
+  insécables auditées.
+- **v111** : corrections de dialogues — boîtiers colorés, « entendu
+  parler », accords au passage.
+- **v110** : ouverture de la porte de déploiement — première version
+  publiée du corpus de dialogues corrigés.
 
 ## Crédits
 
