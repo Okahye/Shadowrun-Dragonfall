@@ -796,3 +796,116 @@ Faux termes issus du découpage statistique (mots courants, fragments de phrase,
 - Terminologie officielle : Shadowrun 6e édition en français (Black Book Éditions) — livre de base, extensions et Aides de Jeu.
 - Traduction officielle VF de Shadowrun Returns pour les termes propres aux jeux.
 - Toute décision de ce glossaire prime en cas de divergence avec une source externe non officielle.
+
+## Étiquettes de création (arbitrage 13/12/2026, Daniel + corpus SR6)
+
+- **Academic → Académique** : le libellé HBS « Recherche » (celui de la traduction SRR officielle) est écarté.
+  Notre PO dit « Étiquette : Académique » depuis la v124 (11 occurrences) ; l'UI s'aligne sur lui.
+  Sources : SR6 LB emploi direct « académique » ; hiérarchie doctrine 6 (SR6 > SRR officiel).
+- **Street → Gamin des Rues** : le libellé officiel SRR « Rue » (13 occurrences dans le PO de campagne)
+  est jugé trop plat. « Gamin des Rues » = bloc de PNJ officiel du livre de base SR6 VF (« Gamin des Rues (R1/L4) ») et idiom sémantique du Compagnon (« le gamin des rues qui déniche toujours des informations »). Premier essai « Chummer des rues » écarté (chummer = « pote », trop faible sémantiquement). L.argot canon chummer reste défini au glossaire du livre de base SR6 VF
+  (« chum, chummer — n. ami·e, au sens "pote", "gros", "srab" ») et employé tel quel dans le Compagnon.
+  L'idiome de culture de rue = « des rues » (doc des rues, samouraï des rues — Streetpedia, Compagnon, 30 Nuits).
+- **Harmonisation PO** (porte de fin de session) : « Étiquette : Rue » → « Étiquette : Gamin des Rues »
+  (12 lignes à passer dans le PO de campagne au prochain déploiement, crible d'usage).
+- Les autres étiquettes (Corporation, Sécurité, Bande, Mondanité, Shadowrunner) : conformes, inchangées.
+
+## Les Ombres (arbitrage 13/12 nuit, Daniel)
+
+- **Streets → Les Ombres** pour LA sortie de la Planque (contextuel `prop:HomeExitDoor`,
+  v0.9.9) ; toutes les autres sorties du hub → Kreuzbasar (globale).
+- Majuscule à Ombres (et à Les en tête d'étiquette) : le mot désigne le lieu-monde,
+  pas l'obscurité ordinaire.
+- Précédent canon interne : le PO de campagne emploie déjà « dans les Ombres »
+  (réplique d'Eiger, conversation KSK) — l'étiquette de la porte rejoint le lexique
+  des dialogues.
+- Mécanisme : contexte PAR PROP (propID lu au survol via GetInteractableName),
+  le premier usage du format 3 colonnes prop:.
+
+## Persona / Avatar matriciel (arbitrage canon 13/12 nuit, Daniel)
+
+- **Canon SR6 VF** : « persona » reste en anglais — terme technique de Matrice,
+  comme decker, IC, commlink (politique constante des éditions françaises).
+- **Témoignage canon** : ShadowWiki FR — « un avatar personnalisable, un persona » :
+  « avatar » = le mot français naturel, « persona » = le terme technique.
+- **Table** : `Persona → Persona` (conservé, canon). Étiquettes d'équipage en
+  Matrice = **« Persona de Monika/Dietrich/Eiger/Glory/Blitz »** (choix final
+  Daniel 13/12 nuit — canon pur ; l'historique « Avatar de X » = rendu français
+  légitime mais écarté), suite 207.
+- Ne JAMAIS traduire persona par « personnalité » (la ligne 84 « Personnalité →
+  Persona » = le libellé UI du jeu renvoyant au terme canon).
+
+## Rattrapage systématique (14/12, principe 0) — termes de la nuit non consignés
+
+- **Full Auto / Full Auto Fire → Tir automatique** (harmonisé x3 : la famille
+  entière dit la même voix). DISTINCTION RÈGLE : BF (Burst Fire) = « Tir en
+  rafale » (rafales limitées par sélecteur), FA = « Tir automatique »
+  (automatisme complet). « Rafales » = les actions, « Tir Auto » = le mode —
+  les deux cohabitent sans se confondre (SR4A/SR6).
+- **Paydata → Données de valeur** (7 entrées harmonisées). Le wiki officiel
+  qualifie paydata de slang ; l'ère bytes avait elle-même trouvé « Donnée de
+  valeur » une fois puis l'avait abandonnée — restaurée et généralisée.
+  Jamais « données de paiement » (carte bancaire).
+- **Weapon Specialist → Spécialiste en armes** (attestation corpus : «
+  spécialiste en armes lourdes », Anarchy). Famille classes vérifiée
+  complète : Street Samurai/Decker/Mage/Shaman/Rigger/Physical Adept
+  couverts d'office, WS était le trou unique.
+- **Kept → Conservés** (écran VENDRE) : LOCALISATION MOTEUR DE HBS (pas dans
+  nos fichiers) — section « objets gardés, pas à vendre ». Ne pas confondre
+  avec « équipé ». Overrider possible via la table si arbitrage un jour.
+- **Évacuation médicale** : canon SR6 attesté (« services d'évacuation
+  médicale tels que DocWagon », Seattle Cité d'Émeraude). Déjà correct.
+- **perdre pied** = « out of her depth » (PO Amsel) : idiome miroir exact
+  (nage, mêmes deux sens). Leçon : chercher l'ÉQUIVALENT idiomatique, pas la
+  traduction littérale (« dépasse ses moyens » = tiède).
+- **.cvf.bytes** : fichiers de progression d'équipage (38) — titres de
+  spécialisation (Huntress → Chasseresse). VIVENT DANS LE PACK, hors PO/MO/
+  table : à re-vérifier après chaque redéploiement de pack (régression
+  documentée : les EN ont écrasé les FR). Outil : cvf_bonus.py + JSON v92.
+
+- **Overload → Court-circuiter** (objectif Bloodline, a2_aztechnologyraid_s2)
+  : arbitrage corpus 14/12 — « surcharger » attesté uniquement aux sens
+  hospitaliers/magiques/état-véhicule dans le SR6 VF ; « court-circuiter »
+  attesté 5+ fois, dont un sabotage (« la court-circuiter grâce à l'eau »,
+  Écran MJ). Pour une machine qu'on sabote : court-circuiter, faire sauter ;
+  « flancher » = 0 attestation. PO + table corrigés.
+
+- **High Threat Response Team → Équipe d'intervention** (canon corpus, 14/12) :
+  8 attestations dans 7 livres SR6 VF (« équipe d'intervention rapide »,
+  « équipe d'intervention est en route ! Cassez-vous ! », Bazar de l'Hexagone).
+  LEÏON DE TRADUCTION : la VO ne glosait pas (« keeps a High Threat Response
+  Team on-site ») — l'ancienne traduction didactique (« une équipe
+  d'intervention contre les menaces élevées, ou High Threat Response Team »)
+  a été simplifiée au canon : le terme courant suffit, le contexte porte la
+  menace. Règle : quand un terme a une attestation canon, pas de glose
+  didactique dans le dialogue — sauf si la VO même explique.
+
+- **Overload (réseau électrique, action matricielle) → Faire disjoncter**
+  (14/12, canon corpus) : attestations « faire disjoncter tout l'immeuble »
+  (Compagnon du 6e Monde), « les systèmes électriques disjonctent » (SR6
+  Livre de base). 8 occurrences corrigées PO + 7 clés à chaud en table.
+  Harmonisation : le générateur de Bloodline = « court-circuiter » ; le
+  réseau électrique = « faire disjoncter » ; les deux = l'électrique qui
+  lâche, chacun son verbe canon.
+
+- **LEÇON DE MÉTHODE (14/12, frontière table/PO)** : les corrections de
+  dialogue (perdre pied ×2, HTRT, faire disjoncter ×8, court-circuiter)
+  sont AU PO MAÎTRE uniquement — les injections à chaud en table ont été
+  purgées le jour même. Règle d'or consignée au WORKFLOW : clé msgid PO
+  existante = PO seulement ; la table = ce que le PO ne peut pas servir.
+  Après FIX-PO : déploiement action E + relance du jeu, pas de racourci.
+
+- **Paydata — COMPLÉTION 14/12 (leçon d'audit)** : ma correction du soir
+  (« Données de valeur ») n'était allée qu'en table ; l'OUTIL_audit_table_po
+  l'a révélée : le PO disait encore « données de paiement ». Rattrapé :
+  6 étiquettes + 1 singulier + 5 mentions de dialogue = le terme parle
+  d'une seule voix PARTOUT (doctrine 5 aux deux échelles). MORALE : une
+  correction doit couvrir sa clé TOUS les étages où elle vit — l'audit
+  croisé est le filet qui rattrape les oublis.
+
+- **Heat (être recherché par la sécurité) → ÊTRE GRILLÉ** (digression 14/12,
+  attente de rencontre en jeu) : le corpus SR6 VF n'atteste JAMAIS « chaleur »
+  au sens d'être repéré/recherché (que l'infrarouge littéral) ; l'argot des
+  livres = « griller » (« risquer de griller ses petits camarades », Anarchy ;
+  « en griller d'autres temporairement »). Rendu à venir : « je suis grillé »,
+  « ça va nous griller », pas de « chaleur » métaphorique.

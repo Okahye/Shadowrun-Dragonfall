@@ -485,7 +485,7 @@ msgstr ""
 
 #: /data/convos/52449597346238a0240049c3.convo:ConversationLink:responsetext
 msgid "The estate was just a front for whatever was going on in the basement."
-msgstr "Le manoir n'était qu'une façade pour tout ce qui se passait dans le sous-sol."
+msgstr "Le manoir n'était qu'une façade pour ce qui se tramait dans le sous-sol."
 
 #: /data/convos/52449597346238a0240049c3.convo:ConversationLink:responsetext
 msgid "After everything went to hell, we were confronted by an ork in military-grade armor."
@@ -3707,7 +3707,7 @@ msgstr ""
 
 #: /data/items/a2_pharma_s1-paydata.item:UIRep:name
 msgid "Paydata: Chemical Research Data"
-msgstr "Données de paiement : Recherches en chimie"
+msgstr "Données de valeur : Recherches en chimie"
 
 #: /data/items/a2_pharma_s1-paydata.item:UIRep:description
 msgid "Project data on some sort of chemical research project that you pulled from the SCHERING Pharma AG lab that you hit. It's probably worth something to the right buyer."
@@ -4810,7 +4810,7 @@ msgstr "Attaque de foudre de zone qui inflige 16 DÉG et PA-1. Retire 1 point d'
 
 #: /data/items/a2_lodge-videopaydata.item:UIRep:name
 msgid "Paydata: Romantic Recording"
-msgstr "Données de paiement : Enregistrement romantique"
+msgstr "Données de valeur : Enregistrement romantique"
 
 #: /data/items/a2_lodge-videopaydata.item:UIRep:description
 msgid "A recording of a couple enjoying each others company. One of them just happens to be a CEO."
@@ -5919,7 +5919,7 @@ msgstr "Mais bien sûr, pour les gens qui travaillent dur comme vous, nous dispo
 
 #: /data/convos/53bb14cf3030316c02003f30.convo:ConversationLink:responsetext
 msgid "{{CC}}Etiquette: Street{{/CC}} You don't need to speak in code, I'm not gonna narc on you. Tell me about these \"other options.\""
-msgstr "{{CC}}Étiquette : Rue{{/CC}} Pas besoin de parler en code, je ne balancerais rien sur vous. Parlez-moi de ces « autres options. »"
+msgstr "{{CC}}Étiquette : Gamin des Rues{{/CC}} Pas besoin de parler en code, je ne balancerais rien sur vous. Parlez-moi de ces « autres options. »"
 
 #: /data/convos/53bb14cf3030316c02003f30.convo:ConversationLink:responsetext
 msgid "{{CC}}Charisma: $(story.Global_Skillcheck_Easy){{/CC}} There's nothing I love better than enhanced productivity. What are you offering?"
@@ -5989,7 +5989,7 @@ msgstr "Nous saluons votre retour ! Qu'est-ce que je peux vous servir ?"
 
 #: /data/convos/53bb14cf3030316c02003f30.convo:ConversationLink:responsetext
 msgid "{{CC}}Etiquette: Street{{/CC}} You talked about \"productivity enhancers\" earlier. I want to hear a bit more about that."
-msgstr "{{CC}}Étiquette : Rue{{/CC}} Vous avez parlé \"d'améliorateurs de productivité\" la dernière fois. Je veux en savoir un peu plus à ce sujet."
+msgstr "{{CC}}Étiquette : Gamin des Rues{{/CC}} Vous avez parlé \"d'améliorateurs de productivité\" la dernière fois. Je veux en savoir un peu plus à ce sujet."
 
 #: /data/convos/53bb14cf3030316c02003f30.convo:ConversationLink:responsetext
 msgid "{{CC}}Charisma: $(story.Global_Skillcheck_Easy){{/CC}} Not soykaf. I want the good stuff... the stuff that you don't advertise."
@@ -7168,7 +7168,7 @@ msgstr "Eh bien, on dirait qu'on va devoir passer par la manière forte."
 
 #: /data/convos/523b40e53030316412007a96.convo:ConversationLink:responsetext
 msgid "Street"
-msgstr "La Rue"
+msgstr "Rue"
 
 #: /data/convos/523b40e53030316412007a96.convo:ConversationLink:responsetext
 msgid "Merc"
@@ -23579,7 +23579,7 @@ msgstr ""
 
 #: /data/items/a2_humanis_s2-safehousepaydata.item:UIRep:name
 msgid "Paydata: Humanis Safe House List"
-msgstr "Données de paiement : liste des caches d'Humanis"
+msgstr "Données de valeur : liste des caches d'Humanis"
 
 #: /data/items/a2_humanis_s2-safehousepaydata.item:UIRep:description
 msgid "A list of Humanis safe houses, worth some nuyen in the right hands."
@@ -24262,7 +24262,7 @@ msgstr "Ça à provoqué des dégâts mineurs, mais les cibles sont déséquilib
 
 #: /data/items/a2_earwig_s1-paydata.item:UIRep:name
 msgid "Paydata: OTK Financial Data"
-msgstr "Données de paiement : Données financières d'OTK"
+msgstr "Données de valeur : Données financières d'OTK"
 
 #: /data/items/a2_earwig_s1-paydata.item:UIRep:description
 msgid "Financial records for OTK International. Definitely worth nuyen to the right buyer."
@@ -27328,7 +27328,7 @@ msgstr "Tourelle sous tension."
 
 #: /data/scenes/a1_intro_s1.srt:TsCall:Display Text over Prop:text
 msgid "Select a Decker to jack in."
-msgstr "Choisissez un decker pour la connexion."
+msgstr "Sélectionnez un decker pour vous brancher."
 
 #: /data/scenes/a2_humanis_s2.srt:TsCall:Display Text over Prop:text
 msgid "Armory door opened."
@@ -30558,7 +30558,7 @@ msgstr "Cette base de données contient des enregistrements de toutes les donné
 
 #: /data/convos/523cc90c30303114120052c3.convo:ConversationLink:responsetext
 msgid "{{GM}}Scan the node for paydata.{{/GM}}"
-msgstr "{{GM}}Analyser le nœud pour des données de paiement.{{/GM}}"
+msgstr "{{GM}}Analyser le nœud pour des données de valeur.{{/GM}}"
 
 #: /data/convos/523cc90c30303114120052c3.convo:ConversationNode:text
 msgid "A cursory exploration of the datastore turns up nothing of value. There are hundreds of log files, the majority of which contain spending and logistics reports."
@@ -39344,7 +39344,7 @@ msgid ""
 msgstr "Ce qu'il y a, c'est que je connais la réputation de notre ami. Et je te le dis, il est beaucoup trop prudent pour devenir accro aux SimS.\n\n{{GM}}Elle jette un regard à l'ingénieur. Ses yeux sont verrouillés sur la puce.{{/GM}}\n\nSi ces choses l'ont accroché à ce point, elles doivent être encore plus addictives que des BTL standard."
 #: /data/convos/5356d86b323437d02500679a.convo:ConversationLink:responsetext
 msgid "{{CC}}Etiquette: Street{{/CC}} This wouldn't be the first time that something like that hit the streets. Talk with enough sim-junkies and you'll hear all about it."
-msgstr "{{CC}}Étiquette : Rue{{/CC}} Ce ne serait pas la première fois que quelque chose comme ça se retrouve dans les rues. Parles avec assez de sim-junkies et tu entendras toutes les histoires."
+msgstr "{{CC}}Étiquette : Gamin des Rues{{/CC}} Ce ne serait pas la première fois que quelque chose comme ça se retrouve dans les rues. Parles avec assez de sim-junkies et tu entendras toutes les histoires."
 
 #: /data/convos/5356d86b323437d02500679a.convo:ConversationLink:responsetext
 msgid "That's a frightening thought."
@@ -41586,7 +41586,7 @@ msgstr "J’achèterai quelque chose si ça peut te calmer."
 
 #: /data/convos/523b9421346238e41d00754c.convo:ConversationLink:responsetext
 msgid "{{CC}}Etiquette: Street{{/CC}} Apologies, Herr Mettbach... I didn't intend any disrespect. Allow me to prove my sincerity with a purchase."
-msgstr "{{CC}}Étiquette : Rue{{/CC}} Mes excuses, Herr Mettbach... Je n’avais pas l’intention de manquer de respect. Laisse-moi te prouver ma sincérité avec un achat."
+msgstr "{{CC}}Étiquette : Gamin des Rues{{/CC}} Mes excuses, Herr Mettbach... Je n’avais pas l’intention de manquer de respect. Laisse-moi te prouver ma sincérité avec un achat."
 
 #: /data/convos/523b9421346238e41d00754c.convo:ConversationLink:responsetext
 msgid "Don't blow a gasket, I'm leaving."
@@ -46805,7 +46805,7 @@ msgid ""
 msgstr ""
 "Juste pour le répéter, vous voulez garder le profil bas sur ce run. Entrez et sortez aussi vite et discrètement que possible.\n"
 "\n"
-"Knight Errant garde une équipe d'intervention contre les menaces élevées, ou High Threat Response Team, sur les lieux, et vous n'avez pas envie de vous y frotter. Croyez moi sur parole."
+"Knight Errant garde une équipe d'intervention sur les lieux, et vous n'avez pas envie de vous y frotter. Croyez moi sur parole."
 
 #: /data/convos/522a474b3030314016001948.convo:ConversationNode:text
 msgid ""
@@ -50118,7 +50118,7 @@ msgstr "Je suis désolé, Hermie."
 
 #: /data/items/a1_intro_s1-deliveryschedule.item:UIRep:name
 msgid "Paydata: Antiquities Delivery Schedule "
-msgstr "Données de paiement : Calendrier de livraison des antiquités "
+msgstr "Données de valeur : Calendrier de livraison des antiquités "
 
 #: /data/items/a1_intro_s1-deliveryschedule.item:UIRep:description
 msgid "A valuable shipment of antiquities will be arriving soon at the Seattle docks. Useful information to someone who can take advantage of it."
@@ -55617,7 +55617,7 @@ msgstr "{{CC}}Charisme : 3{{/CC}} Tu es presque au fond, Silke. Quand tu le tou
 
 #, #: /data/convos/52604be06361341023004911.convo:ConversationLink:responsetext
 msgid "{{CC}}Etiquette: Street{{/CC}} You're not just hurting yourself. You're giving power to *these* assholes."
-msgstr "{{CC}}Étiquette : Rue{{/CC}} Tu ne te détruis pas seulement toi-même. Tu donnes du pouvoir à *ces* connards."
+msgstr "{{CC}}Étiquette : Gamin des Rues{{/CC}} Tu ne te détruis pas seulement toi-même. Tu donnes du pouvoir à *ces* connards."
 
 #, #: /data/convos/52604be06361341023004911.convo:ConversationLink:responsetext
 msgid "Life is short. Spending it stoned is a waste."
@@ -57678,7 +57678,7 @@ msgstr "Échappez-vous"
 
 #: /data/scenes/a2_earwig_s1.srt:SceneGoal:name
 msgid "Recover Pay Data"
-msgstr "Récupérer les données de paiement"
+msgstr "Récupérer les données de valeur"
 
 #: /data/scenes/a2_earwig_s1.srt:SceneGoal:name
 msgid "Get to the Server Room"
@@ -59103,7 +59103,7 @@ msgstr "{{GM}}Audran a l'air surpris.{{/GM}}\n\nJe suppose que vous avez volé �
 
 #: /data/abilities/shoot (boss minigun full auto).ab:UIRep:name
 msgid "Full Auto Fire"
-msgstr "Tir entièrement automatique"
+msgstr "Tir automatique"
 
 #: /data/abilities/shoot (boss minigun full auto).ab:UIRep:description
 msgid "5 attacks in one round that do half or normal damage. -10% to hit. Uses 10 bullets."
@@ -60055,7 +60055,7 @@ msgid ""
 "Agreed. Our \"Frau Müller\" is clearly out of her depth.\n"
 "\n"
 "That said, we find ourselves between a rock and a hard place. We desperately need the money she's paying for this job, and we've already committed ourselves by attacking OTK."
-msgstr "D'accord. Notre « Frau Müller » dépasse clairement ses moyens.\n\nCela dit, nous sommes entre le marteau et l'enclume. Nous avons désespérément besoin de l'argent qu'elle paie pour ce boulot, et nous nous sommes déjà engagés en attaquant OTK."
+msgstr "D'accord. Notre « Frau Müller » a clairement perdu pied.\n\nCela dit, nous sommes entre le marteau et l'enclume. Nous avons désespérément besoin de l'argent qu'elle paie pour ce boulot, et nous nous sommes déjà engagés en attaquant OTK."
 
 #: /data/convos/523b948f346238e41d007555.convo:ConversationNode:text
 msgid ""
@@ -60686,7 +60686,7 @@ msgstr "$(l.name). Salutations.\n\n{{GM}}Amsel vous regarde à travers une vieil
 
 #: /data/convos/523b948f346238e41d007555.convo:ConversationLink:responsetext
 msgid "I pulled some paydata from the Aztechnology facility, but I can't read it. Any ideas?"
-msgstr "J'ai extrait des données de paiement des bureaux d'Aztechnology, mais je n'arrive pas à les lire. Des idées ?"
+msgstr "J'ai extrait des données de valeur des bureaux d'Aztechnology, mais je n'arrive pas à les lire. Des idées ?"
 
 #: /data/convos/523b948f346238e41d007555.convo:ConversationLink:responsetext
 msgid "I sent a man named Quorin to talk to you. He runs things in a neighboring kiez. They're on hard times, and I promised them some rations."
@@ -61093,7 +61093,7 @@ msgstr "J'aimerais connaître votre avis sur certaines des autres personnes du K
 
 #: /data/convos/523b948f346238e41d007555.convo:ConversationLink:responsetext
 msgid "Where can I sell paydata found on a run?"
-msgstr "Où puis-je vendre les données de paiement trouvées pendant un run ?"
+msgstr "Où puis-je vendre les données de valeur trouvées pendant un run ?"
 
 #: /data/convos/523b948f346238e41d007555.convo:ConversationLink:responsetext
 msgid "Never mind, I've got it covered on my own."
@@ -63308,7 +63308,7 @@ msgstr "Elle est peut-être forcée de nous mentir. Je veux bien l'admettre. Ça
 
 #, #: /data/convos/5356e43c30303124170043af.convo:ConversationLink:responsetext
 msgid "{{CC}}Etiquette: Street{{/CC}} I've spent enough time on the street to learn how to read a person. And I'm telling you, Marta loves those kids."
-msgstr "{{CC}}Étiquette : Rue{{/CC}} J'ai passé assez de temps dans la rue pour savoir lire les gens. Et je te le dis, Marta aime ces enfants."
+msgstr "{{CC}}Étiquette : Gamin des Rues{{/CC}} J'ai passé assez de temps dans la rue pour savoir lire les gens. Et je te le dis, Marta aime ces enfants."
 
 #, #: /data/convos/5356e43c30303124170043af.convo:ConversationLink:responsetext
 msgid "I want to know everything we can about this place. If she wants to talk, let her."
@@ -67342,7 +67342,7 @@ msgstr "{{GM}}Rechercher des mots-clés pertinents sur le BBS.{{/GM}}"
 
 #: /data/convos/527abf9e636134b83400302e.convo:ConversationLink:responsetext
 msgid "{{GM}}Post paydata for sale.{{/GM}}"
-msgstr "{{GM}}Mettre des données de paiement en vente.{{/GM}}"
+msgstr "{{GM}}Mettre des données de valeur en vente.{{/GM}}"
 
 #: /data/convos/527abf9e636134b83400302e.convo:ConversationLink:responsetext
 msgid "{{GM}}Claim payment for sold paydata.{{/GM}}"
@@ -69194,7 +69194,7 @@ msgstr "{{CC}}Charisme : 4{{/CC}} Cette pièce est plutôt spécialisée et co�
 
 #: /data/convos/528555166261647c0b004de7.convo:ConversationLink:responsetext
 msgid "{{CC}}Etiquette: Street{{/CC}} For the community. That terminal is helping people. In a place like this, people need to help each other to get ahead, or even just survive."
-msgstr "{{CC}}Étiquette : Rue{{/CC}} Pour la communauté. Ce terminal aide les gens. Dans un endroit comme celui-ci, les gens doivent s'entraider pour progresser, voire simplement survivre."
+msgstr "{{CC}}Étiquette : Gamin des Rues{{/CC}} Pour la communauté. Ce terminal aide les gens. Dans un endroit comme celui-ci, les gens doivent s'entraider pour progresser, voire simplement survivre."
 
 #, #: /data/convos/528555166261647c0b004de7.convo:ConversationLink:responsetext
 msgid "I dunno."
@@ -69395,7 +69395,7 @@ msgid ""
 "Anyway, yeah. I'll admit it... I got in over my head. But only a little bit.\n"
 "\n"
 "The drones wouldn't have shot me. I wasn't armed. But I wasn't looking forward to spending the next week in an Azzie interrogation cell... I've heard stories."
-msgstr "Bref, ouais. Je l'admets... je me suis retrouvée au-dessus de mes moyens. Mais juste un peu.\n\nLes drones ne m'auraient pas tiré dessus. Je n'étais pas armée. Mais je ne me réjouissais pas à l'idée de passer la semaine à venir dans une cellule d'interrogatoire des Azzies... j'ai entendu des histoires."
+msgstr "Bref, ouais. Je l'admets... j'ai perdu pied. Mais juste un peu.\n\nLes drones ne m'auraient pas tiré dessus. Je n'étais pas armée. Mais je n'avais aucune envie de finir la semaine dans une cellule d'interrogatoire des Azzies... On raconte des trucs."
 
 #: /data/convos/521e4028303031501600601e.convo:ConversationNode:text
 msgid ""
@@ -69472,11 +69472,11 @@ msgstr "On vient de vous sauver la vie. Vous nous en devez une."
 
 #: /data/convos/521e4028303031501600601e.convo:ConversationLink:responsetext
 msgid "{{GM}}Overload the Aztechnology power grid.{{/GM}} Tell it to someone who cares."
-msgstr "{{GM}}Surcharger le réseau électrique d'Aztechnology.{{/GM}} Dites-le à quelqu'un que ça intéresse."
+msgstr "{{GM}}Faire disjoncter le réseau électrique d'Aztechnology.{{/GM}} Dites-le à quelqu'un que ça intéresse."
 
 #: /data/convos/521e4028303031501600601e.convo:ConversationLink:responsetext
 msgid "{{GM}}Overload the Aztechnology power grid.{{/GM}} I can't chance getting caught in there. The stakes are too high."
-msgstr "{{GM}}Surcharger le réseau électrique d'Aztechnology.{{/GM}} Je ne peux pas prendre le risque de me faire choper là-dedans. Les enjeux sont trop élevés."
+msgstr "{{GM}}Faire disjoncter le réseau électrique d'Aztechnology.{{/GM}} Je ne peux pas prendre le risque de me faire choper là-dedans. Les enjeux sont trop élevés."
 
 #: /data/convos/521e4028303031501600601e.convo:ConversationLink:responsetext
 msgid "We can make it worth your while."
@@ -69495,11 +69495,11 @@ msgstr "{{GM}}S'éloigner.{{/GM}} Vous avez raison. Je ne vous ferais pas ça. V
 
 #: /data/convos/521e4028303031501600601e.convo:ConversationLink:responsetext
 msgid "{{GM}}Overload the Aztechnology power grid.{{/GM}} Not my problem."
-msgstr "{{GM}}Surcharger le réseau électrique d'Aztechnology.{{/GM}} Ce n'est pas mon problème."
+msgstr "{{GM}}Faire disjoncter le réseau électrique d'Aztechnology.{{/GM}} Ce n'est pas mon problème."
 
 #: /data/convos/521e4028303031501600601e.convo:ConversationLink:responsetext
 msgid "{{GM}}Overload the Aztechnology power grid.{{/GM}} The needs of the many outweigh the needs of the few. I'm sorry, but I have to do this."
-msgstr "{{GM}}Surcharger le réseau électrique d'Aztechnology.{{/GM}} Les besoins du plus grand nombre priment sur ceux de quelques-uns. Je suis désolé, mais je dois le faire."
+msgstr "{{GM}}Faire disjoncter le réseau électrique d'Aztechnology.{{/GM}} Les besoins du plus grand nombre priment sur ceux de quelques-uns. Je suis désolé, mais je dois le faire."
 
 #: /data/convos/521e4028303031501600601e.convo:ConversationNode:text
 msgid ""
@@ -69514,7 +69514,7 @@ msgstr "Vous avez raison. Personne n'a besoin de ce genre de chaleur sur le dos.
 
 #: /data/convos/521e4028303031501600601e.convo:ConversationLink:responsetext
 msgid "{{GM}}Overload the Aztechnology power grid.{{/GM}} Sorry. Our needs take priority."
-msgstr "{{GM}}Surcharger le réseau électrique d'Aztechnology.{{/GM}} Désolé. Nos besoins passent en premier."
+msgstr "{{GM}}Faire disjoncter le réseau électrique d'Aztechnology.{{/GM}} Désolé. Nos besoins passent en premier."
 
 #: /data/convos/521e4028303031501600601e.convo:ConversationNode:text
 msgid ""
@@ -69620,7 +69620,7 @@ msgstr "J'ai une proposition pour vous. Quelque chose qui fera mal à Aztechnolo
 
 #: /data/convos/521e67ef3030318416005fc7.convo:ConversationLink:responsetext
 msgid "{{GM}}Overload the Aztechnology power grid.{{/GM}}"
-msgstr "{{GM}}Surcharger le réseau électrique d'Aztechnology.{{/GM}}"
+msgstr "{{GM}}Faire disjoncter le réseau électrique d'Aztechnology.{{/GM}}"
 
 #: /data/convos/521e4028303031501600601e.convo:ConversationLink:responsetext
 msgid "{{GM}}Step away.{{/GM}} You should be fine now. I'd get out of here if I were you... the others are waiting."
@@ -69643,7 +69643,7 @@ msgstr "Je viens de vous sauver la vie. Vous m'en *devez* une."
 
 #: /data/convos/521e4028303031501600601e.convo:ConversationLink:responsetext
 msgid "{{GM}}Overload the Aztechnology power grid.{{/GM}} Tell it to someone that cares."
-msgstr "{{GM}}Surcharger le réseau électrique d'Aztechnology.{{/GM}} Dites-le à quelqu'un que ça intéresse."
+msgstr "{{GM}}Faire disjoncter le réseau électrique d'Aztechnology.{{/GM}} Dites-le à quelqu'un que ça intéresse."
 
 #: /data/convos/521e4028303031501600601e.convo:ConversationLink:responsetext
 msgid "With the solar panels, you won't even need the tap. You can dismantle it before they find it."
@@ -69669,7 +69669,7 @@ msgstr "Non. C'est trop risqué.\n\nJe suis désolée, mais vous allez devoir tr
 
 #: /data/convos/521e4028303031501600601e.convo:ConversationLink:responsetext
 msgid "{{GM}}Overload the Aztechnology power grid.{{/GM}} Sorry. My needs take priority."
-msgstr "{{GM}}Surcharger le réseau électrique d'Aztechnology.{{/GM}} Désolé. Mes besoins passent en premier."
+msgstr "{{GM}}Faire disjoncter le réseau électrique d'Aztechnology.{{/GM}} Désolé. Mes besoins passent en premier."
 
 #: /data/convos/521e4028303031501600601e.convo:ConversationNode:text
 msgid ""
@@ -72466,7 +72466,7 @@ msgstr "Obtenir les données du projet pour les Schockwellenreiter"
 
 #: /data/scenes/a2_aztechnologyraid_s2.srt:SceneGoal:name
 msgid "Overload the Facility's Generator"
-msgstr "Surcharger le générateur de l'installation"
+msgstr "Court-circuiter le générateur de l'installation"
 
 #: /data/scenes/a2_aztechnologyraid_s1.srt:SceneGoal:name
 msgid "Enter the Utility Tunnel and Find Danni"
@@ -76787,7 +76787,7 @@ msgstr "{{CC}}50 ¥{{/CC}} {{GM}}Donner 50 nuyen.{{/GM}} J'essaie juste de donne
 
 #, #: /data/convos/5355946532343720180045a9.convo:ConversationLink:responsetext
 msgid "{{CC}}Etiquette: Street{{/CC}} I'll make things very bad for the Rammbock once I know where their friend is staying."
-msgstr "{{CC}}Etiquette : Rue{{/CC}} Je vais rendre la vie très dure au Rammbock dès que je saurai où loge leur ami."
+msgstr "{{CC}}Étiquette : Gamin des Rues{{/CC}} Je vais rendre la vie très dure au Rammbock dès que je saurai où loge leur ami."
 
 #, #: /data/convos/5355946532343720180045a9.convo:ConversationLink:responsetext
 msgid "I'll see you around, lady."
@@ -76838,7 +76838,7 @@ msgstr "Je n'ai pas de temps à perdre. Combien ?"
 
 #: /data/convos/5355946532343720180045a9.convo:ConversationLink:responsetext
 msgid "{{CC}}Etiquette: Street{{/CC}} I'll be doing you a favor once I get that code, you know."
-msgstr "{{CC}}Étiquette : Rue{{/CC}} Je vous ferai une faveur une fois que j'aurai ce code, vous savez."
+msgstr "{{CC}}Étiquette : Gamin des Rues{{/CC}} Je vous ferai une faveur une fois que j'aurai ce code, vous savez."
 
 #, #: /data/convos/5355946532343720180045a9.convo:ConversationLink:responsetext
 msgid "{{CC}}Strength: 5{{/CC}} I'm going to make your life very painful if you don't tell me that code. Now."
@@ -92883,7 +92883,7 @@ msgstr "Hé, c'est *notre* poubelle !\n\n{{GM}}Elle crache une liasse de mucosi
 
 #: /data/convos/53ebf2cb32343718420073fb.convo:ConversationLink:responsetext
 msgid "{{CC}}Etiquette: Street{{/CC}}That dumpster ain't yours, pal. It's mine. Look at the gear I'm packing and tell me I'm wrong."
-msgstr "{{CC}}Étiquette : Rue{{/CC}} Cette benne n'est pas à vous, mon pote. Elle est à moi. Regardez l'attirail que je trimballe et dites-moi que je me trompe."
+msgstr "{{CC}}Étiquette : Gamin des Rues{{/CC}} Cette benne n'est pas à vous, mon pote. Elle est à moi. Regardez l'attirail que je trimballe et dites-moi que je me trompe."
 
 #: /data/convos/53ebf2cb32343718420073fb.convo:ConversationLink:responsetext
 msgid "{{CC}}¥100{{/CC}} Tell you what: I'll give you a hundred nuyen for what I pulled out of there."
@@ -92985,7 +92985,7 @@ msgstr "Vous ne voulez pas faire ça.\n\n{{GM}}Glory plonge son regard dans les 
 
 #: /data/convos/5356d1b5303031e00e004929.convo:ConversationLink:responsetext
 msgid "{{CC}}Etiquette: Street{{/CC}} If we wanted to kill you, you'd already be dead. You've lived on the street - you know how this works."
-msgstr "{{CC}}Étiquette : Rue{{/CC}} Si nous voulions vous tuer, vous seriez déjà mort. Vous avez vécu dans la rue - vous savez comment cela fonctionne."
+msgstr "{{CC}}Étiquette : Gamin des Rues{{/CC}} Si nous voulions vous tuer, vous seriez déjà mort. Vous avez vécu dans la rue - vous savez comment cela fonctionne."
 
 #: /data/convos/5356d1b5303031e00e004929.convo:ConversationLink:responsetext
 msgid "We're friends of Harrow's. Don't bother calling Marta out here, we're just going in there to have a word with her."
@@ -106175,7 +106175,7 @@ msgstr "Un bidon d'essence scellé."
 
 #: /data/items/bonus_trust_glory_s1_harrowpaydata.item:UIRep:name
 msgid "Paydata: Harrow's Bribes"
-msgstr "Donnée de valeur : Pots-de-vin de Harrow"
+msgstr "Données de valeur : Pots-de-vin de Harrow"
 
 #: /data/items/bonus_trust_glory_s1_harrowpaydata.item:UIRep:description
 msgid "A list of local authorities Harrow paid off. No doubt these payments were given to have them look the other way during his various \"activities\"."
@@ -108687,7 +108687,7 @@ msgstr "Mage Gardien"
 
 #: /data/scenes/a1_intro_s1.srt:CharacterInstance:char_name
 msgid "Security Node"
-msgstr "Noeud de Sécurité"
+msgstr "Nœud de sécurité"
 
 #: /data/scenes/a1_intro_s1.srt:SceneGoal:name
 msgid "Get to the Lower Floor"
@@ -109016,7 +109016,7 @@ msgstr "Enregistrements visuels des tests du prototype MKVI."
 
 #: /data/items/a2_aztechnologyraid_s2-encryptedpaydata.item:UIRep:name
 msgid "Paydata: DNA \"Donor\" List"
-msgstr "Données de paiement : Liste de 'Donneurs' d'ADN"
+msgstr "Données de valeur : Liste de 'Donneurs' d'ADN"
 
 #: /data/items/a2_aztechnologyraid_s2-encryptedpaydata.item:UIRep:description
 msgid "A list of DNA donors, along with the times and methods of sample acquisition. It appears that the majority of the samples were obtained without the donors' knowledge. This information could be worth a lot... both to the people named on the list, and to the Azzies themselves."
@@ -109048,7 +109048,7 @@ msgstr "{{CC}}Charisme : $(story.Global_Skillcheck_Medium){{/CC}} Je suis déso
 
 #: /data/convos/521e77003030318403005ff8.convo:ConversationLink:responsetext
 msgid "{{CC}}Etiquette: Street{{/CC}} To get what you need, sometimes you have to stray outside the lines. You know that as well as I do."
-msgstr "{{CC}}Étiquette : Rue{{/CC}} Pour obtenir ce dont on a besoin, il faut parfois sortir des sentiers battus. Vous le savez aussi bien que moi."
+msgstr "{{CC}}Étiquette : Gamin des Rues{{/CC}} Pour obtenir ce dont on a besoin, il faut parfois sortir des sentiers battus. Vous le savez aussi bien que moi."
 
 #: /data/convos/521e77003030318403005ff8.convo:ConversationLink:responsetext
 msgid "Sorry, but I've got bigger things to worry about than your cafe."
@@ -112051,7 +112051,7 @@ msgstr "Calmez-vous ! Je ne suis pas là pour vous faire du mal."
 
 #: /data/convos/528ae06f626164e029006b72.convo:ConversationLink:responsetext
 msgid "{{CC}}Etiquette: Street{{/CC}} Whoa, easy, man! I'm here to get rid of the spirits. I've just gotta have a quick look around first."
-msgstr "{{CC}}Étiquette : Rue{{/CC}} Oh, facile, mec ! Je suis ici pour me débarrasser des esprits. Je dois juste jeter un coup d'œil aux alentours d'abord."
+msgstr "{{CC}}Étiquette : Gamin des Rues{{/CC}} Oh, facile, mec ! Je suis ici pour me débarrasser des esprits. Je dois juste jeter un coup d'œil aux alentours d'abord."
 
 #, #: /data/convos/528ae06f626164e029006b72.convo:ConversationNode:text
 msgid ""
