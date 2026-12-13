@@ -153,9 +153,9 @@
   du train » (harmonisé PO), Climb Down/Go Downstairs → « Descendre », Climb Up/Go
   Upstairs → « Monter » (subwayslums v1, 10/12).
 
-### 2.7 Fiches, effets et programmes de matrice (harmonisation MO, 14/12)
+### 2.7 Fiches, effets et programmes de matrice (harmonisation MO, 13/12)
 
-> Convention dérivée de l'audit table/PO du 14/12 : les 28 corrections d'époque de la table
+> Convention dérivée de l'audit table/PO du 13/12 : les 28 corrections d'époque de la table
 > (conservées comme OVERRIDE) fixent les règles ci-dessous. Le PO contenait l'erreur, la table
 > le canon. À appliquer à toute fiche d'objet, effet ou programme traduit depuis les .mo.
 
@@ -872,7 +872,7 @@ Faux termes issus du découpage statistique (mots courants, fragments de phrase,
 - Ne JAMAIS traduire persona par « personnalité » (la ligne 84 « Personnalité →
   Persona » = le libellé UI du jeu renvoyant au terme canon).
 
-## Rattrapage systématique (14/12, principe 0) — termes de la nuit non consignés
+## Rattrapage systématique (13/12, principe 0) — termes de la nuit non consignés
 
 - **Full Auto / Full Auto Fire → Tir automatique** (harmonisé x3 : la famille
   entière dit la même voix). DISTINCTION RÈGLE : BF (Burst Fire) = « Tir en
@@ -901,13 +901,13 @@ Faux termes issus du découpage statistique (mots courants, fragments de phrase,
   documentée : les EN ont écrasé les FR). Outil : cvf_bonus.py + JSON v92.
 
 - **Overload → Court-circuiter** (objectif Bloodline, a2_aztechnologyraid_s2)
-  : arbitrage corpus 14/12 — « surcharger » attesté uniquement aux sens
+  : arbitrage corpus 13/12 — « surcharger » attesté uniquement aux sens
   hospitaliers/magiques/état-véhicule dans le SR6 VF ; « court-circuiter »
   attesté 5+ fois, dont un sabotage (« la court-circuiter grâce à l'eau »,
   Écran MJ). Pour une machine qu'on sabote : court-circuiter, faire sauter ;
   « flancher » = 0 attestation. PO + table corrigés.
 
-- **High Threat Response Team → Équipe d'intervention** (canon corpus, 14/12) :
+- **High Threat Response Team → Équipe d'intervention** (canon corpus, 13/12) :
   8 attestations dans 7 livres SR6 VF (« équipe d'intervention rapide »,
   « équipe d'intervention est en route ! Cassez-vous ! », Bazar de l'Hexagone).
   LEÏON DE TRADUCTION : la VO ne glosait pas (« keeps a High Threat Response
@@ -918,21 +918,21 @@ Faux termes issus du découpage statistique (mots courants, fragments de phrase,
   didactique dans le dialogue — sauf si la VO même explique.
 
 - **Overload (réseau électrique, action matricielle) → Faire disjoncter**
-  (14/12, canon corpus) : attestations « faire disjoncter tout l'immeuble »
+  (13/12, canon corpus) : attestations « faire disjoncter tout l'immeuble »
   (Compagnon du 6e Monde), « les systèmes électriques disjonctent » (SR6
   Livre de base). 8 occurrences corrigées PO + 7 clés à chaud en table.
   Harmonisation : le générateur de Bloodline = « court-circuiter » ; le
   réseau électrique = « faire disjoncter » ; les deux = l'électrique qui
   lâche, chacun son verbe canon.
 
-- **LEÇON DE MÉTHODE (14/12, frontière table/PO)** : les corrections de
+- **LEÇON DE MÉTHODE (13/12, frontière table/PO)** : les corrections de
   dialogue (perdre pied ×2, HTRT, faire disjoncter ×8, court-circuiter)
   sont AU PO MAÎTRE uniquement — les injections à chaud en table ont été
   purgées le jour même. Règle d'or consignée au WORKFLOW : clé msgid PO
   existante = PO seulement ; la table = ce que le PO ne peut pas servir.
   Après FIX-PO : déploiement action E + relance du jeu, pas de racourci.
 
-- **Paydata — COMPLÉTION 14/12 (leçon d'audit)** : ma correction du soir
+- **Paydata — COMPLÉTION 13/12 (leçon d'audit)** : ma correction du soir
   (« Données de valeur ») n'était allée qu'en table ; l'OUTIL_audit_table_po
   l'a révélée : le PO disait encore « données de paiement ». Rattrapé :
   6 étiquettes + 1 singulier + 5 mentions de dialogue = le terme parle
@@ -940,7 +940,7 @@ Faux termes issus du découpage statistique (mots courants, fragments de phrase,
   correction doit couvrir sa clé TOUS les étages où elle vit — l'audit
   croisé est le filet qui rattrape les oublis.
 
-- **Heat (être recherché par la sécurité) → ÊTRE GRILLÉ** (digression 14/12,
+- **Heat (être recherché par la sécurité) → ÊTRE GRILLÉ** (digression 13/12,
   attente de rencontre en jeu) : le corpus SR6 VF n'atteste JAMAIS « chaleur »
   au sens d'être repéré/recherché (que l'infrarouge littéral) ; l'argot des
   livres = « griller » (« risquer de griller ses petits camarades », Anarchy ;
@@ -948,13 +948,13 @@ Faux termes issus du découpage statistique (mots courants, fragments de phrase,
   « ça va nous griller », pas de « chaleur » métaphorique.
 
 - **"Everything screams money" → « respire l'argent »** (synopsis Bloodline,
-  14/12) : « crie argent » = calque de l'anglais ; le français dit
+  13/12) : « crie argent » = calque de l'anglais ; le français dit
   « respirer » pour ce qu'un lieu dégage (« elle respire le changement »,
   Seattle Cité d'Émeraude — corpus attesté). Registre : narration descriptive
   de scène. LEÇON D'INTERPRÉTATION : un synopsis de mission = PO-EDIT
   d'emblée (SceneDef:scene_synopsis au PO), aucune hésitation à avoir.
 
-- **High Threat Response — HARMONISATION COMPLÈTE (14/12, 2e passe)** : deux
+- **High Threat Response — HARMONISATION COMPLÈTE (13/12, 2e passe)** : deux
   msgstr résiduels « équipe High Threat Response » (alerte Amsel + alarme
   Knight Errant) corrigés vers « équipe d'intervention ». Bilan PO :
   10 msgstr disent « équipe d'intervention », 0 résidu anglais. LEÇON :
@@ -963,14 +963,14 @@ Faux termes issus du découpage statistique (mots courants, fragments de phrase,
   variantes de formulation que le fix initial n'avait pas touchées.
 
 - **HUD « High Threat Response Team Arrival: N turns » → « Arrivée de
-  l'équipe d'intervention : N tours »** (TABLE-FIX, 14/12) : chaîne de
+  l'équipe d'intervention : N tours »** (TABLE-FIX, 13/12) : chaîne de
   scène srt (a2_aztechnologyraid_s2/s3), NON-PO, composée au vol
   (préfixe "Arrival: " + compteur + " turns") ; le puits voit la ligne
   composée et le plugin = match EXACT (TryGetValue + repli casse) ->
   26 clés posées (N=1..25 + singulier "1 turn"). LEÇON : les compteurs
   dynamiques = une clé par valeur ; inspecter le srt pour la plage.
 
-- **LEÇON D'ARCHITECTURE (14/12, synopsis Bloodline)** : le scene_synopsis
+- **LEÇON D'ARCHITECTURE (13/12, synopsis Bloodline)** : le scene_synopsis
   existe AU PO (msgid SceneDef:scene_synopsis) MAIS s'affiche par le chemin
   srt f4 blob → hook setupLoadScreenData → TABLE. Un msgid PO présent ne
   prouve pas le chemin d'affichage ! Pour les écrans de chargement :
@@ -978,7 +978,7 @@ Faux termes issus du découpage statistique (mots courants, fragments de phrase,
   \\n LITTÉRAUX et l'entrée monoligne, format des écrans existants (cf.
   « The Kreuzbasar… »). Double étage par nature.
 
-- **Noms de nœuds matriciels (TABLE-FIX, 14/12)** : les labels de la matrice
+- **Noms de nœuds matriciels (TABLE-FIX, 13/12)** : les labels de la matrice
   vivent dans le .srm (données de carte), PAS au PO -> table via le puits.
   Style : les interactions = verbes (« Hack Node -> Pirater le nœud »),
   les noms = « Commande de X » / « Nœud de commande de X » / « Caméra de
@@ -988,19 +988,19 @@ Faux termes issus du découpage statistique (mots courants, fragments de phrase,
   Camera|Alarm) + croisement table -> les manquants d'un coup, pas un par
   capture.
 
-- **Piège de la sous-chaîne (14/12, Secure Door Controls)** : le srm de
+- **Piège de la sous-chaîne (13/12, Secure Door Controls)** : le srm de
   a2_aztechnologyraid_s2 porte le PLURIEL « Secure Door Controls » — le
   singulier posé d'abord ne matchait pas (le grep initial avait matché la
   sous-chaîne du pluriel). Les DEUX formes vivent dans le jeu (pluriel :
   raid aztech ; singulier : endgame + bonus Blitz). LEÇON : vérifier la clé
   avec un ancrage de FIN (regex ou grep -oE "…s?"), jamais une sous-chaîne
   nue ; une clé par forme réellement présente dans les données.
-- **Attack Program → « Programme d'attaque »** (14/12) : programme de deck
+- **Attack Program → « Programme d'attaque »** (13/12) : programme de deck
   MOTEUR, non-PO, non-srm = chaîne composée au vol ; clé exacte posée, le
   puits l'attrape au dernier instant (doctrine typologie « programmes
   moteur »). Pas de collision avec « Attack → Attaque » (clé exacte).
 
-- **Famille « Secure Door » (14/12, 3e passe)** : l'inventaire final — forme
+- **Famille « Secure Door » (13/12, 3e passe)** : l'inventaire final — forme
   nue + numérotées 1-5 + « Controls » singulier/pluriel = SIX clés, toutes
   posées. La matrice de ta session affichait : HTRB ✓ (« Arrivée de
   l'équipe d'intervention : 12 tours »), caméras ✓ (« Caméra de sécurité
@@ -1010,7 +1010,7 @@ Faux termes issus du découpage statistique (mots courants, fragments de phrase,
   devinent pas, elles se comptent.
 
 - **« No Wound to Heal » → « Aucune blessure à soigner »** (TABLE-FIX,
-  14/12) : la clé d'époque « No wound to heal » existait mais la casse
+  13/12) : la clé d'époque « No wound to heal » existait mais la casse
   du jeu (Title Case) ne matchait pas — Fold() du plugin ne plie que
   l'apostrophe courbe, PAS la casse. Clé exacte posée. CHANTIER PLUGIN
   (candidat) : repli insensible à la casse APRÈS l'échec du match exact
@@ -1019,26 +1019,26 @@ Faux termes issus du découpage statistique (mots courants, fragments de phrase,
   casse d'un coup. Risque : collision arbitraire si deux clés ne
   diffèrent QUE par la casse avec des valeurs différentes.
 
-- **Lab Blast Door → « Porte blindée du laboratoire »** (TABLE-FIX, 14/12) :
+- **Lab Blast Door → « Porte blindée du laboratoire »** (TABLE-FIX, 13/12) :
   étiquette de porte .srm (×2, non-PO, la forme exacte SANS variante —
   l'inventaire famille n'a trouvé que cette écriture). « blast door » =
   « porte blindée » (corpus : « ouvrirait une porte blindée rien qu'à la
   tchatche », Anarchy ; « derrière cette porte blindée », Free Seattle),
   pas « porte anti-souffle » ni calque.
 
-- **TEMPS NOMINAUX OBSERVÉS (14/12, pour calibration)** : TABLE-FIX simple
+- **TEMPS NOMINAUX OBSERVÉS (13/12, pour calibration)** : TABLE-FIX simple
   avec inventaire famille + corpus ≈ 3 min (7 appels) ; PO-EDIT simple ≈
   2 min ; DEPLOY complet (crible + compile + pont + journal) ≈ 4 min ;
   l'audit campagne (1241 retraits) ≈ 15 min. Les dépassements = presque
   toujours des commandes mixtes, pas du travail réel.
 
-- **OUTIL_tablefix.sh (14/12)** : diagnostic TABLE-FIX une-commande
+- **OUTIL_tablefix.sh (13/12)** : diagnostic TABLE-FIX une-commande
   (étape 0 miroir PO + famille + doublons). Cible < 1 min par TABLE-FIX
   simple, tenue dès la première utilisation réelle. Les formes sans
   espace (ex. « SecureDoor1 ») = identifiants internes de props, jamais
   affichés : pas de clés.
 
-- **ESP (14/12)** : « Execute Attacker ESP → Exécuter l'ESP Attaquant »,
+- **ESP (13/12)** : « Execute Attacker ESP → Exécuter l'ESP Attaquant »,
   « Creates an Attacker Expert System Program. → Crée un programme de
   système expert d'attaque. » Chaînes moteur de matrice (non-PO, non-srm).
   Convention confirmée par PO + corpus : ESP reste ESP (compétence ESP de
@@ -1047,14 +1047,14 @@ Faux termes issus du découpage statistique (mots courants, fragments de phrase,
   produit (0 attestation corpus, marque Renraku) : PROPRE NON TRADUIT,
   volontairement sans clé.
 
-- **Objets de rue (TABLE-FIX, 14/12)** : Gram/Jazz = drogues de rue, noms
+- **Objets de rue (TABLE-FIX, 13/12)** : Gram/Jazz = drogues de rue, noms
   PROPRES conservés (précédent PO : « Formule médicamenteuse (Jazz) »
   garde Jazz) — seules leurs DESCRIPTIONS se traduisent. Medkit avancé =
   « Trousse de soins avancée » + description posée. CONVENTIONS : Quickness
   = « Rapidité » (le PO lui-même : « {{CC}}Rapidité : » pour le skillcheck),
   Movement = « Déplacement » (corpus 30 Nuits), RNDS = tours, AP = PA.
 
-- **« -24 HP TO CAST » → « -24 PV POUR LANCER »** (TABLE-FIX, 14/12) : la
+- **« -24 HP TO CAST » → « -24 PV POUR LANCER »** (TABLE-FIX, 13/12) : la
   ligne de coût des sorts (composée, nombre dynamique). VÉRIFICATION
   ANTI-RÉGRESSION DEMANDÉE PAR DANIEL : la table n'a JAMAIS eu de clé
   TO CAST (0 dans la table, 0 dans les littéraux d'époque — la chasse

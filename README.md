@@ -67,32 +67,45 @@ Ce travail est le fruit d'une collaboration entre un passionné de longue date e
 
 Bonnes runs dans les ombres.
 
-## Journal des versions
+## Changelog
 
-- **v127** : l'ensemble des catalogues de traduction (campagne, Berlin,
-  DMS, Seattle) est réintroduit et consolidé dans le plugin ; le script
-  d'overlay est entièrement reformaté (v1.0.0) ; Berlin est livré avec
-  son `.mo` harmonisé et trié.
-- **v126** : lexique aligné sur le canon SR6 français (équipements, matrice,
-  idiomes), harmonisation complète table/PO (1 241 doublons retirés),
-  restauration des 38 écranments de progression d'équipage, BepInEx 5.4.23.6.
-- **v125** : nouvelle architecture 100 % additive — injecteur runtime 0.9.3,
-  interface du moteur couverte, correctif du bug de lancement de campagne,
-  fichier `.reg` d'installation.
-- **v124** : lot de session — le calque « C'est juste » rendu idiomatique
-  (« Fair enough » et sept variantes voisines).
-- **v122** : clôture totale du bug des interacteurs U-Bahn, confirmée en jeu.
-- **v115** : corrections de dialogues — « à l'air » ×3, doubles « déjà »,
-  accords au passage.
-- **v114** : corrections de dialogues — « d'elfes à combattre »,
-  accords du résumé de série.
-- **v113** : corrections de dialogues — accords et coquilles de conversation.
-- **v112** : corrections de dialogues — coquilles de conversation,
-  insécables auditées.
-- **v111** : corrections de dialogues — boîtiers colorés, « entendu
-  parler », accords au passage.
-- **v110** : ouverture de la porte de déploiement — première version
-  publiée du corpus de dialogues corrigés.
+- **13/12/2026 — v127** : l'ensemble des catalogues de traduction (campagne,
+  Berlin, DMS, Seattle) est réintroduit et consolidé dans le plugin ;
+  refonte complète et validée de bout en bout de l'overlay (v1.0.0) ;
+  Berlin est livré avec son `.mo` harmonisé et trié.
+- **13/12/2026 — v126** : BepInEx 5.4.23, 29 corrections PO au canon SR6,
+  table 2220 → 979 (1 241 doublons PO retirés), écrans de progression
+  d'équipage restitués.
+- **13/12/2026 — v125** : nouvelle architecture 100 % additive — injecteur
+  runtime 0.9.3, interface du moteur couverte, correctif du bug de
+  lancement de campagne, fichier `.reg` d'installation.
+- **12/12/2026 — v123+v124** : raid Aztechnology complet, mission OTK
+  intégrale, expressions idiomatiques revues.
+- **12/12/2026 — v122** : correctif interacteur U-Bahn du labo abandonné
+  (retour Kreuzbasar) : le libellé « Monter dans le train » avait disparu
+  au survol ; cause racine trouvée après bisection complète.
+- **11/12/2026 — v108 à v120** : les missions secondaires passées au fichier par fichier :
+  - **raid Aztlan** (Aztechnology) : 3 cartes traduites de bout en bout, écrans de chargement, objectifs, popups et barks patchés directement dans les fichiers du moteur ;
+  - **AG Chemie** (3 cartes), **égouts** et **pharmacie** (compléments + sous-sol de confinement) : interacteurs étiquetés, jackpoints et écrans de chargement ;
+  - **labo abandonné** (mission d'Ezkibel) : corruption ancienne du pack réparée, 81 interactions toutes étiquetées 
+(plus aucun libellé anglais au survol), écran de fin absent du PO traduit à la main ;
+  - **PO v108 à v120** : espaces insécables appliqués partout (4 384 chaînes), standardisation « keycard » → « carte d'accès », terminologie des panneaux (lecteur / console / boîtier de commande), « aile des managers », « Carte de direction », harmonisations tu/vous (Kami, Philip Rex) et coquilles des sessions de test.
+- **10/12/2026 — v99 à v107** : journée complète sur la campagne :
+  - **grand passage au crible du PO** : 50 corrections (Feuerschwinge partout, « Tueur de dragons » canon SR6, « Nuits de la Rage », marchand de talismans, smartlink, répliques et blocs restés en anglais, jetons et accords), 0 bloquant au crible automatique ;
+  - **mission du Policlub Humanis** de bout en bout (interacteurs, survols, écran de chargement, relecture du climax) et **carte « En transit »** complète (fusibles, popup d'embuscade, plus aucun libellé anglais au survol) ;
+  - **mission « Des temps difficiles » (Gesundbrunnen)** : 23 interacteurs étiquetés, dont le correctif « Cage d'escalier » (le nom interne du prop était trompeur) ;
+  - **manifeste du pack réparé** (1355 tailles d'entrées resynchronisées) ;
+  - coquilles relevées en relecture (briefing de Frau Müller, « Pousse-toi », Samuel Beckenbauer, réplique trid de Blitz).
+- **10/12/2026 — v95** : correctif matrice de la pharmacie (« Se débrancher ») et coquille de Samuel Beckenbauer.
+- **09/12/2026 — v94** : mission de la pharmacie (interacteurs, écran de fin, renforts Knight Errant), écrans d'avancement des compagnons, popups de tutoriel du hub.
+- **08/12/2026 — v89** : relecture complète de l'hôtel Das Kesselhaus : 205 coquilles corrigées, écran de chargement traduit, 54 libellés d'interacteurs ajoutés.
+- **07/12/2026 — v84** : coquilles relevées en jeu et libellés d'interacteurs (Kreuzbasar, labo abandonné, mission d'Eiger).
+- **07/12/2026 — v83** : finitions de relecture en jeu ; le dépôt reflète l'arborescence du jeu (installation en une copie).
+- **06/12/2026 — v81** : grande passe de relecture en jeu (207 répliques) : grammaire, tu/vous, calques, codes de saisie, terminologie SR6.
+- **05/12/2026 — v74** : coquilles en jeu et terminologie SR6 (ork, Matrice, fixer…).
+- **05/12/2026 — v72** : harmonisation tutoiement/vouvoiement, typographie, jetons et chaînes réparés.
+- **03/12/2026 — v63** : pack `berlin` traduit (1 073 entrées), publication du glossaire.
+- **30/11/2026 — v1** : refonte complète de la traduction : les 18 566 entrées relues une à une, terminologie arbitrée d'après les sources officielles.
 
 ## Crédits
 
