@@ -28,7 +28,7 @@ Prérequis : une installation propre du jeu (Steam, GOG ou Epic).
 4. Lancez le jeu : c'est en français, du menu principal jusqu'aux
    dialogues, y compris au tout premier lancement d'une campagne
 
-Aucune autre dépendance : BepInEx 5.4.23.2 est inclus, préconfiguré.
+Aucune autre dépendance : BepInEx 5.4.23.6 est inclus, préconfiguré.
 
 > Si le fichier `.reg` est refusé, lancez le jeu une fois (il crée sa
 > clé au registre), fermez-le, puis double-cliquez à nouveau.
@@ -58,6 +58,23 @@ fichiers de localisation livrés dans
 Les arbitrages terminologiques (univers Shadowrun, Sixth World / SR6 en
 tant que référence canonique française, registres des personnages) sont
 documentés dans `GLOSSAIRE.md`.
+
+## Remerciements
+
+Nos remerciements vont avec une profonde marque de respect au collectif **Ombres portées**, traducteurs officiels de la gamme Shadowrun en français (Black Book Éditions) : leur immense travail sur la traduction de Shadowrun a guidé la nomenclature de ce mod, et cette traduction s'efforce d'être fidèle à leur œuvre à chaque doute.
+
+Ce travail est le fruit d'une collaboration entre un passionné de longue date et les outils d'IA de Mistral. Les retours des joueurs (typos, maladresses, incohérences) sont les bienvenus via les *Issues* du dépôt.
+
+Bonnes runs dans les ombres.
+
+## Journal des versions
+
+- **v126** : lexique aligné sur le canon SR6 français (équipements, matrice,
+  idiomes), harmonisation complète table/PO (1 241 doublons retirés),
+  restauration des 38 écranments de progression d'équipage, BepInEx 5.4.23.6.
+- **v125** : nouvelle architecture 100 % additive — injecteur runtime 0.9.3,
+  interface du moteur couverte, correctif du bug de lancement de campagne,
+  fichier `.reg` d'installation.
 
 ## Crédits
 
