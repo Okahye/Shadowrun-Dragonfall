@@ -549,6 +549,25 @@
   - _Exemple_ : « {{GM}}Elle plonge son doigt de nouveau dans le baume et le dépose sur votre front. La pommade est à la fois fraîche et grasse sur votre peau.{{/GM}} »
 
 
+### RÈGLES FIGÉES moteur & matrice (13/12/2026, architecture plugin v4)
+
+> Origine : TRADFR_table.tsv (contenu moteur hors PO). Convention d'articulation :
+> toute entrée de table qui est un ARBITRAGE se consigne ici ; la table exécute,
+> le glossaire décide. Ces règles s'appliquent AUSSI au PO (dialogues qui
+> mentionneraient ces termes).
+
+- **Overwatch** → **Vigilance** (convention jeu-vidéo établie pour la mécanique, XCOM ; le PO doit dire « vigilance » si un dialogue l'évoque).
+- **Mark Target N** → **Marquer la cible N** (rang en chiffre ARABE ; l'action matrice decker).
+- **Heal Wound I/II/III** → **Guérison I/II/III** (sort de base du grimoire ; rang ROMAIN, comme les buffs Aim → Visée).
+- **Programmes de deck, « Lvl N »** → **« niv. N »** (Erosion → Érosion ; Medic → Médic ; Blaster et Suppression inchangés — mêmes mots en FR).
+- **ESP** : conservé tel quel (sigle), « Expert System Program » → « programme système expert ».
+- **Assassin Program** → **Programme Assassin** ; **Assassinate** → **Assassinat** (programme ESP matrice).
+- **Datastore** → **Banque de données** (label de nœud matrice moteur).
+- **IP (matrix)** → **PI** (points d'intégrité) ; **IC** → **CI** (mesures énoncées « CI » dans les descriptions de programmes).
+- **Basic Matrix Attack** → **Attaque matricielle basique** (mode d'attaque decker).
+- **Game Difficulty: Normal/Easy/Hard/Very Hard** → **Difficulté du jeu : Normal/Facile/Difficile/Très difficile** (chaîne composée, la valeur de difficulté reste le terme HBS).
+- Règles de CLÉS (technique, cf. WORKFLOW §3.P) : variantes exactes (rang, point final, composé) = plusieurs entrées de table ; arbitrage de TERME = ici.
+
 ## 4. Faux positifs validés (cohérents, pas de règle active)
 
 - **CEO** → PDG — Décision arbitrale : les 9 occurrences (8 validées + 1 fuzzy) sont toutes traduites 'PDG', sans exception. Les candidats 'dragon'/'Lofwyr'/'Diehl' étaient des co-occurrences (Lofwyr = PDG-dragon de Saeder-Krupp dans le lore), pas des traductions. Fau…
