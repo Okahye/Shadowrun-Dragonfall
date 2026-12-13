@@ -2694,7 +2694,7 @@ msgid ""
 "\n"
 "I have uploaded my best estimate of their ETA to your PDA. Good luck to you and your team... you're going to need it."
 msgstr ""
-"L'installation toute entière est en état d'alerte maximum, $(l.name). J'ai bien peur que l'équipe High Threat Response soit déjà en route vers votre position.\n"
+"L'installation toute entière est en état d'alerte maximum, $(l.name). J'ai bien peur que l'équipe d'intervention soit déjà en route vers votre position.\n"
 "\n"
 "J'ai fait de mon mieux pour vous estimer leur ETA, et je l'ai téléchargée sur votre PDA. Bonne chance, toi et ton équipe... Vous allez en avoir besoin."
 
@@ -14371,7 +14371,7 @@ msgid ""
 "\n"
 "Good luck. You're about to need it."
 msgstr ""
-"Quoi que vous venez de faire, vous venez d'attirer leur attention. Une équipe High Threat Response de Knight Errant est en route.\n"
+"Quoi que vous venez de faire, vous venez d'attirer leur attention. Une équipe d'intervention de Knight Errant est en route.\n"
 "\n"
 "Bonne chance. Vous allez en avoir besoin."
 
@@ -72585,7 +72585,7 @@ msgid ""
 "\n"
 "The generators - and the Bloodline project - lie somewhere beneath your feet."
 msgstr ""
-"Les salles scintillantes de l'installation d'Aztechnology tranchent violemment avec la réputation peu recommandable de la mégacorp. Tout ici crie « argent », des sols polis comme des miroirs aux incrustations d'obsidienne des murs.\n"
+"Les salles scintillantes de l'installation d'Aztechnology tranchent violemment avec la réputation peu recommandable de la mégacorp. Tout ici respire l'argent, des sols polis comme des miroirs aux incrustations d'obsidienne des murs.\n"
 "\n"
 "Les générateurs - et le projet Bloodline - se trouvent quelque part sous vos pieds."
 
@@ -103859,7 +103859,7 @@ msgstr "Idole du Tueur de dragons"
 
 #: /data/items/berlin_idoldragonslayer (dietrich focus).item:UIRep:description
 msgid "The power of the Dragonslayer aids all friends within a three-tile range, with Incoming DMG reduced by 5. Lasts 3 RNDS."
-msgstr "La puissance du Tueur de dragons aide tous les alliés dans un rayon de 3 cases : dégâts subis réduits de 5. Dure 3 tours."
+msgstr "Le pouvoir du Tueur de dragons aide tous les alliés dans un rayon de 3 cases : dégâts subis réduits de 5. Dure 3 tours."
 
 #: /data/items/berlin_idoldragonslayer (dietrich focus).item:UIRep:name
 msgid "Dragonslayer: Incoming DMG -5"
@@ -112479,3 +112479,218 @@ msgstr "Lumière rouge clignotante"
 
 msgid "Generator Light"
 msgstr "Lumière du générateur"
+
+# ============================================================
+# CHA\u00ceNES MOTEUR (StringManager) \u2014 passe compl\u00e8te 14/12\n# Servies par Strings.T \u2192 notre MO (inject\u00e9 v125)\n# ============================================================
+
+#: engine/StringManager_DEPRECATED.cs
+msgid " AP. Proceed?"
+msgstr " PA. Continuer ?"
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "(Optional)"
+msgstr "(Facultatif)"
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "\\n\\nLast autosave at: "
+msgstr "\\n\\nDerni\\u00e8re sauvegarde automatique\\u00a0: "
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "\\n\\nLast save was "
+msgstr "\\n\\nLa derni\\u00e8re sauvegarde date de "
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "Aimed Shot: Increases To Hit by 10%, Cooldown: 3 RNDS"
+msgstr "Tir vis\\u00e9\\u00a0: augmente les chances de toucher de 10\\u00a0%. Recharge\\u00a0: 3 tours"
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "Aimed Shot: Increases To Hit by 15%, Cooldown: 3 RNDS"
+msgstr "Tir vis\\u00e9\\u00a0: augmente les chances de toucher de 15\\u00a0%. Recharge\\u00a0: 3 tours"
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "AVAILABLE"
+msgstr "DISPONIBLE"
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "Can equip Counterstrike"
+msgstr "Peut \\u00e9quiper Contre-attaque"
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "Can equip Magic Resistance III"
+msgstr "Peut \\u00e9quiper R\\u00e9sistance \\u00e0 la magie III"
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "Chainshot: Attack three different targets in a single attack"
+msgstr "Tir en cha\\u00eene\\u00a0: attaque trois cibles diff\\u00e9rentes en une seule attaque"
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "Cleave: Can Strike multiple targets in range"
+msgstr "Taillade\\u00a0: peut frapper plusieurs cibles \\u00e0 port\\u00e9e."
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "day ago."
+msgstr "jour."
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "Dead-eye: Increases To Hit by 20%, Cooldown: 3 RNDS"
+msgstr "\\u0152il de lynx\\u00a0: augmente les chances de toucher de 20\\u00a0%. Recharge\\u00a0: 3 tours"
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "Defense Bonus: Gain a defense bonus to all non-magical close combat attacks"
+msgstr "Bonus de d\\u00e9fense\\u00a0: accorde un bonus de d\\u00e9fense contre toutes les attaques non magiques de corps \\u00e0 corps"
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "Do you want to keep these display settings? Changes will revert in 20 seconds."
+msgstr "Conserver ces r\\u00e9glages d'affichage\\u00a0? Sans confirmation, ils seront restaur\\u00e9s dans 20 secondes."
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "Dodge!"
+msgstr "Esquive\\u00a0!"
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "Double-Tap: 2 attacks on a single target, Increased Critical Hit chance"
+msgstr "Double frappe\\u00a0: 2 attaques sur une seule cible, chances de coup critique accrues"
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "Escape Chance"
+msgstr "Chances d'\\u00e9vasion"
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "Grenades use reduced to 1 AP"
+msgstr "L'usage des grenades est r\\u00e9duit \\u00e0 1 PA"
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "Headshot: Increases chance of critical hit, reduces accuracy, Cooldown: 2 RNDS"
+msgstr "Tir \\u00e0 la t\\u00eate\\u00a0: augmente les chances de coup critique, r\\u00e9duit la pr\\u00e9cision. Recharge\\u00a0: 2 tours"
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "hours ago."
+msgstr "heures."
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "HP\\nTO CAST"
+msgstr "PV\\nPOUR LANCER"
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "Import Character Allowed"
+msgstr "Import de personnage autoris\\u00e9"
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "Import Saved Character"
+msgstr "Importer un personnage sauvegard\\u00e9"
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "Increases the chance for a Shaman maintain control of a summoned spirit."
+msgstr "Augmente les chances qu'un chamane garde le contr\\u00f4le d'un esprit invoqu\\u00e9."
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "Jacking out will cause you to be stunned for "
+msgstr "Se d\\u00e9brancher vous \\u00e9tourdira pendant "
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "Kneecap: +1 AP damage, -6 HP damage, can hit multiple targets, Cooldown: 2 RNDS"
+msgstr "Coup de genou\\u00a0: +1 d\\u00e9g\\u00e2t de PA, -6 d\\u00e9g\\u00e2ts de PV, peut toucher plusieurs cibles. Recharge\\u00a0: 2 tours"
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "Less Than"
+msgstr "Moins de"
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "Load Game"
+msgstr "Charger une partie"
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "Low Ammo"
+msgstr "Munitions faibles"
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "Mastered Etiquettes:"
+msgstr "\\u00c9tiquettes ma\\u00eetris\\u00e9es\\u00a0:"
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "Maximum for"
+msgstr "Maximum pour"
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "minute ago."
+msgstr "minute."
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "Mission Note Added: "
+msgstr "Note de mission ajout\\u00e9e\\u00a0: "
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "New Character Allowed"
+msgstr "Nouveau personnage autoris\\u00e9"
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "Please Wait; Caching Assets"
+msgstr "Veuillez patienter\\u00a0; mise en cache des ressources"
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "Pommel Strike: Only AP damage"
+msgstr "Coup de pommeau\\u00a0: d\\u00e9g\\u00e2ts de PA uniquement"
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "Put in Empty Slot"
+msgstr "Placer dans un emplacement vide"
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "QUEUED"
+msgstr "EN FILE D'ATTENTE"
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "Requires Game Version {requiredVersion:0.0###} or higher"
+msgstr "N\\u00e9cessite la version {requiredVersion:0.0###} du jeu ou sup\\u00e9rieure"
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "Resolution Changed"
+msgstr "R\\u00e9solution modifi\\u00e9e"
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "Rewind to Here"
+msgstr "Revenir ici"
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "Roundhouse Kick: Can strike multiple targets in range"
+msgstr "Coup de pied circulaire\\u00a0: peut frapper plusieurs cibles \\u00e0 port\\u00e9e"
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "seconds ago."
+msgstr "secondes."
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "Select how you will bring your shadowrunner into the world."
+msgstr "Choisissez comment votre shadowrunner entrera dans ce monde."
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "Select Spirit AP"
+msgstr "Choisir les PA de l'esprit"
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "Story Default Character Allowed"
+msgstr "Personnage par d\\u00e9faut de l'histoire autoris\\u00e9"
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "Support:"
+msgstr "Assistance\\u00a0:"
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "The more AP given to the spirit, the greater chance it will break free."
+msgstr "Plus vous donnez de PA \\u00e0 l'esprit, plus il a de chances de se lib\\u00e9rer."
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "Thrust: Increase HP damage, -15% to hit"
+msgstr "Estocade\\u00a0: augmente les d\\u00e9g\\u00e2ts de PV, -15\\u00a0% pour toucher"
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "Use Story Character"
+msgstr "Utiliser le personnage de l'histoire"
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "Waiting To Save."
+msgstr "En attente de sauvegarde."
+
+#: engine/StringManager_DEPRECATED.cs
+msgid "Wound: Increases Damage by 1"
+msgstr "Blessure\\u00a0: augmente les d\\u00e9g\\u00e2ts de 1"

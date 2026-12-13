@@ -153,6 +153,43 @@
   du train » (harmonisé PO), Climb Down/Go Downstairs → « Descendre », Climb Up/Go
   Upstairs → « Monter » (subwayslums v1, 10/12).
 
+### 2.7 Fiches, effets et programmes de matrice (harmonisation MO, 14/12)
+
+> Convention dérivée de l'audit table/PO du 14/12 : les 28 corrections d'époque de la table
+> (conservées comme OVERRIDE) fixent les règles ci-dessous. Le PO contenait l'erreur, la table
+> le canon. À appliquer à toute fiche d'objet, effet ou programme traduit depuis les .mo.
+
+- **Casse « niv. » minuscule** (RÈGLE FIGÉE) : « Erosion Lvl 1 » → « Érosion niv. 1 » — jamais
+  « Niv. 1 » (attesté ×8 : Erosion, Medic, Blaster, Suppression).
+- **Abréviations moteur conservées dans les lignes de stats** : « Lasts 2 RNDS » → « Dure
+  2 RNDS » — ne pas développer en « tours » dans une ligne d'effet abrégée (règle « 16 DÉG »,
+  §2.4). Le texte narratif complet, lui, dit « tours ».
+- **Déroulé d'effet : « puis » et non « et »** : « Does -75 IP, with ongoing -25 IP » →
+  « Inflige -75 PI, puis -25 PI continus » (l'effet initial PRÉCÈDE le continu).
+- **Stat « Movement » → « Déplacement »**, sans préposition : « +2 Movement » → « +2
+  Déplacement » — jamais « +2 en Mouvement ».
+- **Libellés d'action des programmes ESP : l'infinitif verbal** : « Execute Assassin ESP » →
+  « Exécuter l'ESP Assassin » — jamais le nom nu « ESP Assassin ».
+- **Pas de parenthèse « (ESP) »** : « Creates an Assassin Expert System Program. » →
+  « Crée un programme système expert Assassin. » (l'abréviation vit dans le terme ESP
+  employé seul, pas rappelée entre parenthèses).
+- **« programme d'attaque »** et non « programme offensif » (attaque = le type canon du
+  programme de matrice).
+- **Datajack → « Prise de données »** en fiche d'objet (le lore garde « datajack » en
+  dialogue — §3 : le terme générique discussion).
+- **Aimed Throw → « Lancer visé »** (jamais « Lancer ajusté »).
+- **Heal Wound I/II → « Guérison I/II »** — concision d'écran, pas « Guérison de blessure » ;
+  le verbe des descriptions de la famille : « Guérit » (pas « Soigne »).
+- **« Soigne X de N PI »** (verbe + bénéficiaire + quantité) : « Soigne vous-même ou une
+  cible alliée de 60 PI. » — pas « Rend 60 PI à X ».
+- **Voix passive des fiches mécaniques** : « Accuracy is increased by 15%. » → « La précision
+  est augmentée de 15 %. » (le registre des fiches = constat mécanique, pas d'action vive —
+  l'inverse de la maxime §0 qui règne en dialogues).
+- **« Le pouvoir du Tueur de dragons »**, pas « La puissance » (pouvoir = surnom du sort,
+  pas une mesure).
+- **Rythme complet, article compris** : « One blade. Single target. » → « Une lame. Une
+  cible unique. » — ne pas écorner la phrase pour deux caractères (maxime §0).
+
 ## 3. Glossaire EN → FR : règles figées
 
 ### RÈGLES FIGÉES v90/v93 (harmonisation SR6 des bonus compagnons, 09/12/2026)
@@ -909,3 +946,120 @@ Faux termes issus du découpage statistique (mots courants, fragments de phrase,
   livres = « griller » (« risquer de griller ses petits camarades », Anarchy ;
   « en griller d'autres temporairement »). Rendu à venir : « je suis grillé »,
   « ça va nous griller », pas de « chaleur » métaphorique.
+
+- **"Everything screams money" → « respire l'argent »** (synopsis Bloodline,
+  14/12) : « crie argent » = calque de l'anglais ; le français dit
+  « respirer » pour ce qu'un lieu dégage (« elle respire le changement »,
+  Seattle Cité d'Émeraude — corpus attesté). Registre : narration descriptive
+  de scène. LEÇON D'INTERPRÉTATION : un synopsis de mission = PO-EDIT
+  d'emblée (SceneDef:scene_synopsis au PO), aucune hésitation à avoir.
+
+- **High Threat Response — HARMONISATION COMPLÈTE (14/12, 2e passe)** : deux
+  msgstr résiduels « équipe High Threat Response » (alerte Amsel + alarme
+  Knight Errant) corrigés vers « équipe d'intervention ». Bilan PO :
+  10 msgstr disent « équipe d'intervention », 0 résidu anglais. LEÇON :
+  quand un terme canon est adopté, la passe d'HARMONISATION doit balayer
+  les msgstr AUSSI (pas seulement les msgid) — le résidu vivait dans des
+  variantes de formulation que le fix initial n'avait pas touchées.
+
+- **HUD « High Threat Response Team Arrival: N turns » → « Arrivée de
+  l'équipe d'intervention : N tours »** (TABLE-FIX, 14/12) : chaîne de
+  scène srt (a2_aztechnologyraid_s2/s3), NON-PO, composée au vol
+  (préfixe "Arrival: " + compteur + " turns") ; le puits voit la ligne
+  composée et le plugin = match EXACT (TryGetValue + repli casse) ->
+  26 clés posées (N=1..25 + singulier "1 turn"). LEÇON : les compteurs
+  dynamiques = une clé par valeur ; inspecter le srt pour la plage.
+
+- **LEÇON D'ARCHITECTURE (14/12, synopsis Bloodline)** : le scene_synopsis
+  existe AU PO (msgid SceneDef:scene_synopsis) MAIS s'affiche par le chemin
+  srt f4 blob → hook setupLoadScreenData → TABLE. Un msgid PO présent ne
+  prouve pas le chemin d'affichage ! Pour les écrans de chargement :
+  corriger le PO (la source) ET poser la clé table (l'affichage), avec les
+  \\n LITTÉRAUX et l'entrée monoligne, format des écrans existants (cf.
+  « The Kreuzbasar… »). Double étage par nature.
+
+- **Noms de nœuds matriciels (TABLE-FIX, 14/12)** : les labels de la matrice
+  vivent dans le .srm (données de carte), PAS au PO -> table via le puits.
+  Style : les interactions = verbes (« Hack Node -> Pirater le nœud »),
+  les noms = « Commande de X » / « Nœud de commande de X » / « Caméra de
+  sécurité ». Posés : Secure Door Control, Elevator Control, Main Floor
+  Door Control Node, Camera Control Node, Security Camera (5, aztech raid).
+  MÉTHODE : inventaire du srm par regex de suffixes (Control|Node|Terminal|
+  Camera|Alarm) + croisement table -> les manquants d'un coup, pas un par
+  capture.
+
+- **Piège de la sous-chaîne (14/12, Secure Door Controls)** : le srm de
+  a2_aztechnologyraid_s2 porte le PLURIEL « Secure Door Controls » — le
+  singulier posé d'abord ne matchait pas (le grep initial avait matché la
+  sous-chaîne du pluriel). Les DEUX formes vivent dans le jeu (pluriel :
+  raid aztech ; singulier : endgame + bonus Blitz). LEÇON : vérifier la clé
+  avec un ancrage de FIN (regex ou grep -oE "…s?"), jamais une sous-chaîne
+  nue ; une clé par forme réellement présente dans les données.
+- **Attack Program → « Programme d'attaque »** (14/12) : programme de deck
+  MOTEUR, non-PO, non-srm = chaîne composée au vol ; clé exacte posée, le
+  puits l'attrape au dernier instant (doctrine typologie « programmes
+  moteur »). Pas de collision avec « Attack → Attaque » (clé exacte).
+
+- **Famille « Secure Door » (14/12, 3e passe)** : l'inventaire final — forme
+  nue + numérotées 1-5 + « Controls » singulier/pluriel = SIX clés, toutes
+  posées. La matrice de ta session affichait : HTRB ✓ (« Arrivée de
+  l'équipe d'intervention : 12 tours »), caméras ✓ (« Caméra de sécurité
+  N »), portes → désormais « Porte sécurisée N ». MORALE DE LA MÉTHODE :
+  un nom capturé = inventaire la FAMILLE (regex préfixe + suffixes s? +
+  [0-9]) dans TOUS les srm avant la pose — les variantes numérotées ne se
+  devinent pas, elles se comptent.
+
+- **« No Wound to Heal » → « Aucune blessure à soigner »** (TABLE-FIX,
+  14/12) : la clé d'époque « No wound to heal » existait mais la casse
+  du jeu (Title Case) ne matchait pas — Fold() du plugin ne plie que
+  l'apostrophe courbe, PAS la casse. Clé exacte posée. CHANTIER PLUGIN
+  (candidat) : repli insensible à la casse APRÈS l'échec du match exact
+  (jamais avant — les clés casse-alternatives de la doctrine doivent
+  garder la priorité du match exact). Gains : toutes les victimes de
+  casse d'un coup. Risque : collision arbitraire si deux clés ne
+  diffèrent QUE par la casse avec des valeurs différentes.
+
+- **Lab Blast Door → « Porte blindée du laboratoire »** (TABLE-FIX, 14/12) :
+  étiquette de porte .srm (×2, non-PO, la forme exacte SANS variante —
+  l'inventaire famille n'a trouvé que cette écriture). « blast door » =
+  « porte blindée » (corpus : « ouvrirait une porte blindée rien qu'à la
+  tchatche », Anarchy ; « derrière cette porte blindée », Free Seattle),
+  pas « porte anti-souffle » ni calque.
+
+- **TEMPS NOMINAUX OBSERVÉS (14/12, pour calibration)** : TABLE-FIX simple
+  avec inventaire famille + corpus ≈ 3 min (7 appels) ; PO-EDIT simple ≈
+  2 min ; DEPLOY complet (crible + compile + pont + journal) ≈ 4 min ;
+  l'audit campagne (1241 retraits) ≈ 15 min. Les dépassements = presque
+  toujours des commandes mixtes, pas du travail réel.
+
+- **OUTIL_tablefix.sh (14/12)** : diagnostic TABLE-FIX une-commande
+  (étape 0 miroir PO + famille + doublons). Cible < 1 min par TABLE-FIX
+  simple, tenue dès la première utilisation réelle. Les formes sans
+  espace (ex. « SecureDoor1 ») = identifiants internes de props, jamais
+  affichés : pas de clés.
+
+- **ESP (14/12)** : « Execute Attacker ESP → Exécuter l'ESP Attaquant »,
+  « Creates an Attacker Expert System Program. → Crée un programme de
+  système expert d'attaque. » Chaînes moteur de matrice (non-PO, non-srm).
+  Convention confirmée par PO + corpus : ESP reste ESP (compétence ESP de
+  Blitz, Control ESP, ESP Boost inchangé) ; l'expansion = « système
+  expert » (attesté Anarchy). « Renraku Kraftwerk-1 » = nom de deck
+  produit (0 attestation corpus, marque Renraku) : PROPRE NON TRADUIT,
+  volontairement sans clé.
+
+- **Objets de rue (TABLE-FIX, 14/12)** : Gram/Jazz = drogues de rue, noms
+  PROPRES conservés (précédent PO : « Formule médicamenteuse (Jazz) »
+  garde Jazz) — seules leurs DESCRIPTIONS se traduisent. Medkit avancé =
+  « Trousse de soins avancée » + description posée. CONVENTIONS : Quickness
+  = « Rapidité » (le PO lui-même : « {{CC}}Rapidité : » pour le skillcheck),
+  Movement = « Déplacement » (corpus 30 Nuits), RNDS = tours, AP = PA.
+
+- **« -24 HP TO CAST » → « -24 PV POUR LANCER »** (TABLE-FIX, 14/12) : la
+  ligne de coût des sorts (composée, nombre dynamique). VÉRIFICATION
+  ANTI-RÉGRESSION DEMANDÉE PAR DANIEL : la table n'a JAMAIS eu de clé
+  TO CAST (0 dans la table, 0 dans les littéraux d'époque — la chasse
+  d'alors visait menus/story, pas ces tooltips) : PAS une régression,
+  un jamais-traduit. Plage posée : -6 à -48 PV (pas de 6), la mécanique
+  des compteurs ; un coût hors plage se capturera à la prochaine
+  relecture. PV = convention du jeu (« PV 0 » visible dans le même
+  tooltip).

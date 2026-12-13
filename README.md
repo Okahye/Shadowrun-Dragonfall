@@ -69,6 +69,10 @@ Bonnes runs dans les ombres.
 
 ## Journal des versions
 
+- **v127** : l'ensemble des catalogues de traduction (campagne, Berlin,
+  DMS, Seattle) est réintroduit et consolidé dans le plugin ; le script
+  d'overlay est entièrement reformaté (v1.0.0) ; Berlin est livré avec
+  son `.mo` harmonisé et trié.
 - **v126** : lexique aligné sur le canon SR6 français (équipements, matrice,
   idiomes), harmonisation complète table/PO (1 241 doublons retirés),
   restauration des 38 écranments de progression d'équipage, BepInEx 5.4.23.6.

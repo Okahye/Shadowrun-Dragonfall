@@ -108,7 +108,6 @@ Glory Persona	Persona de Glory
 Blitz Persona	Persona de Blitz
 In the Open	Sans couverture
 # --- Programmes matriciels (contenu moteur, canon CI/PI, suite 208) ---
-Erodes integrity points of IC. Does -75 IP, with ongoing -25 IP for 2 RNDS.	Érode les points d'intégrité des CI. Inflige -75 PI, puis -25 PI continus pendant 2 tours.
 # --- Nœuds matriciels (suite 209) ---
 Datastore	Banque de données
 Spawn Node	Nœud d'apparition
@@ -130,15 +129,7 @@ No wound to heal	Aucune blessure à soigner
 Aim	Visée
 # --- TOUTES LES DESCRIPTIONS DE CAPACITÉS (famille UIRep:description, suite 225) ---
 # --- Capacités moteur absentes du PO (suite 225) ---
-Haste I	Célérité I
-Haste II	Célérité II
-Haste III	Célérité III
-Single Throw	Lancer simple
-Increases the target's to hit chance by 12%, does not stack, nor affect AOE abilities. Lasts 2 RNDS.	Augmente les chances de toucher de la cible de 12 %, ne se cumule pas et n'affecte pas les abilités de zone. Dure 2 RNDS.
 # --- Modes de lancer, tooltips moteur (suite 226) ---
-Aimed Throw	Lancer visé
-One blade. Single target.	Une lame. Une cible unique.
-Accuracy is increased by 15%.	La précision est augmentée de 15 %.
 # --- Ordres d'action IA + stats cartes (contenu moteur, suite 226) ---
 Move + Attack	Déplacer + Attaquer
 Attack + Move	Attaquer + Déplacer
@@ -149,9 +140,6 @@ Exit	Sortie
 Confirm	Confirmer
 Cancel	Annuler
 # --- Buffs moteur à rangs (suite 228) ---
-Aim I	Visée I
-Aim II	Visée II
-Aim III	Visée III
 # --- Menu pause (suite 231) ---
 Save Game	Sauvegarder la partie
 Game Difficulty:	Difficulté du jeu :
@@ -166,36 +154,17 @@ Mark Target 2	Marquer la cible 2
 Mark Target 3	Marquer la cible 3
 Marks enemy, causing them to become easier to hit.	Marque l'ennemi, le rendant plus facile à toucher.
 # --- Programmes decker : niveaux (suite 232) ---
-Erosion Lvl 1	Érosion niv. 1
-Erosion Lvl 2	Érosion niv. 2
-Erosion Lvl 3	Érosion niv. 3
 # --- ESP matrice (contenu moteur, suite 232) ---
 Assassin Program.	Programme Assassin.
 # --- ESP + modes d'attaque matrice (contenu moteur, suite 233) ---
-Assassinate	Assassinat
-A powerful attack program directed at one target for 150 IP DMG.	Un programme d'attaque puissant dirigé contre une cible unique pour 150 PI de dégâts.
 Basic Matrix Attack	Attaque matricielle basique
 # --- Abilité de deck ESP (contenu moteur, suite 234) ---
-Execute Assassin ESP	Exécuter l'ESP Assassin
-Creates an Assassin Expert System Program.	Crée un programme système expert Assassin.
 # --- Programmes du deck : Medic/Suppression/Blaster (contenu moteur, suite 234) ---
-Medic Lvl 1	Médic niv. 1
-Medic Lvl 2	Médic niv. 2
-Medic Lvl 3	Médic niv. 3
-Suppression Lvl 1	Suppression niv. 1
 Suppression Lvl 2	Suppression niv. 2
 Suppression Lvl 3	Suppression niv. 3
-Blaster Lvl 1	Blaster niv. 1
-Blaster Lvl 2	Blaster niv. 2
-Blaster Lvl 3	Blaster niv. 3
-Heals yourself or a friendly target for 60 IP.	Soigne vous-même ou une cible alliée de 60 PI.
-Reduces alarm state by 4.	Réduit l'état d'alarme de 4.
 An area-effect matrix attack that deals -75 IP DMG to IC and deckers.	Une attaque matricielle de zone qui inflige -75 PI aux CI et aux deckers.
 # --- Sorts de base du grimoire (contenu moteur, suite 234) ---
-Heal Wound I	Guérison I
-Heal Wound II	Guérison II
 Heal Wound III	Guérison III
-Heals all of the damage from the most recent attack. Shares a cooldown with other Heal Wound spells.	Guérit tous les dégâts de l'attaque la plus récente. Partage un temps de recharge avec les autres sorts Guérison.
 # --- Clés composées/variantes révélées par la chasse 18 (suite 235) ---
 Game Difficulty: Normal	Difficulté du jeu : Normale
 Game Difficulty: Easy	Difficulté du jeu : Facile
@@ -217,8 +186,6 @@ Extra Blood	Sang supplémentaire
 POST PROCESS	POST-TRAITEMENT
 EXTRA BLOOD	SANG SUPPLÉMENTAIRE
 # --- Tooltips sorts/objets (canon PO : AP->PA, RNDS->tours, DMG->DEG) ---
-Increases the friendly target's AP by 1 for 2 RNDS.	Augmente les PA de la cible alliée de 1 pendant 2 tours.
-The power of the Dragonslayer aids all friends within a three-tile range, with Incoming DMG reduced by 3. Lasts 3 RNDS.	Le pouvoir du Tueur de dragons aide tous les alliés dans un rayon de trois cases : DÉG subis réduits de 3. Dure 3 tours.
 # --- Indicateurs de couverture (visée, matrice et combat) ---
 MED COVER	COUVERTURE MOYENNE
 INTERVENING	INTERPOSITION
@@ -509,7 +476,6 @@ Install Cyberware?	Installer le cyberware ?
 If you equip this item, you will no longer meet the prerequisites of the following items, which will be unequipped.	Si vous équipez cet objet, vous ne remplirez plus les prérequis des objets suivants, qui seront déséquipés.
 Items Will Be Unequipped	Des objets seront déséquipés
 Spells Unequipped	Sorts déséquipés
-Datajack	Prise de données
 Cyberdecks	Cyberdecks
 Decks	Decks
 Programs	Programmes
@@ -977,3 +943,62 @@ Your current global difficulty setting is NORMAL.\n\nNORMAL difficulty provides 
 Your current global difficulty setting is HARD.\n\nNORMAL difficulty provides a balanced combat experience and is suitable for most new players. We recommend HARD difficulty for turn-based combat veterans looking for a tactical challenge.\n\nNote: This difficulty setting applies to all Dragonfall and user-created content that you play. You can change your difficulty setting below, or at any time from the Main Menu.	Votre niveau de difficulté global actuel est DIFFICILE.\n\nLa difficulté NORMALE offre une expérience de combat équilibrée et convient à la plupart des nouveaux joueurs. Nous recommandons la difficulté DIFFICILE aux vétérans du combat au tour par tour en quête d'un défi tactique.\n\nNote : ce paramètre de difficulté s'applique à Dragonfall comme aux contenus créés par les joueurs. Vous pouvez changer de difficulté ci-dessous, ou à tout moment depuis le menu principal.
 Your current global difficulty setting is VERY HARD.\n\nNORMAL difficulty provides a balanced combat experience and is suitable for most new players. We recommend HARD difficulty for turn-based combat veterans looking for a tactical challenge.\n\nNote: This difficulty setting applies to all Dragonfall and user-created content that you play. You can change your difficulty setting below, or at any time from the Main Menu.	Votre niveau de difficulté global actuel est TRÈS DIFFICILE.\n\nLa difficulté NORMALE offre une expérience de combat équilibrée et convient à la plupart des nouveaux joueurs. Nous recommandons la difficulté DIFFICILE aux vétérans du combat au tour par tour en quête d'un défi tactique.\n\nNote : ce paramètre de difficulté s'applique à Dragonfall comme aux contenus créés par les joueurs. Vous pouvez changer de difficulté ci-dessous, ou à tout moment depuis le menu principal.
 Weapon Specialist	Spécialiste en armes
+High Threat Response Team Arrival: 1 turns	Arrivée de l'équipe d'intervention : 1 tours
+High Threat Response Team Arrival: 1 turn	Arrivée de l'équipe d'intervention : 1 tour
+High Threat Response Team Arrival: 2 turns	Arrivée de l'équipe d'intervention : 2 tours
+High Threat Response Team Arrival: 3 turns	Arrivée de l'équipe d'intervention : 3 tours
+High Threat Response Team Arrival: 4 turns	Arrivée de l'équipe d'intervention : 4 tours
+High Threat Response Team Arrival: 5 turns	Arrivée de l'équipe d'intervention : 5 tours
+High Threat Response Team Arrival: 6 turns	Arrivée de l'équipe d'intervention : 6 tours
+High Threat Response Team Arrival: 7 turns	Arrivée de l'équipe d'intervention : 7 tours
+High Threat Response Team Arrival: 8 turns	Arrivée de l'équipe d'intervention : 8 tours
+High Threat Response Team Arrival: 9 turns	Arrivée de l'équipe d'intervention : 9 tours
+High Threat Response Team Arrival: 10 turns	Arrivée de l'équipe d'intervention : 10 tours
+High Threat Response Team Arrival: 11 turns	Arrivée de l'équipe d'intervention : 11 tours
+High Threat Response Team Arrival: 12 turns	Arrivée de l'équipe d'intervention : 12 tours
+High Threat Response Team Arrival: 13 turns	Arrivée de l'équipe d'intervention : 13 tours
+High Threat Response Team Arrival: 14 turns	Arrivée de l'équipe d'intervention : 14 tours
+High Threat Response Team Arrival: 15 turns	Arrivée de l'équipe d'intervention : 15 tours
+High Threat Response Team Arrival: 16 turns	Arrivée de l'équipe d'intervention : 16 tours
+High Threat Response Team Arrival: 17 turns	Arrivée de l'équipe d'intervention : 17 tours
+High Threat Response Team Arrival: 18 turns	Arrivée de l'équipe d'intervention : 18 tours
+High Threat Response Team Arrival: 19 turns	Arrivée de l'équipe d'intervention : 19 tours
+High Threat Response Team Arrival: 20 turns	Arrivée de l'équipe d'intervention : 20 tours
+High Threat Response Team Arrival: 21 turns	Arrivée de l'équipe d'intervention : 21 tours
+High Threat Response Team Arrival: 22 turns	Arrivée de l'équipe d'intervention : 22 tours
+High Threat Response Team Arrival: 23 turns	Arrivée de l'équipe d'intervention : 23 tours
+High Threat Response Team Arrival: 24 turns	Arrivée de l'équipe d'intervention : 24 tours
+High Threat Response Team Arrival: 25 turns	Arrivée de l'équipe d'intervention : 25 tours
+The glittering halls of the Aztechnology facility stand in sharp contrast to the megacorp’s unsavory reputation. Everything in here screams “money,” from the mirror-polish on the floors to the obsidian inlays in the walls.\n\nThe generators - and the Bloodline project - lie somewhere beneath your feet.	Les salles scintillantes de l'installation d'Aztechnology tranchent violemment avec la réputation peu recommandable de la mégacorp. Tout ici respire l'argent, des sols polis comme des miroirs aux incrustations d'obsidienne des murs.\n\nLes générateurs - et le projet Bloodline - se trouvent quelque part sous vos pieds.
+Secure Door Control	Commande de porte sécurisée
+Elevator Control	Commande d'ascenseur
+Main Floor Door Control Node	Nœud de commande des portes du hall principal
+Camera Control Node	Nœud de commande des caméras
+Attack Program	Programme d'attaque
+Secure Door Controls	Commandes de porte sécurisée
+Secure Door	Porte sécurisée
+Secure Door 1	Porte sécurisée 1
+Secure Door 2	Porte sécurisée 2
+Secure Door 3	Porte sécurisée 3
+Secure Door 4	Porte sécurisée 4
+Secure Door 5	Porte sécurisée 5
+No Wound to Heal	Aucune blessure à soigner
+Lab Blast Door	Porte blindée du laboratoire
+Haste 1	Célérité 1
+Haste 2	Célérité 2
+Haste 3	Célérité 3
+Haste 4	Célérité 4
+Increases the friendly target's AP by 1 for 5 RNDS.	Augmente les PA de la cible alliée de 1 pendant 5 tours.
+Haste 5	Célérité 5
+Increases the friendly target's AP by 1 for 6 RNDS.	Augmente les PA de la cible alliée de 1 pendant 6 tours.
+Combat stim that increases Quickness +2 and AP +1 for 5 RNDS.	Stimulant de combat qui augmente la Rapidité de +2 et les PA de +1 pendant 5 tours.
+-6 HP TO CAST	-6 PV POUR LANCER
+-12 HP TO CAST	-12 PV POUR LANCER
+-18 HP TO CAST	-18 PV POUR LANCER
+-24 HP TO CAST	-24 PV POUR LANCER
+-30 HP TO CAST	-30 PV POUR LANCER
+-36 HP TO CAST	-36 PV POUR LANCER
+-42 HP TO CAST	-42 PV POUR LANCER
+-48 HP TO CAST	-48 PV POUR LANCER
+HawK-EyE persona	Persona de HawK-EyE
+HawK-EyE Persona	Persona de HawK-EyE
