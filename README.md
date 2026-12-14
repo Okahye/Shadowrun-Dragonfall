@@ -69,6 +69,7 @@ Bonnes runs dans les ombres.
 
 ## Changelog
 
+- **14/12/2026 — v128** : corrections de la session — boîte aux lettres morte (dead drop), tireur d'élite partout (sniper), recharge (cooldown), perce-blindage (armor piercing), chaman, boutons et rôles des écrans d'avancement (Confirm All, Weapons Specialist, Gained at LV), passe de style complète du dialogue Bannik/Dr. X au Weinkeller ; glossaire enrichi des conventions de la session.
 - **13/12/2026 — v127** : l'ensemble des catalogues de traduction (campagne,
   Berlin, DMS, Seattle) est réintroduit et consolidé dans le plugin ;
   refonte complète et validée de bout en bout de l'overlay (v1.0.0) ;

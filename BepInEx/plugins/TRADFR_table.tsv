@@ -192,7 +192,7 @@ INTERVENING	INTERPOSITION
 # --- FERMETURE DOCTRINE 11 : les 3 textes du story.story.bytes passent par le puits
 # (verdict log 13/12 : UILabel.set_text <- NewGameScreen / SceneLoader).
 # Story + manifeste pourront repasser vanilles.
-The Kreuzbasar. Insulated from the rest of Berlin, an island of hope in a swamp of crime, chaos and misery. Your home, and the former home of Monika Schäfer.\nIts uneven streets and familiar faces are a welcome sight.	Le Kreuzbasar. À l'abri du reste de Berlin, un îlot d'espoir dans un marécage de crime, de chaos et de misère. Chez vous, et l'ancienne demeure de Monika Schäfer.\n\nSes rues inégales et ses visages familiers sont un plaisir pour les yeux.
+The Kreuzbasar. Insulated from the rest of Berlin, an island of hope in a swamp of crime, chaos and misery. Your home, and the former home of Monika Schäfer.\n\nIts uneven streets and familiar faces are a welcome sight.	Le Kreuzbasar. Isolé du reste de Berlin, une île d'espoir dans un marais de crime, de chaos et de misère. Votre maison, et l'ancienne maison de Monika Schäfer.\n\nSes rues inégales et ses visages familiers sont un plaisir à revoir.
 You squeeze through the narrow gap beneath the floor panels and climb down into a large space beneath the lab complex. Darkness surrounds you, and the air smells moldy and stale.\nAs your eyes slowly adjust to the light, you can make out the dim planes of cobweb-covered walls and scattered construction equipment. Judging by the dust and disrepair, this place appears to have been abandoned long ago.\nMeanwhile, somewhere else beneath the Harfeld Manor, Paul Amsel's killer is preparing to wake a dragon and unleash it on an unsuspecting Berlin.	Vous vous glissez dans l'étroit espace sous les panneaux du sol et descendez dans une vaste salle sous le complexe du laboratoire. L'obscurité vous enveloppe, et l'air sent le moisi et le renfermé.\n\nAlors que vos yeux s'habituent peu à peu à la pénombre, vous distinguez les parois couvertes de toiles d'araignée et les équipements de construction éparpillés. À en juger par la poussière et l'état de délabrement, cet endroit semble abandonné depuis longtemps.\n\nPendant ce temps, quelque part sous le manoir des Harfeld, Dr. Adrian Vauclair s'apprête à réveiller un dragon et à le lâcher sur un Berlin qui ne s'y attend pas.
 # --- Ecran de selection de difficulte (boutons, signalement 13/12 nuit) ---
 EASY	FACILE
@@ -969,7 +969,7 @@ High Threat Response Team Arrival: 22 turns	Arrivée de l'équipe d'intervention
 High Threat Response Team Arrival: 23 turns	Arrivée de l'équipe d'intervention : 23 tours
 High Threat Response Team Arrival: 24 turns	Arrivée de l'équipe d'intervention : 24 tours
 High Threat Response Team Arrival: 25 turns	Arrivée de l'équipe d'intervention : 25 tours
-The glittering halls of the Aztechnology facility stand in sharp contrast to the megacorp’s unsavory reputation. Everything in here screams “money,” from the mirror-polish on the floors to the obsidian inlays in the walls.\n\nThe generators - and the Bloodline project - lie somewhere beneath your feet.	Les salles scintillantes de l'installation d'Aztechnology tranchent violemment avec la réputation peu recommandable de la mégacorp. Tout ici respire l'argent, des sols polis comme des miroirs aux incrustations d'obsidienne des murs.\n\nLes générateurs - et le projet Bloodline - se trouvent quelque part sous vos pieds.
+The glittering halls of the Aztechnology facility stand in sharp contrast to the megacorp's unsavory reputation. Everything in here screams “money,” from the mirror-polish on the floors to the obsidian inlays in the walls.\n\nThe generators - and the Bloodline project - lie somewhere beneath your feet.	Les salles scintillantes de l'installation d'Aztechnology tranchent violemment avec la réputation peu recommandable de la mégacorp. Tout ici respire l'argent, des sols polis comme des miroirs aux incrustations d'obsidienne des murs.\n\nLes générateurs - et le projet Bloodline - se trouvent quelque part sous vos pieds.
 Secure Door Control	Commande de porte sécurisée
 Elevator Control	Commande d'ascenseur
 Main Floor Door Control Node	Nœud de commande des portes du hall principal
@@ -1002,3 +1002,63 @@ Combat stim that increases Quickness +2 and AP +1 for 5 RNDS.	Stimulant de comba
 -48 HP TO CAST	-48 PV POUR LANCER
 HawK-EyE persona	Persona de HawK-EyE
 HawK-EyE Persona	Persona de HawK-EyE
+# --- aztechnologyraid s3 : portes des cellules (TABLE-FIX, 13/12/2026) ---
+West Cell Door	Porte de la cellule ouest
+North Cell Door	Porte de la cellule nord
+East Cell Door	Porte de la cellule est
+# --- Matrice Bloodline (a2_aztechnologyraid_s3) : inventaire complet du srm (TABLE-FIX, 13/12/2026) ---
+West Cell Door Control	Commande de la porte de la cellule ouest
+North Cell Door Control	Commande de la porte de la cellule nord
+East Cell Door Control	Commande de la porte de la cellule est
+Bloodline Terminal Access Node	Nœud d'accès au terminal
+Security Access Door	Porte d'accès sécurisée
+Security Access  Door	Porte d'accès sécurisée
+Security Access Door Controls	Commandes de porte d'accès sécurisée
+Blast Door Control Node	Nœud de commande de la porte blindée
+Biometric Scanner	Scanner biométrique
+# --- HUD Bloodline : compte à rebours de surcharge des générateurs (TABLE-FIX composite, 13/12/2026) ---
+Generator Overload in 1 turns	Court-circuit du générateur dans 1 tour
+Generator Overload in 1 turn	Court-circuit du générateur dans 1 tour
+Generator Overload in 2 turns	Court-circuit du générateur dans 2 tours
+Generator Overload in 3 turns	Court-circuit du générateur dans 3 tours
+Generator Overload in 4 turns	Court-circuit du générateur dans 4 tours
+Generator Overload in 5 turns	Court-circuit du générateur dans 5 tours
+Generator Overload in 6 turns	Court-circuit du générateur dans 6 tours
+Generator Overload in 7 turns	Court-circuit du générateur dans 7 tours
+Generator Overload in 8 turns	Court-circuit du générateur dans 8 tours
+Generator Overload in 9 turns	Court-circuit du générateur dans 9 tours
+Generator Overload in 10 turns	Court-circuit du générateur dans 10 tours
+# --- Écran de fin de mission Bloodline (srt s3 hors PO, TABLE-FIX, 13/12/2026) ---
+Memories of the explosion that toppled the Aztechnology facility keep you company on your ride back to the Kreuzbasar. You barely managed to outrun the blast. Now the facility lies buried under thousands of kilograms of twisted rebar and reinforced concrete, no doubt a considerable blow to Aztechnology's activities here in Berlin.\n\nMission successful. It's time to get paid.	Le souvenir de l'explosion qui a abattu l'installation Aztechnology vous tient compagnie pendant votre trajet de retour vers le Kreuzbasar. Vous avez tout juste réussi à échapper au souffle de la déflagration. L'installation repose désormais sous des milliers de kilogrammes d'armatures tordues et de béton armé, un coup dur pour les activités d'Aztechnology ici à Berlin, à n'en pas douter.\n\nMission réussie. C'est l'heure d'encaisser votre paie.
+Mission successful. It's time to get paid.	Mission réussie. C'est l'heure d'encaisser votre paie.
+Cafe Cezve	Café Cezve
+# --- Écrans de chargement du Kreuzbasar (variable d histoire Global_HavenLoadingScreen, TABLE-FIX, 13/12/2026) ---
+# --- AG Chemie : narrations de fin + interacteurs manquants (TABLE-FIX, 13/12/2026) ---
+The U-Bahn feels especially cramped on your ride back to the Kreuzbasar. In your mind's eye, you can still see the carnage that you left behind at the AG Chemie building. Memories replay themselves over and over in your mind - fleeting visions of a hulking thing made of muscle and chrome.\n\nYou put them aside. Shelve them for later. The job is over; it's time to collect your pay.	Le U-Bahn semble particulièrement exigu pendant votre trajet de retour vers le Kreuzbasar. Dans votre esprit, vous revoyez encore le carnage que vous avez laissé derrière vous à l'immeuble d'AG Chemie. Les souvenirs se rejouent en boucle : visions fugaces d'une chose massive faite de muscles et de chrome.\n\nVous les mettez de côté. Vous les rangerez pour plus tard. Le boulot est fini ; c'est l'heure d'encaisser.
+Door Console	Console de porte
+Security Desk	Poste de sécurité
+Control Console	Console de contrôle
+Spirit Toxic	Esprit toxique
+Spirit Air	Esprit de l'air
+Executive Nameplate	Plaque nominative
+# --- Menu système : composites à valeur française (Game Difficulty, TABLE-FIX, 13/12/2026) ---
+Game Difficulty: Normale	Difficulté du jeu : Normale
+Game Difficulty: Facile	Difficulté du jeu : Facile
+Game Difficulty: Difficile	Difficulté du jeu : Difficile
+Game Difficulty: Très difficile	Difficulté du jeu : Très difficile
+# --- Verbe d interaction nu : porte AG Chemie (14/12/2026) ---
+Open	Ouvrir
+Sign	Pancarte
+# --- Menu d avancement : boutons nus (14/12/2026) ---
+Confirm All	 Confirmer
+Clear All	 Effacer
+Gained at LV5	Acquis au NV5
+Gained at LV6	Acquis au NV6
+Gained at LV7	Acquis au NV7
+Weapons Specialist	Spécialiste en armes
+Combat Medic	Médecin de combat
+Anarchist Shaman	Chaman anarchiste
+# --- Le calque cuit dans les données du pack (français gravé -> corrigé via la table, chaud) ---
+Eiger gagne un fusil de ranger SM-3 customisé. DMG : 20, CAP : 6, Armor Piercing : 2.	Eiger gagne un fusil de ranger SM-3 customisé. DMG : 20, CAP : 6, Perce-blindage : 2.
+Spécialiste Sniper II	Spécialiste tireur d'élite II
+Eiger gagne une capacité avec le fusil sniper. Déclenche un tir à sabot-détaché. HTI (High Target Interdiction) qui ignore l'armure complètement. Coût : 2 AP. Cooldown : 5.	Eiger gagne une capacité avec le fusil de précision. Déclenche un tir à sabot-détaché. HTI (Interdiction de cible prioritaire) qui ignore l'armure complètement. Coût : 2 PA. Recharge : 5.
