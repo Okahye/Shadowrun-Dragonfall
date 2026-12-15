@@ -473,9 +473,9 @@ Cyberware causes Essence loss. This affects the Magic rating of your character, 
 You cannot have less than 1 essence.	Vous ne pouvez pas avoir moins de 1 d'Essence.
 Essence After Operation:	Essence après l'opération :
 Install Cyberware?	Installer le cyberware ?
-If you equip this item, you will no longer meet the prerequisites of the following items, which will be unequipped.	Si vous équipez cet objet, vous ne remplirez plus les prérequis des objets suivants, qui seront déséquipés.
-Items Will Be Unequipped	Des objets seront déséquipés
-Spells Unequipped	Sorts déséquipés
+If you equip this item, you will no longer meet the prerequisites of the following items, which will be unequipped.	Si vous équipez cet objet, vous ne remplirez plus les prérequis des objets suivants, qui seront déséquipé.
+Items Will Be Unequipped	Des objets seront déséquipé
+Spells Unequipped	Sorts déséquipé
 Cyberdecks	Cyberdecks
 Decks	Decks
 Programs	Programmes
@@ -1062,3 +1062,15 @@ Anarchist Shaman	Chaman anarchiste
 Eiger gagne un fusil de ranger SM-3 customisé. DMG : 20, CAP : 6, Armor Piercing : 2.	Eiger gagne un fusil de ranger SM-3 customisé. DMG : 20, CAP : 6, Perce-blindage : 2.
 Spécialiste Sniper II	Spécialiste tireur d'élite II
 Eiger gagne une capacité avec le fusil sniper. Déclenche un tir à sabot-détaché. HTI (High Target Interdiction) qui ignore l'armure complètement. Coût : 2 AP. Cooldown : 5.	Eiger gagne une capacité avec le fusil de précision. Déclenche un tir à sabot-détaché. HTI (Interdiction de cible prioritaire) qui ignore l'armure complètement. Coût : 2 PA. Recharge : 5.
+# --- Le catalogue moteur HBS revisé (Conservés -> Équipé, arbitrage Daniel 15/12) ---
+Conservés	Équipé
+Conservé	Équipé
+CONSERVÉS	ÉQUIPÉ
+CONSERVÉ	ÉQUIPÉ
+conservés	équipé
+conservé	équipé
+# --- Interacteur : la caisse/boîte en carton (signalement Daniel 15/12, canon PO : boîte en carton) ---
+Cardboard Box	Boîte en carton
+Cardbord Box	Boîte en carton
+cardboard box	Boîte en carton
+cardbord box	Boîte en carton
