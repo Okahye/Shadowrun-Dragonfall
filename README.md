@@ -69,7 +69,7 @@ Bonnes runs dans les ombres.
 
 ## Changelog
 
-- **15/12/2026 — v129** : session de nuit — le plugin passe en v1.0.1 avec le karma disponible affiché sur la fiche du personnage (« Karma disponible : N », harmonisé avec le badge du jeu) ; libellés d équipement revus (« CONSERVÉ » devient « ÉQUIPÉ » au magasin de programmes) ; interacteur « Boîte en carton » ajouté ; glossaire enrichi (le français HBS se révise à l affichage).
+- **15/12/2026 — v129** : session de nuit — le plugin passe en v1.0.1 avec le karma disponible affiché sur la fiche du personnage (« Karma disponible : N », harmonisé avec le badge du jeu) ; libellés d équipement revus (« CONSERVÉ » devient « ÉQUIPÉ » au magasin de programmes) ; interacteur « Boîte en carton » ajouté ; glossaire enrichi (le français HBS se révise à l affichage). **Suite de la nuit** : passe de style complète de l'interrogatoire de l'Ingénieur (34 corrections, calques décoiffés, Eiger tutoie à nouveau) ; debrief post-mission d'Eiger traduit en lots (les fils Winternight et Yuli, ~25 blocs) ; interacteurs des trois missions de confiance (chariot élévateur, drone coursier, barils, caisses) ; écrans de chargement de la mission de l'Ingénieur couverts (synopsis et retour au Kreuzbasar).
 - **14/12/2026 — v128** : corrections de la session — boîte aux lettres morte (dead drop), tireur d'élite partout (sniper), recharge (cooldown), perce-blindage (armor piercing), chaman, boutons et rôles des écrans d'avancement (Confirm All, Weapons Specialist, Gained at LV), passe de style complète du dialogue Bannik/Dr. X au Weinkeller ; glossaire enrichi des conventions de la session.
 - **13/12/2026 — v127** : l'ensemble des catalogues de traduction (campagne,
   Berlin, DMS, Seattle) est réintroduit et consolidé dans le plugin ;

@@ -1074,3 +1074,77 @@ Cardboard Box	Boîte en carton
 Cardbord Box	Boîte en carton
 cardboard box	Boîte en carton
 cardbord box	Boîte en carton
+# --- Interacteur mission ingénieur : l'entrepôt (signalement Daniel 15/12, style époque : Entrer dans X) ---
+Enter "Warehouse"	Entrer dans l'entrepôt
+Enter Warehouse	Entrer dans l'entrepôt
+enter "warehouse"	Entrer dans l'entrepôt
+enter warehouse	Entrer dans l'entrepôt
+Barrels	Barils
+barrels	barils
+Barrel	Baril
+barrel	baril
+Courier Drone	Drone coursier
+courier drone	drone coursier
+Courier Drones	Drones coursiers
+courier drones	drones coursiers
+# --- LA PASSE COMPLETE DE LA CARTE EIGER (bonus_trust_eiger_s1, mission ingenieur, signalements Daniel 15/12) : interacteurs extraits de la carte, canons PO ---
+Forklift	Chariot élévateur
+Corpse	Cadavre
+Door Panel	Boîtier de commande
+Escape Vehicle	Véhicule de fuite
+Exit	Sortie
+Ledger	Registre
+Motorcycle	Moto
+Propane Tank	Bonbonne de propane
+# --- LA PASSE DES SOEURS : Blitz (la banque) + Glory (la Feuerstelle), meme methode (maps/*.srm.bytes), signalement Daniel 15/12 ---
+Desk Drawers	Tiroirs du bureau
+Door Control Terminal	Terminal de contrôle de porte
+Firewall Terminal	Terminal pare-feu
+Hack Vault Door	Pirater la porte du coffre
+Little Black Box	Petit boîtier noir
+Server Terminal	Terminal serveur
+Enter Bank	Entrer dans la banque
+Clothes	Vêtements
+Large Book	Gros livre
+Loose Vent	Bouche d'aération desserrée
+Medicine Cabinet	Armoire à pharmacie
+Photo	Photo
+Refrigerator	Réfrigérateur
+Trid	Tridéo
+# --- OUTRO mission Eiger (scene brute, jamais extraite par l'époque, signalement Daniel 15/12) ---
+# --- Convo 523cb4ff : les lignes jamais extraites (le fallback EN vu par le puits, signalement Daniel 15/12) ---
+[She nods.]	[Elle hoche la tête.]
+[She shakes her head.]	[Elle secoue la tête.]
+[He nods.]	[Il hoche la tête.]
+[He shakes his head.]	[Il secoue la tête.]
+# PoC leçon workflow P.3/12 : la clé multiligne à \n littéraux (le parseur convertit) — le bloc exact que le puits voit
+{{GM}}She nods.{{/GM}}\nAgreed. I'm ready to go over it if you are.	{{GM}}Elle hoche la tête.{{/GM}}\nEntendu. Je suis prête à faire le point si tu l'es aussi.
+# Outro Eiger, forme monolithique (règle écrans de chargement : texte ENTIER, \n littéraux — les 3 clés-paragraphes ci-dessus étaient mortes, extraites)
+# --- LOT 1 convo 523cb4ff (le debrief Eiger) : blocs multilignes à \n, jeton $(l.name) en variantes ---
+Neither was I.\n{{GM}}She frowns.{{/GM}}\nA part of me is still having trouble believing it. But it'\''s true... Yuli wasn'\''t lying. I could see it in his eyes.\tMoi non plus.\n{{GM}}Elle fronce les sourcils.{{/GM}}\nUne partie de moi a encore du mal à y croire. Mais c'\''est vrai... Yuli ne mentait pas. Je le voyais dans ses yeux.
+{{GM}}Eiger welcomes you with a nod.{{/GM}}\n$(l.name). What can I do for you?\t{{GM}}Eiger vous accueille d'un signe de tête.{{/GM}}\n$(l.name). Qu'est-ce que je peux faire pour toi ?
+{{GM}}Eiger welcomes you with a nod.{{/GM}}\nHawK-EyE. What can I do for you?\t{{GM}}Eiger vous accueille d'un signe de tête.{{/GM}}\nHawK-EyE. Qu'est-ce que je peux faire pour toi ?
+No. There just isn't much reliable information out there.\nWhoever these guys are, they're very good at information control. None of my contacts could find anything but rumor and conjecture, and most of that is too crazy to even consider.\tNon. Il n'y a vraiment pas grand-chose de fiable.\nQui qu'ils soient, ils sont très doués pour le contrôle de l'information. Aucun de mes contacts n'a trouvé autre chose que des rumeurs et des conjectures, et la plupart sont trop folles pour être prises au sérieux.
+Completely insane. Stories about magical nukes and the end of the world. Fenris shamans. Ragnarok. That kind of thing.\n{{GM}}She shakes her head.{{/GM}}\nLike I said - nuts.\tComplètement délirant. Des histoires de bombes nucléaires magiques et de fin du monde. Des chamans de Fenris. Le Ragnarok. Ce genre de truc.\n{{GM}}Elle secoue la tête.{{/GM}}\nComme je disais : du grand n'importe quoi.
+{{GM}}She nods slowly.{{/GM}}\nYes, there are, and no, it doesn't. But this... this is just too far out for me to accept.\nIt's far more likely that they released these stories themselves to throw people off of whatever they're really doing.\t{{GM}}Elle hoche lentement la tête.{{/GM}}\nOui, il y en a. Et non, ça ne les rend pas réels pour autant. Mais ça... c'est trop gros pour que j'y croie.\nIl est bien plus probable qu'ils aient répandu ces histoires eux-mêmes, pour égarer les gens sur ce qu'ils font vraiment.
+Anyway. We stopped 'em cold in Schattennest.\nWhatever their business is... whatever was going to be in those crates that the Engineer was guarding...\nThe Kreuzbasar is safe. On that front, at least.\tBref. On les a arrêtés nets à Schattennest.\nQuel que soit leur business... quoi qu'il devait y avoir dans ces caisses que l'Ingénieur gardait...\nLe Kreuzbasar est en sécurité. Sur ce front, au moins.
+Anyway. We stopped 'em cold in Schattennest.\nWhatever their business is... whatever was going to be in those crates that the Engineer was having shipped there... it isn't our problem any more.\nThe Kreuzbasar is safe. On that front, at least.\tBref. On les a arrêtés nets à Schattennest.\nQuel que soit leur business... quoi qu'il devait y avoir dans ces caisses que l'Ingénieur voulait faire livrer là-bas... ce n'est plus notre problème.\nLe Kreuzbasar est en sécurité. Sur ce front, au moins.
+Yeah, it is. And we've got you to thank for that.\n{{GM}}Chin up, fearless leader. We did good back there.\nBesides which, we still have a dragon to worry about.\tOuais, c'est vrai. Et on te le doit.\n{{GM}}Relève la tête, chef intrépide. On a fait du bon boulot là-bas.\nSans compter qu'on a encore un dragon sur le dos.
+And you... don't downplay what you did back there.\nAnyway, we shouldn't let it go to our heads. We still have a dragon to worry about.\tEt toi... ne minimise pas ce que tu as fait là-bas.\nBref, on ne va pas se monter la tête. On a encore un dragon sur le dos.
+{{GM}}She frowns.{{/GM}}\nIt's possible, I suppose, but I doubt it. Yuli was a bastard, but he was a careful bastard.\nAnyway, we stopped them, whatever they're up to.\t{{GM}}Elle fronce les sourcils.{{/GM}}\nC'est possible, j'imagine, mais j'en doute. Yuli était un salaud, mais un salaud prudent.\nBref, on les a arrêtés, quoi qu'ils manigancent.
+{{GM}}She shrugs.{{/GM}}\nYeah, could be. Anyway, we stopped them at Schattennest, and that's all that matters to me.\nWhatever their business is... whatever was going to be in those crates that the Engineer was going to have shipped here... it isn't our problem any more.\t{{GM}}Elle hausse les épaules.{{/GM}}\nOuais, c'est possible. Bref, on les a arrêtés à Schattennest, c'est tout ce qui compte pour moi.\nQuel que soit leur business... quoi qu'il devait y avoir dans ces caisses que l'Ingénieur voulait faire livrer ici... ce n'est plus notre problème.
+Maybe. But then, a small-time operation couldn't afford to hire the Engineer. He wouldn't even talk to an organization that couldn't pay top dollar for his services.\tPeut-être. Mais alors, une petite organisation n'aurait pas eu les moyens de payer l'Ingénieur. Il n'aurait même pas parlé à une organisation incapable de payer le prix fort pour ses services.
+Fair point. But this... this is just too far out there for me to accept.\nIt's far more likely that they released these stories themselves to throw people off of whatever they're really doing.\tJe te l'accorde. Mais ça... c'est juste trop gros pour que j'y croie.\nIl est bien plus probable qu'ils aient répandu ces histoires eux-mêmes, pour égarer les gens sur ce qu'ils font vraiment.
+{{GM}}Her eyes narrow.{{/GM}}\nThat son of a bitch said a lot of things. What of it?\t{{GM}}Ses yeux se plissent.{{/GM}}\nCe salaud a dit beaucoup de choses. Et alors ?
+True. But what I've been hearing about Winternight is straight-up mental. We're talking stories about magical nukes and the end of the world. Fenris shamans. Ragnarok. That kind of thing.\n{{GM}}She shakes her head.{{/GM}}\nLike I said - nuts.\tC'est vrai. Mais ce que j'entends dire sur Winternight, c'est du délire complet. Des histoires de bombes nucléaires magiques et de fin du monde. Des chamans de Fenris. Le Ragnarok. Ce genre de truc.\n{{GM}}Elle secoue la tête.{{/GM}}\nComme je disais : du grand n'importe quoi.
+You're right, I was out of line. I shouldn't be taking this out on you.\nI guess I'm still a little on edge about all of this... which is exactly what Yuli wanted, of course.\nI just can't help thinking, what if he was telling the truth? What if those things *did* happen?\tTu as raison, j'ai dépassé les bornes. Je n'aurais pas dû m'en prendre à toi.\nJe crois que je suis encore un peu à cran à cause de tout ça... c'est exactement ce que voulait Yuli, évidemment.\nJe ne peux pas m'empêcher de penser : et s'il disait la vérité ? Et si ces choses-là *avaient* vraiment eu lieu ?
+Maybe. But I can't ignore the possibility that he *wasn't* playing me. That these things *did* happen.\tPeut-être. Mais je ne peux pas ignorer la possibilité qu'il ne me *jouait* pas. Que ces choses-là *ont* bel et bien eu lieu.
+{{GM}}She grits her teeth.{{/GM}}\nThat'd be a bitter pill to swallow, $(l.name).\t{{GM}}Elle serre les dents.{{/GM}}\nCe serait une pilule amère à avaler, $(l.name).
+{{GM}}She grits her teeth.{{/GM}}\nThat'd be a bitter pill to swallow, HawK-EyE.\t{{GM}}Elle serre les dents.{{/GM}}\nCe serait une pilule amère à avaler, HawK-EyE.
+If I leave things where they stand, there'll always be some hope that he was lying. But if I dig into this and find that he was telling the truth... if I find out that none of what we did *meant* anything...\tSi j'en reste là, il restera toujours un espoir qu'il mentait. Mais si je creuse et que je découvre qu'il disait la vérité... si j'apprends que rien de ce qu'on a fait n'a *compté*...
+Doesn't it? Our actions might have drawn attention to those people. Made them targets.\tVraiment ? Nos actions ont peut-être attiré l'attention sur ces gens. Et en fait des cibles.
+{{GM}}She gives you a brusque nod.{{/GM}}\nYou're right. It isn't. No more moping about - I promise. And I *will* look into this, $(l.name).\nWherever this trail leads me, I'll follow it, and I won't stop until I find the truth.\t{{GM}}Elle vous adresse un signe de tête brusque.{{/GM}}\nTu as raison. Ce n'est pas mon genre. Fini de ruminer - promis. Et je me pencherai *bien* sur cette affaire, $(l.name).\nQuoi qu'il en coûte, je suivrai cette piste, et je ne m'arrêterai pas avant d'avoir la vérité.
+{{GM}}She gives you a brusque nod.{{/GM}}\nYou're right. It isn't. No more moping about - I promise. And I *will* look into this, HawK-EyE.\nWherever this trail leads me, I'll follow it, and I won't stop until I find the truth.\t{{GM}}Elle vous adresse un signe de tête brusque.{{/GM}}\nTu as raison. Ce n'est pas mon genre. Fini de ruminer - promis. Et je me pencherai *bien* sur cette affaire, HawK-EyE.\nQuoi qu'il en coûte, je suivrai cette piste, et je ne m'arrêterai pas avant d'avoir la vérité.
+Good to hear. For a second there, I thought you'd gone soft on me.\n{{GM}}She shakes her head.{{/GM}}\nThanks, but no. Not now, at least.\nAt some point, after we're done with what we're doing, I'll look into this. I'll get to the truth, whatever it might be. But I'm not going to do it today.\tÇa me fait plaisir. Un instant, j'ai cru que tu ramollissais.\n{{GM}}Elle secoue la tête.{{/GM}}\nMerci, mais non. Pas maintenant, en tout cas.\nUn jour ou l'autre, quand on en aura fini avec ce qu'on fait, je me pencherai là-dessus. J'aurai la vérité, quoi qu'elle soit. Mais pas aujourd'hui.
+We still have a situation to deal with, remember? Vauclair and the Firewing?\nStopping the Engineer was worth doing. It was a distraction from our mission, but these things happen. On the other hand, this... this personal history bullshit... it can wait.\tOn a encore une situation à gérer, tu te souviens ? Vauclair et Feuerschwinge ?\nArrêter l'Ingénieur, ça valait le coup. C'était une distraction par rapport à notre mission, mais ça arrive. Par contre, ça... ces histoires personnelles à la con... ça peut attendre.
+Schattennest. The kiez next door to the Kreuzbasar, and an object lesson in anarchy gone wrong. Violent gangs rule the streets here, trading territory to the roar of gunfire. The streets are a warzone.\nAs dangerous as Schattennest already is, it could be worse. The gangs are vicious, but disorganized - they pose little risk to their neighbors. With little more than a makeshift barricade and a few volunteers, the Kreuzbasar has successfully insulated itself from the chaos of its neighboring kiez.\nThe Engineer could change all of that. He has to be stopped, and the F-State as a whole needs to be alerted to what his clients are trying to do. It's up to you and Eiger to make sure that happens.\tSchattennest. Le kiez voisin du Kreuzbasar, une leçon grandeur nature de l'anarchie qui tourne mal. Des bandes violentes y règnent sur les rues, troquant du territoire contre le vacarme des tirs. Les rues sont une zone de guerre.\nAussi dangereux que soit déjà Schattennest, ça pourrait être pire. Les bandes sont féroces, mais désorganisées - elles ne risquent pas grand-chose pour leurs voisins. Avec un peu plus qu'une barricade de fortune et quelques volontaires, le Kreuzbasar s'est coupé du chaos du kiez voisin.\nL'Ingénieur pourrait changer tout ça. Il faut l'arrêter, et l'ensemble du Flux State doit être alerté de ce que ses clients tentent de faire. C'est à vous et à Eiger de faire en sorte que ça arrive.
