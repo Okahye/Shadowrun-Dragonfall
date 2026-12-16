@@ -868,7 +868,7 @@ Personal Terminal	Ordinateur personnel
 Stuffed Bear	Ourson en peluche
 Unlock Door	Déverrouiller la porte
 With luck, you'll soon have the answers that you've been looking for.	Votre équipe rejoint la station U-Bahn la plus proche' Vingt minutes plus tard, vous êtes en route de retour vers le Kreuzbasar, laissant loin derrière vous la crasse du Drogenkippe' Mais l'image du cadavre de Green Winters continue de hanter votre esprit'
-Enter Feuerstelle	Entrer dans la Feuerstelle
+Enter Feuerstelle	Entrer dans Feuerstelle
 # --- v6 SALVE RESTAURATION : 23 cartes de l'ère bytes (intro, labo, agchemie x3, aztech x3, earwig, humanis x3, lightsout, lodge, pharma x2, égouts, subwayslums, rabbithole, blitz, eiger — extraction gen 13/12 nuit) ---
 Bathroom	Toilettes
 Biometric Scanner	Scanner biométrique
@@ -1118,7 +1118,6 @@ Trid	Tridéo
 [He nods.]	[Il hoche la tête.]
 [He shakes his head.]	[Il secoue la tête.]
 # PoC leçon workflow P.3/12 : la clé multiligne à \n littéraux (le parseur convertit) — le bloc exact que le puits voit
-{{GM}}She nods.{{/GM}}\nAgreed. I'm ready to go over it if you are.	{{GM}}Elle hoche la tête.{{/GM}}\nEntendu. Je suis prête à faire le point si tu l'es aussi.
 # Outro Eiger, forme monolithique (règle écrans de chargement : texte ENTIER, \n littéraux — les 3 clés-paragraphes ci-dessus étaient mortes, extraites)
 # --- LOT 1 convo 523cb4ff (le debrief Eiger) : blocs multilignes à \n, jeton $(l.name) en variantes ---
 Neither was I.\n{{GM}}She frowns.{{/GM}}\nA part of me is still having trouble believing it. But it'\''s true... Yuli wasn'\''t lying. I could see it in his eyes.\tMoi non plus.\n{{GM}}Elle fronce les sourcils.{{/GM}}\nUne partie de moi a encore du mal à y croire. Mais c'\''est vrai... Yuli ne mentait pas. Je le voyais dans ses yeux.
@@ -1148,3 +1147,51 @@ Doesn't it? Our actions might have drawn attention to those people. Made them ta
 Good to hear. For a second there, I thought you'd gone soft on me.\n{{GM}}She shakes her head.{{/GM}}\nThanks, but no. Not now, at least.\nAt some point, after we're done with what we're doing, I'll look into this. I'll get to the truth, whatever it might be. But I'm not going to do it today.\tÇa me fait plaisir. Un instant, j'ai cru que tu ramollissais.\n{{GM}}Elle secoue la tête.{{/GM}}\nMerci, mais non. Pas maintenant, en tout cas.\nUn jour ou l'autre, quand on en aura fini avec ce qu'on fait, je me pencherai là-dessus. J'aurai la vérité, quoi qu'elle soit. Mais pas aujourd'hui.
 We still have a situation to deal with, remember? Vauclair and the Firewing?\nStopping the Engineer was worth doing. It was a distraction from our mission, but these things happen. On the other hand, this... this personal history bullshit... it can wait.\tOn a encore une situation à gérer, tu te souviens ? Vauclair et Feuerschwinge ?\nArrêter l'Ingénieur, ça valait le coup. C'était une distraction par rapport à notre mission, mais ça arrive. Par contre, ça... ces histoires personnelles à la con... ça peut attendre.
 Schattennest. The kiez next door to the Kreuzbasar, and an object lesson in anarchy gone wrong. Violent gangs rule the streets here, trading territory to the roar of gunfire. The streets are a warzone.\nAs dangerous as Schattennest already is, it could be worse. The gangs are vicious, but disorganized - they pose little risk to their neighbors. With little more than a makeshift barricade and a few volunteers, the Kreuzbasar has successfully insulated itself from the chaos of its neighboring kiez.\nThe Engineer could change all of that. He has to be stopped, and the F-State as a whole needs to be alerted to what his clients are trying to do. It's up to you and Eiger to make sure that happens.\tSchattennest. Le kiez voisin du Kreuzbasar, une leçon grandeur nature de l'anarchie qui tourne mal. Des bandes violentes y règnent sur les rues, troquant du territoire contre le vacarme des tirs. Les rues sont une zone de guerre.\nAussi dangereux que soit déjà Schattennest, ça pourrait être pire. Les bandes sont féroces, mais désorganisées - elles ne risquent pas grand-chose pour leurs voisins. Avec un peu plus qu'une barricade de fortune et quelques volontaires, le Kreuzbasar s'est coupé du chaos du kiez voisin.\nL'Ingénieur pourrait changer tout ça. Il faut l'arrêter, et l'ensemble du Flux State doit être alerté de ce que ses clients tentent de faire. C'est à vous et à Eiger de faire en sorte que ça arrive.
+# --- Feuerstelle (bonus_trust_glory, 16/12) : les 6 interacteurs du pre-check ---
+# --- Feuerstelle, la salve complète (16/12) : les 8 manquants du second inventaire ---
+Clear Rubble	Dégager les décombres
+Harrow's Journal	Le journal de Harrow
+Bedroom Door	Porte de la chambre
+Dorm Room Door	Porte du dortoir
+Garage Door	Porte du garage
+Bloody Fridge	Frigo ensanglanté
+Kitchen Door	Porte de la cuisine
+Salon Door	Porte du salon
+Redemption Salon Door	Porte du salon de la Rédemption
+Shrine Inner Door	Porte intérieure du sanctuaire
+Shrine Outer Door	Porte extérieure du sanctuaire
+Study Door	Porte du bureau
+Spirit Fire	Feu d'esprit
+Inferno	Brasier
+Living Area Door	Porte du séjour
+Door	Porte
+Door	Porte	map:bonus_trust_glory_s1
+Harrow's Manifesto	Le manifeste d'Harrow
+Terminal	Terminal
+# --- (16/12) Écran de fin Feuerstelle : les 3 variantes du blob Global_HavenLoadingScreen (hook setupLoadScreenData) ---
+You thread your way through the trees of the Schönbuch Forest, tracing your way back to the thicket where you and Glory hid the van. The inferno that consumed Feuerstelle is spreading, and the conflagration casts the forest around you in a sinister orange light.\nThe heat at your back is intense. Unbearable. Far ahead, Glory blazes a trail for you to follow, shredding the foliage in her path. Marta shepherds the shellshocked initiates along behind you, doing what she can to keep them calm and moving.\nThe fire is moving fast, but you're faster. As Marta helps the last of the kids into the van, you put the vehicle in gear and punch the accelerator. The burning ruin of Feuerstelle recedes into the distance, a glowing speck in the rear-view mirror. The peace and safety of the Kreuzbasar lie ahead.	Vous vous fraiez un chemin entre les arbres de la forêt de Schönbuch, retrouvant la trace du fourré où vous et Glory aviez caché le van. La fournaise qui a dévoré la Feuerstelle se propage, et l'incendie baigne la forêt autour de vous d'une lumière orange sinistre.\nLa chaleur dans votre dos est intense. Insoutenable. Loin devant, Glory vous ouvre un passage en déchiquetant le feuillage sur son chemin. Marta conduit les initiés hébétés derrière vous, faisant ce qu'elle peut pour les garder calmes et en mouvement.\nLe feu est rapide, mais vous l'êtes davantage. Tandis que Marta aide les derniers gamins à monter dans le van, vous enclenchez et écrasez l'accélérateur. La ruine en flammes de la Feuerstelle s'éloigne, une tache incandescente dans le rétroviseur. La paix et la sécurité du Kreuzbasar sont devant vous.
+You thread your way through the trees of the Schönbuch Forest, tracing your way back to the thicket where you and Glory hid the van. The inferno that consumed Feuerstelle is spreading, and the conflagration casts the forest around you in a sinister orange light.\nThe heat at your back is intense. Unbearable. Far ahead, Glory blazes a trail for you to follow, shredding the foliage in her path. The liberated initiates teeter on the edge of panic as they struggle to keep pace behind you.\nThe fire is moving fast, but you're faster. As Glory helps the last of the kids into the van, you put the vehicle in gear and punch the accelerator. The burning ruin of Feuerstelle recedes into the distance, a glowing speck in the rear-view mirror. The peace and safety of the Kreuzbasar lie ahead.	Vous vous fraiez un chemin entre les arbres de la forêt de Schönbuch, retrouvant la trace du fourré où vous et Glory aviez caché le van. La fournaise qui a dévoré la Feuerstelle se propage, et l'incendie baigne la forêt autour de vous d'une lumière orange sinistre.\nLa chaleur dans votre dos est intense. Insoutenable. Loin devant, Glory vous ouvre un passage en déchiquetant le feuillage sur son chemin. Les initiés libérés oscillent au bord de la panique, luttant pour suivre derrière vous.\nLe feu est rapide, mais vous l'êtes davantage. Tandis que Glory aide les derniers gamins à monter dans le van, vous enclenchez et écrasez l'accélérateur. La ruine en flammes de la Feuerstelle s'éloigne, une tache incandescente dans le rétroviseur. La paix et la sécurité du Kreuzbasar sont devant vous.
+You thread your way through the trees of the Schönbuch Forest, tracing your way back to the thicket where you and Glory hid the van. The inferno that consumed Feuerstelle is spreading, and the conflagration casts the forest around you in a sinister orange light.\nThe heat at your back is intense. Unbearable. Far ahead, Glory blazes a trail for you to follow, shredding the foliage in her path. The liberated initiates teeter on the edge of panic as they struggle to keep pace behind you.\nThe fire is moving fast, but you're faster. You clamber into the van, put the vehicle in gear, and punch the accelerator. The burning ruin of Feuerstelle recedes into the distance, a glowing speck in the rear-view mirror. The peace and safety of the Kreuzbasar lie ahead.	Vous vous fraiez un chemin entre les arbres de la forêt de Schönbuch, retrouvant la trace du fourré où vous et Glory aviez caché le van. La fournaise qui a dévoré la Feuerstelle se propage, et l'incendie baigne la forêt autour de vous d'une lumière orange sinistre.\nLa chaleur dans votre dos est intense. Insoutenable. Loin devant, Glory vous ouvre un passage en déchiquetant le feuillage sur son chemin. Les initiés libérés oscillent au bord de la panique, luttant pour suivre derrière vous.\nLe feu est rapide, mais vous l'êtes davantage. Vous vous hissez dans le van, enclenchez et écrasez l'accélérateur. La ruine en flammes de la Feuerstelle s'éloigne, une tache incandescente dans le rétroviseur. La paix et la sécurité du Kreuzbasar sont devant vous.
+# --- (16/12) La passe complète de la mission Blitz (bonus_trust_blitz_s1) ---
+Control Panel	Panneau de contrôle
+Vault Door	Porte du coffre
+Vault Terminal	Terminal du coffre
+Workstation	Poste de travail
+Scribbled Note	Mot griffonné
+Spirit Earth	Esprit de la Terre
+Spirit Nature	Esprit de la Nature
+Anonymous File Attachment	Pièce jointe anonyme
+Corpulent Troll	Troll corpulent
+Mystery Decker	Decker mystérieux
+Obvious Cyberarm	Cyberbras apparent
+The ride back to the Kreuzbasar is a lonely one. This train car smells a little better than the one you rode in on; it isn't great, but at least it doesn't leave you gagging. Still, things are looking up. You've helped Blitz pull himself out of hot water, and with any luck at all, you'll never have to set foot in Drogenkippe again.\nAfter a long, boring trip, the car rattles to a stop. The doors slide open. You're home.	Le retour vers le Kreuzbasar est solitaire. Cette voiture sent un peu meilleur que celle de l'aller ; c'est pas la fête, mais au moins elle ne vous donne pas envie de rendre. Les choses s'arrangent malgré tout : vous avez aidé Blitz à se sortir du pétrin, et avec un peu de chance, vous n'aurez plus jamais à remettre les pieds à Drogenkippe.\nAprès un long voyage ennuyeux, la voiture s'arrête avec un cliquetis. Les portes coulissent. Vous êtes chez vous.
+Alley Door	Porte de l'allée
+Teller Area Door	Porte des guichets
+Trash Can	Poubelle
+Release Nothern Lockdown Console	Déverrouiller la console de confinement nord
+Data Node	Nœud de données
+Take Bit	Prendre le bit
+Control Bits Held: 0	Bits de contrôle : 0
+Control Bits Held: 1	Bits de contrôle : 1
+Control Bits Held: 2	Bits de contrôle : 2
+Control Bits Held: 3	Bits de contrôle : 3
