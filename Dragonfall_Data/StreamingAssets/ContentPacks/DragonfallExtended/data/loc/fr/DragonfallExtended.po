@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Dragonfall Extended\n"
 "POT-Creation-Date: 2026-11-30 00:30+0100\n"
-"PO-Revision-Date: 2026-12-16 23:04+0100\n"
+"PO-Revision-Date: 2026-12-18 00:14+0100\n"
 "Last-Translator: HawK-EyE\n"
 "Language-Team: fr\n"
 "Language: fr\n"
@@ -10196,11 +10196,11 @@ msgstr ""
 
 #: /data/convos/5359c8b7373937e81a004d1a.convo:ConversationNode:text
 msgid "This must be the terminal that Blitz wanted you to use. Its screen is badly scratched, and the casing is cracked, but the design tells you that it was originally a part of the bank's security system."
-msgstr "Ça doit être le terminal que Blitz voulait que vous utilisiez. Son écran est salement rayé, et le boîtier fissuré, mais le design du modèle vous renseigne sur le fait qu'il faisait partie du système de sécurité d'origine de la banque."
+msgstr "Ça doit être le terminal que Blitz voulait que vous utilisiez. Son écran est salement rayé, et le boîtier fissuré, mais sa conception trahit son origine : il faisait partie du système de sécurité d'origine de la banque."
 
 #: /data/convos/5359c8b7373937e81a004d1a.convo:ConversationNode:text
 msgid "Come on, let's get this show on the road. We're almost out of this godforsaken place."
-msgstr "Viens, allons faire l'animation sur la route. Nous sommes presque hors de cette zone oubliée de Dieu."
+msgstr "Allez, on se remet en route. On est presque sortis de ce trou perdu de Dieu."
 
 #: /data/convos/5359c8b7373937e81a004d1a.convo:ConversationNode:text
 msgid ""
@@ -10210,15 +10210,15 @@ msgid ""
 msgstr ""
 "Eh bien, tu as à moitié raison. *$(l.name)* est presque sorti(e).\n"
 "\n"
-"Toi, d'un autre côté, tu ne pourras jamais quitter ce bâtiment, fils de pute."
+"Toi, en revanche, tu ne pourras jamais quitter ce bâtiment, fils de pute."
 
 #: /data/convos/5359c8b7373937e81a004d1a.convo:ConversationLink:responsetext
 msgid "Blitz, what the hell--"
-msgstr "Blitz, que diable f--"
+msgstr "Blitz, mais qu'est-ce que--"
 
 #: /data/convos/5359c8b7373937e81a004d1a.convo:ConversationNode:text
 msgid "You should tell your friend that this isn't funny. And it sure as hell isn't smart."
-msgstr "Vous devriez dire à votre ami que ce n'est pas drôle. Et sacrément pas malin, surtout."
+msgstr "Vous devriez dire à votre ami que ce n'est pas drôle. Et c'est sacrément pas malin non plus."
 
 #: /data/convos/5359c8b7373937e81a004d1a.convo:ConversationNode:text
 msgid ""
@@ -10226,7 +10226,7 @@ msgid ""
 "\n"
 "I've had a bot digging up intel on the man ever since you stepped into that building together. And let me tell you, he is NOT trustworthy."
 msgstr ""
-"Ne l'écoute pas, chef. Hasenkamp projette de te baiser.\n"
+"Ne l'écoute pas, chef. Hasenkamp compte bien te rouler.\n"
 "\n"
 "J'ai lancé un programme pour dénicher des infos sur cet homme dès que tu es rentré dans le bâtiment pour le rejoindre. Et laisse-moi te dire, il n'est PAS digne de confiance."
 
@@ -10236,7 +10236,7 @@ msgid ""
 "\n"
 "I've had a bot digging up intel on the man ever since you stepped into that building together. And let me tell you, he is NOT trustworthy."
 msgstr ""
-"Tais-toi et écoute, chef. Hasenkamp projette de te baiser.\n"
+"Tais-toi et écoute, chef. Hasenkamp compte bien te rouler.\n"
 "\n"
 "J'ai lancé un programme pour dénicher des infos sur cet homme dès que tu es rentré dans le bâtiment pour le rejoindre. Et laisse-moi te dire, il n'est PAS digne de confiance."
 
@@ -10250,7 +10250,7 @@ msgid ""
 msgstr ""
 "{{GM}}Hasenkamp ricane.{{/GM}}\n"
 "\n"
-"L'homme qui a retourné sa veste contre son propre gang dit :\n"
+"Parole de l'homme qui a balancé son propre gang :\n"
 "\n"
 "Merde. Je me casse."
 
@@ -10274,7 +10274,7 @@ msgid ""
 msgstr ""
 "{{GM}}Hasenkamp s'interrompt. Il vous regarde dans les yeux.{{/GM}}\n"
 "\n"
-"Mais $(l.he) ne le ferait pas, n'est-ce pas $(l.he) ?"
+"Mais $(l.he) ne le ferait pas, pas vrai ?"
 
 #: /data/convos/5359c8b7373937e81a004d1a.convo:ConversationLink:responsetext
 msgid "That all depends on what Blitz has to tell me."
@@ -10294,7 +10294,7 @@ msgid ""
 "\n"
 "Making people disappear is his *job,* $(l.name). No way Grinder would have sent him if he intended to let you walk out of there alive."
 msgstr ""
-"Comprends, chef : ce fils de pute n'est pas vraiment un expert-comptable. c'est un assassin, et c'est de commandant en second de Grinder, pour commencer.\n"
+"Comprends, chef : ce fils de pute n'est pas vraiment un expert-comptable. C'est un assassin, et c'est le bras droit de Grinder, pour commencer.\n"
 "\n"
 "Faire disparaître des gens, c'est son *boulot*, $(l.name). Il n'y a aucune chance pour que Grinder ne l'ai envoyé s'il avait l'intention de te laisser sortir en vie."
 
@@ -10312,7 +10312,7 @@ msgid ""
 msgstr ""
 "Ce qui concerne ma place dans l'organisation de M. Grinder ? C'est vrai, bien sûr.\n"
 "\n"
-"Mais le fait que je doive vous tuer…? Non\n"
+"Mais le fait que je doive vous tuer ? Non.\n"
 "\n"
 "J'ai l'intention de sortir par cette porte, donner la boîte à M. Grinder, et rentrer à la maison. Comme je disais."
 
@@ -10366,7 +10366,7 @@ msgid ""
 msgstr ""
 "Tu vois ce que je veux dire ? *Voilà* tout - il veut la boîte. Il ne sait même pas ce que c'est, mais il est prêt à tuer un vieil homme pour ça. Comment est-ce que tu fais pour ne pas les lumières rouges des gyrophares ?\n"
 "\n"
-"J'te le dis, il bosse pour un requin de prêteur sur gage, et *Je* n'ai aucune raison de me sentir en sécurité avec ce type."
+"J'te le dis, moi, je bosse pour un requin de la finance, et *je*, j'ai aucune raison de me sentir en sécurité avec ce type."
 
 #: /data/convos/5359c8b7373937e81a004d1a.convo:ConversationLink:responsetext
 msgid "I can't prove it, but I have the feeling that there's something fishy going on here."
@@ -10378,7 +10378,7 @@ msgstr "Je pense qu'il y a quelque chose qui se trame ici. Je pense qu'on a tous
 
 #: /data/convos/5359c8b7373937e81a004d1a.convo:ConversationLink:responsetext
 msgid "{{GM}}Step back.{{/GM}} I won't kill a man without just cause. And you haven't convinced me of anything, Blitz."
-msgstr "{{GM}}Reculer.{{/GM}} Je ne tuerai pas un homme sans une bonne raison. Et tu ne m'a pas convaincu, Blitz."
+msgstr "{{GM}}Reculer.{{/GM}} Je ne tuerai pas un homme sans une bonne raison. Et tu ne m'as pas convaincu, Blitz."
 
 #: /data/convos/5359c8b7373937e81a004d1a.convo:ConversationLink:responsetext
 msgid "{{GM}}Push the button.{{/GM}} Blitz is my friend. I trust his word over yours, Hasenkamp."
@@ -10390,7 +10390,7 @@ msgid ""
 "\n"
 "We can't chance him getting away."
 msgstr ""
-"Arrête de te retenir, chef. Appuie de suite sur le bouton\n"
+"Arrête de tergiverser, chef. Allez, appuie sur ce bouton !\n"
 "\n"
 "Nous ne devons pas lui donner l'occasion de se sauver."
 
@@ -10430,11 +10430,11 @@ msgid ""
 msgstr ""
 "{{GM}}Le vieil homme émet un ricanement d'étonnement.{{/GM}}\n"
 "\n"
-"M. Grinder ? Travaillant avec Plotz ? Vous planez ?"
+"M. Grinder ? Travailler avec Plotz ? Vous planez ?"
 
 #: /data/convos/5359c8b7373937e81a004d1a.convo:ConversationLink:responsetext
 msgid "No, I'm dead serious."
-msgstr "Non, je suis plus que sérieux."
+msgstr "Non, je suis totalement sérieux."
 
 #: /data/convos/5359c8b7373937e81a004d1a.convo:ConversationLink:responsetext
 msgid "Yes, but that's beside the point."
@@ -10452,7 +10452,7 @@ msgstr ""
 
 #: /data/convos/5359c8b7373937e81a004d1a.convo:ConversationLink:responsetext
 msgid "I'm guessing that he wants you out of the way. You're his second-in-command, right?"
-msgstr "Je suppose qu'il veut que tu sortes de là. Tu es son commandant en second, non ?"
+msgstr "Je suppose qu'il veut vous écarter. Vous êtes son bras droit, non ?"
 
 #: /data/convos/5359c8b7373937e81a004d1a.convo:ConversationLink:responsetext
 msgid "Are you familiar with the phrase \"killing two birds with one stone?\""
@@ -10476,7 +10476,7 @@ msgid ""
 msgstr ""
 "En fait, je pense que $(l.name) pourrait être sur une piste.\n"
 "\n"
-"Plotz avait des renseignements personnelles sur chacun de nous trois, non ? Nous avons tous été étiqueté \"cible à abattre\". Mais le nom de Grinder était manifestement absent de cette liste."
+"Plotz avait des renseignements personnels sur chacun de nous trois, non ? Nous avons tous été étiqueté \"cible à abattre\". Mais le nom de Grinder était manifestement absent de cette liste."
 
 #: /data/convos/5359c8b7373937e81a004d1a.convo:ConversationNode:text
 msgid "That doesn't prove anything."
@@ -10488,7 +10488,7 @@ msgid ""
 "\n"
 "Other than you, me, and Grinder, who even knew that $(l.he)'d be coming here tonight?"
 msgstr ""
-"Pense uniquement à ça, mon gars. Le nom de $(l.name) figurait sur la liste. Donc, qui diable a pu le donner à Plotz ?\n"
+"Réfléchis deux secondes, mon gars. Le nom de $(l.name) figurait sur la liste. Donc, qui diable a pu le donner à Plotz ?\n"
 "\n"
 "En dehors de toi, Grinder et moi, qui pouvait donc savoir que $(l.he) viendrait ici ce soir ?"
 
@@ -10506,9 +10506,9 @@ msgid ""
 "\n"
 "Those were fake."
 msgstr ""
-"{{GM}}Sa voix sortait monocorde. De quoi être sceptique.{{/GM}}\n"
+"{{GM}}Sa voix sort, plate. Incrédule.{{/GM}}\n"
 "\n"
-"C'étaient des mensonges."
+"C'étaient des faux."
 
 #: /data/convos/5359c8b7373937e81a004d1a.convo:ConversationNode:text
 msgid "...Or they were real, and your boss is cutting you out of whatever he has planned."
@@ -10522,7 +10522,7 @@ msgid ""
 "\n"
 "Mr. Grinder wouldn't do a thing like that. Not to me."
 msgstr ""
-"No. Pas possible.\n"
+"Non. Pas possible.\n"
 "\n"
 "{{GM}}Il secoue la tête fermement.{{/GM}}\n"
 "\n"
@@ -10530,7 +10530,7 @@ msgstr ""
 
 #: /data/convos/5359c8b7373937e81a004d1a.convo:ConversationLink:responsetext
 msgid "I think that Grinder has gotten tired of competing against the Landenberg Ring. And I think that he and Plotz are planning a merger."
-msgstr "Je pense que Grinder en a eu assez de la compétition avec le Cercle Landenberg. Et je pense qu'il envisage une fusion avec Plotz."
+msgstr "Je pense que Grinder en a eu assez de la compétition avec le Cercle de Landenberg. Et je pense qu'il envisage une fusion avec Plotz."
 
 #: /data/convos/5359c8b7373937e81a004d1a.convo:ConversationLink:responsetext
 msgid "Use that business acumen of yours. What happens when the only two providers of a service merge together?"
@@ -10538,7 +10538,7 @@ msgstr "Utilise ton sens des affaires. Que se passe-t-il lorsque les deux seuls 
 
 #: /data/convos/5359c8b7373937e81a004d1a.convo:ConversationNode:text
 msgid "Their business models work well together. The Ring tricks idiots into taking out predatory loans, and Grinder shows up to collect."
-msgstr "Leurs modèles de plans d'affaires fonctionnent bien ensemble. L'astuce est de proposer des prêts aux idiots du Cercle à des taux excessifs, et Grinder se montre pour ramasser la mise."
+msgstr "Leurs modèles économiques sont complémentaires : le Cercle refourgue des prêts exorbitants à des idiots, et Grinder se montre pour ramasser la mise."
 
 #: /data/convos/5359c8b7373937e81a004d1a.convo:ConversationNode:text
 msgid "You get the irony of what you just said, right?"
@@ -10546,11 +10546,11 @@ msgstr "Tu comprends l'ironie dans la situation que tu viens de décrire, non ?
 
 #: /data/convos/5359c8b7373937e81a004d1a.convo:ConversationNode:text
 msgid "Sure. I get it. And *you* get that your boss is cutting you out of his operation, right?"
-msgstr "Bien sûr. J'ai compris. Et ton patron *te* court-circuite de son opération, n'est-ce pas ?"
+msgstr "Bien sûr. J'ai compris. Et ton patron *te* met à l'écart de son opération, n'est-ce pas ?"
 
 #: /data/convos/5359c8b7373937e81a004d1a.convo:ConversationLink:responsetext
 msgid "I'm sure that the Landenberg Ring has plenty of accountants. Grinder wouldn't need you anymore."
-msgstr "Je suis sûr que le Cercle Landenberg a beaucoup de comptables. Grinder n'aura plus besoin de toi."
+msgstr "Je suis sûr que le Cercle de Landenberg a beaucoup de comptables. Grinder n'aura plus besoin de toi."
 
 #: /data/convos/5359c8b7373937e81a004d1a.convo:ConversationLink:responsetext
 msgid "Wake up, man. Grinder is in bed with Plotz, and they don't want to share the sheets with you."
@@ -10576,9 +10576,9 @@ msgid ""
 "\n"
 "Yeah. Yeah, there is."
 msgstr ""
-"{{GM}}Le visage de Hasenkamp devient blême. Il hoche la tête hébété.{{/GM}}\n"
+"{{GM}}Le visage de Hasenkamp devient blême. Il hoche la tête, hébété.{{/GM}}\n"
 "\n"
-"Et ouais. Ouais, c'est cela."
+"Ouais... Ouais, il y en a."
 
 #: /data/convos/5359c8b7373937e81a004d1a.convo:ConversationLink:responsetext
 msgid "It all seems pretty clear-cut to me."
@@ -10594,7 +10594,7 @@ msgid ""
 msgstr ""
 "Eh bien.\n"
 "\n"
-"{{GM}}Il baisse les yeux sur la boite de plastique qu'il tient dans ses bras.{{/GM}}\n"
+"{{GM}}Il baisse les yeux sur la boîte de plastique qu'il tient dans ses bras.{{/GM}}\n"
 "\n"
 "Ce fils de pute."
 
@@ -10616,7 +10616,7 @@ msgid ""
 msgstr ""
 "{{GM}}Il hoche la tête à nouveau.{{/GM}}\n"
 "\n"
-"Ouais. Ouais, c'est vrai\n"
+"Ouais. Ouais, c'est vrai.\n"
 "\n"
 "Et en signe de bonne foi, je vais vous le dire : votre copain avait raison. Grinder m'a envoyé ici pour voir si la transaction se passait sans heurts, oui... mais il m'a aussi demandé de vous tuer."
 
@@ -10626,7 +10626,7 @@ msgstr "Je te l'ai dit !"
 
 #: /data/convos/5359c8b7373937e81a004d1a.convo:ConversationLink:responsetext
 msgid "Damn you, Hasenkamp..."
-msgstr "Soit Maudit, Hasenkamp..."
+msgstr "Sois maudit, Hasenkamp..."
 
 #: /data/convos/5359c8b7373937e81a004d1a.convo:ConversationLink:responsetext
 msgid "You were on a job, the same as we are. I can understand that."
@@ -10658,7 +10658,7 @@ msgstr ""
 
 #: /data/convos/5359c8b7373937e81a004d1a.convo:ConversationNode:text
 msgid "Just to be clear: I'm not one of the two people, am I?"
-msgstr "Juste pour clarifier : je ne suis pas une des ces deux personnes, hein ?"
+msgstr "Juste pour clarifier : je ne suis pas une de ces deux personnes, hein ?"
 
 #: /data/convos/5359c8b7373937e81a004d1a.convo:ConversationNode:text
 msgid ""
@@ -10672,15 +10672,15 @@ msgstr ""
 
 #: /data/convos/5359c8b7373937e81a004d1a.convo:ConversationLink:responsetext
 msgid "Speaking of which, can we talk about *how* we're going to get out of here?"
-msgstr "A ce propos, peut-on parler de *comment* nous allons sortir d'ici ?"
+msgstr "À ce propos, on peut parler de *comment* nous allons sortir d'ici ?"
 
 #: /data/convos/5359c8b7373937e81a004d1a.convo:ConversationLink:responsetext
 msgid "Sounds great to me! I'll be back at the Kreuzbasar, scrubbing the filth of this place off of me. I feel like I've been dipped in grease."
-msgstr "Ça me va très bien ! Je retournerai au Kreuzbasar, nettoyer de la saleté de ce lieu loin de moi. J'ai l'impression d'avoir été trempé dans la graisse."
+msgstr "Ça me va très bien ! Je retournerai au Kreuzbasar, laver la crasse de cet endroit. J'ai l'impression d'avoir trempé dans la graisse."
 
 #: /data/convos/5359c8b7373937e81a004d1a.convo:ConversationNode:text
 msgid "Yeah, of course, chief. If you'll do me the favor of pushing that button, I'll activate the security doors..."
-msgstr "Ouais, bien sûr, chef. Si tu veux me faire le plaisir de pousser ce bouton, je pourrais activer les portes de sécurité..."
+msgstr "Ouais, bien sûr, chef. Si tu veux me faire le plaisir de pousser ce bouton, j'activerai les portes de sécurité..."
 
 #: /data/convos/5359c8b7373937e81a004d1a.convo:ConversationNode:text
 msgid "That's all you're gonna do, right? I'm trusting you here."
@@ -10718,21 +10718,21 @@ msgid ""
 "\n"
 "There's somebody in here with me, chief! Another decker! And you've got incoming at your loca--"
 msgstr ""
-"{{GM}}Sa voix paniquée résonne à travers les haut-parleurs de votre CommLink.{{/GM}}\n"
+"{{GM}}Sa voix paniquée résonne à travers les haut-parleurs de votre commlink.{{/GM}}\n"
 "\n"
 "Y'a quelqu'un dans la Matrice avec moi, chef ! Un autre decker ! Et ils arrivent vers ta posi--"
 
 #: /data/convos/5359c8b7373937e81a004d1a.convo:ConversationNode:text
 msgid "The voice cuts to static."
-msgstr "La voix se fige."
+msgstr "La voix se coupe dans un grésillement."
 
 #: /data/convos/5359c8b7373937e81a004d1a.convo:ConversationLink:responsetext
 msgid "Get ready, Hasenkamp. We're about to have company."
-msgstr "Prépare-toi, Hasenkamp. Nous allons avoir de la compagnie."
+msgstr "Prépare-toi, Hasenkamp. Nous allons avoir de la visite."
 
 #: /data/convos/5359c8b7373937e81a004d1a.convo:ConversationNode:text
 msgid "Fair enough. Now, Blitz... you wanna open the door for us?"
-msgstr "C'est suffisant. Maintenant, Blitz... tu peux nous ouvrir la porte ?"
+msgstr "Ça se tient. Maintenant, Blitz... tu peux nous ouvrir la porte ?"
 
 #: /data/convos/5359c8b7373937e81a004d1a.convo:ConversationNode:text
 msgid "Yeah, sure. I'll just need one of you to push that button in the security terminal so that I can activate the security doors."
@@ -10766,7 +10766,7 @@ msgid ""
 "\n"
 "For what it's worth, I'm not gonna kill you, either - not anymore. There are only two people left in this world who need to worry about me shooting them."
 msgstr ""
-"Hé. Hé.\n"
+"Ha. Ha.\n"
 "\n"
 "Pour ce que ça vaut, je ne vais pas vous tuer non plus - enfin, plus maintenant. Il ne reste que deux personnes au monde qui ont à craindre que je leur tire dessus."
 
@@ -10786,9 +10786,9 @@ msgid ""
 "\n"
 "It's actually not a bad scheme, come to think of it. The Ring tricks idiots into taking out predatory loans, and Grinder shows up to collect."
 msgstr ""
-"Ils rassemblent leurs affaires, mec ! Lis entre les lignes !\n"
+"Ils fusionnent, mec ! Lis entre les lignes !\n"
 "\n"
-"Ce n'est pas un mauvais plan, j'ai fini par y penser. Les idiots du Cercle se voient proposés des prêts à des taux excessifs, et Grinder se montre pour ramasser la mise."
+"Ce n'est pas un mauvais plan, maintenant que j'y pense. Les idiots du Cercle se voient proposés des prêts à des taux excessifs, et Grinder se montre pour ramasser la mise."
 
 #: /data/convos/5359c8b7373937e81a004d1a.convo:ConversationNode:text
 msgid "Don't get cute with me, $(l.name). Say what you mean."
@@ -10806,7 +10806,7 @@ msgstr ""
 
 #: /data/convos/5359c8b7373937e81a004d1a.convo:ConversationNode:text
 msgid "Throwing around words like \"obviously\" doesn't make them true. Why the hell would Mr. Grinder want to get rid of me? I run his business, for God's sake!"
-msgstr "Lancer autour des mots comme \"manifestement\" ne les rend pas vrai. Pourquoi diable M. Grinder voudrait se débarrasser de moi ? Je dirige ses affaires, pour l'amour de Dieu !"
+msgstr "Balancer des mots comme \"manifestement\" ne les rend pas plus vrais. Pourquoi diable M. Grinder voudrait se débarrasser de moi ? Je dirige ses affaires, pour l'amour de Dieu !"
 
 #: /data/convos/5359c8b7373937e81a004d1a.convo:ConversationNode:text
 msgid ""
@@ -10848,7 +10848,7 @@ msgstr "Sors d'ici. Amène la boîte à Grinder, et va lui dire que la dette de 
 
 #: /data/convos/5359c8b7373937e81a004d1a.convo:ConversationLink:responsetext
 msgid "{{GM}}Press the button.{{/GM}} Changed my mind. Take him out, Blitz."
-msgstr "{{GM}}Appuyer sur le bouton.{{/GM}} J'ai changé d'avis. Fais-le sortir, Blitz."
+msgstr "{{GM}}Appuyer sur le bouton.{{/GM}} J'ai changé d'avis. Élimine-le, Blitz."
 
 #: /data/convos/535df392346238fc100073b1.convo:ConversationLink:responsetext
 msgid "Thank you."
@@ -19055,7 +19055,7 @@ msgstr "8814"
 
 #: /data/convos/5362c867373937040e006702.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Bypass the keycode.{{/GM}}"
-msgstr "{{CC}}Decking : $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Contourner le mot de passe{{/GM}}"
+msgstr "{{CC}}Decking : $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Hacker le mot de passe{{/GM}}"
 
 #: /data/convos/5362c867373937040e006702.convo:ConversationNode:text
 msgid "The door unlocks with a solid \"thunk.\""
@@ -23687,7 +23687,7 @@ msgstr ""
 "\n"
 "Mais encore une fois, peut-être qu'elle est avec le Schockwellenreiter, et qu'elle entube à la fois les Azzies et S-K.\n"
 "\n"
-". Si c'est le cas, alors peut-être qu'elle était avec moi parce qu'elle voulait vraiment l'être."
+"Si c'est le cas, alors peut-être qu'elle était avec moi parce qu'elle voulait vraiment l'être."
 
 #: /data/convos/52336c1638336110170073fa.convo:ConversationNode:text
 msgid "He pauses for a moment, considering. Then, all at once, he seems to perk up. His chest puffs out, and he nods once, decisively."
@@ -23705,7 +23705,7 @@ msgstr ""
 
 #: /data/convos/52336c1638336110170073fa.convo:ConversationLink:responsetext
 msgid "I think that you should go after her. She's clearly in over her head... what if she needs you?"
-msgstr "Je pense que tu devrais allez la retrouver. Elle semble clairement dépassée par les évenements... Et si elle a vraiment besoin de toi ?"
+msgstr "Je pense que tu devrais aller la retrouver. Elle semble clairement dépassée par les événements... Et si elle a vraiment besoin de toi ?"
 
 #: /data/convos/52336c1638336110170073fa.convo:ConversationLink:responsetext
 msgid "Um, Blitz... that message was anything but cryptic. She wants you to stay far, far away."
@@ -23797,7 +23797,7 @@ msgstr ""
 "\n"
 "{{GM}}Il hoche la tête à votre attention, une expression de confiance suprême sur son visage.{{/GM}}\n"
 "\n"
-"Et maintenant, si vous voulez bien m'excuser, j'ai une demoiselle en détresse à sauver."
+"Et maintenant, si tu veux bien m'excuser, j'ai une demoiselle en détresse à sauver."
 
 #: /data/convos/52336c1638336110170073fa.convo:ConversationNode:text
 msgid ""
@@ -24499,7 +24499,7 @@ msgid ""
 "\n"
 "I've got some thinkin' to do."
 msgstr ""
-"Ok, chef. Tu fais ça.\n"
+"Ok, chef. Fais donc ça.\n"
 "\n"
 "Il faut que je réfléchisse un moment."
 
@@ -24589,7 +24589,7 @@ msgid ""
 msgstr ""
 "Ce n'est pas si simple.\n"
 "\n"
-".{{GM}}Il regarde fixement le sol.{{/GM}}\n"
+"{{GM}}Il regarde fixement le sol.{{/GM}}\n"
 "\n"
 "Tu ne comprends pas... j'étais *meilleur* quand j'étais avec elle."
 
@@ -25549,7 +25549,7 @@ msgstr ">>VERROUILLAGE DE SÉCURITÉ ENGAGÉS<<"
 
 #: /data/convos/525ebd93626164f418006ed4.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: 3{{/CC}} {{GM}}Bypass the lockdown.{{/GM}}"
-msgstr "{{CC}}Decking : 3{{/CC}} {{GM}}Contourner le verrouillage.{{/GM}}"
+msgstr "{{CC}}Decking : 3{{/CC}} {{GM}}Hacker le verrouillage.{{/GM}}"
 
 #: /data/convos/53ea43c632343728430007bf.convo:ConversationNode:text
 msgid ""
@@ -29050,7 +29050,7 @@ msgid ""
 "\n"
 "That's why I decided to wait for you out here - I figured that they couldn't get themselves in too much trouble if I didn't come with them."
 msgstr ""
-"Personne ne peux continuer à monter tant que je n'ai pas contourné les verrous de sécurité de l'ascenseur.\n"
+"Personne ne peut continuer à monter tant que je n'ai pas contourné les verrous de sécurité de l'ascenseur.\n"
 "\n"
 "C'est pour cette raison que j'ai décidé de t'attendre ici - J'ai estimé qu'ils ne pouvait pas se mettre vraiment dans la merde si je ne venait pas avec eux."
 
@@ -29246,7 +29246,7 @@ msgid ""
 "\n"
 "That's why I decided to wait for you out here... I figured that they couldn't get too far ahead of us if I didn't go inside with them."
 msgstr ""
-"Ils seront toujours au premier étage. Personne ne peux continuer à monter tant que je n'ai pas contourné les verrous de sécurité de l'ascenseur.\n"
+"Ils seront toujours au premier étage. Personne ne peut continuer à monter tant que je n'ai pas contourné les verrous de sécurité de l'ascenseur.\n"
 "\n"
 "C'est pour cette raison que j'ai décidé de t'attendre ici - J'ai estimé qu'ils ne pouvait pas se mettre vraiment dans la merde si je ne venait pas avec eux."
 
@@ -41846,7 +41846,7 @@ msgid ""
 "\n"
 "And two, there is no obvious way to open it from where you're standing."
 msgstr ""
-"En s'approchant de la porte de la chambre forte, deux choses deviennent immédiatement évidentes : La première, quand vous êtes entré dans la chambre forte, la porte s'est scellée et verrouillée derrière vous.\n"
+"En s'approchant de la porte du coffre-fort, deux choses deviennent immédiatement évidentes : Premièrement, quand vous êtes entré dans le coffre-fort, la porte s'est scellée et verrouillée derrière vous.\n"
 "\n"
 "Et deuxièmement, il n'y a pas de moyen évident de l'ouvrir de là où vous êtes."
 
@@ -41864,9 +41864,9 @@ msgid ""
 "\n"
 "You *did* account for that, didn't you?"
 msgstr ""
-"La porte du coffre-fort, idiot. Il n'y a pas moyen de l'ouvrir à partir ici.\n"
+"La porte du coffre-fort, idiot. Il n'y a pas moyen de l'ouvrir à partir d'ici.\n"
 "\n"
-"T'en a *tenu* compte, non ?"
+"T'en as *tenu* compte, non ?"
 
 #: /data/convos/535df3fa346238fc100073dd.convo:ConversationNode:text
 msgid "There is a long pause."
@@ -41894,11 +41894,11 @@ msgstr "C'est pas un petit détail, Blitz. Si t'arrives pas à ouvrir cette port
 
 #: /data/convos/535df3fa346238fc100073dd.convo:ConversationLink:responsetext
 msgid "Lemme get this straight, Blitz. You planned how to get us *into* the vault in excruciating detail, but you didn't bother figuring out how to get us back *out* again?"
-msgstr "Soyons très clairs, Blitz. Tu as planifié comment nous faire entrer *dans* le coffre avec une chier de détails, mais t'as pas pris la peine de trouver comment nous faire *sortir*?"
+msgstr "Soyons très clairs, Blitz. Tu as planifié comment nous faire entrer *dans* le coffre avec une chiée de détails, mais t'as pas pris la peine de trouver comment nous faire *sortir*?"
 
 #: /data/convos/535df3fa346238fc100073dd.convo:ConversationNode:text
 msgid "Easy there, chief! Just... just cool your jets and let me get to work on this. I'll figure something out, don't you worry."
-msgstr "Tout doux, chef ! Calme toi et laisse-moi m'occuper de ça. Je vais trouver quelque chose, t'inquiète pas."
+msgstr "Tout doux, chef ! Calme-toi et laisse-moi m'occuper de ça. Je vais trouver quelque chose, t'inquiète pas."
 
 #: /data/convos/535df3fa346238fc100073dd.convo:ConversationNode:text
 msgid ""
@@ -41924,7 +41924,7 @@ msgstr "Nous faisons tous des erreurs. Ce qui est important est de savoir commen
 
 #: /data/convos/535df3fa346238fc100073dd.convo:ConversationNode:text
 msgid "Oh, c'mon, chief. Don't side with that asshole over me. Like I said, I'm gonna get you out of there, just give me two more seconds..."
-msgstr "Oh, allez, chef. Ne me range pas du même coté que ce trou du cul. Comme je l'ai dit, je vais te sortir de là, donne-moi juste deux secondes de plus..."
+msgstr "Oh, allez, chef. Ne me range pas du même côté que ce trou du cul. Comme je l'ai dit, je vais te sortir de là, donne-moi juste deux secondes de plus..."
 
 #: /data/convos/535df3fa346238fc100073dd.convo:ConversationNode:text
 msgid ""
@@ -41956,7 +41956,7 @@ msgstr "Bien reçu, continue."
 
 #: /data/convos/535df3fa346238fc100073dd.convo:ConversationLink:responsetext
 msgid "Of course there is. What is it?"
-msgstr "Bien sûr, qu'il y a un moyen. C'est quoi ?"
+msgstr "Bien sûr qu'il y en a un. C'est quoi ?"
 
 #: /data/convos/535df3fa346238fc100073dd.convo:ConversationNode:text
 msgid ""
@@ -41966,7 +41966,7 @@ msgid ""
 msgstr ""
 "Eh bien, pour le moment, j'empêche quatre alarmes différentes de se déclencher. Bon, c'est pas grand-chose, je peux gérer.\n"
 "\n"
-"Mais Je vais pas vous mentir... ouvrir cette porte va être plus difficile. Il va me falloir de la concentration. Et je pense pas pouvoir continuer à bloquer les quatre alarmes en faisant ça."
+"Mais je vais pas te mentir... ouvrir cette porte va être plus difficile. Il va me falloir de la concentration. Et je pense pas pouvoir continuer à bloquer les quatre alarmes en faisant ça."
 
 #: /data/convos/535df3fa346238fc100073dd.convo:ConversationNode:text
 msgid "So you're telling us that in order to open the door, you're going to have to set off the alarm. Do I have that right?"
@@ -41978,9 +41978,9 @@ msgid ""
 "\n"
 "And I *might* be able to release the lock fast enough to to catch the alarms before they sound. But I can't guarantee it."
 msgstr ""
-"Eh bien, techniquement, *vous* déclenchez l'alarme lorsque vous entrez dans le coffre-fort. Tout ce que je vais faire, c'est garder les signaux verrouillés de sorte qu'ils ne peuvent pas sortir.\n"
+"Eh bien, techniquement, *vous* avez déclenché l'alarme en entrant dans le coffre-fort. Tout ce que je fais, c'est garder les signaux verrouillés pour qu'ils ne puissent pas sortir.\n"
 "\n"
-"Et là, je *pourrais* réussir à relâcher le verrou assez vite pour coincer les alarmes avant qu'elles sonnent. Mais ça, je peux pas le garantir."
+"Et là, je *pourrais* réussir à libérer le verrou assez vite pour intercepter les alarmes avant qu'elles sonnent. Mais ça, je peux pas le garantir."
 
 #: /data/convos/535df3fa346238fc100073dd.convo:ConversationNode:text
 msgid "How reassuring."
@@ -41988,11 +41988,11 @@ msgstr "Comme c'est rassurant."
 
 #: /data/convos/535df3fa346238fc100073dd.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: $(story.Global_Skillcheck_Easy){{/CC}} {{GM}}Bypass the door.{{/GM}} Don't worry about it, Blitz. I've got this."
-msgstr "{{CC}}Decking : $(story.Global_Skillcheck_Easy){{/CC}} {{GM}}Contourner la porte{{/GM}} T'inquiète, Blitz. Je m'en suis occupé."
+msgstr "{{CC}}Decking : $(story.Global_Skillcheck_Easy){{/CC}} {{GM}}Hacker la porte{{/GM}} T'inquiète, Blitz. Je m'en suis occupé."
 
 #: /data/convos/535df3fa346238fc100073dd.convo:ConversationLink:responsetext
 msgid "All right, Blitz. Go ahead and do your thing... I believe in you."
-msgstr "D'accord, Blitz. Vas-y, fait ton truc... Je crois en toi."
+msgstr "D'accord, Blitz. Vas-y, fais ton truc... Je crois en toi."
 
 #: /data/convos/535df3fa346238fc100073dd.convo:ConversationNode:text
 msgid "The door slides open with a hiss. No alarm sounds."
@@ -42008,7 +42008,7 @@ msgstr "Pourquoi est-ce que t'as pas fait ça en premier ?"
 
 #: /data/convos/535df3fa346238fc100073dd.convo:ConversationNode:text
 msgid "Seconds later, the vault lock releases with a heavy *thunk.*"
-msgstr "Quelques secondes plus tard, la serrure du coffre se déverrouille avec un *thunk lourd.*"
+msgstr "Quelques secondes plus tard, la serrure du coffre se déverrouille avec un lourd *clonk.*"
 
 #: /data/convos/535df3fa346238fc100073dd.convo:ConversationNode:text
 msgid "Done and done, chief."
@@ -42020,7 +42020,7 @@ msgstr "Joli boulot, Bl--"
 
 #: /data/convos/535df3fa346238fc100073dd.convo:ConversationNode:text
 msgid "Your sentence is interrupted by a shrill wailing sound. An alarm."
-msgstr "Votre phrase est interrompue par un bruit de gemissement strident. Une alarme."
+msgstr "Votre phrase est interrompue par un hurlement strident. Une alarme."
 
 #: /data/convos/535df3fa346238fc100073dd.convo:ConversationNode:text
 msgid "That's our cue to leave."
@@ -42034,7 +42034,7 @@ msgid ""
 msgstr ""
 "Vous pouvez pas dire que je ne vous avais pas prévenu. Vous feriez mieux de vous barrer d'ici... cette alarme sonne à la fois dans le monde réel *et* la Matrice.\n"
 "\n"
-"Les renforts sont en route. Vous ne voudrez pas être ici quanq ils arriveront."
+"Les renforts sont en route. Vous ne voudrez pas être là quand ils arriveront."
 
 #: /data/convos/535df3fa346238fc100073dd.convo:ConversationLink:responsetext
 msgid "That's an understatement. Let's get the hell out of here."
@@ -51161,7 +51161,7 @@ msgstr "{{GM}}Chuchotement.{{/GM}} Sais-tu au moins ce qu'est cette boîte, Blit
 
 #: /data/convos/535df392346238fc100073b1.convo:ConversationLink:responsetext
 msgid "{{GM}}Whisper.{{/GM}} What do you want me to do, steal it from him?"
-msgstr "{{GM}}Chuchotement.{{/GM}} Qu'est-ce que tu veux que je fasse, que je la lui vol e ?"
+msgstr "{{GM}}Chuchotement.{{/GM}} Qu'est-ce que tu veux que je fasse, que je la lui vole ?"
 
 #: /data/convos/535df392346238fc100073b1.convo:ConversationLink:responsetext
 msgid "{{GM}}Whisper.{{/GM}} I'm with you there, man. But from the way he's cradling that thing, I don't think he's gonna let go of it willingly."
@@ -51287,11 +51287,11 @@ msgid ""
 "\n"
 "...And if we fight him for it, Grinder takes my thumbs off. Damn it."
 msgstr ""
-"No. Si Meat Grinder le veut il ne le lâchera pas sans un combat.\n"
+"Non. Si Meat Grinder le veut il ne le lâchera pas sans un combat.\n"
 "\n"
 "{{GM}}Il soupire.{{/GM}}\n"
 "\n"
-"... Et si nous le combattons, Grinder va me prendre les pouces. Bordel."
+"... Et si nous le combattons, Grinder va me couper les pouces. Bordel."
 
 #: /data/convos/535d8b5b373937f015007118.convo:ConversationNode:text
 msgid "Would you like to rotate the open Matrix ports?"
@@ -86050,7 +86050,7 @@ msgstr ""
 "Tu vas devoir déverrouiller quelques verrous. Les commandes sont dans les pièces au nord et au sud de ta position actuelle... mais pour que tu puisses atteindre ces verrous, je vais devoir te maintenir les portes ouvertes."
 
 msgid "{{CC}}Decking: $(story.Global_Skillcheck_Medium){{/CC}} The hell with that. I'll just force the doors on my end."
-msgstr "{{CC}}Decking : $(story.Global_Skillcheck_Medium){{/CC}} Au diable ça. Je forcerai les portes de mon côté, moi."
+msgstr "{{CC}}Decking : $(story.Global_Skillcheck_Medium){{/CC}} Au diable ça. Je forcerai les portes de mon côté."
 
 msgid "Hey, if you wanna do it that way, don't let me stop you. We could probably even do it together - you tackle one door, and I'll take the other."
 msgstr "Hé, si vous voulez faire comme ça, je ne vous en empêcherai pas. On pourrait même le faire ensemble - vous vous occupez d'une porte, je prendrai l'autre."
@@ -86077,7 +86077,7 @@ msgstr ""
 "Ça, je sais faire."
 
 msgid "So you'll take one door, I'll take the other, and Hasenkamp will run interference. Got it."
-msgstr "Donc vous prenez une porte, je prends l'autre, et Hasenkamp fait diversion. Reçu."
+msgstr "Donc tu prends une porte, je prends l'autre, et Hasenkamp fait diversion. Reçu."
 
 msgid ""
 "Now, on my end, holding even one of those doors open is gonna be a full-time job. There's no way that I can hold both at once.\n"
@@ -86095,7 +86095,7 @@ msgid "That's right. Once we've released both locks, you need to get out of ther
 msgstr "C'est ça. Une fois qu'on aura libéré les deux verrous, il faudra sortir de là aussi vite que possible. Je verrouillerai l'endroit derrière vous."
 
 msgid "Oh, and, uh, chief... you're about to have some more company in there."
-msgstr "Oh, et, euh, chef... tu vas encore avoir de la compagnie là-dedans."
+msgstr "Oh, et, euh, chef... tu vas encore avoir de la visite."
 
 msgid ""
 "{{GM}}He readies his weapon.{{/GM}}\n"
@@ -87761,11 +87761,11 @@ msgstr "54139"
 
 #: /data/convos/5267edc86261649834000de0.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Bypass the authorization code.{{/GM}}"
-msgstr "{{CC}}Decking : $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Contourner le code d'autorisation.{{/GM}}"
+msgstr "{{CC}}Decking : $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Hacker le code d'autorisation.{{/GM}}"
 
 #: /data/convos/5267edc86261649834000de0.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Have your decker bypass the authorization code.{{/GM}}"
-msgstr "{{CC}}Decking : $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Demandez à votre decker de contourner le code d'autorisation.{{/GM}}"
+msgstr "{{CC}}Decking : $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Demandez à votre decker de hacker le code d'autorisation.{{/GM}}"
 
 #: /data/convos/5267edc86261649834000de0.convo:ConversationNode:text
 msgid ""
@@ -87853,11 +87853,11 @@ msgstr "Entrez le code d'autorisation :"
 
 #: /data/convos/5267edc86261649834000de0.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: $(story.Global_Skillcheck_Hard){{/CC}} {{GM}}Bypass the authorization code.{{/GM}}"
-msgstr "{{CC}}Decking : $(story.Global_Skillcheck_Hard){{/CC}} {{GM}}Contourner le code d'autorisation.{{/GM}}"
+msgstr "{{CC}}Decking : $(story.Global_Skillcheck_Hard){{/CC}} {{GM}}Hacker le code d'autorisation.{{/GM}}"
 
 #: /data/convos/5267edc86261649834000de0.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: $(story.Global_Skillcheck_Hard){{/CC}} {{GM}}Have your decker bypass the authorization code.{{/GM}}"
-msgstr "{{CC}}Decking : $(story.Global_Skillcheck_Hard){{/CC}} {{GM}}Demander à votre decker de contourner le code d'autorisation.{{/GM}}"
+msgstr "{{CC}}Decking : $(story.Global_Skillcheck_Hard){{/CC}} {{GM}}Demander à votre decker de hacker le code d'autorisation.{{/GM}}"
 
 #: /data/convos/5267edc86261649834000de0.convo:ConversationNode:text
 msgid ""
@@ -87931,7 +87931,7 @@ msgstr "L'AUTORISATION À ÉCHOUÉE."
 
 #: /data/convos/5267edc86261649834000de0.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Have your decker bypass the authorization code{{/GM}}"
-msgstr "{{CC}}Decking : $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Faites contourner le code d'autorisation par votre decker{{/GM}}"
+msgstr "{{CC}}Decking : $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Faites hacker le code d'autorisation par votre decker{{/GM}}"
 
 #: /data/convos/5267edc86261649834000de0.convo:ConversationNode:text
 msgid ""
@@ -105049,7 +105049,7 @@ msgstr "Oh, nom de Dieu. Cesse de te pavaner et guide $(l.him) pas à pas."
 
 #: /data/convos/53582b0f373937e81a0049a1.convo:ConversationLink:responsetext
 msgid "Hate to say it, but he's right. If you want me to get you around that firewall, you're going to have to give me instructions."
-msgstr "Ça me coûte de le dire, mais il a raison. Si vous voulez que je vous fasse contourner ce pare-feu, il va falloir me donner des instructions."
+msgstr "Ça me coûte de le dire, mais il a raison. Si vous voulez que je vous fasse hacker ce pare-feu, il va falloir me donner des instructions."
 
 #: /data/convos/53582b0f373937e81a0049a1.convo:ConversationNode:text
 msgid ""
@@ -113186,7 +113186,7 @@ msgstr "{{CC}}Intelligence : 5{{/CC}} Une pièce plus courante pourrait peut-ê
 
 #: /data/convos/528944fe6261642c20006df5.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: 8{{/CC}} {{GM}}Attempt to bypass the parts and keep the terminal active.{{/GM}}"
-msgstr "{{CC}}Decking : 8{{/CC}} {{GM}}Tentez de contourner les pièces pour garder le terminal actif.{{/GM}}"
+msgstr "{{CC}}Decking : 8{{/CC}} {{GM}}Tentez de hacker les pièces pour garder le terminal actif.{{/GM}}"
 
 #: /data/convos/528944fe6261642c20006df5.convo:ConversationLink:responsetext
 msgid "{{GM}}Have your teammate examine the terminal to see if the parts can be replaced.{{/GM}}"
@@ -114351,7 +114351,7 @@ msgid ""
 msgstr ""
 "{{GM}}Elle sourit. Te claque l'épaule.{{/GM}}\n"
 "\n"
-"Je sais que tu le fais. Et moi, j'ai ton dos.\n"
+"Je sais que tu le fais. Et moi, je te couvre.\n"
 "\n"
 "Tu l'as plus que mérité."
 
@@ -118294,11 +118294,11 @@ msgstr "Blitz doit trouver le nœud de la Matrice pour déverrouiller l'entrée 
 
 #: /data/scenes/bonus_trust_blitz_s1.srt:SceneGoal:name
 msgid "Bypass the First Security Firewall"
-msgstr "Contourner le premier pare-feu de sécurité"
+msgstr "Hacker le premier pare-feu de sécurité"
 
 #: /data/scenes/bonus_trust_blitz_s1.srt:SceneGoal:description
 msgid "Find the server control terminal and bypass the first firewall to allow Blitz deeper into the system."
-msgstr "Trouvez le terminal de contrôle du serveur et contournez le premier pare-feu pour permettre à Blitz d'aller plus loin dans le système."
+msgstr "Trouvez le terminal de contrôle du serveur et hackez le premier pare-feu pour permettre à Blitz d'aller plus loin dans le système."
 
 #: /data/scenes/bonus_trust_blitz_s1.srt:SceneGoal:name
 msgid "Open the First Security Door"
@@ -121782,11 +121782,11 @@ msgstr "Ce coffre-fort est verrouillé."
 
 #: /data/convos/529f6b03626164e811004295.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: 7{{/CC}} {{GM}}Bypass the lock.{{/GM}}"
-msgstr "{{CC}}Decking : 7{{/CC}} {{GM}}Contournez le verrou.{{/GM}}"
+msgstr "{{CC}}Decking : 7{{/CC}} {{GM}}Hackez le verrou.{{/GM}}"
 
 #: /data/convos/529f6b03626164e811004295.convo:ConversationLink:responsetext
 msgid "{{GM}}Ask your decker to bypass the lock.{{/GM}}"
-msgstr "{{GM}}Demandez à votre decker de contourner le verrou.{{/GM}}"
+msgstr "{{GM}}Demandez à votre decker de hacker le verrou.{{/GM}}"
 
 #: /data/convos/529f6b03626164e811004295.convo:ConversationLink:responsetext
 msgid "{{GM}}Use Ullrich's key.{{/GM}}"
