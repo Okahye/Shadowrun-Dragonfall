@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Dragonfall Extended\n"
 "POT-Creation-Date: 2026-11-30 00:30+0100\n"
-"PO-Revision-Date: 2026-12-18 00:14+0100\n"
+"PO-Revision-Date: 2026-12-19 02:28+0100\n"
 "Last-Translator: HawK-EyE\n"
 "Language-Team: fr\n"
 "Language: fr\n"
@@ -1171,8 +1171,7 @@ msgstr "Glory porte un kit BuMoNa Gold sur chaque mission, qui ramène à la vie
 msgid "SCK Model 100 (Smartlink)"
 msgstr "SCK Model 100 (Smartlink)"
 
-#: /data/items/blitz smg 3 sck model 100 (smartlink)
-#: (pierce).item:UIRep:description
+#: /data/items/blitz smg 3 sck model 100 (smartlink) (pierce).item:UIRep:description
 msgid "SMG: The submachine gun made famous by the Renraku Red Samurai. Includes an integral Smartlink system."
 msgstr "SMG : La mitraillette rendue célèbre par le Renraku Red Samurai. Comprend un système smartlink intégré."
 
@@ -2850,7 +2849,7 @@ msgstr ""
 
 #: /data/convos/5282af6b6361342453002bee.convo:ConversationNode:text
 msgid "Good God."
-msgstr "Bon dieu."
+msgstr "Mon Dieu."
 
 #: /data/convos/5258897d6636614001005b04.convo:ConversationNode:text
 msgid "He must've convulsed hard enough to break his own spine."
@@ -5006,13 +5005,11 @@ msgstr ""
 "\n"
 "Je peux voir que vous ne comprenez pas."
 
-#: /data/items/spell ball lightning 2 (dietrich) (stripping)
-#: (cheap).item:UIRep:name
+#: /data/items/spell ball lightning 2 (dietrich) (stripping) (cheap).item:UIRep:name
 msgid "Electro Core II"
 msgstr "Noyau Electrique II"
 
-#: /data/items/spell ball lightning 2 (dietrich) (stripping)
-#: (cheap).item:UIRep:description
+#: /data/items/spell ball lightning 2 (dietrich) (stripping) (cheap).item:UIRep:description
 msgid "Lightning AOE attack which does 14 HP DMG and 1 AP DMG. Strips 1 Armor from affected targets."
 msgstr "Attaque de foudre de zone qui fait 14 DÉG et PA-1. Retire 1 point d'Armure aux cibles affectées."
 
@@ -5392,13 +5389,11 @@ msgstr "Base de données du Projet Downfall"
 msgid "Taken from Vauclair's computer system beneath his estate."
 msgstr "Tiré du système informatique de Vauclair sous sa propriété."
 
-#: /data/items/spell ball lightning 3 (dietrich) (stripping)
-#: (cheap).item:UIRep:name
+#: /data/items/spell ball lightning 3 (dietrich) (stripping) (cheap).item:UIRep:name
 msgid "Electro Core III"
 msgstr "Noyau Electrique III"
 
-#: /data/items/spell ball lightning 3 (dietrich) (stripping)
-#: (cheap).item:UIRep:description
+#: /data/items/spell ball lightning 3 (dietrich) (stripping) (cheap).item:UIRep:description
 msgid "Lightning AOE attack which does 16 HP DMG and 1 AP DMG. Strips 1 Armor from affected targets."
 msgstr "Attaque de foudre de zone qui inflige 16 DÉG et PA-1. Retire 1 point d'Armure aux cibles affectées."
 
@@ -5636,7 +5631,7 @@ msgstr "Ce tas d'ordures dégage de la vapeur. Des vagues d'air fétide vous rec
 
 #: /data/convos/53c43473323437602b004529.convo:ConversationNode:text
 msgid "God damn, that's rank. I'll stay back here, if you don't mind... I have better things to do than dig through a pile of decomposing trash."
-msgstr "Bon dieu, ça pue. Je vais rester en arrière, si ça ne te dérange pas... J'ai de meilleures choses à faire que fouiller dans des piles de détritus décomposés."
+msgstr "Mon Dieu, ça pue. Je vais rester en arrière, si ça ne te dérange pas... J'ai de meilleures choses à faire que fouiller dans des piles de détritus décomposés."
 
 #: /data/convos/53c43473323437602b004529.convo:ConversationNode:text
 msgid "It might not be decomposition. That steam could be coming from a grate or a vent under the pile."
@@ -8728,7 +8723,7 @@ msgstr ""
 
 #: /data/convos/5282af6b6361342453002bee.convo:ConversationNode:text
 msgid "That's what Alice saw in the Matrix, chief. That's APEX."
-msgstr "Voilà ce que Alice a vu dans la Matrice, chef. C'est APEX."
+msgstr "Voilà ce qu'Alice a vu dans la Matrice, chef. C'est APEX."
 
 #: /data/convos/52d888ab373937f0430013b7.convo:ConversationNode:text
 msgid ""
@@ -12062,8 +12057,7 @@ msgstr ""
 msgid "Colt Cobra TZ-110 (Smartlink)"
 msgstr "Colt Cobra TZ-110 (Interfacé)"
 
-#: /data/items/blitz smg 2 colt tz-110 (smartlink)
-#: (pierce).item:UIRep:description
+#: /data/items/blitz smg 2 colt tz-110 (smartlink) (pierce).item:UIRep:description
 msgid "SMG: A milspec submachine gun that's easily found on the streets, with an integral Smartlink system."
 msgstr "SMG : Une mitraillette aux spécifications militaires facile à trouver dans les rues, avec un système interfacé intégral."
 
@@ -15635,7 +15629,7 @@ msgstr ""
 
 #: /data/convos/52d1da4c636134f049006669.convo:ConversationNode:text
 msgid "If we get out of here, Vauclair... you'll regret it. I promise you."
-msgstr "Si on sort d'ici, Vauclair... vous allez le regretterez. Je vous le promets."
+msgstr "Si on sort d'ici, Vauclair... vous le regretterez. Je vous le promets."
 
 #: /data/convos/52d1da4c636134f049006669.convo:ConversationNode:text
 msgid ""
@@ -17905,7 +17899,7 @@ msgstr "C'est ce que je vois."
 
 #: /data/convos/52ce01cf663661582b0023ff.convo:ConversationLink:responsetext
 msgid "What the hell happened to him?"
-msgstr "Bon dieu, qu'est-ce qui lui est arrivé ?"
+msgstr "Mon Dieu, qu'est-ce qui lui est arrivé ?"
 
 #: /data/convos/52869ce4636134b045006e9a.convo:ConversationLink:responsetext
 msgid "How long’s he been like this?"
@@ -39406,7 +39400,7 @@ msgid ""
 msgstr ""
 "{{GM}}Il y a un flou de mouvement, et la forme hagards de Green Winters entre dans le cadre.{{/GM}}\n"
 "\n"
-"Suspicions confirmées. Schäfer est morte. Bon dieu.\n"
+"Suspicions confirmées. Schäfer est morte. Mon Dieu.\n"
 "\n"
 "{{GM}}Winters porte une main tremblante hors caméra. Un instant plus tard, il la ramène tenant un verre en plastique de moindre facture.\n"
 "\n"
@@ -40600,7 +40594,7 @@ msgid ""
 msgstr ""
 "{{GM}}Winters grogne.{{/GM}}\n"
 "\n"
-"Maintenant tu es juste larmoyant. Regardes, Adrian--"
+"Maintenant tu deviens larmoyant. Regarde, Adrian--"
 
 #: /data/convos/5266f911663661b825003110.convo:ConversationNode:text
 msgid ""
@@ -40658,7 +40652,7 @@ msgid ""
 msgstr ""
 "{{GM}}Winters secoue la tête.{{/GM}}\n"
 "\n"
-"Tu es sans espoir, Adrian... Très bien, par tous les moyens, continue à te soucier... gardes juste tes théories du complot pour *toi-même.* Je te dis ça pour ton propre bien."
+"Tu es sans espoir, Adrian... Très bien, par tous les moyens, continue à te soucier... garde tes théories du complot pour *toi-même.* Je te dis ça pour ton propre bien."
 
 #: /data/convos/5266f911663661b825003110.convo:ConversationNode:text
 msgid ""
@@ -40812,7 +40806,7 @@ msgid ""
 "\n"
 "He was on the guy before I could blink."
 msgstr ""
-"C'est arrivé juste avant qe tu te pointes. Je ne sais pas comment.\n"
+"C'est arrivé juste avant que tu te pointes. Je ne sais pas comment.\n"
 "\n"
 "Je l'ai aperçu sur le chemin vers la plate-forme du U-Bahn, et il avait l'air assez normal. Puis, un de ces bâtards l'a blessé, et Dante a pété un câble.\n"
 "\n"
@@ -40858,7 +40852,7 @@ msgid ""
 "\n"
 "{{GM}}The words trail off again.{{/GM}}"
 msgstr ""
-"Il a juste craqué. Lorsque ces mercenaires ont commencé tirer les gens dans la rue...\n"
+"Il a tout simplement craqué. Lorsque ces mercenaires ont commencé à tirer sur les gens dans la rue...\n"
 "\n"
 "{{GM}}Les mots s'épuisent à nouveau.{{/GM}}"
 
@@ -41086,7 +41080,7 @@ msgstr "Que faites-vous ici ?"
 
 #: /data/convos/52853f33626164bc0b0064fa.convo:ConversationLink:responsetext
 msgid "I might be interested. Tell me more."
-msgstr "Ça pourrait m'intéressé. Dis-m'en plus."
+msgstr "Ça pourrait m'intéresser. Dites-m'en plus."
 
 #: /data/convos/52853f33626164bc0b0064fa.convo:ConversationLink:responsetext
 msgid "I have some questions for you about the local gang activity."
@@ -41102,7 +41096,7 @@ msgstr "J'ai récupéré les pièces détachées pour ton terminal."
 
 #: /data/convos/52853f33626164bc0b0064fa.convo:ConversationLink:responsetext
 msgid "I don't need anything else, thanks."
-msgstr "J'ai besoin de rien d'autre, merci."
+msgstr "Je n'ai besoin de rien d'autre, merci."
 
 #: /data/convos/52853f33626164bc0b0064fa.convo:ConversationNode:text
 msgid ""
@@ -41158,7 +41152,7 @@ msgstr "Pas pour le moment, merci."
 
 #: /data/convos/52853f33626164bc0b0064fa.convo:ConversationLink:responsetext
 msgid "You and your... congregation need to stop. There's a killer AI on the loose in this building."
-msgstr "Vous et votre... congrégation devez arrêter. Il y a une IA meurtrière qui se ballade dans ce bâtiment."
+msgstr "Vous et votre... congrégation devez arrêter. Il y a une IA meurtrière qui rôde dans ce bâtiment."
 
 #: /data/convos/52853f33626164bc0b0064fa.convo:ConversationLink:responsetext
 msgid "Sure, I'm game. Where do I jack in?"
@@ -41186,7 +41180,7 @@ msgstr ""
 
 #: /data/convos/52853f33626164bc0b0064fa.convo:ConversationNode:text
 msgid "Wonderful! You may use any available terminal in the other room. Now, if we may discuss your donatio--"
-msgstr "Formidable ! Vous pouvez utiliser tout terminal disponible dans l'autre pièce. Maintenant, si nous pouvons discuter de votre donatio--"
+msgstr "Formidable ! Vous pouvez utiliser n'importe quel terminal disponible dans l'autre pièce. Maintenant, si nous pouvons discuter de votre donatio--"
 
 #: /data/convos/52853f33626164bc0b0064fa.convo:ConversationNode:text
 msgid ""
@@ -41316,7 +41310,7 @@ msgid ""
 "\n"
 "We pay well for the use of this place, and neither gang would risk driving us away."
 msgstr ""
-"Tant que vous restez dans le Hub, vous avez rien à craindre.\n"
+"Tant que vous restez dans le Hub, vous n'avez rien à craindre.\n"
 "\n"
 "Nous les payons grassement pour l'utilisation de ce lieu, et aucun gang ne se risquerait à nous chasser."
 
@@ -41342,7 +41336,7 @@ msgid ""
 msgstr ""
 "{{GM}}Parson laisse échapper un gros soupir.{{/GM}}\n"
 "\n"
-"Une meute d'animaux sauvages déguisé en Policlub. Je les éviterais si j'étais vous."
+"Une meute d'animaux sauvages déguisés en policlub. Je les éviterais si j'étais vous."
 
 #: /data/convos/52853f33626164bc0b0064fa.convo:ConversationNode:text
 msgid ""
@@ -41350,13 +41344,13 @@ msgid ""
 "\n"
 "For all their rhetoric, the Arbeiters are just another street gang. They shout for the sake of shouting. There's no real conviction there."
 msgstr ""
-"Leur... \"idéologie\" est vaguement basé sur les mouvements néo-communistes du passé. En vérité, je pense que ils ont juste copié quelques pages d'un vieux bulletin de faction de l'armée rouge sans jamais prendre la peine de comprendre ce qu'elles voulaient dire.\n"
+"Leur... \"idéologie\" est vaguement basée sur les mouvements néo-communistes du passé. En vérité, je pense que ils ont juste copié quelques pages d'un vieux bulletin de faction de l'armée rouge sans jamais prendre la peine de comprendre ce qu'elles voulaient dire.\n"
 "\n"
-"Malgré toute leur rhétorique, les Arbeiters sont juste un autre gang de rue. Ils crient pour le bien de crier. Il n'y a pas réelle conviction là-dedans."
+"Malgré toute leur rhétorique, les Arbeiters ne sont qu'un autre gang de rue. Ils crient pour le bien de crier. Il n'y a pas réelle conviction là-dedans."
 
 #: /data/convos/52853f33626164bc0b0064fa.convo:ConversationNode:text
 msgid "If you came from outside, you've probably bumped into their leader. A huge ork who calls himself \"Ullrich.\" He can seem reasonable, but I'd give him a wide berth."
-msgstr "Si vous êtes venu de l'extérieur, vous êtes probablement tombé sur leur chef. Un énorme orc qui se nomme \"Ullrich.\" Il peut sembler raisonnable, mais je garderais mes distances avec lui."
+msgstr "Si vous êtes venu de l'extérieur, vous êtes probablement tombé sur leur chef. Un énorme ork qui se nomme \"Ullrich.\" Il peut sembler raisonnable, mais je garderais mes distances avec lui."
 
 #: /data/convos/52853f33626164bc0b0064fa.convo:ConversationNode:text
 msgid ""
@@ -41374,9 +41368,9 @@ msgid ""
 "\n"
 "The Arbeiters' interests were limited to theft and violence in the name of their \"cause.\" The Magnifikers... they have power, and they seem to relish in abusing it."
 msgstr ""
-"Beaucoup d'entre eux sont des fous ivres de pouvoir. Les Arbeiters sont déjà pas mal mauvais dans le genre, mais les Magnifikers sont encore pires.\n"
+"Tous des fous ivres de pouvoir, sans exception. Les Arbeiters étaient déjà assez mauvais, mais les Magnifikers sont encore pires.\n"
 "\n"
-"Les intérêts des Arbeiters se limitent au vol et à la violence au nom de leur \"cause.\" Les Magnifikers quant à eux... ils ont du pouvoir, et ils semblent savourer d'en abuser."
+"Les intérêts des Arbeiters se limitent au vol et à la violence au nom de leur \"cause.\" Les Magnifikers quant à eux... ils ont du pouvoir, et ils semblent prendre plaisir à en abuser."
 
 #: /data/convos/52853f33626164bc0b0064fa.convo:ConversationNode:text
 msgid ""
@@ -41390,7 +41384,7 @@ msgstr ""
 "\n"
 "{{GM}}Il secoue tristement la tête.{{/GM}}\n"
 "\n"
-"Dès lors, nous nous déplaçons uniquement en groupes."
+"Désormais, nous nous déplaçons uniquement en groupes."
 
 #: /data/convos/52853f33626164bc0b0064fa.convo:ConversationNode:text
 msgid "You're safe down here, though?"
@@ -41402,9 +41396,9 @@ msgid ""
 "\n"
 "But the upper floors enjoy no such protection. They have become dangerous places to travel."
 msgstr ""
-"Oui. Trithemius a besoin du Hub. Menacer cette congrégation serait compromettre sa principale source de revenus.\n"
+"Oui. Trithemius a besoin du Hub. Menacer cette congrégation reviendrait à compromettre sa principale source de revenus.\n"
 "\n"
-"Mais les étages supérieurs ne bénéficient d'aucun passe-droit de la sorte. Ils sont devenus des endroits dangereux à traverser."
+"Mais les étages supérieurs ne bénéficient d'aucune protection de la sorte. Ils sont devenus des endroits dangereux à traverser."
 
 #: /data/convos/52853f33626164bc0b0064fa.convo:ConversationNode:text
 msgid ""
@@ -41418,11 +41412,11 @@ msgstr ""
 
 #: /data/convos/52853f33626164bc0b0064fa.convo:ConversationLink:responsetext
 msgid "I made a deal with Ullrich. Trithemius is involved."
-msgstr "J'ai fait un marché avec Ullrich. Trithemius est impliqué."
+msgstr "J'ai passé un accord avec Ullrich. Trithemius est impliqué."
 
 #: /data/convos/52853f33626164bc0b0064fa.convo:ConversationLink:responsetext
 msgid "Ullrich asked me to kill him. I don't much care for that idea, so I've got a counterproposal for Trithemius."
-msgstr "Ullrich m'a demandé de le tuer. Je ne suis pas motivé par cette idée, donc j'ai une contreproposition pour Trithemius."
+msgstr "Ullrich m'a demandé de le tuer. Cette idée ne me plaît guère, j'ai donc une contreproposition pour Trithemius."
 
 #: /data/convos/52853f33626164bc0b0064fa.convo:ConversationLink:responsetext
 msgid "I have business with him. Private business."
@@ -41434,13 +41428,13 @@ msgid ""
 "\n"
 "Yes, I can tell you how to find him. But I will need something from you in return."
 msgstr ""
-"Trithemius doit être en haut, caché du monde extérieur. Je ne vous conseillerais pas de vous approcher de lui, mais votre décision est prise, je suppose que je ne peux pas la changer.\n"
+"Trithemius est presque certainement à l'étage, caché du monde extérieur. Je ne vous conseillerais pas d'aller le chercher, mais si votre décision est prise, je suppose que je ne peux pas vous en dissuader.\n"
 "\n"
 "Oui, je peux vous dire comment le trouver. Mais j'ai besoin de quelque chose de votre part en retour."
 
 #: /data/convos/52853f33626164bc0b0064fa.convo:ConversationLink:responsetext
 msgid "Yeah, I saw that coming. What do you need?"
-msgstr "Ouais, je voyait ça venir. De quoi avez-vous besoin ?"
+msgstr "Ouais, je voyais ça venir. De quoi avez-vous besoin ?"
 
 #: /data/convos/52853f33626164bc0b0064fa.convo:ConversationNode:text
 msgid ""
@@ -41516,7 +41510,7 @@ msgstr "Excellent. Marché conclu, alors !"
 
 #: /data/convos/52853f33626164bc0b0064fa.convo:ConversationNode:text
 msgid "I cannot accept this diminishment of the Communion. I believe you were meant to bring us back together, and it will be so!"
-msgstr "Je ne peux pas accepter cette diminution de la Communion. Je crois que vous étiez fait pour rétablir notre unité, et il en sera ainsi !"
+msgstr "Je ne peux pas accepter ce déclin de la Communion. Je crois que vous étiez destiné à nous réunir à nouveau, et il en sera ainsi !"
 
 #: /data/convos/528519976261640406004f03.convo:ConversationLink:responsetext
 msgid "All right, I'll see what I can do."
@@ -41524,7 +41518,7 @@ msgstr "D'accord, je vais voir ce que je peux faire."
 
 #: /data/convos/52853f33626164bc0b0064fa.convo:ConversationLink:responsetext
 msgid "I need that information, and I need it now. Unless you want to see some real violence, tell me what I want - now."
-msgstr "J'ai besoin de cette information, et j'en ai besoin maintenant. A moins que vous ne vouliez voir de la réelle violence, dites-moi ce que je veux savoir - maintenant."
+msgstr "J'ai besoin de cette information, et j'en ai besoin maintenant. À moins que vous ne vouliez voir de la réelle violence, dites-moi ce que je veux savoir - maintenant."
 
 #: /data/convos/52853f33626164bc0b0064fa.convo:ConversationNode:text
 msgid ""
@@ -52513,8 +52507,7 @@ msgstr ""
 "\n"
 "Vous vérifiez vos armes et entrez dans la vaste chambre."
 
-#: /data/scenes/a3_endgame_s5.srt:TsCall:Set Screen Label Progress Bar
-#: (int):text
+#: /data/scenes/a3_endgame_s5.srt:TsCall:Set Screen Label Progress Bar (int):text
 msgid "Feuerschwinge Virus Level: $(scene.countPoisonClock) / 10"
 msgstr "Virus Feuerschwinge Niveau : $(scene.countPoisonClock) / 10"
 
@@ -54768,7 +54761,7 @@ msgid ""
 "\n"
 "I don't know how I'm gonna tell his folks. Real close-knit family, they were."
 msgstr ""
-"Bon dieu. Pauvre Vik.\n"
+"Mon Dieu. Pauvre Vik.\n"
 "\n"
 "Je ne sais pas comment je vais le dire à ses parents. Une famille très unie, oui."
 
@@ -57638,9 +57631,9 @@ msgid ""
 msgstr ""
 "Ouais, bien sûr, je comprends.\n"
 "\n"
-"Mais voyez, ce bâtiment... il est sous la protection d'Arbeiter. Nous ne pouvons pas simplement vous laisser valser et tirer sur l'endroit.\n"
+"Mais voyez, ce bâtiment... il est sous la protection d'Arbeiter. Nous ne pouvons pas simplement vous laisser débarquer et cribler l'endroit de balles.\n"
 "\n"
-"{{GM}}Il vous sourit, révélant une bouche remplie de dents dentelées.{{/GM}}\n"
+"{{GM}}Il vous sourit, révélant une bouche remplie de dents ébréchées.{{/GM}}\n"
 "\n"
 "Je suis sûr que vous comprenez."
 
@@ -57650,7 +57643,7 @@ msgstr "Ça a déjà l'air bien détruit. Quelques trous de plus ne devraient pa
 
 #: /data/convos/528519976261640406004f03.convo:ConversationLink:responsetext
 msgid "Maybe I should put a few bullets in you instead."
-msgstr "Je devrais peut-être te mettre quelques balles à la place."
+msgstr "Peut-être devrais-je plutôt vous loger quelques balles."
 
 #: /data/convos/528519976261640406004f03.convo:ConversationLink:responsetext
 msgid "I'm not planning on shooting anything. Not unless I have to."
@@ -57668,23 +57661,23 @@ msgid ""
 msgstr ""
 "Tout dépend de l'endroit où vous les mettez.\n"
 "\n"
-"Écoute, mon pote, ça vaudrait mieux pour tout le monde que tu fasse demi-tour. Nous ne voulons pas vous combattre, mais nous ne pouvons pas risquer de laisser un inconnu entrer dans cette...\n"
+"Écoute, mon pote, ça vaudrait mieux pour tout le monde que vous fassiez demi-tour. Nous ne voulons pas vous combattre, mais nous ne pouvons pas risquer de laisser un inconnu entrer dans cette...\n"
 "\n"
-"{{GM}}Il fait une pause un moment pour chercher le bon mot.{{/GM}}\n"
+"{{GM}}Il marque une pause pour chercher le bon mot.{{/GM}}\n"
 "\n"
 "...*situation* en ce moment."
 
 #: /data/convos/528519976261640406004f03.convo:ConversationLink:responsetext
 msgid "You don't get to make that call. I have business inside, and that's where I'm going. If you wanna try and stop me, be my guest."
-msgstr "Vous ne pouvez pas passer cet appel. J'ai des affaires à l'intérieur, et c'est là que je vais. Si vous voulez essayer de m'arrêter, je vous en prie."
+msgstr "Ce n'est pas à vous de décider. J'ai des affaires à l'intérieur, et c'est là que je vais. Si vous voulez essayer de m'arrêter, je vous en prie."
 
 #: /data/convos/528519976261640406004f03.convo:ConversationLink:responsetext
 msgid "Step out of my way, or your problems are gonna get a whole lot worse."
-msgstr "Éloignez-vous de mon chemin, ou vos problèmes vont empirer."
+msgstr "Écartez-vous de mon chemin, ou vos problèmes vont s'aggraver sérieusement."
 
 #: /data/convos/528519976261640406004f03.convo:ConversationLink:responsetext
 msgid "Maybe I could help you out with your situation."
-msgstr "Peut-être que je pourrais vous aider avec votre situation."
+msgstr "Peut-être pourrais-je vous aider avec votre situation."
 
 #: /data/convos/528519976261640406004f03.convo:ConversationNode:text
 msgid ""
@@ -57722,9 +57715,9 @@ msgid ""
 "\n"
 "Ullrich doesn't seem to notice.{{/GM}}"
 msgstr ""
-"Et quoi, voulez-vous que nous fassions exactement ?\n"
+"Et que voulez-vous, exactement, que nous fassions ?\n"
 "\n"
-"{{GM}}Le ton d'Eiger est neutre, sa posture détendue. Mais une de ses mains vient par hasard se reposer sur la crosse de son fusil de chasse.\n"
+"{{GM}}Le ton d'Eiger est neutre, sa posture détendue. Mais une de ses mains vient nonchalamment se poser sur la crosse de son fusil de chasse.\n"
 "\n"
 "Ullrich ne semble pas le remarquer.{{/GM}}"
 
@@ -57740,7 +57733,7 @@ msgstr ""
 "\n"
 "{{GM}}L'ork tourne la tête et crache.{{/GM}}\n"
 "\n"
-"Ils nous ont attaqués sans avertissement, ont occupés notre bâtiment, et nous ont mis à la rue."
+"Ils nous ont attaqués sans avertissement, ont occupé notre bâtiment, et nous ont mis à la rue."
 
 #: /data/convos/528519976261640406004f03.convo:ConversationNode:text
 msgid ""
@@ -60090,7 +60083,7 @@ msgid ""
 msgstr ""
 "Ce terminal est verrouillé. Il ne semble pas y avoir moyen de le déverrouiller d'ici, mais il est connecté à un certain nombre d'autres terminaux dans la pièce.\n"
 "\n"
-"En théorie, un decker pourrait probablement entrer dans le serveur Matrix dédié au labo et déverrouiller le terminal depuis là, mais cela déclencherait à coup sûr une alarme..."
+"En théorie, un decker pourrait probablement entrer dans le serveur de la Matrice dédié au labo et déverrouiller le terminal depuis là, mais cela déclencherait à coup sûr une alarme..."
 
 #: /data/convos/5266f14d663661b825002f27.convo:ConversationNode:text
 msgid ""
@@ -62256,8 +62249,7 @@ msgstr "Vous devriez rencontrer Frau Muller avant de quitter le Kreuzbasar."
 msgid "Der Weinkeller"
 msgstr "Der Weinkeller"
 
-#: /data/scenes/a3_haven.srt:TsCall:Open Hiring Screen and Open
-#: Scene:confirmationText
+#: /data/scenes/a3_haven.srt:TsCall:Open Hiring Screen and Open Scene:confirmationText
 msgid "You are about to travel to Harrow's compound in Tübingen. Continue?"
 msgstr "Vous êtes sur le point de vous rendre dans le complexe de Harrow à Tübingen. Continuer ?"
 
@@ -72336,8 +72328,7 @@ msgstr ""
 "\n"
 "Le sort du Kreuzbasar est entre vos mains."
 
-#: /data/scenes/a3_rabbithole_s2.srt:TsCall:Set Screen Label Progress Bar
-#: (int):text
+#: /data/scenes/a3_rabbithole_s2.srt:TsCall:Set Screen Label Progress Bar (int):text
 msgid "Bombs Remaining: $(scene.countBombsRemaining) / 3"
 msgstr "Bombes restantes : $(scene.countBombsRemaining) / 3"
 
@@ -73025,7 +73016,7 @@ msgstr ""
 "Même les pays historiquement peu criminels comme Monaco et le Liechtenstein ont été touchés. La pandémie de violence ne respecte aucune frontière."
 
 msgid "Now, the report doesn't speculate as to why the world has become more violent in the past year, but on popular Matrix sites, conspiracy theories are running wild."
-msgstr "Le rapport ne spéculera pas sur les raisons pour lesquelles le monde est devenu plus violent au cours de l'année écoulée, mais sur les sites Matrix populaires, les théories du complot prolifèrent."
+msgstr "Le rapport ne spéculera pas sur les raisons pour lesquelles le monde est devenu plus violent au cours de l'année écoulée, mais sur les sites de la Matrice populaires, les théories du complot prolifèrent."
 
 msgid ""
 "{{GM}}The smooth-looking young newscaster to his left jumps in.{{/GM}}\n"
@@ -78522,7 +78513,7 @@ msgstr "Parce que tu m'aimes bien ?"
 
 #: /data/convos/528555166261647c0b004de7.convo:ConversationLink:responsetext
 msgid "Because you like that hacker, Janet."
-msgstr "Parce que tu aimes ce hacker, Janet."
+msgstr "Parce que tu aimes cette hackeuse, Janet."
 
 msgid "{{CC}}Charisma: 4{{/CC}} That part is pretty specialized and expensive. Who else is gonna need it around here - or afford it? I'll give you five hundred."
 msgstr "{{CC}}Charisme : 4{{/CC}} Cette pièce est plutôt spécialisée et coûteuse. Qui d'autre ici pourrait en avoir besoin, ou se l'offrir ? Je vous en donne cinq cents."
@@ -79498,8 +79489,7 @@ msgstr "Une clé USB bien usée, dotée d'un adaptateur universel pour se connec
 msgid "Darkbolt 2"
 msgstr "Éclair noir 2"
 
-#: /data/items/spell ball lightning 1 (dietrich)
-#: (stripping).item:UIRep:description
+#: /data/items/spell ball lightning 1 (dietrich) (stripping).item:UIRep:description
 msgid "Lightning AOE attack which does 12 HP DMG and 1 AP DMG. Strips 1 Armor from affected targets."
 msgstr "Attaque de foudre en zone : 12 dégâts PV et 1 dégât PA. Retire 1 point d'armure aux cibles affectées."
 
@@ -81604,7 +81594,7 @@ msgid ""
 msgstr ""
 "{{GM}}Elle fait un geste avec son fusil.{{/GM}}\n"
 "\n"
-"Arrêtez les conneries et commencez à parler. Que voulez-vous et pourquoi êtes-vous ici ?"
+"Coupez les conneries et dites ce que vous avez à dire. Que voulez-vous, et pourquoi êtes-vous ici ?"
 
 #: /data/convos/5289308a6261642c20006c0a.convo:ConversationLink:responsetext
 msgid "Parson sent me. He wants his hardware back."
@@ -81624,7 +81614,7 @@ msgstr ""
 "\n"
 "Hors de question ! Ces pièces nous maintiennent en ligne ! Et pas seulement nous : tous ceux qui valent un nuyen dans ce trou !\n"
 "\n"
-"Parson peut bien faire tourner son petit culte ridicule *très bien* avec ce qu'il a. Mais nous... nous sommes la seule connexion Matrix de tous ces gens !"
+"Parson peut bien faire tourner son petit culte ridicule *très bien* avec ce qu'il a. Mais nous... nous sommes la seule connexion à la Matrice de tous ces gens !"
 
 msgid "{{CC}}Intelligence: 3{{/CC}} Look, those parts can't be irreplaceable. Let me take a look at your terminal. Maybe we can figure something out?"
 msgstr "{{CC}}Intelligence : 3{{/CC}} Écoutez, ces pièces ne peuvent pas être irremplaçables. Laissez-moi jeter un œil à votre terminal. On devrait pouvoir trouver une solution, non ?"
@@ -81681,7 +81671,7 @@ msgid ""
 "\n"
 "The terminal's in the back room."
 msgstr ""
-"Bien. Tu as gagné, connard. Prends-les.\n"
+"Bien. Vous avez gagné, connard. Prenez-les.\n"
 "\n"
 "Le terminal est dans l'arrière-salle."
 
@@ -81694,7 +81684,7 @@ msgstr "Tu as fait ce qu'il fallait faire. Tu as sauvé des vies."
 
 #: /data/convos/5289308a6261642c20006c0a.convo:ConversationNode:text
 msgid "Screw you. Take your parts, and get the hell out of my apartment."
-msgstr "Allez vous faire foutre. Prends ta part et sors de mon appartement."
+msgstr "Allez vous faire foutre. Prenez votre part et sortez de mon appartement."
 
 #: /data/convos/5289308a6261642c20006c0a.convo:ConversationNode:text
 msgid ""
@@ -81704,7 +81694,7 @@ msgid ""
 msgstr ""
 "{{GM}}Son doigt se resserre sur la détente.{{/GM}}\n"
 "\n"
-"Casse-toi, tête de noeud !"
+"Dégagez, tête de drek !"
 
 msgid "Yeah? Well, go \"look around\" outside. Or at the very least, stay out of my hair... I've got things to do."
 msgstr "Ouais ? Eh bien, allez « regarder autour de vous » dehors. Ou à la rigueur, restez hors de mes jambes... J'ai du travail."
@@ -81719,7 +81709,7 @@ msgstr "Moi ? Oh, personne d'important."
 
 #: /data/convos/5289308a6261642c20006c0a.convo:ConversationLink:responsetext
 msgid "Parson sent me. You have some of his property. He wants it back."
-msgstr "Parson m'a envoyé. Vous avez une partie de sa propriété. Il veut la récupérer."
+msgstr "Parson m'a envoyé. Vous avez une partie de son matériel. Il veut le récupérer."
 
 msgid ""
 "{{GM}}Her lip curls into a derisive sneer.{{/GM}}\n"
@@ -82226,8 +82216,7 @@ msgstr ""
 "\n"
 "Tellement dangereux qu'elle vous paie pour démolir tout le bâtiment."
 
-#: /data/scenes/a2_aztechnologyraid_s1.srt:TsCall:Display Text at Screen
-#: Position:text
+#: /data/scenes/a2_aztechnologyraid_s1.srt:TsCall:Display Text at Screen Position:text
 msgid "Aztechnology Utility Tunnel"
 msgstr "Tunnel utilitaire d'Aztechnology"
 
@@ -82321,8 +82310,7 @@ msgstr "Je ne crois pas que ces uniformes vont encore nous aider. Attendez-vous 
 msgid "Hey, boss... I think that you should check this out. It might be important."
 msgstr "Hé, patron... Vous devriez jeter un œil là-dessus. Ça pourrait être important."
 
-#: /data/scenes/a2_aztechnologyraid_s3.srt:TsCall:Display Text at Screen
-#: Position:text
+#: /data/scenes/a2_aztechnologyraid_s3.srt:TsCall:Display Text at Screen Position:text
 msgid "Aztechnology Facility - Sub-Basement"
 msgstr "Installation d'Aztechnology - Sous-sol"
 
@@ -82412,8 +82400,7 @@ msgstr ""
 msgid "Paydata Acquired."
 msgstr "Donnée de valeur acquise."
 
-#: /data/scenes/a2_aztechnologyraid_s2.srt:TsCall:Display Text at Screen
-#: Position:text
+#: /data/scenes/a2_aztechnologyraid_s2.srt:TsCall:Display Text at Screen Position:text
 msgid "Aztechnology Facility - Ground Floor"
 msgstr "Installation d'Aztechnology - rez-de-chaussé"
 
@@ -83327,19 +83314,17 @@ msgid ""
 "\n"
 "The elevator grinds to a halt. The doors slide open, and your nostrils are assaulted by eighteen years’ worth of stale air. APEX - and the kill switch that will deactivate it - await."
 msgstr ""
-"L'ascenseur gronde et se fraye un chemin vers le bas, dans les entrailles de l'ancien laboratoire de développement de Saeder-Krupp. Il y a dix-huit ans, cet endroit - et le projet qui y était développé - ont disparu des livres des records. Grâce à Alice, vous êtes l'une des rares personnes vivantes aujourd'hui à comprendre pourquoi.\n"
+"L'ascenseur gronde et se fraye un chemin vers le bas, dans les entrailles de l'ancien laboratoire de développement de Saeder-Krupp. Il y a dix-huit ans, cet endroit - et le projet qui y était développé - ont été rayés de tous les registres. Grâce à Alice, vous êtes l'une des rares personnes vivantes aujourd'hui à comprendre pourquoi.\n"
 "\n"
 "Alice a été claire sur un point : vous êtes ici parce qu'APEX veut que vous le soyez. Si l'IA n'avait pas voulu qu'elle soit localisée ici, elle aurait été aussi morte que Monika. Pour le meilleur ou pour le pire, vous êtes ici à l'invitation d'APEX.\n"
 "\n"
 "L'ascenseur s'arrête. Les portes s'ouvrent et vos narines sont assaillies par dix-huit ans d'air vicié. APEX - et le coupe-circuit qui le désactivera - attendent."
 
-#: /data/scenes/a3_apexrising_s2.srt:TsCall:Set Screen Label Progress Bar
-#: (int):text
+#: /data/scenes/a3_apexrising_s2.srt:TsCall:Set Screen Label Progress Bar (int):text
 msgid "AI Interface Terminal Health:"
 msgstr "Santé du terminal de l'interface AI :"
 
-#: /data/scenes/a3_apexrising_s2.srt:TsCall:Set Screen Label Progress Bar
-#: (int):text
+#: /data/scenes/a3_apexrising_s2.srt:TsCall:Set Screen Label Progress Bar (int):text
 msgid "Main Control Terminal Health"
 msgstr "État du terminal de contrôle principal"
 
@@ -83553,7 +83538,7 @@ msgstr "Re-pirater le nœud de contrôle 2"
 
 #: /data/scenes/a3_apexrising_s2.srt:SceneGoal:description
 msgid "Return to the Kreuzbasar in preparation for the attack on Vaulcair's estate."
-msgstr "Retournez au Kreuzbasar afin de préparer l'assaut sur le domaine de Vaulcair."
+msgstr "Retournez au Kreuzbasar afin de préparer l'assaut sur le domaine de Vauclair."
 
 #: /data/maps/a3_apexrising_s1.srm:InteractionBehaviorRoot:InteractionBehaviorInspect:inspecttext
 msgid "On the dresser is a scrap of paper with \"Shark Tank\" scribbled on it"
@@ -83619,7 +83604,7 @@ msgstr "Vous avez été si gentils ! Merci !"
 
 #: /data/scenes/a3_apexrising_s1.srt:TsCall:Display Text over Actor:text
 msgid "I'm so glad to finally be going home!"
-msgstr "Je suis si contente de enfin rentrer chez moi !"
+msgstr "Je suis si contente d'être enfin rentrée chez moi !"
 
 #: /data/scenes/a3_apexrising_s1.srt:TsCall:Display Text over Actor:text
 msgid "Whoa... What the...?"
@@ -89167,7 +89152,7 @@ msgstr ""
 "Quelqu'un vous a-t-il envoyés ?"
 
 msgid "Your brother said you were the world's only hope to stop Feuerschwinge from returning."
-msgstr "Votre frère a dit que vous étiez le seul espoir du monde d'empêcher le retour de Feuerschwinge."
+msgstr "Votre frère a dit que vous étiez le seul espoir au monde d'empêcher le retour de Feuerschwinge."
 
 msgid "Your brother got us into this mess. He hired us to break into your estate. We pieced the rest together from his journals."
 msgstr "Votre frère nous a fourrés dans ce pétrin. Il nous a embauchés pour pénétrer dans votre domaine. Nous avons reconstitué le reste à partir de ses journaux."
@@ -89614,7 +89599,7 @@ msgstr ""
 "Il faut que ce soit Berlin."
 
 msgid "Hang on a second. You're going to sic the Firewing on *Berlin?*"
-msgstr "Patientez une seconde. Vous allez lâcher l'Aile de Feu sur *Berlin ?*"
+msgstr "Attendez une seconde. Vous allez lâcher l'Aile de Feu sur *Berlin ?*"
 
 msgid "I understand your reasoning, but there has to be a better way."
 msgstr "Je comprends votre raisonnement, mais il doit y avoir un meilleur moyen."
@@ -90021,10 +90006,10 @@ msgstr "Ainsi, les histoires découvertes par Green Winters étaient vraies. La 
 
 #: /data/convos/52940263636134d43100009a.convo:ConversationNode:text
 msgid "You trapped her somehow."
-msgstr "Vous l'avez piégée, d'une manière ou d'une autre."
+msgstr "Vous l'avez capturée, d'une manière ou d'une autre."
 
 msgid "You trapped it somehow."
-msgstr "Vous l'avez piégée, d'une manière ou d'une autre."
+msgstr "Vous l'avez capturée, d'une manière ou d'une autre."
 
 msgid "Yes, yes. But that came later."
 msgstr "Oui, oui. Mais cela est venu plus tard."
@@ -90598,7 +90583,7 @@ msgstr "Vauclair--"
 
 #: /data/convos/52940263636134d43100009a.convo:ConversationLink:responsetext
 msgid "Listen to me--"
-msgstr "Écoute-moi--"
+msgstr "Écoutez-moi--"
 
 msgid "Don't--"
 msgstr "Ne--"
@@ -90958,7 +90943,7 @@ msgstr "Vous avez déjà merdé, Doc. Des gens en sont morts. Êtes-vous prêt �
 
 #: /data/convos/52940263636134d43100009a.convo:ConversationNode:text
 msgid "It will *work*. I'm telling you--"
-msgstr "Ça va *marcher*. Je te dis--"
+msgstr "Ça va *marcher*. Je vous dis--"
 
 msgid "Yeah, sure. Somehow, I don't find your reassurances very convincing."
 msgstr "Oui, bien sûr. D'une manière ou d'une autre, je ne trouve pas vos assurances très convaincantes."
@@ -103716,7 +103701,7 @@ msgid ""
 msgstr ""
 "{{GM}}Franz prend un moment pour se ressaisir. Quand il parle à nouveau, sa voix est plus calme.{{/GM}}\n"
 "\n"
-"Au moins, Janet nous laisse utiliser sa liaison montante Matrix. Nous pouvons encore nous nourrir, grâce à elle."
+"Au moins, Janet nous laisse utiliser sa liaison montante vers la Matrice. Nous pouvons encore nous nourrir, grâce à elle."
 
 msgid "Janet? I need to talk to her. Could you introduce us?"
 msgstr "Janet ? J'ai besoin de lui parler. Pourriez-vous nous présenter ?"
@@ -103842,7 +103827,7 @@ msgid ""
 "\n"
 "It's only by her generosity that we've been able to provide for ourselves at all. And she's kept us from having to rely on Parson and his wacko religion, thank God."
 msgstr ""
-"Janet, vous voulez dire ? Bien sûr que nous la connaissons. Elle et ses bitheads contrôlent la seule connexion Matrix de cette ruine. Heureusement, elle nous autorise à utiliser sa liaison montante. \n"
+"Janet, vous voulez dire ? Bien sûr que nous la connaissons. Elle et ses bitheads contrôlent la seule connexion à la Matrice de cette ruine. Heureusement, elle nous autorise à utiliser sa liaison montante. \n"
 "\n"
 "Ce n'est que grâce à sa générosité que nous arrivons à subvenir à nos besoins. Et elle nous a évité de devoir compter sur Parson et sa religion farfelue, Dieu merci."
 
@@ -104124,8 +104109,7 @@ msgstr "Où souhaitez-vous aller ?"
 msgid "{{GM}}Call Eiger and travel to the Schattennest to locate the Engineer.{{/GM}}"
 msgstr "{{GM}}Appeler Eiger et vous rendre au Schattennest pour localiser l'Ingénieur.{{/GM}}"
 
-#: /data/convos/52ab7d13663661742300442d.convo:TsCall:Open Hiring Screen and
-#: Open Scene:confirmationText
+#: /data/convos/52ab7d13663661742300442d.convo:TsCall:Open Hiring Screen and Open Scene:confirmationText
 msgid "You are about to travel to the Schattennest. Continue?"
 msgstr "Vous êtes sur le point de vous rendre au Schattennest. Continuer ?"
 
@@ -104133,8 +104117,7 @@ msgstr "Vous êtes sur le point de vous rendre au Schattennest. Continuer ?"
 msgid "{{GM}}Travel to the Landenberg Ring's bank in Drogenkippe to clear Blitz's debt.{{/GM}}"
 msgstr "{{GM}}Vous rendre à la banque du Landenberg Ring à Drogenkippe pour effacer la dette de Blitz.{{/GM}}"
 
-#: /data/convos/52ab7d13663661742300442d.convo:TsCall:Open Hiring Screen and
-#: Open Scene:confirmationText
+#: /data/convos/52ab7d13663661742300442d.convo:TsCall:Open Hiring Screen and Open Scene:confirmationText
 msgid "You are about to travel to Drogenkippe. Continue?"
 msgstr "Vous êtes sur le point de vous rendre à Drogenkippe. Continuer ?"
 
@@ -104142,8 +104125,7 @@ msgstr "Vous êtes sur le point de vous rendre à Drogenkippe. Continuer ?"
 msgid "{{GM}}Assemble the team and travel to Das Kesselhaus Hotel to search for Green Winters.{{/GM}}"
 msgstr "{{GM}}Rassembler l'équipe et vous rendre à l'hôtel Das Kesselhaus pour chercher Green Winters.{{/GM}}"
 
-#: /data/convos/522a2500663661840f00009b.convo:TsCall:Open Hiring Screen and
-#: Open Scene:confirmationText
+#: /data/convos/522a2500663661840f00009b.convo:TsCall:Open Hiring Screen and Open Scene:confirmationText
 msgid "You are about to travel to Das Kesselhaus Hotel. Continue?"
 msgstr "Vous êtes sur le point de vous rendre à l'hôtel Das Kesselhaus. Continuer ?"
 
@@ -104151,8 +104133,7 @@ msgstr "Vous êtes sur le point de vous rendre à l'hôtel Das Kesselhaus. Conti
 msgid "{{GM}}Assemble the team and travel to the OTK International offices to tap Knight Errant communications, in preparation for your run against Aztechnology.{{/GM}}"
 msgstr "{{GM}}Rassembler l'équipe et vous rendre dans les bureaux d'OTK International pour placer des mics sur les communications de Knight Errant, en préparation de votre run contre Aztechnology.{{/GM}}"
 
-#: /data/convos/522a2500663661840f00009b.convo:TsCall:Open Hiring Screen and
-#: Open Scene:confirmationText
+#: /data/convos/522a2500663661840f00009b.convo:TsCall:Open Hiring Screen and Open Scene:confirmationText
 msgid "You are about to travel to the offices of OTK International. Continue?"
 msgstr "Vous êtes sur le point de vous rendre dans les bureaux d'OTK International. Continuer ?"
 
@@ -104164,8 +104145,7 @@ msgstr "{{GM}}Rassembler l'équipe et vous rendre au Schattennest pour infiltrer
 msgid "{{GM}}Assemble the team and travel to Aztechnology's Berlin compound to sabotage their \"Bloodline\" research project.{{/GM}}"
 msgstr "{{GM}}Rassembler l'équipe et vous rendre dans l'enceinte berlinoise d'Aztechnology pour saboter son projet de recherche « Bloodline ».{{/GM}}"
 
-#: /data/convos/522a2500663661840f00009b.convo:TsCall:Open Hiring Screen and
-#: Open Scene:confirmationText
+#: /data/convos/522a2500663661840f00009b.convo:TsCall:Open Hiring Screen and Open Scene:confirmationText
 msgid "You are about to travel to Aztechnology's Berlin compound. Continue?"
 msgstr "Vous êtes sur le point de vous rendre dans l'enceinte berlinoise d'Aztechnology. Continuer ?"
 
@@ -104173,8 +104153,7 @@ msgstr "Vous êtes sur le point de vous rendre dans l'enceinte berlinoise d'Azte
 msgid "{{GM}}Assemble the team and travel to the Pharma Laboratory Complex to eliminate the loose ends from your client's botched run.{{/GM}}"
 msgstr "{{GM}}Rassembler l'équipe et vous rendre au complexe de laboratoires pharmaceutiques pour éliminer les traces du run raté de votre client.{{/GM}}"
 
-#: /data/convos/522a2500663661840f00009b.convo:TsCall:Open Hiring Screen and
-#: Open Scene:confirmationText
+#: /data/convos/522a2500663661840f00009b.convo:TsCall:Open Hiring Screen and Open Scene:confirmationText
 msgid "You are about to travel to the Pharma Laboratory Complex. Continue?"
 msgstr "Vous êtes sur le point de vous rendre au complexe de laboratoires pharmaceutiques. Continuer ?"
 
@@ -104182,8 +104161,7 @@ msgstr "Vous êtes sur le point de vous rendre au complexe de laboratoires pharm
 msgid "{{GM}}Assemble the team and travel to the AG Chemie Europa facility to extract the MKVI prototype.{{/GM}}"
 msgstr "{{GM}}Rassembler l'équipe et vous rendre à l'usine AG Chemie Europa pour extraire le prototype MKVI.{{/GM}}"
 
-#: /data/convos/522a2500663661840f00009b.convo:TsCall:Open Hiring Screen and
-#: Open Scene:confirmationText
+#: /data/convos/522a2500663661840f00009b.convo:TsCall:Open Hiring Screen and Open Scene:confirmationText
 msgid "You are about to travel to the AG Chemie Europa facility. Continue?"
 msgstr "Vous êtes sur le point de vous rendre au site AG Chemie Europa. Continuer ?"
 
@@ -104191,8 +104169,7 @@ msgstr "Vous êtes sur le point de vous rendre au site AG Chemie Europa. Continu
 msgid "{{GM}}Travel to Frankfurter Tor to meet Luca Duerr's team.{{/GM}}"
 msgstr "{{GM}}Vous rendre à Frankfurter Tor pour rencontrer l'équipe de Luca Duerr.{{/GM}}"
 
-#: /data/convos/522a2500663661840f00009b.convo:TsCall:Open Hiring Screen and
-#: Open Scene:confirmationText
+#: /data/convos/522a2500663661840f00009b.convo:TsCall:Open Hiring Screen and Open Scene:confirmationText
 msgid "You are about to travel to Frankfurter Tor. Continue?"
 msgstr "Vous êtes sur le point de vous rendre à Frankfurter Tor. Continuer ?"
 
@@ -104200,8 +104177,7 @@ msgstr "Vous êtes sur le point de vous rendre à Frankfurter Tor. Continuer ?"
 msgid "{{GM}}Assemble the team and travel to the Adenauerplatz station to find Ezkibel's lab.{{/GM}}"
 msgstr "{{GM}}Rassemblez l'équipe et rendez-vous à la station Adenauerplatz pour trouver le laboratoire d'Ezkibel.{{/GM}}"
 
-#: /data/convos/522a2500663661840f00009b.convo:TsCall:Open Hiring Screen and
-#: Open Scene:confirmationText
+#: /data/convos/522a2500663661840f00009b.convo:TsCall:Open Hiring Screen and Open Scene:confirmationText
 msgid "You are about to travel to the Adenauerplatz stop. Continue?"
 msgstr "Vous êtes sur le point de vous rendre à l'arrêt Adenauerplatz. Continuer ?"
 
@@ -104209,8 +104185,7 @@ msgstr "Vous êtes sur le point de vous rendre à l'arrêt Adenauerplatz. Contin
 msgid "{{GM}}Travel to the Gesundbrunnen U-Bahn station to locate Gunari's missing shipments.{{/GM}}"
 msgstr "{{GM}}Vous rendre à la station de U-Bahn de Gesundbrunnen pour localiser les envois disparus de Gunari.{{/GM}}"
 
-#: /data/convos/522a2500663661840f00009b.convo:TsCall:Open Hiring Screen and
-#: Open Scene:confirmationText
+#: /data/convos/522a2500663661840f00009b.convo:TsCall:Open Hiring Screen and Open Scene:confirmationText
 msgid "You are about to travel to the Gesundbrunnen U-Bahn station. Continue?"
 msgstr "Vous êtes sur le point de vous rendre à la station de U-Bahn de Gesundbrunnen. Continuer ?"
 
@@ -104218,8 +104193,7 @@ msgstr "Vous êtes sur le point de vous rendre à la station de U-Bahn de Gesund
 msgid "{{GM}}Travel to the \"Rabbit Hole\" at the Altstadt Spandau U-Bahn station to retrieve Alice's data.{{/GM}}"
 msgstr "{{GM}}Vous rendre au « Terrier du Lapin » à la station de U-Bahn d'Altstadt Spandau pour récupérer les données d'Alice.{{/GM}}"
 
-#: /data/convos/522a2500663661840f00009b.convo:TsCall:Open Hiring Screen and
-#: Open Scene:confirmationText
+#: /data/convos/522a2500663661840f00009b.convo:TsCall:Open Hiring Screen and Open Scene:confirmationText
 msgid "You are about to travel to Altstadt Spandau. Continue?"
 msgstr "Vous êtes sur le point de vous rendre à Altstadt Spandau. Continuer ?"
 
@@ -104857,7 +104831,7 @@ msgid ""
 msgstr ""
 "La majeure partie du cyberware greffé dans le corps du Cyberzombie est de très haute qualité, mais par ailleurs relativement standard. Ses bras ont manifestement été conçus pour un usage industriel ; ils portent le tampon de B.U.T. Heavy Industries, un fabricant de machines industrielles qu'on n'associe habituellement pas au design de cyberware.\n"
 "\n"
-"De loin, l'aspect le plus intéressant du design du Cyberzombie est son système de contrôle. Il ressemble à une console de contrôle de drone standard, mais un certain nombre de composants supplémentaires le connectent directement au tronc cérébral de la créature."
+"De loin, l'artistepect le plus intéressant du design du Cyberzombie est son système de contrôle. Il ressemble à une console de contrôle de drone standard, mais un certain nombre de composants supplémentaires le connectent directement au tronc cérébral de la créature."
 
 #: /data/convos/525ccb07626164e02600603b.convo:ConversationNode:text
 msgid ""
@@ -105900,8 +105874,7 @@ msgstr ""
 msgid "Vision Magnification Eyes"
 msgstr "Yeux d'amplification de la vision"
 
-#: /data/items/vision magnification eyes (blitz)
-#: (advanced).item:UIRep:description
+#: /data/items/vision magnification eyes (blitz) (advanced).item:UIRep:description
 msgid "Renraku's state-of-the-art alpha cybereye with magnification enhancement. Adds +6% to hit."
 msgstr "Le cybereye alpha de pointe de Renraku, avec amplification optique. Ajoute +6 % au toucher."
 
@@ -106945,8 +106918,7 @@ msgstr "Ne vous inquiétez pas, petit. Personne ne sera blessé ce soir."
 msgid "{{GM}}Assemble the team, and travel to the coordinates that Alice provided to find a backdoor access point and shut down the APEX AI.{{/GM}}"
 msgstr "{{GM}}Rassembler l'équipe et se rendre aux coordonnées fournies par Alice pour trouver un point d'accès dérobé et désactiver l'IA APEX.{{/GM}}"
 
-#: /data/convos/52ab7d13663661742300442d.convo:TsCall:Open Hiring Screen and
-#: Open Scene:confirmationText
+#: /data/convos/52ab7d13663661742300442d.convo:TsCall:Open Hiring Screen and Open Scene:confirmationText
 msgid "You are about to travel to the location of the APEX AI system. Continue?"
 msgstr "Vous êtes sur le point de vous rendre à l'emplacement du système IA APEX. Continuer ?"
 
@@ -107304,8 +107276,7 @@ msgstr "La spécialité du jour a été barrée."
 msgid "Take the PDA to the trash can in the park."
 msgstr "Apportez le PDA à la poubelle du parc."
 
-#: /data/scenes/a3_haven.srt:TsCall:Open Hiring Screen and Open
-#: Scene:confirmationText
+#: /data/scenes/a3_haven.srt:TsCall:Open Hiring Screen and Open Scene:confirmationText
 msgid "You are about to travel to the Harfeld Manor. Continue?"
 msgstr "Vous êtes sur le point de vous rendre au manoir Harfeld. Continuer ?"
 
@@ -111093,8 +111064,7 @@ msgstr "{{GM}}Dernier étage : Penthouse Suite.{{/GM}}"
 msgid "The elevator panel awaits your selection."
 msgstr "Le panneau de l'ascenseur attend votre sélection."
 
-#: /data/abilities/activate adrenal pump (glory)
-#: (extended).ab:UIRep:description
+#: /data/abilities/activate adrenal pump (glory) (extended).ab:UIRep:description
 msgid "Contracts the adrenal glands, pumping the body full of adrenaline and noradrenaline. The user gains +1 AP for 4 RNDS."
 msgstr "Contracte les glandes surrénales, inondant le corps d'adrénaline et de noradrénaline. L'utilisateur gagne +1 PA pendant 4 tours."
 
@@ -113079,8 +113049,7 @@ msgstr "Entrer dans les égouts ?"
 msgid "{{GM}}Assemble the team and head in.{{/GM}}"
 msgstr "{{GM}}Rassembler l'équipe et entrer.{{/GM}}"
 
-#: /data/convos/529fa851663661f00d001695.convo:TsCall:Open Hiring Screen and
-#: Open Scene:confirmationText
+#: /data/convos/529fa851663661f00d001695.convo:TsCall:Open Hiring Screen and Open Scene:confirmationText
 msgid "You are about to enter the sewers. Continue?"
 msgstr "Vous êtes sur le point d'entrer dans les égouts. Continuer ?"
 
@@ -123125,7 +123094,7 @@ msgid ""
 "\n"
 "This is where Monika jacked in. Where she met APEX."
 msgstr ""
-"Bien que le port d'accès ait été remplacé, des traces de calamine noires marquent toujours la surface du panneau d'accès Matrix. \n"
+"Bien que le port d'accès ait été remplacé, des traces de calamine noires marquent toujours la surface du panneau d'accès à la Matrice. \n"
 "\n"
 "C'est ici que Monika s'est branchée. Là où elle a rencontré APEX."
 
@@ -123663,7 +123632,7 @@ msgstr "C'était quoi, bon sang ?"
 
 #: /data/convos/5282af6b6361342453002bee.convo:ConversationLink:responsetext
 msgid "I watched Monika die. You can't be her."
-msgstr "J'ai regardé. Monika mourir. Tu ne peux pas être elle."
+msgstr "J'ai regardé Monika mourir. Tu ne peux pas être elle."
 
 #: /data/convos/5282af6b6361342453002bee.convo:ConversationNode:text
 msgid ""
@@ -123693,9 +123662,9 @@ msgstr ""
 "\n"
 "Tu sais, $(l.name), c'est merveilleux de voir comment tu as grandi en mon absence.\n"
 "\n"
-"Je savais que tu pouvais te gérer toi-même en cas de crise... en fait, je t'ai initialement amené à bord en tant que plan d'urgence. Le savais-tu ?\n"
+"Je savais que tu pouvais te gérer toi-même en cas de crise... en fait, je t'ai d'abord recruté comme plan de secours. Le savais-tu ?\n"
 "\n"
-"Tu étais mon as dans la manche, juste au cas où quelque chose comme ça arriverait."
+"Tu étais mon atout dans la manche, juste au cas où quelque chose comme ça arriverait."
 
 #: /data/convos/5282af6b6361342453002bee.convo:ConversationNode:text
 msgid ""
@@ -123749,7 +123718,7 @@ msgstr "Qui... ou quoi... es-tu ?"
 
 #: /data/convos/5282af6b6361342453002bee.convo:ConversationLink:responsetext
 msgid "You don't frighten me, whatever you are."
-msgstr "Tu ne me fais pas peur, quoi que tu soies."
+msgstr "Tu ne me fais pas peur, quoi que tu sois."
 
 msgid ""
 "{{GM}}Monika's trademark grin returns, causing her cheeks to dimple prettily.{{/GM}}\n"
@@ -123766,7 +123735,7 @@ msgstr ""
 
 #: /data/convos/5282af6b6361342453002bee.convo:ConversationLink:responsetext
 msgid "Okay... \"Monika.\" Tell me what you want."
-msgstr "D'accord... \"Monika.\" Dis moi ce que tu veux."
+msgstr "D'accord... \"Monika.\" Dis-moi ce que tu veux."
 
 msgid ""
 "{{GM}}Eiger cuts in. Her voice trembles with barely suppressed rage.{{/GM}}\n"
@@ -124428,7 +124397,7 @@ msgid ""
 msgstr ""
 "Ouais, $(l.name). C'est ça.\n"
 "\n"
-"C'était le meilleur moyen de t'amener ici, et j'ai besoin de toi. Comme je te l'ai dit, tu es mon as dans la manche... et il est temps pour moi de jouer mon coup."
+"C'était le meilleur moyen de t'amener ici, et j'ai besoin de toi. Comme je te l'ai dit, tu es mon atout dans la manche... et il est temps pour moi de jouer mon coup."
 
 msgid ""
 "Free will I have in spades. The ability to exercise it, though? Not so much.\n"
@@ -124955,7 +124924,7 @@ msgid ""
 msgstr ""
 "Dès que ce sera fait, je devrai réécrire mes séquences de contrôle. Cela prendra quelques minutes, alors il faudra patienter pendant que je m'en occupe.\n"
 "\n"
-"Supportez-moi encore un peu, l'artiste. Nous avons presque fini."
+"Tiens encore un peu bon, l'artiste. Nous avons presque fini."
 
 msgid ""
 "Once I've rewritten those sequences, you'll need to reconnect the hardline at the Main Control Terminal in this room.\n"
@@ -130231,3 +130200,63 @@ msgstr "En attente de sauvegarde."
 #: engine/StringManager_DEPRECATED.cs
 msgid "Wound: Increases Damage by 1"
 msgstr "Blessure\\u00a0: augmente les d\\u00e9g\\u00e2ts de 1"
+
+#: /data/scenes/a3_apexrising_s2.srt:SceneDef:scene_synopsis
+msgid ""
+"Your trip back to the Kreuzbasar is a restless one. Now that APEX has been dealt with, the window of opportunity that you’ve been waiting for has opened. The Harfeld Manor is vulnerable.\n"
+"\n"
+"The video feed that the AI showed you circles over and over in your head. Vauclair, and Audran, and the strange woman in the containment device. The revelation that Vauclair runs the Harfeld estate. And his assertion that... *something*... was set to happen tonight.\n"
+"\n"
+"The train glides to a stop. You push through the doors and onto the platform. There’s no time to waste."
+msgstr ""
+"Le trajet de retour vers le Kreuzbasar est agité. Maintenant qu'APEX n'est plus une menace, la fenêtre d'opportunité que vous attendiez s'est enfin ouverte. Le domaine de Harfeld est vulnérable.\n"
+"\n"
+"Les images que l'IA vous a montrées tournent en boucle dans votre tête. Vauclair, et Audran, et cette étrange femme dans le caisson de confinement. La révélation que Vauclair dirige le domaine de Harfeld. Et son affirmation que... *quelque chose*... devait se produire ce soir.\n"
+"\n"
+"Le train s'immobilise en douceur. Vous vous frayez un chemin à travers les portes jusqu'au quai. Pas une seconde à perdre."
+
+#: /data/scenes/a3_endgame_s3.srt:SceneDef:scene_synopsis
+msgid ""
+"You squeeze through the narrow gap beneath the floor panels and climb down into a large space beneath the lab complex. Darkness surrounds you, and the air smells moldy and stale.\n"
+"\n"
+"As your eyes slowly adjust to the light, you can make out the dim planes of cobweb-covered walls and scattered construction equipment. Judging by the dust and disrepair, this place appears to have been abandoned long ago.\n"
+"\n"
+"Meanwhile, somewhere else beneath the Harfeld Manor, Paul Amsel's killer is preparing to wake a dragon and unleash it on an unsuspecting Berlin."
+msgstr ""
+"Vous vous glissez par l'étroit passage sous les panneaux du plancher et descendez dans un vaste espace sous le complexe du laboratoire. Les ténèbres vous environnent, et l'air sent la moisissure et le renfermé.\n"
+"\n"
+"Tandis que vos yeux s'accoutument peu à peu à la lumière, vous distinguez les plans ternes des murs couverts de toiles d'araignée et l'équipement de construction épars. À en juger par la poussière et l'état de délabrement, cet endroit semble abandonné depuis longtemps.\n"
+"\n"
+"Pendant ce temps, quelque part ailleurs sous le domaine de Harfeld, le tueur de Paul Amsel se prépare à réveiller un dragon et à le lâcher sur un Berlin qui ne s'y attend pas."
+
+#: /data/scenes/a3_endgame_s3.srt:SceneDef:scene_synopsis (variante post-révélation)
+msgid ""
+"You squeeze through the narrow gap beneath the floor panels and climb down into a large space beneath the lab complex. Darkness surrounds you, and the air smells moldy and stale.\n"
+"\n"
+"As your eyes slowly adjust to the light, you can make out the dim planes of cobweb-covered walls and scattered construction equipment. Judging by the dust and disrepair, this place appears to have been abandoned long ago.\n"
+"\n"
+"Meanwhile, somewhere else beneath the Harfeld Manor, Dr. Adrian Vauclair is preparing to wake a dragon and unleash it on an unsuspecting Berlin."
+msgstr ""
+"Vous vous glissez par l'étroit passage sous les panneaux du plancher et descendez dans un vaste espace sous le complexe du laboratoire. Les ténèbres vous environnent, et l'air sent la moisissure et le renfermé.\n"
+"\n"
+"Tandis que vos yeux s'accoutument peu à peu à la lumière, vous distinguez les plans ternes des murs couverts de toiles d'araignée et l'équipement de construction épars. À en juger par la poussière et l'état de délabrement, cet endroit semble abandonné depuis longtemps.\n"
+"\n"
+"Pendant ce temps, quelque part ailleurs sous le domaine de Harfeld, le Dr Adrian Vauclair se prépare à réveiller un dragon et à le lâcher sur un Berlin qui ne s'y attend pas."
+
+#: /data/scenes/a3_endgame_s5.srt:SceneDef:scene_synopsis (haven, valeur par défaut)
+msgid "You step out of the van, climbing down into the tunnel leading back to your safehouse."
+msgstr "Vous sortez de la camionnette et descendez par le tunnel qui ramène à votre planque."
+
+#: /data/scenes/a3_endgame_s5.srt:SceneDef:scene_synopsis (haven, post-endgame)
+msgid ""
+"Just hours ago, you saved Berlin from fire and ash, from the would-be sacrifice of Dr. Adrian Vauclair. It feels strange now, returning in secret. In silence. The other residents of the Kreuzbasar go about their business, unaware of what almost happened here tonight.\n"
+"\n"
+"You step out of the van, climbing down into the tunnel leading back to your safehouse."
+msgstr ""
+"Il y a quelques heures à peine, vous avez sauvé Berlin du feu et des cendres, du sacrifice programmé du Dr Adrian Vauclair. C'est étrange, maintenant, de revenir en secret. En silence. Les autres résidents du Kreuzbasar vaquent à leurs occupations, ignorant ce qui a failli se produire ici ce soir.\n"
+"\n"
+"Vous sortez de la camionnette et descendez par le tunnel qui ramène à votre planque."
+
+#: /data/scenes/a3_endgame_s5.srt:SceneDef:scene_synopsis (haven, post-endgame, épilogue)
+msgid "It’s finally over. Your team, and your kiez, are safe once again."
+msgstr "C’est enfin terminé. Votre équipe, et votre kiez, sont à nouveau en sécurité."
