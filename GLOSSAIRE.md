@@ -116,7 +116,7 @@
 | Search Desk | **Fouiller le bureau** | v1 agchemie (10/12) ; comportement inspect nommé |
 | Summon Hearth Spirit | **Appeler l'esprit du foyer** | canon SR6 VF attesté (Noir Total) ; v1 agchemie (10/12) |
 | Console (Door/Maintenance/Observation/Elevator) | **Console de la porte / de maintenance / d'observation / d'ascenseur** | v1 agchemie (10/12) ; « Console de la porte » = msgid PO existant |
-| Bathroom (vraie pièce, interacteur) | **Toilettes** | v3 subwayslums (10/12) : « Salle de bains » est un FAUX-AMI (calque de Bathroom), BANNI du corpus. Signalement Daniel. |
+| Bathroom (vraie pièce, interacteur) | **Toilettes** | v3 subwayslums (10/12) : « Salle de bains » est un FAUX-AMI (calque de Bathroom), BANNI du corpus. Signalement HawK-EyE. |
 | Stairwell (caption f20 « stairwell ») | **Cage d'escalier** | v2 subwayslums (10/12) : le prop Inspect_Bathroom @220981 est libellé par sa CAPTION (« La cage d'escalier semble s'être complètement effondrée »), pas par son nom HBS trompeur. RÈGLE : le nom de prop HBS ne fait pas foi, la caption derrière fait foi. |
 | Climb Up (échelle/échafaudage) | **Monter** | v1 sewer (10/12) ; générique escalade |
 | Defuse Bomb | **Désamorcer la bombe** | v1 sewer (10/12), x3 |
@@ -127,16 +127,16 @@
 | Floodlight (haven_lighting_floodLight, generic) | **Projecteur** | v3 aztechnologyraid s1/s3 (12/12) ; lampes visibles, generic sans f31 |
 | Security Cameras (generic, invisible hotspot) | **Caméras de sécurité** | v3 aztechnologyraid s2/s3 (12/12) |
 | Secure Door Controls (generic) | **Commandes de porte sécurisée** | v3 aztechnologyraid s2 (12/12) ; style glossaire 2.7 « Commandes de X » |
-| Cell Door (asylum_wall_bar01, generic sans f31) | **Ouvrir** | v3 aztechnologyraid s3 (12/12) ; PRÉCÉDENT du « Open Door » moteur signalé par Daniel ; convention Open→Ouvrir |
+| Cell Door (asylum_wall_bar01, generic sans f31) | **Ouvrir** | v3 aztechnologyraid s3 (12/12) ; PRÉCÉDENT du « Open Door » moteur signalé par HawK-EyE ; convention Open→Ouvrir |
 | FireFX (f31 VIDE, fillf31) | **Feu** | v3 aztechnologyraid s3 (12/12) ; leçon FR8 : f31 vide = défaut moteur EN |
 
 **Conventions d'action dans le PO (dialogues et tests de compétence) :**
 
-- « Fair enough / That's fair / Fair point / Sounds about right » → **jamais « c'est juste »** (calque plat, signalement Daniel 12/12) : rendre l'idée selon le locuteur et le registre — « tu as raison », « je te l'accorde », « soit », « c'est à peu près ça ». Ex. concierge : « Ouais, d'accord, tu as raison. » ; Glory (« Fair point. ») : « Je te l'accorde. »
+- « Fair enough / That's fair / Fair point / Sounds about right » → **jamais « c'est juste »** (calque plat, signalement HawK-EyE 12/12) : rendre l'idée selon le locuteur et le registre — « tu as raison », « je te l'accorde », « soit », « c'est à peu près ça ». Ex. concierge : « Ouais, d'accord, tu as raison. » ; Glory (« Fair point. ») : « Je te l'accorde. »
 - « Override (the) (X) door lock » → **« Hacker la porte (de X). »** — convention figée, la
   serrure est sous-entendue ; jamais « Déverrouiller la serrure de la porte » (pompeux).
-- « Bypass the (safety) protocols » → **« Hacker les protocoles de sécurité. »** — convention figée 10/12 (suite 109, signalement Daniel) : test Decking des consoles de pompe des égouts (convo 5272e376) ; jamais « Contourner » (fade pour une action Decking).
-- « (your) muscle » (le bagarreur de l'équipe) → **« (votre) gros bras »** — canon SR6 VF : archétype « Gros bras » (Feu Nourri, p. 144), attesté aussi Anarchy, Streetpedia, Compagnon du 6e Monde ; jamais « costaud » ni « colosse » (signalement Daniel 10/12, LOT gros bras). Variante : « tough guy » sarcastique en dialogue → **« mon petit dur »**.
+- « Bypass the (safety) protocols » → **« Hacker les protocoles de sécurité. »** — convention figée 10/12 (suite 109, signalement HawK-EyE) : test Decking des consoles de pompe des égouts (convo 5272e376) ; jamais « Contourner » (fade pour une action Decking).
+- « (your) muscle » (le bagarreur de l'équipe) → **« (votre) gros bras »** — canon SR6 VF : archétype « Gros bras » (Feu Nourri, p. 144), attesté aussi Anarchy, Streetpedia, Compagnon du 6e Monde ; jamais « costaud » ni « colosse » (signalement HawK-EyE 10/12, LOT gros bras). Variante : « tough guy » sarcastique en dialogue → **« mon petit dur »**.
 - « Matrix Operations » (salle) → **« Opérations matricielles »** (canon SR6 VF, attesté
   Seattle Cité d'Émeraude).
 - Entrée Matrice dans les dialogues : « Se brancher » partout ; l'ancien « Se connecter. »
@@ -208,22 +208,22 @@
 ### RÈGLES FIGÉES v100 (harmonisation « crypté », 10/12/2026)
 
 - **encrypted** → **crypté** (partout : objets, objectifs, dialogues, libellés de carte). Jamais « chiffré ».
-  - _Justification_ : Décision arbitrale Daniel 10/12 (CQ-217) : « crypté » est le terme établi du projet (11 occurrences d'origine : PDA crypté, Créditube crypté d'Amsel, Créditube crypté de Silke, messages cryptés, données cryptées, fichier crypté) ; « chiffré », français académiquement plus correct, n'était que 4 occurrences isolées, harmonisées en v100. Règle étendue aux libellés f31 des cartes (PDA crypté).
+  - _Justification_ : Décision arbitrale HawK-EyE 10/12 (CQ-217) : « crypté » est le terme établi du projet (11 occurrences d'origine : PDA crypté, Créditube crypté d'Amsel, Créditube crypté de Silke, messages cryptés, données cryptées, fichier crypté) ; « chiffré », français académiquement plus correct, n'était que 4 occurrences isolées, harmonisées en v100. Règle étendue aux libellés f31 des cartes (PDA crypté).
   - _Exemple_ : « {{GM}}Remettre le PDA crypté.{{/GM}} L'un des attaquants a laissé tomber ceci. »
   - _Ne pas confondre_ : **decrypt/déchiffrer** reste « déchiffrer/déchiffrable » (verbe consacré, inchangé).
 
 ### RÈGLE FIGÉE keycard (standardisation v3, 10/12, CQ salve Ezkibel)
 
 - **keycard** → **carte d'accès** (partout : dialogues, objets, libellés de cartes). **Keycard Panel** → **Lecteur de carte** (libellés de cartes, raccourci volontaire).
-  - _Justification_ : décision Daniel 10/12 (« on remplace par carte d'accès ? ») : harmonisation totale. Canon SR6 VF attesté : Anarchy, Bazar de l'Hexagone, Compagnon du 6e Monde.
+  - _Justification_ : décision HawK-EyE 10/12 (« on remplace par carte d'accès ? ») : harmonisation totale. Canon SR6 VF attesté : Anarchy, Bazar de l'Hexagone, Compagnon du 6e Monde.
   - _Bannis_ : « keycard » brut, « carte magnétique », « badge » pour keycard (badge non attesté SR6 pour ce sens). LOT 21 remplacements PO (md5 423f1df3, porte E) + cartes v3 abandonedlab_s1 / aztechnologyraid_s3.
-  - _Variantes_ : « ACCÈS KEYCARD : » → « ACCÈS PAR CARTE : » (écran, insecable) ; « lecteur de keycard » → « lecteur de carte d'accès ». **Clearance B → AUTORISATION B partout** (11/12, suite 160, décision Daniel : « carte d'autorisation B », « AUTORISATION DE NIVEAU B », « ACCÈS AUTORISATION B UNIQUEMENT » ; l'ancienne variante « habilitation » est BANNIE pour la clearance B, PO v122). « habilitation » reste correct pour les autres concepts (« habilitation de sécurité » AGC, « habilitation Delta », « niveau Oméga »).
-  - _Exception mission (11/12, suite 155)_ : la « Executive Keycard » du labo abandonné est harmonisée sur **« Carte d'accès de la Direction »** (item PO + convo lecteur + 2 pickup srm ; v1 « Carte d'accès », v2 « Carte de direction », v3 « Carte d'accès de la Direction », décision Daniel). « carte d'accès » reste la règle générale partout ailleurs.
+  - _Variantes_ : « ACCÈS KEYCARD : » → « ACCÈS PAR CARTE : » (écran, insecable) ; « lecteur de keycard » → « lecteur de carte d'accès ». **Clearance B → AUTORISATION B partout** (11/12, suite 160, décision HawK-EyE : « carte d'autorisation B », « AUTORISATION DE NIVEAU B », « ACCÈS AUTORISATION B UNIQUEMENT » ; l'ancienne variante « habilitation » est BANNIE pour la clearance B, PO v122). « habilitation » reste correct pour les autres concepts (« habilitation de sécurité » AGC, « habilitation Delta », « niveau Oméga »).
+  - _Exception mission (11/12, suite 155)_ : la « Executive Keycard » du labo abandonné est harmonisée sur **« Carte d'accès de la Direction »** (item PO + convo lecteur + 2 pickup srm ; v1 « Carte d'accès », v2 « Carte de direction », v3 « Carte d'accès de la Direction », décision HawK-EyE). « carte d'accès » reste la règle générale partout ailleurs.
 
 ### RÈGLE FIGÉE Panel (terminologie SR6, 10/12, v4 panneaux)
 
 - **Panel → trois termes selon la nature du dispositif** (le mot « panneau » n'existe JAMAIS au sens « terminal de contrôle » dans le corpus SR6 VF : uniquement idiomes et panneaux solaires) :
-  - **lecteur** : tout dispositif de contrôle d'accès qui lit une carte. **Clearance B Panel** → **Lecteur d'autorisation B**, **Executive Clearance Panel** → **Lecteur de la Direction** (11/12, retour Daniel : « Lecteur de la Direction »), **Keycard Panel** → **Lecteur de carte**.
+  - **lecteur** : tout dispositif de contrôle d'accès qui lit une carte. **Clearance B Panel** → **Lecteur d'autorisation B**, **Executive Clearance Panel** → **Lecteur de la Direction** (11/12, retour HawK-EyE : « Lecteur de la Direction »), **Keycard Panel** → **Lecteur de carte**.
   - **console** : tout terminal de commande. **Generator Control Panel** → **Console de configuration du générateur**, **Explosive Control Panel** → **Console de configuration des explosifs**, **Turret Control Panel** → **Console de contrôle des tourelles**, **Control Panel** → **Console de contrôle**, **LTG Panel** → **Console LTG**, nœuds Matrix « Panel » → **Console**.
   - **boîtier de commande** : les boîtes de commande de porte. **Door Panel** → **Boîtier de commande**, **Side Door Panel** → **Boîtier de commande latéral**, **Freight Elevator Door Panel** → **Boîtier de commande d'ascenseur de fret**.
   - _Justification SR6_ : « Les maglocks sont des serrures électroniques... options de contrôle d'accès » ; « inséré dans le lecteur de cartes d'un maglock » ; « boîtier protégeant le mécanisme interne » du maglock ; console ×86 (console de commande pour rigger). Scanner déjà en place (Scanner biométrique).
@@ -231,14 +231,14 @@
 
 ### RÈGLE FIGÉE Executive (10/12, v134)
 
-- **Executive Wing → « Aile des managers »** ; **executive** (la personne) → **manager**. Décision Daniel 10/12 : « cadre » n'est plus utilisé dans les entreprises modernes, on dit managers/management.
+- **Executive Wing → « Aile des managers »** ; **executive** (la personne) → **manager**. Décision HawK-EyE 10/12 : « cadre » n'est plus utilisé dans les entreprises modernes, on dit managers/management.
   - Variantes : « Senior Executive » → « manager senior » (ou « Manager senior : » sur les plaques), « Junior Executive » → « manager junior », « executive » générique → « manager ».
   - _Conservés_ : les emplois ADJECTIFS « niveau exécutif », « carte d'accès exécutive » (idiomatiques), et tous les « cadre » non-entreprises : cadre de porte, encadrement, cadre photo, « dans le cadre de », hors-cadre (vidéo).
   - Aucune carte (srm) concernée : les libellés concernés passent par le PO (déploiement porte E).
 
 ### Registre des personnages (tutoiement/vouvoiement, 10/12, v133)
 
-- **Philip Rex** (le « Chevalier-Roi » du labo, convos 53cd96c1 et 53ebc364) : **tutoiement** intégral, ton sarcastique assumé (décision Daniel 10/12). Exception conservée : « Votre Majesté » comme titre royal (l'adresse protocolaire reste en vous). Dans le convo du lodge, la narration reste au vous (décision Daniel), seuls les dialogues sont en tutoiement, y compris l'actrice elfe qui tutoie « Titonius ».
+- **Philip Rex** (le « Chevalier-Roi » du labo, convos 53cd96c1 et 53ebc364) : **tutoiement** intégral, ton sarcastique assumé (décision HawK-EyE 10/12). Exception conservée : « Votre Majesté » comme titre royal (l'adresse protocolaire reste en vous). Dans le convo du lodge, la narration reste au vous (décision HawK-EyE), seuls les dialogues sont en tutoiement, y compris l'actrice elfe qui tutoie « Titonius ».
 
 ### Multi-contexte (abilities +autre)
 
@@ -347,8 +347,8 @@
 - **hung out to dry** → **laisser en plan** (RÈGLE FIGÉE, convo Enstad 09/12) : « sa mauvaise info qui m'a laissé en plan ». Jamais « mis en fiche ».
 - **No dice** → **Pas question** (RÈGLE FIGÉE, convo Enstad 09/12). Jamais « Pas de dés » (calque).
 - **make it worth my while** → **ça en vaudra la peine** (RÈGLE FIGÉE, convo Enstad 09/12) ; le rappel du joueur cite la phrase d'Enstad entre guillemets.
-- **fingers in a lot of pies** → **tirer les ficelles de pas mal d'affaires** / **être impliqué dans plein d'affaires** (RÈGLE FIGÉE, signalement Daniel 10/12) : jamais « doigts dans les tartes » (calque rigolo mais littéral, 3 occurrences corrigées : Lucky Strike sur Monika, 2 variantes du conseil sur le notable du kiez, convo 5282c72d).
-- **put one's foot down** → **trancher (net) / couper court / imposer sa décision** (RÈGLE FIGÉE, signalement Daniel 10/12) : jamais « mettre le pied à terre » (en FR ça veut dire descendre de cheval/d'un véhicule, pas décider ; occurrence corrigée : Lucky Strike sur Monika, convo 534ea4d3).
+- **fingers in a lot of pies** → **tirer les ficelles de pas mal d'affaires** / **être impliqué dans plein d'affaires** (RÈGLE FIGÉE, signalement HawK-EyE 10/12) : jamais « doigts dans les tartes » (calque rigolo mais littéral, 3 occurrences corrigées : Lucky Strike sur Monika, 2 variantes du conseil sur le notable du kiez, convo 5282c72d).
+- **put one's foot down** → **trancher (net) / couper court / imposer sa décision** (RÈGLE FIGÉE, signalement HawK-EyE 10/12) : jamais « mettre le pied à terre » (en FR ça veut dire descendre de cheval/d'un véhicule, pas décider ; occurrence corrigée : Lucky Strike sur Monika, convo 534ea4d3).
 - **You don't know me from Adam** → **Vous ne savez rien de moi** (RÈGLE FIGÉE, convo Enstad 09/12). Jamais le calque biblique « me connaissez pas d'Adam ».
 - **where I'm coming from** → **de quoi je parle** (RÈGLE FIGÉE, convo Enstad 09/12). Jamais « d'où je parle ».
 - **Academic** → **Universitaire** (5 occurrences)
@@ -611,12 +611,12 @@
 
 ## 5. Registres PNJ (tutoiement / vouvoiement, action V · VOIEMENT)
 
-Règle transversale : la NARRATION reste toujours au « vous » (y compris les didascalies GM). Seul le registre PNJ ↔ joueur compte. La majorité des répliques du PNJ fait foi comme HYPOTHÈSE ; la décision de Daniel sur le registre voulu tranche toujours. Application : action V · VOIEMENT du WORKFLOW, outil OUTIL_voiement.py v1.0 (bidirectionnel tu ↔ vous, émet un lot OUTIL_lot, liste MANUEL pour les cas non convertibles).
+Règle transversale : la NARRATION reste toujours au « vous » (y compris les didascalies GM). Seul le registre PNJ ↔ joueur compte. La majorité des répliques du PNJ fait foi comme HYPOTHÈSE ; la décision de HawK-EyE sur le registre voulu tranche toujours. Application : action V · VOIEMENT du WORKFLOW, outil OUTIL_voiement.py v1.0 (bidirectionnel tu ↔ vous, émet un lot OUTIL_lot, liste MANUEL pour les cas non convertibles).
 
 - Lucky Strike (convo 534ea4d3) : TUTOIE le joueur.
-- Gunari Mettbach (convo 523b9421) : TUTOIE le joueur. (Vouvoiement d'origine inversé le 10/12 à la demande de Daniel : registre voulu = tu, marchand de la rue familier. 42 entrées converties, narration {{GM}} maintenue au vous.)
+- Gunari Mettbach (convo 523b9421) : TUTOIE le joueur. (Vouvoiement d'origine inversé le 10/12 à la demande de HawK-EyE : registre voulu = tu, marchand de la rue familier. 42 entrées converties, narration {{GM}} maintenue au vous.)
 - Kami (convo 5282c72d, gamine espionne du Kreuzbasar) : TUTOIE le joueur, et LE JOUEUR LA TUTOIE (règle du 10/12 : PNJ enfant = tutoiement dans les deux sens ; 25 répliques joueur converties, suite 117).
-- Règle du 10/12 (suite 117) : le voiement se vérifie CROISÉ, pas seulement PNJ → joueur. Décision Daniel (10/12, suite 117) : « patron » en apostrophe au joueur reste TEL QUEL partout (~150 lignes, Dietrich etc., équivalent VO de « boss », convention acceptée) ; pas d'harmonisation en « chef »/« chummer ». La seule « patronne » apostrophant directement le joueur (Kami) est devenue « chef » ; les « patronne » désignant un PNJ précis comme Monika restent légitimes.
+- Règle du 10/12 (suite 117) : le voiement se vérifie CROISÉ, pas seulement PNJ → joueur. Décision HawK-EyE (10/12, suite 117) : « patron » en apostrophe au joueur reste TEL QUEL partout (~150 lignes, Dietrich etc., équivalent VO de « boss », convention acceptée) ; pas d'harmonisation en « chef »/« chummer ». La seule « patronne » apostrophant directement le joueur (Kami) est devenue « chef » ; les « patronne » désignant un PNJ précis comme Monika restent légitimes.
 
 ## 6. Artefacts exclus (ne pas réintroduire)
 
@@ -834,7 +834,7 @@ Faux termes issus du découpage statistique (mots courants, fragments de phrase,
 - Traduction officielle VF de Shadowrun Returns pour les termes propres aux jeux.
 - Toute décision de ce glossaire prime en cas de divergence avec une source externe non officielle.
 
-## Étiquettes de création (arbitrage 13/12/2026, Daniel + corpus SR6)
+## Étiquettes de création (arbitrage 13/12/2026, HawK-EyE + corpus SR6)
 
 - **Academic → Académique** : le libellé HBS « Recherche » (celui de la traduction SRR officielle) est écarté.
   Notre PO dit « Étiquette : Académique » depuis la v124 (11 occurrences) ; l'UI s'aligne sur lui.
@@ -847,7 +847,7 @@ Faux termes issus du découpage statistique (mots courants, fragments de phrase,
   (12 lignes à passer dans le PO de campagne au prochain déploiement, crible d'usage).
 - Les autres étiquettes (Corporation, Sécurité, Bande, Mondanité, Shadowrunner) : conformes, inchangées.
 
-## Les Ombres (arbitrage 13/12 nuit, Daniel)
+## Les Ombres (arbitrage 13/12 nuit, HawK-EyE)
 
 - **Streets → Les Ombres** pour LA sortie de la Planque (contextuel `prop:HomeExitDoor`,
   v0.9.9) ; toutes les autres sorties du hub → Kreuzbasar (globale).
@@ -859,7 +859,7 @@ Faux termes issus du découpage statistique (mots courants, fragments de phrase,
 - Mécanisme : contexte PAR PROP (propID lu au survol via GetInteractableName),
   le premier usage du format 3 colonnes prop:.
 
-## Persona / Avatar matriciel (arbitrage canon 13/12 nuit, Daniel)
+## Persona / Avatar matriciel (arbitrage canon 13/12 nuit, HawK-EyE)
 
 - **Canon SR6 VF** : « persona » reste en anglais — terme technique de Matrice,
   comme decker, IC, commlink (politique constante des éditions françaises).
@@ -867,7 +867,7 @@ Faux termes issus du découpage statistique (mots courants, fragments de phrase,
   « avatar » = le mot français naturel, « persona » = le terme technique.
 - **Table** : `Persona → Persona` (conservé, canon). Étiquettes d'équipage en
   Matrice = **« Persona de Monika/Dietrich/Eiger/Glory/Blitz »** (choix final
-  Daniel 13/12 nuit — canon pur ; l'historique « Avatar de X » = rendu français
+  HawK-EyE 13/12 nuit — canon pur ; l'historique « Avatar de X » = rendu français
   légitime mais écarté), suite 207.
 - Ne JAMAIS traduire persona par « personnalité » (la ligne 84 « Personnalité →
   Persona » = le libellé UI du jeu renvoyant au terme canon).
@@ -1063,40 +1063,40 @@ Faux termes issus du découpage statistique (mots courants, fragments de phrase,
   des compteurs ; un coût hors plage se capturera à la prochaine
   relecture. PV = convention du jeu (« PV 0 » visible dans le même
   tooltip).
-- **Cautionary tale → Avertissement** (13/12/2026) : « conte moral » = contresens (fable à morale ≠ récit d'avertissement). Idiomes : « fait figure d'avertissement », « sert de leçon ». (Signalement Daniel, dialogue Amsel/Doom, PO campagne.)
-- **Pattern (comportement) → Manège / cycle** (13/12/2026) : « schéma » = contresens technique. « When does this pattern end? » -> « quand est-ce que ce manège s'arrête ? ». (Signalement Daniel, Dietrich.)
-- **Rough waters ahead → Pas de tout repos** (13/12/2026) : « Eaux agitées en vue » = calque littéral qui sonne faux à l oral. Idiome : « la suite n est pas de tout repos ». (Signalement Daniel, Glory.)
-- **Get to the point → Venir au fait** (13/12/2026) : « Va aux faits » = calque. Idiome : « Viens au fait, mec. » (Signalement Daniel, Blitz.)
-- **Surnoms = noms propres, sans parenthèse** (13/12/2026) : jamais de traduction entre parenthèses après un surnom anglais (« Meat Grinder », pas « Meat Grinder (Hachoir à Viande) »). L absurdité du surnom passe par le contexte. (Signalement Daniel.)
+- **Cautionary tale → Avertissement** (13/12/2026) : « conte moral » = contresens (fable à morale ≠ récit d'avertissement). Idiomes : « fait figure d'avertissement », « sert de leçon ». (Signalement HawK-EyE, dialogue Amsel/Doom, PO campagne.)
+- **Pattern (comportement) → Manège / cycle** (13/12/2026) : « schéma » = contresens technique. « When does this pattern end? » -> « quand est-ce que ce manège s'arrête ? ». (Signalement HawK-EyE, Dietrich.)
+- **Rough waters ahead → Pas de tout repos** (13/12/2026) : « Eaux agitées en vue » = calque littéral qui sonne faux à l oral. Idiome : « la suite n est pas de tout repos ». (Signalement HawK-EyE, Glory.)
+- **Get to the point → Venir au fait** (13/12/2026) : « Va aux faits » = calque. Idiome : « Viens au fait, mec. » (Signalement HawK-EyE, Blitz.)
+- **Surnoms = noms propres, sans parenthèse** (13/12/2026) : jamais de traduction entre parenthèses après un surnom anglais (« Meat Grinder », pas « Meat Grinder (Hachoir à Viande) »). L absurdité du surnom passe par le contexte. (Signalement HawK-EyE.)
 - **Clés de table : jamais U+2019** (14/12/2026) : l apostrophe typographique (E2 80 99) est avalée par le décodage du runtime (0 caractère produit, alors que é passe intact) -> toujours l apostrophe droite dans les clés ; le Fold du plugin fait la jonction avec la courbée de la chaîne de jeu. Les valeurs affichent identique (NGUI aplatit).
 - **Écrans de chargement : clé = synopsis intégral** (14/12/2026) : le bodyLabel porte le texte complet multi-paragraphes (376 caractères pour le debrief Bloodline). La clé de table = le texte ENTIEN avec les sauts de paragraphe en \\n littéraux, jamais un extrait. Le parseur les convertit en vrais sauts de ligne.
-- **Dead drop → Boîte aux lettres morte** (14/12/2026) : jamais « boîte morte » seul — le terme de métier complet. Et le groupe s écrit TOUJOURS « Schockwellenreiter » (le c de Schock, jamais Shock). (Signalement Daniel, AG Chemie.)
-- **Noms d éléments de mission : la donnée doit survivre à la troncature** (14/12/2026) : le journal coupe les noms longs (~38 caractères) — si le nom porte un code ou une quantité, il doit rester court et se terminer par la donnée. « Found on Lab Table » = une paillasse, pas une plaquette. (Signalement Daniel, AG Chemie.)
-- **Redoublements anglais : pas de calque** (14/12/2026) : « Thank you. Thank you for everything. » -> un seul « Merci pour tout. » — l emphase émue anglaise par répétition se rend en français par un seul énoncé complet. (Signalement Daniel, épilogue Kristian.)
-- **Sniper → tireur d élite** (14/12/2026) : le tireur = « tireur d élite », son arme = « fusil de précision ». Jamais le calque « Sniper » en français (l époque l avait fait à trois endroits, corrigés). Le périmètre : les mentions vivaient toutes dans le PO campagne — mais TOUJOURS recenser les quatre PO avant de conclure. (Signalement Daniel.)
-- **Cooldown → Recharge ; Armor Piercing → Perce-armure** (14/12/2026) : les stats de capacités en français de jeu ; recharge = court (convention troncature). Les rôles d équipe suivent les canons des tags d embauche (Spécialiste des armes, Médecin de combat). (Signalements Daniel, écrans d avancement Eiger/Glory.)
-- **Shaman → Chaman ; tags d équipe : « Équipier : »** (14/12/2026) : le rôle s écrit chaman, pas Shaman ; les tags d embauche commencent tous par « Équipier : » (jamais Equipage). (Signalement Daniel, Dietrich.)
-- **LA TROISIÈME COUCHE : le français gravé dans les .bytes** (14/12/2026) : l époque a cuit certaines traductions dans les données du pack ; le jeu les affiche sans passer par le .mo. Diagnostic : une chaîne affichée qu aucun msgstr ne semble produire = grep le texte dans les .bytes du pack. Correctif : entrée de TABLE avec la chaîne gravée comme clé (français -> français corrigé) ; JAMAIS de chirurgie binaire via le shell émulé (il transcode les octets et corrompt le protobuf). (Signalement Daniel, le Armor Piercing récalcitrant.)
-- **LES LIMITES DU SHELL ÉMULÉ — la « ligne géante » n existe pas (CORRECTION du 16/12, investigation de Daniel)** : le message « record limit exceeded (100000) » d awk = la limite de 100 000 ENREGISTREMENTS (LIGNES) traités, PAS des caractères d une ligne ; et le sed émulé plafonne sa SORTIE à ~2,2 Mo — tout sed -i sur un fichier plus gros le TRONQUE SILENCIEUSEMENT (l incident du 15/12 : le PO de 6,1 Mo amputé à 2 293 203 octets, 10 820 msgids, 89 000 lignes avalées). RÈGLE ABSOLUE : sur le PO géant et tout fichier > 2 Mo, UNIQUEMENT l outil d édition chirurgical ou la méthode zone-légère (extraire la zone en fichier léger sous outils/, y travailler, remplacer) ; awk = seulement sur des fichiers < 100 000 lignes. Et l Ingénieur (= the Engineer, la cible de mission) TOUJOURS en majuscule, comme le MKVI.
+- **Dead drop → Boîte aux lettres morte** (14/12/2026) : jamais « boîte morte » seul — le terme de métier complet. Et le groupe s écrit TOUJOURS « Schockwellenreiter » (le c de Schock, jamais Shock). (Signalement HawK-EyE, AG Chemie.)
+- **Noms d éléments de mission : la donnée doit survivre à la troncature** (14/12/2026) : le journal coupe les noms longs (~38 caractères) — si le nom porte un code ou une quantité, il doit rester court et se terminer par la donnée. « Found on Lab Table » = une paillasse, pas une plaquette. (Signalement HawK-EyE, AG Chemie.)
+- **Redoublements anglais : pas de calque** (14/12/2026) : « Thank you. Thank you for everything. » -> un seul « Merci pour tout. » — l emphase émue anglaise par répétition se rend en français par un seul énoncé complet. (Signalement HawK-EyE, épilogue Kristian.)
+- **Sniper → tireur d élite** (14/12/2026) : le tireur = « tireur d élite », son arme = « fusil de précision ». Jamais le calque « Sniper » en français (l époque l avait fait à trois endroits, corrigés). Le périmètre : les mentions vivaient toutes dans le PO campagne — mais TOUJOURS recenser les quatre PO avant de conclure. (Signalement HawK-EyE.)
+- **Cooldown → Recharge ; Armor Piercing → Perce-armure** (14/12/2026) : les stats de capacités en français de jeu ; recharge = court (convention troncature). Les rôles d équipe suivent les canons des tags d embauche (Spécialiste des armes, Médecin de combat). (Signalements HawK-EyE, écrans d avancement Eiger/Glory.)
+- **Shaman → Chaman ; tags d équipe : « Équipier : »** (14/12/2026) : le rôle s écrit chaman, pas Shaman ; les tags d embauche commencent tous par « Équipier : » (jamais Equipage). (Signalement HawK-EyE, Dietrich.)
+- **LA TROISIÈME COUCHE : le français gravé dans les .bytes** (14/12/2026) : l époque a cuit certaines traductions dans les données du pack ; le jeu les affiche sans passer par le .mo. Diagnostic : une chaîne affichée qu aucun msgstr ne semble produire = grep le texte dans les .bytes du pack. Correctif : entrée de TABLE avec la chaîne gravée comme clé (français -> français corrigé) ; JAMAIS de chirurgie binaire via le shell émulé (il transcode les octets et corrompt le protobuf). (Signalement HawK-EyE, le Armor Piercing récalcitrant.)
+- **LES LIMITES DU SHELL ÉMULÉ — la « ligne géante » n existe pas (CORRECTION du 16/12, investigation de HawK-EyE)** : le message « record limit exceeded (100000) » d awk = la limite de 100 000 ENREGISTREMENTS (LIGNES) traités, PAS des caractères d une ligne ; et le sed émulé plafonne sa SORTIE à ~2,2 Mo — tout sed -i sur un fichier plus gros le TRONQUE SILENCIEUSEMENT (l incident du 15/12 : le PO de 6,1 Mo amputé à 2 293 203 octets, 10 820 msgids, 89 000 lignes avalées). RÈGLE ABSOLUE : sur le PO géant et tout fichier > 2 Mo, UNIQUEMENT l outil d édition chirurgical ou la méthode zone-légère (extraire la zone en fichier léger sous outils/, y travailler, remplacer) ; awk = seulement sur des fichiers < 100 000 lignes. Et l Ingénieur (= the Engineer, la cible de mission) TOUJOURS en majuscule, comme le MKVI.
 - **L isolat d extraction** (14/12/2026) : une archive qui contient les docs du projet NE S EXTRAIT JAMAIS à la racine (elle écraserait les versions courantes) : toujours extraire en dossier isolé puis DÉPLACER les seules pièces voulues. Et le cp serveur->PC = UN SEUL cp NU par appel (toute commande complexe bascule l exécution côté PC et perd l accès serveur).
-- **Le français HBS se révise à l affichage** (14/12/2026) : le catalogue moteur (Loc/FR/code) reste intact (doctrine 16), mais un libellé HBS jugé mauvais (ex. Conservés) se remplace par une clé table français->français — le puits voit la chaîne affichée. (Signalement Daniel : Conservés -> Équipés sur l écran d équipement.)
-- **Le jargon d armes** (16/12, arbitrage Daniel) : magazine -> CHARGEUR (jamais magasin, l erreur de l ère avec un z en plus) ; shoots straight -> « elle tire juste » ; stopping power -> pouvoir d arrêt ✓ (le terme juste de la balistique) ; appreciatively -> satisfait / approbation (le faux-ami reconnaissance). Eiger, l experte, parle en pro.
+- **Le français HBS se révise à l affichage** (14/12/2026) : le catalogue moteur (Loc/FR/code) reste intact (doctrine 16), mais un libellé HBS jugé mauvais (ex. Conservés) se remplace par une clé table français->français — le puits voit la chaîne affichée. (Signalement HawK-EyE : Conservés -> Équipés sur l écran d équipement.)
+- **Le jargon d armes** (16/12, arbitrage HawK-EyE) : magazine -> CHARGEUR (jamais magasin, l erreur de l ère avec un z en plus) ; shoots straight -> « elle tire juste » ; stopping power -> pouvoir d arrêt ✓ (le terme juste de la balistique) ; appreciatively -> satisfait / approbation (le faux-ami reconnaissance). Eiger, l experte, parle en pro.
 - **CI Guetteur** (harmonisé 16/12) : programme de surveillance matriciel (Watcher IC). NON attesté dans SR6 VF (le corpus ne connaît pas le Watcher comme programme — ses CI : Patrouilleur 43 attestations, Cerbère 17) ni dans la VF officielle SRR. Choix de l ère (le char_name « CI guetteur ») retenu et capitalisé, pour la cohérence avec CI Cerbère. SIGNALEMENT : harmonisation interne, pas un canon SR6 — à revoir si un futur livre tranche.
 - « Bypass / Contourner (le verbe des skillchecks Decking) → HACKER (jamais contourner) » — convention étendue (17/12, la passe complète) : le verbe de l action matricielle dans les libellés {{CC}}Decking{{/CC}} et les objectifs de matrice = hacker/hackez. Les NOMS (contournement de protocole, code de contournement) et les usages PHYSIQUES/FIGURÉS (contourner une zone, un problème) restent contourner/contournement. Source : l extension naturelle des règles figées « Override the door lock → Hacker la porte » et « Bypass the protocols → Hacker les protocoles » (§ règles figées) ; la passe du 17/12 en a corrigé 16 occurrences dans le PO (mot de passe, verrouillage, la porte du coffre, le code d autorisation ×5, le pare-feu ×4, les pièces, le verrou ×2).
 
-- **Hacker (le nom de personne) : le hacker ; au féminin LA HACKEUSE** (arbitrage 18/12/2026, Daniel) :
+- **Hacker (le nom de personne) : le hacker ; au féminin LA HACKEUSE** (arbitrage 18/12/2026, HawK-EyE) :
   « hacker » est masculin en usage — jamais « cette hacker » ni « une hacker ». Pour une
   femme (la réplique de Karl sur Janet : *Because you like that hacker, Janet.*) →
   « Parce que tu aimes **cette hackeuse**, Janet. » Le verbe « hacker » (la porte, les
   protocoles) reste inchangé, voir les conventions Override.
 
 - **Ace (le surnom que Monika donne au joueur) → « l'artiste »** (arbitrage d'époque,
-  CONFIRMÉ par Daniel 19/12/2026, INTANGIBLE) : le vocatif récurrent de Monika
+  CONFIRMÉ par HawK-EyE 19/12/2026, INTANGIBLE) : le vocatif récurrent de Monika
   (« Good job, ace! », « Hello, ace », « Stop calling me "ace" ») se rend TOUJOURS
   par « l'artiste » — jamais « l'as ». L'idiome « ace in the hole » = un cas
   SÉPARÉ : « l'atout dans la manche ». NE PAS rebrander : la tentative du 19/12
   (47 remplacements vers « l'as ») a été intégralement révertée sur l'ordre de
-  Daniel. LA LEÇON : un arbitrage d'époque non consigné au glossaire = un arbitre
+  HawK-EyE. LA LEÇON : un arbitrage d'époque non consigné au glossaire = un arbitre
   à la merci de la première passe zélée.
 
 - **Good God (l'exclamation) → « Mon Dieu »** (arbitrage 19/12/2026, la passe
@@ -1105,7 +1105,7 @@ Faux termes issus du découpage statistique (mots courants, fragments de phrase,
   (13 occurrences corrigées le 19/12). Le registre laisse « Bon sang » pour
   les variantes plus douces (« Good grief »).
 
-- **ley line → « ligne de ley »** (canon 19/12/2026, l'arbitrage de Daniel) :
+- **ley line → « ligne de ley »** (canon 19/12/2026, l'arbitrage de HawK-EyE) :
   le terme ésotérique français standard + le SR6 VF. Trois rendus
   coexistaient (le PO « ligne de ley » ✓, la table « Ligne ley », le
   moteur HBS « Ligne de force ») : harmonisés en « ligne de ley »
@@ -1113,7 +1113,7 @@ Faux termes issus du découpage statistique (mots courants, fragments de phrase,
   Les bonus : « Lignes de ley visibles (à travers le brouillard) ».
 
 - **Hans Brackhaus / Lofwyr → LE VOUS** (canon 19/12/2026, l'arbitrage de
-  Daniel) : face au Grand Dragon du final, le héros vouvoie de bout en
+  HawK-EyE) : face au Grand Dragon du final, le héros vouvoie de bout en
   bout. Le convo 52c5d802 audité intégralement : un seul tu résiduel
   viré (« Je vais vous croire sur parole, alors. »). Le personnage
   vouvoie déjà le héros, la symétrie est la règle.
