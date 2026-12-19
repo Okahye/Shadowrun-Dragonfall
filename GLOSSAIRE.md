@@ -839,9 +839,14 @@ Faux termes issus du découpage statistique (mots courants, fragments de phrase,
 - **Academic → Académique** : le libellé HBS « Recherche » (celui de la traduction SRR officielle) est écarté.
   Notre PO dit « Étiquette : Académique » depuis la v124 (11 occurrences) ; l'UI s'aligne sur lui.
   Sources : SR6 LB emploi direct « académique » ; hiérarchie doctrine 6 (SR6 > SRR officiel).
-- **Street → Gamin des Rues** : le libellé officiel SRR « Rue » (13 occurrences dans le PO de campagne)
-  est jugé trop plat. « Gamin des Rues » = bloc de PNJ officiel du livre de base SR6 VF (« Gamin des Rues (R1/L4) ») et idiom sémantique du Compagnon (« le gamin des rues qui déniche toujours des informations »). Premier essai « Chummer des rues » écarté (chummer = « pote », trop faible sémantiquement). L.argot canon chummer reste défini au glossaire du livre de base SR6 VF
-  (« chum, chummer — n. ami·e, au sens "pote", "gros", "srab" ») et employé tel quel dans le Compagnon.
+- **Street → GOSSE DES RUES** (arbitrage révisé 19/12/2026 nuit, HawK-EyE) :
+  « Gamin des Rues » (l'arbitrage du 13/12) ne fonctionne pas au féminin ;
+  « Gosse des rues » est unisexe (masculin et féminin). Le bloc officiel
+  « Gamin des Rues (R1/L4) » du SR6 reste cité comme précédent d'époque,
+  MAIS le projet dit « Gosse des rues » jusqu'à un éventuel contre-arbitrage
+  SR6 (à vérifier : le SR6 VF emploie-t-il une forme féminine quelque part ?).
+  Le reste de l'arbitrage du 13/12 tient : jamais « Rue » seul (trop plat),
+  jamais « Chummer des rues » (chummer = « pote », trop faible).
   L'idiome de culture de rue = « des rues » (doc des rues, samouraï des rues — Streetpedia, Compagnon, 30 Nuits).
 - **Harmonisation PO** (porte de fin de session) : « Étiquette : Rue » → « Étiquette : Gamin des Rues »
   (12 lignes à passer dans le PO de campagne au prochain déploiement, crible d'usage).

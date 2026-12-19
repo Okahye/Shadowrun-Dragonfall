@@ -2511,7 +2511,7 @@ msgstr "{{CC}}Charisme : $(story.Global_Skillcheck_Medium){{/CC}} Je suis déso
 
 #: /data/convos/521e77003030318403005ff8.convo:ConversationLink:responsetext
 msgid "{{CC}}Etiquette: Street{{/CC}} To get what you need, sometimes you have to stray outside the lines. You know that as well as I do."
-msgstr "{{CC}}Étiquette : Gamin des Rues{{/CC}} Pour obtenir ce dont on a besoin, il faut parfois sortir des sentiers battus. Vous le savez aussi bien que moi."
+msgstr "{{CC}}Étiquette : Gosse des rues{{/CC}} Pour obtenir ce dont on a besoin, il faut parfois sortir des sentiers battus. Vous le savez aussi bien que moi."
 
 #: /data/convos/521e77003030318403005ff8.convo:ConversationLink:responsetext
 msgid "Sorry, but I've got bigger things to worry about than your cafe."
@@ -9521,8 +9521,11 @@ msgid "Well, it looks like at this point we have to do it the hard way."
 msgstr "Eh bien, on dirait qu'on va devoir passer par la manière forte."
 
 #: /data/convos/523b40e53030316412007a96.convo:ConversationLink:responsetext
+#. TRADFR v3 19/12 — harmonisation de l'arbitrage glossaire 13/12 (Street -> Gamin des
+#. Rues) oubliée sur cette clé nue lors de la passe d'origine ; les composites {{CC}}
+#. disent déjà « Gosse des rues » (14 occurrences) — HawK-EyE
 msgid "Street"
-msgstr "Rue"
+msgstr "Gosse des rues"
 
 #: /data/convos/523b40e53030316412007a96.convo:ConversationLink:responsetext
 msgid "Merc"
@@ -9764,7 +9767,7 @@ msgstr "J’achèterai quelque chose si ça peut te calmer."
 
 #: /data/convos/523b9421346238e41d00754c.convo:ConversationLink:responsetext
 msgid "{{CC}}Etiquette: Street{{/CC}} Apologies, Herr Mettbach... I didn't intend any disrespect. Allow me to prove my sincerity with a purchase."
-msgstr "{{CC}}Étiquette : Gamin des Rues{{/CC}} Mes excuses, Herr Mettbach... Je n’avais pas l’intention de manquer de respect. Laisse-moi te prouver ma sincérité avec un achat."
+msgstr "{{CC}}Étiquette : Gosse des rues{{/CC}} Mes excuses, Herr Mettbach... Je n’avais pas l’intention de manquer de respect. Laisse-moi te prouver ma sincérité avec un achat."
 
 #: /data/convos/523b9421346238e41d00754c.convo:ConversationLink:responsetext
 msgid "Don't blow a gasket, I'm leaving."
@@ -56588,7 +56591,7 @@ msgstr "Parce que tu aimes cette hackeuse, Janet."
 
 #: /data/convos/528555166261647c0b004de7.convo:ConversationLink:responsetext
 msgid "{{CC}}Etiquette: Street{{/CC}} For the community. That terminal is helping people. In a place like this, people need to help each other to get ahead, or even just survive."
-msgstr "{{CC}}Étiquette : Gamin des Rues{{/CC}} Pour la communauté. Ce terminal aide les gens. Dans un endroit comme celui-ci, les gens doivent s'entraider pour progresser, voire simplement survivre."
+msgstr "{{CC}}Étiquette : Gosse des rues{{/CC}} Pour la communauté. Ce terminal aide les gens. Dans un endroit comme celui-ci, les gens doivent s'entraider pour progresser, voire simplement survivre."
 
 #: /data/convos/528555166261647c0b004de7.convo:ConversationLink:responsetext
 msgid "{{CC}}¥1,000{{/CC}} Got it. A thousand, just like we agreed."
@@ -57761,7 +57764,7 @@ msgstr "Vous parlez de la Communion comme si elle était vivante."
 
 #: /data/convos/528ae06f626164e029006b72.convo:ConversationLink:responsetext
 msgid "{{CC}}Etiquette: Street{{/CC}} Whoa, easy, man! I'm here to get rid of the spirits. I've just gotta have a quick look around first."
-msgstr "{{CC}}Étiquette : Gamin des Rues{{/CC}} Oh, facile, mec ! Je suis ici pour me débarrasser des esprits. Je dois juste jeter un coup d'œil aux alentours d'abord."
+msgstr "{{CC}}Étiquette : Gosse des rues{{/CC}} Oh, facile, mec ! Je suis ici pour me débarrasser des esprits. Je dois juste jeter un coup d'œil aux alentours d'abord."
 
 #: /data/convos/528ae06f626164e029006b72.convo:ConversationNode:text
 msgid ""
@@ -78629,7 +78632,7 @@ msgstr "{{CC}}25¥{{/CC}} {{GM}}Donnez 25 nuyens.{{/GM}} "
 
 #: /data/convos/5355946532343720180045a9.convo:ConversationLink:responsetext
 msgid "{{CC}}Etiquette: Street{{/CC}} I'll be doing you a favor once I get that code, you know."
-msgstr "{{CC}}Étiquette : Gamin des Rues{{/CC}} Je vous ferai une faveur une fois que j'aurai ce code, vous savez."
+msgstr "{{CC}}Étiquette : Gosse des rues{{/CC}} Je vous ferai une faveur une fois que j'aurai ce code, vous savez."
 
 #: /data/convos/5355946532343720180045a9.convo:ConversationLink:responsetext
 msgid "{{CC}}¥500{{/CC}} {{GM}}Hand over 500 nuyen.{{/GM}} "
@@ -79641,7 +79644,7 @@ msgstr ""
 
 #: /data/convos/5356d1b5303031e00e004929.convo:ConversationLink:responsetext
 msgid "{{CC}}Etiquette: Street{{/CC}} If we wanted to kill you, you'd already be dead. You've lived on the street - you know how this works."
-msgstr "{{CC}}Étiquette : Gamin des Rues{{/CC}} Si nous voulions vous tuer, vous seriez déjà mort. Vous avez vécu dans la rue - vous savez comment cela fonctionne."
+msgstr "{{CC}}Étiquette : Gosse des rues{{/CC}} Si nous voulions vous tuer, vous seriez déjà mort. Vous avez vécu dans la rue - vous savez comment cela fonctionne."
 
 #: /data/convos/5356d1b5303031e00e004929.convo:ConversationLink:responsetext
 msgid "We're friends of Harrow's. Don't bother calling Marta out here, we're just going in there to have a word with her."
@@ -81415,7 +81418,7 @@ msgstr ""
 
 #: /data/convos/5356d86b323437d02500679a.convo:ConversationLink:responsetext
 msgid "{{CC}}Etiquette: Street{{/CC}} This wouldn't be the first time that something like that hit the streets. Talk with enough sim-junkies and you'll hear all about it."
-msgstr "{{CC}}Étiquette : Gamin des Rues{{/CC}} Ce ne serait pas la première fois que quelque chose comme ça se retrouve dans les rues. Parles avec assez de sim-junkies et tu entendras toutes les histoires."
+msgstr "{{CC}}Étiquette : Gosse des rues{{/CC}} Ce ne serait pas la première fois que quelque chose comme ça se retrouve dans les rues. Parles avec assez de sim-junkies et tu entendras toutes les histoires."
 
 #: /data/convos/5356d86b323437d02500679a.convo:ConversationLink:responsetext
 msgid "That's a frightening thought."
@@ -92567,7 +92570,7 @@ msgstr ""
 
 #: /data/convos/53bb14cf3030316c02003f30.convo:ConversationLink:responsetext
 msgid "{{CC}}Etiquette: Street{{/CC}} You don't need to speak in code, I'm not gonna narc on you. Tell me about these \"other options.\""
-msgstr "{{CC}}Étiquette : Gamin des Rues{{/CC}} Pas besoin de parler en code, je ne balancerais rien sur vous. Parlez-moi de ces « autres options. »"
+msgstr "{{CC}}Étiquette : Gosse des rues{{/CC}} Pas besoin de parler en code, je ne balancerais rien sur vous. Parlez-moi de ces « autres options. »"
 
 #: /data/convos/53bb14cf3030316c02003f30.convo:ConversationLink:responsetext
 msgid "{{CC}}Charisma: $(story.Global_Skillcheck_Easy){{/CC}} There's nothing I love better than enhanced productivity. What are you offering?"
@@ -92645,7 +92648,7 @@ msgstr "Nous saluons votre retour ! Qu'est-ce que je peux vous servir ?"
 
 #: /data/convos/53bb14cf3030316c02003f30.convo:ConversationLink:responsetext
 msgid "{{CC}}Etiquette: Street{{/CC}} You talked about \"productivity enhancers\" earlier. I want to hear a bit more about that."
-msgstr "{{CC}}Étiquette : Gamin des Rues{{/CC}} Vous avez parlé \"d'améliorateurs de productivité\" la dernière fois. Je veux en savoir un peu plus à ce sujet."
+msgstr "{{CC}}Étiquette : Gosse des rues{{/CC}} Vous avez parlé \"d'améliorateurs de productivité\" la dernière fois. Je veux en savoir un peu plus à ce sujet."
 
 #: /data/convos/53bb14cf3030316c02003f30.convo:ConversationLink:responsetext
 msgid "{{CC}}Charisma: $(story.Global_Skillcheck_Easy){{/CC}} Not soykaf. I want the good stuff... the stuff that you don't advertise."
@@ -99153,7 +99156,7 @@ msgstr ""
 
 #: /data/convos/53ebf2cb32343718420073fb.convo:ConversationLink:responsetext
 msgid "{{CC}}Etiquette: Street{{/CC}}That dumpster ain't yours, pal. It's mine. Look at the gear I'm packing and tell me I'm wrong."
-msgstr "{{CC}}Étiquette : Gamin des Rues{{/CC}} Cette benne n'est pas à vous, mon pote. Elle est à moi. Regardez l'attirail que je trimballe et dites-moi que je me trompe."
+msgstr "{{CC}}Étiquette : Gosse des rues{{/CC}} Cette benne n'est pas à vous, mon pote. Elle est à moi. Regardez l'attirail que je trimballe et dites-moi que je me trompe."
 
 #: /data/convos/53ebf2cb32343718420073fb.convo:ConversationLink:responsetext
 msgid "{{CC}}¥100{{/CC}} Tell you what: I'll give you a hundred nuyen for what I pulled out of there."
@@ -108150,7 +108153,7 @@ msgid "{{CC}}Charisma: 3{{/CC}} You're near rock bottom, Silke. When you hit it,
 msgstr "{{CC}}Charisme : 3{{/CC}} Tu es presque au fond, Silke. Quand tu le toucheras, il n'y aura plus nulle part où aller, sauf vers le haut."
 
 msgid "{{CC}}Etiquette: Street{{/CC}} You're not just hurting yourself. You're giving power to *these* assholes."
-msgstr "{{CC}}Étiquette : Gamin des Rues{{/CC}} Tu ne te détruis pas seulement toi-même. Tu donnes du pouvoir à *ces* connards."
+msgstr "{{CC}}Étiquette : Gosse des rues{{/CC}} Tu ne te détruis pas seulement toi-même. Tu donnes du pouvoir à *ces* connards."
 
 msgid "Life is short. Spending it stoned is a waste."
 msgstr "La vie est courte. La passer défoncée, c'est du gâchis."
@@ -111592,7 +111595,7 @@ msgstr ""
 "On perd notre temps, et on a *besoin* de cette clé. Si Harrow revient ici avant qu'on ait réglé le compte de ce sanctuaire, on est dans la merde."
 
 msgid "{{CC}}Etiquette: Street{{/CC}} I've spent enough time on the street to learn how to read a person. And I'm telling you, Marta loves those kids."
-msgstr "{{CC}}Étiquette : Gamin des Rues{{/CC}} J'ai passé assez de temps dans la rue pour savoir lire les gens. Et je te le dis, Marta aime ces enfants."
+msgstr "{{CC}}Étiquette : Gosse des rues{{/CC}} J'ai passé assez de temps dans la rue pour savoir lire les gens. Et je te le dis, Marta aime ces enfants."
 
 msgid "I want to know everything we can about this place. If she wants to talk, let her."
 msgstr "Je veux savoir tout ce qu'on peut sur cet endroit. Si elle veut parler, laissez-la parler."
@@ -117954,7 +117957,7 @@ msgid "{{CC}}¥50{{/CC}} {{GM}}Hand over 50 nuyen.{{/GM}} Just trying to help ou
 msgstr "{{CC}}50 ¥{{/CC}} {{GM}}Donner 50 nuyen.{{/GM}} J'essaie juste de donner un coup de main au quartier."
 
 msgid "{{CC}}Etiquette: Street{{/CC}} I'll make things very bad for the Rammbock once I know where their friend is staying."
-msgstr "{{CC}}Étiquette : Gamin des Rues{{/CC}} Je vais rendre la vie très dure au Rammbock dès que je saurai où loge leur ami."
+msgstr "{{CC}}Étiquette : Gosse des rues{{/CC}} Je vais rendre la vie très dure au Rammbock dès que je saurai où loge leur ami."
 
 msgid "I'll see you around, lady."
 msgstr "On se verra autour, madame."
@@ -132498,7 +132501,7 @@ msgstr "Académique"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Rue"
-msgstr "Gamin des Rues"
+msgstr "Gosse des rues"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Arcade Machine"
@@ -136576,7 +136579,7 @@ msgstr "L'étiquette est l'art de savoir se comporter dans diverses situations s
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Karma represents the experience characters earn while running the shadows and achieving goals. Karma is used to improve Attributes and Skills. An Attribute or Skill rating can be increased by spending Karma equal to the next increment of that rating. Thus, improving your Body from 4 to 5 requires you to spend 5 Karma points. You have some karma available now to customize your character."
-msgstr "Le karma représente l'expérience que les personnages gagnent en évoluant dans les ombres et en atteignant leurs objectifs. Il sert à améliorer les attributs et les compétences. Un attribut ou une compétence peut être augmenté en dépensant un montant de karma égal au palier suivant de sa valeur. Ainsi, faire passer votre Corps de 4 à 5 nécessite 5 points de karma. Vous disposez dès à présent de quelque karma pour personnaliser votre personnage."
+msgstr "Le karma représente l'expérience que les personnages gagnent en évoluant dans les ombres et en atteignant leurs objectifs.\n\nIl sert à améliorer les attributs et les compétences. Un attribut ou une compétence peut être augmenté en dépensant un montant de karma égal au palier suivant de sa valeur. Ainsi, faire passer votre Corps de 4 à 5 nécessite 5 points de karma.\n\nVous disposez dès à présent de quelque karma pour personnaliser votre personnage."
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "It is time for you to pick a spirit totem. The choice is permanent, so choose wisely."
