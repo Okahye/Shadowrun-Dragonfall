@@ -69,6 +69,8 @@ Bonnes runs dans les ombres.
 
 ## Changelog
 
+- **19/12/2026 — v133** : finale d'Apex Rising et manoir Harfeld : passes qualité des dialogues Monika et Vauclair, écrans de chargement complétés (variantes de spoiler comprises), interacteurs et objectifs des 6 cartes du final.
+- **18/12/2026 — v132** : sortie Blitz relue en jeu, 12 écrans de fin traduits, harmonisation hacker/contourner, hub complet (café, boutiques, portes), « Faire le ménage » couverte, correctifs de chargement.
 - **16/12/2026 — v131** : mission de confiance de Blitz (braquage : interacteurs, écran de fin, compteur HUD « Bits de contrôle ») ; harmonisation matrice au canon SR6 (CI Cerbère, CI Guetteur) ; relectures (vouvoiements Glory/Blitz, faux amis, marchand de talismans) ; écran de fin de Glory (3 variantes).
 - **15/12/2026 — v129** : plugin v1.0.1 (karma disponible affiché, « Équipé » au magasin) ; **mission de confiance d'Eiger** (1 carte + debrief au hub) : interrogation de l'Ingénieur relue, debrief traduit, écran de chargement (synopsis + retour au Kreuzbasar), interacteurs (chariot, drone coursier, barils, caisses).
 - **14/12/2026 — v128** : harmonisations canon (boîte aux lettres morte, tireur d'élite, recharge, perce-blindage, chaman) ; **dialogue Bannik/Dr X au Weinkeller** (passe de style complète) ; écrans d'avancement (boutons et rôles).
@@ -100,7 +102,6 @@ Bonnes runs dans les ombres.
   - coquilles relevées en relecture (briefing de Frau Müller, « Pousse-toi », Samuel Beckenbauer, réplique trid de Blitz).
 - **10/12/2026 — v95** : correctif matrice de la pharmacie (« Se débrancher ») et coquille de Samuel Beckenbauer.
 - **09/12/2026 — v94** : mission de la pharmacie (interacteurs, écran de fin, renforts Knight Errant), écrans d'avancement des compagnons, popups de tutoriel du hub.
-- **19/12/2026 — v133** : finale d'Apex Rising et manoir Harfeld : passes qualité des dialogues Monika et Vauclair, écrans de chargement complétés (variantes de spoiler comprises), interacteurs et objectifs des 6 cartes du final.
 - **08/12/2026 — v89** : relecture complète de l'hôtel Das Kesselhaus : 205 coquilles corrigées, écran de chargement traduit, 54 libellés d'interacteurs ajoutés.
 - **07/12/2026 — v84** : coquilles relevées en jeu et libellés d'interacteurs (Kreuzbasar, labo abandonné, mission d'Eiger).
 - **07/12/2026 — v83** : finitions de relecture en jeu ; le dépôt reflète l'arborescence du jeu (installation en une copie).
