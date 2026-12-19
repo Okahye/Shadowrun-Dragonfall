@@ -69,6 +69,7 @@ Bonnes runs dans les ombres.
 
 ## Changelog
 
+- **19/12/2026 — v134** : les huit épilogues de fin traduites (les variantes de spoiler comprises), corrections d'harmonisation de fin de partie (ligne de ley, évacuation du virus, vouvoiement de Lofwyr) et création du pipeline de relecture qualité convo par convo.
 - **19/12/2026 — v133** : finale d'Apex Rising et manoir Harfeld : passes qualité des dialogues Monika et Vauclair, écrans de chargement complétés (variantes de spoiler comprises), interacteurs et objectifs des 6 cartes du final.
 - **18/12/2026 — v132** : sortie Blitz relue en jeu, 12 écrans de fin traduits, harmonisation hacker/contourner, hub complet (café, boutiques, portes), « Faire le ménage » couverte, correctifs de chargement.
 - **16/12/2026 — v131** : mission de confiance de Blitz (braquage : interacteurs, écran de fin, compteur HUD « Bits de contrôle ») ; harmonisation matrice au canon SR6 (CI Cerbère, CI Guetteur) ; relectures (vouvoiements Glory/Blitz, faux amis, marchand de talismans) ; écran de fin de Glory (3 variantes).
