@@ -1,63 +1,62 @@
 # Shadowrun: Dragonfall - Director's Cut — Traduction française
 
-Traduction française complète de la campagne **Shadowrun: Dragonfall -
-Director's Cut**, avec un injecteur runtime qui couvre aussi les textes du
-moteur que la localisation officielle ne sert pas (libellés d'interface,
-tooltips de capacités et de sorts, écrans de chargement, noms d'objets).
-**Aucun fichier du jeu n'est modifié** : tout est additif, le pack reste
-vanille et vos sauvegardes sont intactes.
+Traduction française complète de **Shadowrun: Dragonfall - Director's Cut** :
+campagne, interface, menus, notifications, dialogues et descriptions, le tout
+porté par un catalogue de traduction unique (gettext) et un pont de
+localisation intégré au jeu.
 
 ## Contenu
 
-- **La campagne intégrale en français** (dialogues, narration, objectifs,
-  descriptions) via les fichiers de localisation `.po` / `.mo`
-- **Un injecteur de traduction** (plugin BepInEx) qui traduit à l'affichage
-  les textes du moteur restés en anglais : labels d'interface, tooltips
-  (sorts, programmes de deck, capacités), écrans de chargement, libellés
-  de cartes, noms d'objets
+- **La campagne intégrale en français** (dialogues, narration, choix,
+  objectifs, descriptions) via les fichiers de localisation `.po` / `.mo`
+- **Toute l'interface du moteur en français** : menu principal, écrans de
+  création de personnage, karma, options, notifications d'objets, libellés
+  d'interaction — par un pont de localisation patché dans la DLL du jeu
+  (`Dragonfall_Data/Managed/Assembly-CSharp.dll`, remplacée par le patch)
+- **Le pack berlinois** (`berlin.po` / `.mo`) et la clé de registre de langue
 
 ## Installation (3 gestes)
 
-Prérequis : une installation propre du jeu (Steam, GOG ou Epic).
+Prérequis : une installation propre du jeu (Steam, GOG ou autre), en version
+1.0 ou supérieure.
 
 1. Téléchargez l'archive du dépôt (bouton **Code → Download ZIP**)
-2. Extrayez son contenu dans le dossier du jeu (fusionnez avec les
-   dossiers existants — `BepInEx/` et `Dragonfall_Data/` s'imbriquent)
-3. Double-cliquez sur **`Passer_le_jeu_en_francais.reg`** et acceptez
-   la fusion dans le registre
-4. Lancez le jeu : c'est en français, du menu principal jusqu'aux
-   dialogues, y compris au tout premier lancement d'une campagne
+2. Extrayez son contenu dans le dossier du jeu (fusionnez avec les dossiers
+   existants — `Dragonfall_Data/` s'imbrique) puis double-cliquez sur
+   **`Passer_le_jeu_en_francais.reg`** et acceptez la fusion
+3. Lancez le jeu : c'est en français, du menu principal aux dialogues,
+   dès le premier lancement
 
-Aucune autre dépendance : BepInEx 5.4.23.6 est inclus, préconfiguré.
+Aucune dépendance : pas de framework de modding, pas d'exécutable annexe.
 
-> Si le fichier `.reg` est refusé, lancez le jeu une fois (il crée sa
-> clé au registre), fermez-le, puis double-cliquez à nouveau.
+> Si le fichier `.reg` est refusé, lancez le jeu une fois (il crée sa clé au
+> registre), fermez-le, puis double-cliquez à nouveau.
+> Si la « vérification de l'intégrité des fichiers » de Steam réécrit la
+> DLL, recopiez simplement la DLL du patch par-dessus.
 
 ## Désinstallation
 
-Supprimez le dossier `BepInEx/`, les fichiers `winhttp.dll`,
-`doorstop_config.ini` et `dinput8.dll` à la racine du jeu, ainsi que les
-fichiers de localisation livrés dans
-`Dragonfall_Data/StreamingAssets/ContentPacks/DragonfallExtended/data/loc/fr/`.
+Supprimez les fichiers de localisation livrés dans
+`Dragonfall_Data/StreamingAssets/ContentPacks/` (`DragonfallExtended/data/loc/fr/`,
+`shadowrun_core/data/loc/fr/`, `berlin/data/loc/fr/`), puis restaurez la DLL
+d'origine via la vérification d'intégrité de Steam (ou depuis votre sauvegarde
+de la DLL vanilla). Le fichier `.reg` peut rester : la langue revient à
+l'anglais en absence de catalogues.
 
 ## Questions fréquentes
 
-- **À la création d'une nouvelle campagne, le début s'affiche en
-  anglais ?** Ce bug du moteur (la liste des fichiers de langue était
-  mise en cache trop tôt) est **corrigé par le plugin depuis la
-  v0.9.3** : le jeu se localise nativement dès le premier écran,
-  y compris les dialogues d'une toute nouvelle campagne. Plus
-  aucune manipulation n'est nécessaire.
-- **Mes sauvegardes ?** Elles ne sont pas touchées : la traduction vit
-  dans des fichiers séparés de vos sauvegardes.
+- **Mes sauvegardes ?** Elles ne sont pas touchées : la traduction vit dans
+  des fichiers séparés de vos sauvegardes.
 - **Une voix off en français ?** Non incluse : cette traduction est
   indépendante de tout autre mod.
+- **Le début d'une nouvelle campagne s'affiche en anglais ?** Non : le pont
+  de localisation couvre les écrans de campagne dès le premier lancement.
 
 ## Choix de traduction
 
-Les arbitrages terminologiques (univers Shadowrun, Sixth World / SR6 en
-tant que référence canonique française, registres des personnages) sont
-documentés dans `GLOSSAIRE.md`.
+Les arbitrages terminologiques (univers Shadowrun, Sixth World / SR6 en tant
+que référence canonique française, registres des personnages) sont documentés
+dans `GLOSSAIRE.md`.
 
 ## Remerciements
 
@@ -69,6 +68,11 @@ Bonnes runs dans les ombres.
 
 ## Changelog
 
+- **19/12/2026 — v137** : nouvelle architecture sans BepInEx — un pont de
+  localisation directement dans la DLL du jeu fait passer toute l'interface
+  (menus, écran de création, karma, options, notifications, libellés
+  d'interaction) par le catalogue de traduction unique, réorganisé par
+  familles de textes ; l'installation se réduit à quelques fichiers.
 - **19/12/2026 — v134** : les huit épilogues de fin traduites (les variantes de spoiler comprises), corrections d'harmonisation de fin de partie (ligne de ley, évacuation du virus, vouvoiement de Lofwyr) et création du pipeline de relecture qualité convo par convo.
 - **19/12/2026 — v133** : finale d'Apex Rising et manoir Harfeld : passes qualité des dialogues Monika et Vauclair, écrans de chargement complétés (variantes de spoiler comprises), interacteurs et objectifs des 6 cartes du final.
 - **18/12/2026 — v132** : sortie Blitz relue en jeu, 12 écrans de fin traduits, harmonisation hacker/contourner, hub complet (café, boutiques, portes), « Faire le ménage » couverte, correctifs de chargement.
