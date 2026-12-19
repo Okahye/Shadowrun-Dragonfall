@@ -37,8 +37,8 @@ Aucune dépendance : pas de framework de modding, pas d'exécutable annexe.
 ## Désinstallation
 
 Supprimez les fichiers de localisation livrés dans
-`Dragonfall_Data/StreamingAssets/ContentPacks/` (`DragonfallExtended/data/loc/fr/`,
-`shadowrun_core/data/loc/fr/`, `berlin/data/loc/fr/`), puis restaurez la DLL
+`Dragonfall_Data/StreamingAssets/ContentPacks/` (`DragonfallExtended/data/loc/fr/`
+et `berlin/data/loc/fr/`), puis restaurez la DLL
 d'origine via la vérification d'intégrité de Steam (ou depuis votre sauvegarde
 de la DLL vanilla). Le fichier `.reg` peut rester : la langue revient à
 l'anglais en absence de catalogues.
@@ -68,6 +68,7 @@ Bonnes runs dans les ombres.
 
 ## Changelog
 
+- **19/12/2026 — v138** : le pont de localisation devient autonome — lecture directe du catalogue par les deux canaux du moteur (interface et contenu), plus aucune copie de catalogue dans le pack du moteur ; corrections d'affichage tronqué (le saut de ligne parasite hérité de la migration des tables, ~300 libellés : « Sortir » au lieu de « Sorti », noms de props, compteurs matrice).
 - **19/12/2026 — v137** : nouvelle architecture sans BepInEx — un pont de
   localisation directement dans la DLL du jeu fait passer toute l'interface
   (menus, écran de création, karma, options, notifications, libellés
