@@ -13,7 +13,8 @@ localisation intégré au jeu.
   création de personnage, karma, options, notifications d'objets, libellés
   d'interaction — par un pont de localisation patché dans la DLL du jeu
   (`Dragonfall_Data/Managed/Assembly-CSharp.dll`, remplacée par le patch)
-- **Le pack berlinois** (`berlin.po` / `.mo`) et la clé de registre de langue
+- **Le pack berlinois, consolidé dans le catalogue unique** (`DragonfallExtended.po` / `.mo`)
+  et la clé de registre de langue
 
 ## Installation (3 gestes)
 
@@ -37,8 +38,7 @@ Aucune dépendance : pas de framework de modding, pas d'exécutable annexe.
 ## Désinstallation
 
 Supprimez les fichiers de localisation livrés dans
-`Dragonfall_Data/StreamingAssets/ContentPacks/` (`DragonfallExtended/data/loc/fr/`
-et `berlin/data/loc/fr/`), puis restaurez la DLL
+`Dragonfall_Data/StreamingAssets/ContentPacks/` (`DragonfallExtended/data/loc/fr/`), puis restaurez la DLL
 d'origine via la vérification d'intégrité de Steam (ou depuis votre sauvegarde
 de la DLL vanilla). Le fichier `.reg` peut rester : la langue revient à
 l'anglais en absence de catalogues.
@@ -68,14 +68,7 @@ Bonnes runs dans les ombres.
 
 ## Changelog
 
-- **19/12/2026 — v138** : le pont de localisation devient autonome — lecture directe du catalogue par les deux canaux du moteur (interface et contenu), plus aucune copie de catalogue dans le pack du moteur ; corrections d'affichage tronqué (le saut de ligne parasite hérité de la migration des tables, ~300 libellés : « Sortir » au lieu de « Sorti », noms de props, compteurs matrice).
-- **19/12/2026 — v137** : nouvelle architecture sans BepInEx — un pont de
-  localisation directement dans la DLL du jeu fait passer toute l'interface
-  (menus, écran de création, karma, options, notifications, libellés
-  d'interaction) par le catalogue de traduction unique, réorganisé par
-  familles de textes ; l'installation se réduit à quelques fichiers.
-- **19/12/2026 — v134** : les huit épilogues de fin traduites (les variantes de spoiler comprises), corrections d'harmonisation de fin de partie (ligne de ley, évacuation du virus, vouvoiement de Lofwyr) et création du pipeline de relecture qualité convo par convo.
-- **19/12/2026 — v133** : finale d'Apex Rising et manoir Harfeld : passes qualité des dialogues Monika et Vauclair, écrans de chargement complétés (variantes de spoiler comprises), interacteurs et objectifs des 6 cartes du final.
+- **19/12/2026, v133 à v151** : architecture v3 native sans BepInEx, pont DLL pour l'interface et le contenu, finales et épilogues traduits, relecture outillée, Berlin consolidé dans `DragonfallExtended.po` / `.mo` avec retrait de `berlin.po` / `.mo`, harmonisations SR6 et corrections d'affichage.
 - **18/12/2026 — v132** : sortie Blitz relue en jeu, 12 écrans de fin traduits, harmonisation hacker/contourner, hub complet (café, boutiques, portes), « Faire le ménage » couverte, correctifs de chargement.
 - **16/12/2026 — v131** : mission de confiance de Blitz (braquage : interacteurs, écran de fin, compteur HUD « Bits de contrôle ») ; harmonisation matrice au canon SR6 (CI Cerbère, CI Guetteur) ; relectures (vouvoiements Glory/Blitz, faux amis, marchand de talismans) ; écran de fin de Glory (3 variantes).
 - **15/12/2026 — v129** : plugin v1.0.1 (karma disponible affiché, « Équipé » au magasin) ; **mission de confiance d'Eiger** (1 carte + debrief au hub) : interrogation de l'Ingénieur relue, debrief traduit, écran de chargement (synopsis + retour au Kreuzbasar), interacteurs (chariot, drone coursier, barils, caisses).

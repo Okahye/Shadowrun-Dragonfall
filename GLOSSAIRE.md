@@ -1061,7 +1061,7 @@ Faux termes issus du découpage statistique (mots courants, fragments de phrase,
 
 - **« -24 HP TO CAST » → « -24 PV POUR LANCER »** (TABLE-FIX, 13/12) : la
   ligne de coût des sorts (composée, nombre dynamique). VÉRIFICATION
-  ANTI-RÉGRESSION DEMANDÉE PAR DANIEL : la table n'a JAMAIS eu de clé
+  ANTI-RÉGRESSION DEMANDÉE PAR HawK-EyE : la table n'a JAMAIS eu de clé
   TO CAST (0 dans la table, 0 dans les littéraux d'époque — la chasse
   d'alors visait menus/story, pas ces tooltips) : PAS une régression,
   un jamais-traduit. Plage posée : -6 à -48 PV (pas de 6), la mécanique
@@ -1122,3 +1122,9 @@ Faux termes issus du découpage statistique (mots courants, fragments de phrase,
   bout. Le convo 52c5d802 audité intégralement : un seul tu résiduel
   viré (« Je vais vous croire sur parole, alors. »). Le personnage
   vouvoie déjà le héros, la symétrie est la règle.
+
+- **Berlin v151 — les 86 clés de berlin.po** (19/12/2026, arbitrage
+  CP-005 / `classification_v149.tsv`) : 83 noms propres conservés en
+  anglais ; 3 traductions SR6 VF — **Bliss → Bliss (Extase)** (drogue),
+  **Orthoskin → Orthoderme** (bioware), **Wolfhound → Chien de chasse**
+  (drone, héritage HBS Seattle).
