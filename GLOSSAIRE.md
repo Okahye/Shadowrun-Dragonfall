@@ -1082,3 +1082,25 @@ Faux termes issus du découpage statistique (mots courants, fragments de phrase,
 - **Le français HBS se révise à l affichage** (14/12/2026) : le catalogue moteur (Loc/FR/code) reste intact (doctrine 16), mais un libellé HBS jugé mauvais (ex. Conservés) se remplace par une clé table français->français — le puits voit la chaîne affichée. (Signalement Daniel : Conservés -> Équipés sur l écran d équipement.)
 - **Le jargon d armes** (16/12, arbitrage Daniel) : magazine -> CHARGEUR (jamais magasin, l erreur de l ère avec un z en plus) ; shoots straight -> « elle tire juste » ; stopping power -> pouvoir d arrêt ✓ (le terme juste de la balistique) ; appreciatively -> satisfait / approbation (le faux-ami reconnaissance). Eiger, l experte, parle en pro.
 - **CI Guetteur** (harmonisé 16/12) : programme de surveillance matriciel (Watcher IC). NON attesté dans SR6 VF (le corpus ne connaît pas le Watcher comme programme — ses CI : Patrouilleur 43 attestations, Cerbère 17) ni dans la VF officielle SRR. Choix de l ère (le char_name « CI guetteur ») retenu et capitalisé, pour la cohérence avec CI Cerbère. SIGNALEMENT : harmonisation interne, pas un canon SR6 — à revoir si un futur livre tranche.
+- « Bypass / Contourner (le verbe des skillchecks Decking) → HACKER (jamais contourner) » — convention étendue (17/12, la passe complète) : le verbe de l action matricielle dans les libellés {{CC}}Decking{{/CC}} et les objectifs de matrice = hacker/hackez. Les NOMS (contournement de protocole, code de contournement) et les usages PHYSIQUES/FIGURÉS (contourner une zone, un problème) restent contourner/contournement. Source : l extension naturelle des règles figées « Override the door lock → Hacker la porte » et « Bypass the protocols → Hacker les protocoles » (§ règles figées) ; la passe du 17/12 en a corrigé 16 occurrences dans le PO (mot de passe, verrouillage, la porte du coffre, le code d autorisation ×5, le pare-feu ×4, les pièces, le verrou ×2).
+
+- **Hacker (le nom de personne) : le hacker ; au féminin LA HACKEUSE** (arbitrage 18/12/2026, Daniel) :
+  « hacker » est masculin en usage — jamais « cette hacker » ni « une hacker ». Pour une
+  femme (la réplique de Karl sur Janet : *Because you like that hacker, Janet.*) →
+  « Parce que tu aimes **cette hackeuse**, Janet. » Le verbe « hacker » (la porte, les
+  protocoles) reste inchangé, voir les conventions Override.
+
+- **Ace (le surnom que Monika donne au joueur) → « l'artiste »** (arbitrage d'époque,
+  CONFIRMÉ par Daniel 19/12/2026, INTANGIBLE) : le vocatif récurrent de Monika
+  (« Good job, ace! », « Hello, ace », « Stop calling me "ace" ») se rend TOUJOURS
+  par « l'artiste » — jamais « l'as ». L'idiome « ace in the hole » = un cas
+  SÉPARÉ : « l'atout dans la manche ». NE PAS rebrander : la tentative du 19/12
+  (47 remplacements vers « l'as ») a été intégralement révertée sur l'ordre de
+  Daniel. LA LEÇON : un arbitrage d'époque non consigné au glossaire = un arbitre
+  à la merci de la première passe zélée.
+
+- **Good God (l'exclamation) → « Mon Dieu »** (arbitrage 19/12/2026, la passe
+  globale) : l'époque écrivait « Bon dieu » (le d minuscule faute + la forme
+  bovine). Le rendu canonique de l'exclamation anglaise = « Mon Dieu. »
+  (13 occurrences corrigées le 19/12). Le registre laisse « Bon sang » pour
+  les variantes plus douces (« Good grief »).
