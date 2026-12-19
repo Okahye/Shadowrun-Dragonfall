@@ -1104,3 +1104,16 @@ Faux termes issus du découpage statistique (mots courants, fragments de phrase,
   bovine). Le rendu canonique de l'exclamation anglaise = « Mon Dieu. »
   (13 occurrences corrigées le 19/12). Le registre laisse « Bon sang » pour
   les variantes plus douces (« Good grief »).
+
+- **ley line → « ligne de ley »** (canon 19/12/2026, l'arbitrage de Daniel) :
+  le terme ésotérique français standard + le SR6 VF. Trois rendus
+  coexistaient (le PO « ligne de ley » ✓, la table « Ligne ley », le
+  moteur HBS « Ligne de force ») : harmonisés en « ligne de ley »
+  partout, la table surchargeant même le français embarqué du moteur.
+  Les bonus : « Lignes de ley visibles (à travers le brouillard) ».
+
+- **Hans Brackhaus / Lofwyr → LE VOUS** (canon 19/12/2026, l'arbitrage de
+  Daniel) : face au Grand Dragon du final, le héros vouvoie de bout en
+  bout. Le convo 52c5d802 audité intégralement : un seul tu résiduel
+  viré (« Je vais vous croire sur parole, alors. »). Le personnage
+  vouvoie déjà le héros, la symétrie est la règle.

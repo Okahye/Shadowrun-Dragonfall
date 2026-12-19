@@ -313,8 +313,8 @@ Critical Damage Percentage visible / Burst Fire available (weapon permitting)	Po
 Critical Damage Percentage visible	Pourcentage de dégâts critiques affiché
 Critical Damage Percentage visible.	Pourcentage de dégâts critiques affiché.
 Enemy HP visible	PV des ennemis visibles
-Ley Lines visible	Lignes ley visibles
-Ley Lines visible through FOW	Lignes ley visibles à travers le brouillard de guerre
+Ley Lines visible	Lignes de ley visibles
+Ley Lines visible through FOW	Lignes de ley visibles à travers le brouillard de guerre
 Spirit summoning points visible	Points d'invocation d'esprits visibles
 Totem choice available	Choix du totem disponible
 Using HD textures can cause performance issues for computers below minimum spec. If you experience issues with performance, please turn HD textures off.	L'utilisation des textures HD peut provoquer des problèmes de performances sur les configurations inférieures à la configuration minimale. En cas de problème, désactivez les textures HD.
@@ -494,7 +494,7 @@ Select a BuMoNA from your inventory to use.	Sélectionnez une BuMoNA dans votre 
 ACTIVATE?	ACTIVER ?
 Banish Spirit?	Bannir l'esprit ?
 Summon Spirit	Invoquer un esprit
-Ley Line	Ligne ley
+Ley Line	Ligne de ley
 Host	Hôte
 Persona	Persona
 Blocked!	Bloqué !
@@ -1412,3 +1412,6 @@ Aux Virus Venting System B	Système auxiliaire d'évacuation du virus B
 Confront Vauclair	Affronter Vauclair
 Emergency Override Key	Clé de déverrouillage d'urgence
 Use Vent Hatch	Utiliser l'écoutille d'aération
+Ligne de force	Ligne de ley
+Virus venting... Infusion decelerated.	Évacuation du virus... Injection décélérée.
+Emergency Shut-Off	Arrêt d'urgence

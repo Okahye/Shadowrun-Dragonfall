@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Dragonfall Extended\n"
 "POT-Creation-Date: 2026-11-30 00:30+0100\n"
-"PO-Revision-Date: 2026-12-19 02:28+0100\n"
+"PO-Revision-Date: 2026-12-19 03:11+0100\n"
 "Last-Translator: HawK-EyE\n"
 "Language-Team: fr\n"
 "Language: fr\n"
@@ -33,7 +33,7 @@ msgid ""
 msgstr ""
 "La porte coulisse, révélant un groupe de personnages portant des manteaux verts. Le plus grand se trouve juste en face de vous, un léger sourire sur son visage.\n"
 "\n"
-"Ses yeux sont pleins d'intelligence et de malice."
+"Ses yeux brillent d'intelligence et de malice."
 
 #: /data/convos/52d41d4d3030312414000d16.convo:ConversationNode:text
 msgid ""
@@ -47,7 +47,7 @@ msgstr ""
 "\n"
 "{{GM}}Sa voix est lente et douce, avec un léger accent Aztlan.{{/GM}}\n"
 "\n"
-"Vous êtes un shadowrunner, ici sur un run. ça semble évident. Alors dites-moi... qui vous a envoyé ici ?"
+"Vous êtes un shadowrunner, ici sur un run. Ça se voit. Alors dites-moi... qui vous a envoyé ici ?"
 
 #: /data/convos/5241cc1f3030314c16003f68.convo:ConversationLink:responsetext
 msgid "Ask me again nicely."
@@ -1171,7 +1171,8 @@ msgstr "Glory porte un kit BuMoNa Gold sur chaque mission, qui ramène à la vie
 msgid "SCK Model 100 (Smartlink)"
 msgstr "SCK Model 100 (Smartlink)"
 
-#: /data/items/blitz smg 3 sck model 100 (smartlink) (pierce).item:UIRep:description
+#: /data/items/blitz smg 3 sck model 100 (smartlink)
+#: (pierce).item:UIRep:description
 msgid "SMG: The submachine gun made famous by the Renraku Red Samurai. Includes an integral Smartlink system."
 msgstr "SMG : La mitraillette rendue célèbre par le Renraku Red Samurai. Comprend un système smartlink intégré."
 
@@ -5005,11 +5006,13 @@ msgstr ""
 "\n"
 "Je peux voir que vous ne comprenez pas."
 
-#: /data/items/spell ball lightning 2 (dietrich) (stripping) (cheap).item:UIRep:name
+#: /data/items/spell ball lightning 2 (dietrich) (stripping)
+#: (cheap).item:UIRep:name
 msgid "Electro Core II"
 msgstr "Noyau Electrique II"
 
-#: /data/items/spell ball lightning 2 (dietrich) (stripping) (cheap).item:UIRep:description
+#: /data/items/spell ball lightning 2 (dietrich) (stripping)
+#: (cheap).item:UIRep:description
 msgid "Lightning AOE attack which does 14 HP DMG and 1 AP DMG. Strips 1 Armor from affected targets."
 msgstr "Attaque de foudre de zone qui fait 14 DÉG et PA-1. Retire 1 point d'Armure aux cibles affectées."
 
@@ -5389,11 +5392,13 @@ msgstr "Base de données du Projet Downfall"
 msgid "Taken from Vauclair's computer system beneath his estate."
 msgstr "Tiré du système informatique de Vauclair sous sa propriété."
 
-#: /data/items/spell ball lightning 3 (dietrich) (stripping) (cheap).item:UIRep:name
+#: /data/items/spell ball lightning 3 (dietrich) (stripping)
+#: (cheap).item:UIRep:name
 msgid "Electro Core III"
 msgstr "Noyau Electrique III"
 
-#: /data/items/spell ball lightning 3 (dietrich) (stripping) (cheap).item:UIRep:description
+#: /data/items/spell ball lightning 3 (dietrich) (stripping)
+#: (cheap).item:UIRep:description
 msgid "Lightning AOE attack which does 16 HP DMG and 1 AP DMG. Strips 1 Armor from affected targets."
 msgstr "Attaque de foudre de zone qui inflige 16 DÉG et PA-1. Retire 1 point d'Armure aux cibles affectées."
 
@@ -11549,7 +11554,7 @@ msgstr "On dirait que c'est notre meilleure chance, alors."
 
 #: /data/convos/52c5d802643431411bb69ee2.convo:ConversationLink:responsetext
 msgid "I'll take your word for it."
-msgstr "Je vais te croire sur parole alors."
+msgstr "Je vais vous croire sur parole, alors."
 
 #: /data/convos/534c76b03030318c13002ebd.convo:ConversationNode:text
 msgid "It is."
@@ -12057,7 +12062,8 @@ msgstr ""
 msgid "Colt Cobra TZ-110 (Smartlink)"
 msgstr "Colt Cobra TZ-110 (Interfacé)"
 
-#: /data/items/blitz smg 2 colt tz-110 (smartlink) (pierce).item:UIRep:description
+#: /data/items/blitz smg 2 colt tz-110 (smartlink)
+#: (pierce).item:UIRep:description
 msgid "SMG: A milspec submachine gun that's easily found on the streets, with an integral Smartlink system."
 msgstr "SMG : Une mitraillette aux spécifications militaires facile à trouver dans les rues, avec un système interfacé intégral."
 
@@ -52507,7 +52513,8 @@ msgstr ""
 "\n"
 "Vous vérifiez vos armes et entrez dans la vaste chambre."
 
-#: /data/scenes/a3_endgame_s5.srt:TsCall:Set Screen Label Progress Bar (int):text
+#: /data/scenes/a3_endgame_s5.srt:TsCall:Set Screen Label Progress Bar
+#: (int):text
 msgid "Feuerschwinge Virus Level: $(scene.countPoisonClock) / 10"
 msgstr "Virus Feuerschwinge Niveau : $(scene.countPoisonClock) / 10"
 
@@ -52521,7 +52528,7 @@ msgstr "Ventilation B protocole de sécurité désactivé."
 
 #: /data/scenes/a3_endgame_s5.srt:TsCall:Display Text over Actor:text
 msgid "Virus venting... Infusion decelerated."
-msgstr "Ventilation du virus... Injection décélérée."
+msgstr "Évacuation du virus... Injection décélérée."
 
 #: /data/scenes/a3_endgame_s5.srt:TsCall:Display Text over Actor:text
 msgid "You don't know what you've done..."
@@ -62249,7 +62256,8 @@ msgstr "Vous devriez rencontrer Frau Muller avant de quitter le Kreuzbasar."
 msgid "Der Weinkeller"
 msgstr "Der Weinkeller"
 
-#: /data/scenes/a3_haven.srt:TsCall:Open Hiring Screen and Open Scene:confirmationText
+#: /data/scenes/a3_haven.srt:TsCall:Open Hiring Screen and Open
+#: Scene:confirmationText
 msgid "You are about to travel to Harrow's compound in Tübingen. Continue?"
 msgstr "Vous êtes sur le point de vous rendre dans le complexe de Harrow à Tübingen. Continuer ?"
 
@@ -72328,7 +72336,8 @@ msgstr ""
 "\n"
 "Le sort du Kreuzbasar est entre vos mains."
 
-#: /data/scenes/a3_rabbithole_s2.srt:TsCall:Set Screen Label Progress Bar (int):text
+#: /data/scenes/a3_rabbithole_s2.srt:TsCall:Set Screen Label Progress Bar
+#: (int):text
 msgid "Bombs Remaining: $(scene.countBombsRemaining) / 3"
 msgstr "Bombes restantes : $(scene.countBombsRemaining) / 3"
 
@@ -79489,7 +79498,8 @@ msgstr "Une clé USB bien usée, dotée d'un adaptateur universel pour se connec
 msgid "Darkbolt 2"
 msgstr "Éclair noir 2"
 
-#: /data/items/spell ball lightning 1 (dietrich) (stripping).item:UIRep:description
+#: /data/items/spell ball lightning 1 (dietrich)
+#: (stripping).item:UIRep:description
 msgid "Lightning AOE attack which does 12 HP DMG and 1 AP DMG. Strips 1 Armor from affected targets."
 msgstr "Attaque de foudre en zone : 12 dégâts PV et 1 dégât PA. Retire 1 point d'armure aux cibles affectées."
 
@@ -82216,7 +82226,8 @@ msgstr ""
 "\n"
 "Tellement dangereux qu'elle vous paie pour démolir tout le bâtiment."
 
-#: /data/scenes/a2_aztechnologyraid_s1.srt:TsCall:Display Text at Screen Position:text
+#: /data/scenes/a2_aztechnologyraid_s1.srt:TsCall:Display Text at Screen
+#: Position:text
 msgid "Aztechnology Utility Tunnel"
 msgstr "Tunnel utilitaire d'Aztechnology"
 
@@ -82310,7 +82321,8 @@ msgstr "Je ne crois pas que ces uniformes vont encore nous aider. Attendez-vous 
 msgid "Hey, boss... I think that you should check this out. It might be important."
 msgstr "Hé, patron... Vous devriez jeter un œil là-dessus. Ça pourrait être important."
 
-#: /data/scenes/a2_aztechnologyraid_s3.srt:TsCall:Display Text at Screen Position:text
+#: /data/scenes/a2_aztechnologyraid_s3.srt:TsCall:Display Text at Screen
+#: Position:text
 msgid "Aztechnology Facility - Sub-Basement"
 msgstr "Installation d'Aztechnology - Sous-sol"
 
@@ -82400,7 +82412,8 @@ msgstr ""
 msgid "Paydata Acquired."
 msgstr "Donnée de valeur acquise."
 
-#: /data/scenes/a2_aztechnologyraid_s2.srt:TsCall:Display Text at Screen Position:text
+#: /data/scenes/a2_aztechnologyraid_s2.srt:TsCall:Display Text at Screen
+#: Position:text
 msgid "Aztechnology Facility - Ground Floor"
 msgstr "Installation d'Aztechnology - rez-de-chaussé"
 
@@ -83320,11 +83333,13 @@ msgstr ""
 "\n"
 "L'ascenseur s'arrête. Les portes s'ouvrent et vos narines sont assaillies par dix-huit ans d'air vicié. APEX - et le coupe-circuit qui le désactivera - attendent."
 
-#: /data/scenes/a3_apexrising_s2.srt:TsCall:Set Screen Label Progress Bar (int):text
+#: /data/scenes/a3_apexrising_s2.srt:TsCall:Set Screen Label Progress Bar
+#: (int):text
 msgid "AI Interface Terminal Health:"
 msgstr "Santé du terminal de l'interface AI :"
 
-#: /data/scenes/a3_apexrising_s2.srt:TsCall:Set Screen Label Progress Bar (int):text
+#: /data/scenes/a3_apexrising_s2.srt:TsCall:Set Screen Label Progress Bar
+#: (int):text
 msgid "Main Control Terminal Health"
 msgstr "État du terminal de contrôle principal"
 
@@ -89017,7 +89032,7 @@ msgid "I understand that your men tried to destroy an entire kiez full of innoce
 msgstr "Je crois comprendre que vos hommes ont essayé de détruire un kiez entier plein d'innocents. Je comprends que vous bénéficiez d'un financement conséquent et d'un virus fortement modifié conçu pour une dispersion à grande échelle. Quelque chose de gros se prépare ici."
 
 msgid "I understand enough. You killed our friends and attacked our home."
-msgstr "Je comprends assez. Vous avez tué nos amis et attaqué notre refuge."
+msgstr "J'en sais assez. Vous avez tué nos amis et attaqué notre refuge."
 
 msgid "Try me. I'm smarter than I look."
 msgstr "Testez-moi. Je suis plus futé que j'en ai l'air."
@@ -102292,7 +102307,7 @@ msgstr "Aucun. Feuerschwinge en a massacré des milliers, et un inconnu dans un 
 
 #: /data/convos/52c5d802643431411bb69ee2.convo:ConversationLink:responsetext
 msgid "I understand enough. The Firewing was a Great Dragon, and she was insane."
-msgstr "Je comprends assez. L'Aile de Feu était un Grand Dragon, et elle était folle."
+msgstr "J'en sais assez. L'Aile de Feu était un Grand Dragon, et elle était folle."
 
 #: /data/convos/52c5d802643431411bb69ee2.convo:ConversationLink:responsetext
 msgid "I don’t need to. I have enough troubles of my own to care about what a Great Dragon thinks."
@@ -104109,7 +104124,8 @@ msgstr "Où souhaitez-vous aller ?"
 msgid "{{GM}}Call Eiger and travel to the Schattennest to locate the Engineer.{{/GM}}"
 msgstr "{{GM}}Appeler Eiger et vous rendre au Schattennest pour localiser l'Ingénieur.{{/GM}}"
 
-#: /data/convos/52ab7d13663661742300442d.convo:TsCall:Open Hiring Screen and Open Scene:confirmationText
+#: /data/convos/52ab7d13663661742300442d.convo:TsCall:Open Hiring Screen and
+#: Open Scene:confirmationText
 msgid "You are about to travel to the Schattennest. Continue?"
 msgstr "Vous êtes sur le point de vous rendre au Schattennest. Continuer ?"
 
@@ -104117,7 +104133,8 @@ msgstr "Vous êtes sur le point de vous rendre au Schattennest. Continuer ?"
 msgid "{{GM}}Travel to the Landenberg Ring's bank in Drogenkippe to clear Blitz's debt.{{/GM}}"
 msgstr "{{GM}}Vous rendre à la banque du Landenberg Ring à Drogenkippe pour effacer la dette de Blitz.{{/GM}}"
 
-#: /data/convos/52ab7d13663661742300442d.convo:TsCall:Open Hiring Screen and Open Scene:confirmationText
+#: /data/convos/52ab7d13663661742300442d.convo:TsCall:Open Hiring Screen and
+#: Open Scene:confirmationText
 msgid "You are about to travel to Drogenkippe. Continue?"
 msgstr "Vous êtes sur le point de vous rendre à Drogenkippe. Continuer ?"
 
@@ -104125,7 +104142,8 @@ msgstr "Vous êtes sur le point de vous rendre à Drogenkippe. Continuer ?"
 msgid "{{GM}}Assemble the team and travel to Das Kesselhaus Hotel to search for Green Winters.{{/GM}}"
 msgstr "{{GM}}Rassembler l'équipe et vous rendre à l'hôtel Das Kesselhaus pour chercher Green Winters.{{/GM}}"
 
-#: /data/convos/522a2500663661840f00009b.convo:TsCall:Open Hiring Screen and Open Scene:confirmationText
+#: /data/convos/522a2500663661840f00009b.convo:TsCall:Open Hiring Screen and
+#: Open Scene:confirmationText
 msgid "You are about to travel to Das Kesselhaus Hotel. Continue?"
 msgstr "Vous êtes sur le point de vous rendre à l'hôtel Das Kesselhaus. Continuer ?"
 
@@ -104133,7 +104151,8 @@ msgstr "Vous êtes sur le point de vous rendre à l'hôtel Das Kesselhaus. Conti
 msgid "{{GM}}Assemble the team and travel to the OTK International offices to tap Knight Errant communications, in preparation for your run against Aztechnology.{{/GM}}"
 msgstr "{{GM}}Rassembler l'équipe et vous rendre dans les bureaux d'OTK International pour placer des mics sur les communications de Knight Errant, en préparation de votre run contre Aztechnology.{{/GM}}"
 
-#: /data/convos/522a2500663661840f00009b.convo:TsCall:Open Hiring Screen and Open Scene:confirmationText
+#: /data/convos/522a2500663661840f00009b.convo:TsCall:Open Hiring Screen and
+#: Open Scene:confirmationText
 msgid "You are about to travel to the offices of OTK International. Continue?"
 msgstr "Vous êtes sur le point de vous rendre dans les bureaux d'OTK International. Continuer ?"
 
@@ -104145,7 +104164,8 @@ msgstr "{{GM}}Rassembler l'équipe et vous rendre au Schattennest pour infiltrer
 msgid "{{GM}}Assemble the team and travel to Aztechnology's Berlin compound to sabotage their \"Bloodline\" research project.{{/GM}}"
 msgstr "{{GM}}Rassembler l'équipe et vous rendre dans l'enceinte berlinoise d'Aztechnology pour saboter son projet de recherche « Bloodline ».{{/GM}}"
 
-#: /data/convos/522a2500663661840f00009b.convo:TsCall:Open Hiring Screen and Open Scene:confirmationText
+#: /data/convos/522a2500663661840f00009b.convo:TsCall:Open Hiring Screen and
+#: Open Scene:confirmationText
 msgid "You are about to travel to Aztechnology's Berlin compound. Continue?"
 msgstr "Vous êtes sur le point de vous rendre dans l'enceinte berlinoise d'Aztechnology. Continuer ?"
 
@@ -104153,7 +104173,8 @@ msgstr "Vous êtes sur le point de vous rendre dans l'enceinte berlinoise d'Azte
 msgid "{{GM}}Assemble the team and travel to the Pharma Laboratory Complex to eliminate the loose ends from your client's botched run.{{/GM}}"
 msgstr "{{GM}}Rassembler l'équipe et vous rendre au complexe de laboratoires pharmaceutiques pour éliminer les traces du run raté de votre client.{{/GM}}"
 
-#: /data/convos/522a2500663661840f00009b.convo:TsCall:Open Hiring Screen and Open Scene:confirmationText
+#: /data/convos/522a2500663661840f00009b.convo:TsCall:Open Hiring Screen and
+#: Open Scene:confirmationText
 msgid "You are about to travel to the Pharma Laboratory Complex. Continue?"
 msgstr "Vous êtes sur le point de vous rendre au complexe de laboratoires pharmaceutiques. Continuer ?"
 
@@ -104161,7 +104182,8 @@ msgstr "Vous êtes sur le point de vous rendre au complexe de laboratoires pharm
 msgid "{{GM}}Assemble the team and travel to the AG Chemie Europa facility to extract the MKVI prototype.{{/GM}}"
 msgstr "{{GM}}Rassembler l'équipe et vous rendre à l'usine AG Chemie Europa pour extraire le prototype MKVI.{{/GM}}"
 
-#: /data/convos/522a2500663661840f00009b.convo:TsCall:Open Hiring Screen and Open Scene:confirmationText
+#: /data/convos/522a2500663661840f00009b.convo:TsCall:Open Hiring Screen and
+#: Open Scene:confirmationText
 msgid "You are about to travel to the AG Chemie Europa facility. Continue?"
 msgstr "Vous êtes sur le point de vous rendre au site AG Chemie Europa. Continuer ?"
 
@@ -104169,7 +104191,8 @@ msgstr "Vous êtes sur le point de vous rendre au site AG Chemie Europa. Continu
 msgid "{{GM}}Travel to Frankfurter Tor to meet Luca Duerr's team.{{/GM}}"
 msgstr "{{GM}}Vous rendre à Frankfurter Tor pour rencontrer l'équipe de Luca Duerr.{{/GM}}"
 
-#: /data/convos/522a2500663661840f00009b.convo:TsCall:Open Hiring Screen and Open Scene:confirmationText
+#: /data/convos/522a2500663661840f00009b.convo:TsCall:Open Hiring Screen and
+#: Open Scene:confirmationText
 msgid "You are about to travel to Frankfurter Tor. Continue?"
 msgstr "Vous êtes sur le point de vous rendre à Frankfurter Tor. Continuer ?"
 
@@ -104177,7 +104200,8 @@ msgstr "Vous êtes sur le point de vous rendre à Frankfurter Tor. Continuer ?"
 msgid "{{GM}}Assemble the team and travel to the Adenauerplatz station to find Ezkibel's lab.{{/GM}}"
 msgstr "{{GM}}Rassemblez l'équipe et rendez-vous à la station Adenauerplatz pour trouver le laboratoire d'Ezkibel.{{/GM}}"
 
-#: /data/convos/522a2500663661840f00009b.convo:TsCall:Open Hiring Screen and Open Scene:confirmationText
+#: /data/convos/522a2500663661840f00009b.convo:TsCall:Open Hiring Screen and
+#: Open Scene:confirmationText
 msgid "You are about to travel to the Adenauerplatz stop. Continue?"
 msgstr "Vous êtes sur le point de vous rendre à l'arrêt Adenauerplatz. Continuer ?"
 
@@ -104185,7 +104209,8 @@ msgstr "Vous êtes sur le point de vous rendre à l'arrêt Adenauerplatz. Contin
 msgid "{{GM}}Travel to the Gesundbrunnen U-Bahn station to locate Gunari's missing shipments.{{/GM}}"
 msgstr "{{GM}}Vous rendre à la station de U-Bahn de Gesundbrunnen pour localiser les envois disparus de Gunari.{{/GM}}"
 
-#: /data/convos/522a2500663661840f00009b.convo:TsCall:Open Hiring Screen and Open Scene:confirmationText
+#: /data/convos/522a2500663661840f00009b.convo:TsCall:Open Hiring Screen and
+#: Open Scene:confirmationText
 msgid "You are about to travel to the Gesundbrunnen U-Bahn station. Continue?"
 msgstr "Vous êtes sur le point de vous rendre à la station de U-Bahn de Gesundbrunnen. Continuer ?"
 
@@ -104193,7 +104218,8 @@ msgstr "Vous êtes sur le point de vous rendre à la station de U-Bahn de Gesund
 msgid "{{GM}}Travel to the \"Rabbit Hole\" at the Altstadt Spandau U-Bahn station to retrieve Alice's data.{{/GM}}"
 msgstr "{{GM}}Vous rendre au « Terrier du Lapin » à la station de U-Bahn d'Altstadt Spandau pour récupérer les données d'Alice.{{/GM}}"
 
-#: /data/convos/522a2500663661840f00009b.convo:TsCall:Open Hiring Screen and Open Scene:confirmationText
+#: /data/convos/522a2500663661840f00009b.convo:TsCall:Open Hiring Screen and
+#: Open Scene:confirmationText
 msgid "You are about to travel to Altstadt Spandau. Continue?"
 msgstr "Vous êtes sur le point de vous rendre à Altstadt Spandau. Continuer ?"
 
@@ -105874,7 +105900,8 @@ msgstr ""
 msgid "Vision Magnification Eyes"
 msgstr "Yeux d'amplification de la vision"
 
-#: /data/items/vision magnification eyes (blitz) (advanced).item:UIRep:description
+#: /data/items/vision magnification eyes (blitz)
+#: (advanced).item:UIRep:description
 msgid "Renraku's state-of-the-art alpha cybereye with magnification enhancement. Adds +6% to hit."
 msgstr "Le cybereye alpha de pointe de Renraku, avec amplification optique. Ajoute +6 % au toucher."
 
@@ -106918,7 +106945,8 @@ msgstr "Ne vous inquiétez pas, petit. Personne ne sera blessé ce soir."
 msgid "{{GM}}Assemble the team, and travel to the coordinates that Alice provided to find a backdoor access point and shut down the APEX AI.{{/GM}}"
 msgstr "{{GM}}Rassembler l'équipe et se rendre aux coordonnées fournies par Alice pour trouver un point d'accès dérobé et désactiver l'IA APEX.{{/GM}}"
 
-#: /data/convos/52ab7d13663661742300442d.convo:TsCall:Open Hiring Screen and Open Scene:confirmationText
+#: /data/convos/52ab7d13663661742300442d.convo:TsCall:Open Hiring Screen and
+#: Open Scene:confirmationText
 msgid "You are about to travel to the location of the APEX AI system. Continue?"
 msgstr "Vous êtes sur le point de vous rendre à l'emplacement du système IA APEX. Continuer ?"
 
@@ -107276,7 +107304,8 @@ msgstr "La spécialité du jour a été barrée."
 msgid "Take the PDA to the trash can in the park."
 msgstr "Apportez le PDA à la poubelle du parc."
 
-#: /data/scenes/a3_haven.srt:TsCall:Open Hiring Screen and Open Scene:confirmationText
+#: /data/scenes/a3_haven.srt:TsCall:Open Hiring Screen and Open
+#: Scene:confirmationText
 msgid "You are about to travel to the Harfeld Manor. Continue?"
 msgstr "Vous êtes sur le point de vous rendre au manoir Harfeld. Continuer ?"
 
@@ -111064,7 +111093,8 @@ msgstr "{{GM}}Dernier étage : Penthouse Suite.{{/GM}}"
 msgid "The elevator panel awaits your selection."
 msgstr "Le panneau de l'ascenseur attend votre sélection."
 
-#: /data/abilities/activate adrenal pump (glory) (extended).ab:UIRep:description
+#: /data/abilities/activate adrenal pump (glory)
+#: (extended).ab:UIRep:description
 msgid "Contracts the adrenal glands, pumping the body full of adrenaline and noradrenaline. The user gains +1 AP for 4 RNDS."
 msgstr "Contracte les glandes surrénales, inondant le corps d'adrénaline et de noradrénaline. L'utilisateur gagne +1 PA pendant 4 tours."
 
@@ -113049,7 +113079,8 @@ msgstr "Entrer dans les égouts ?"
 msgid "{{GM}}Assemble the team and head in.{{/GM}}"
 msgstr "{{GM}}Rassembler l'équipe et entrer.{{/GM}}"
 
-#: /data/convos/529fa851663661f00d001695.convo:TsCall:Open Hiring Screen and Open Scene:confirmationText
+#: /data/convos/529fa851663661f00d001695.convo:TsCall:Open Hiring Screen and
+#: Open Scene:confirmationText
 msgid "You are about to enter the sewers. Continue?"
 msgstr "Vous êtes sur le point d'entrer dans les égouts. Continuer ?"
 
@@ -130229,7 +130260,8 @@ msgstr ""
 "\n"
 "Pendant ce temps, quelque part ailleurs sous le domaine de Harfeld, le tueur de Paul Amsel se prépare à réveiller un dragon et à le lâcher sur un Berlin qui ne s'y attend pas."
 
-#: /data/scenes/a3_endgame_s3.srt:SceneDef:scene_synopsis (variante post-révélation)
+#: /data/scenes/a3_endgame_s3.srt:SceneDef:scene_synopsis (variante
+#: post-révélation)
 msgid ""
 "You squeeze through the narrow gap beneath the floor panels and climb down into a large space beneath the lab complex. Darkness surrounds you, and the air smells moldy and stale.\n"
 "\n"
@@ -130243,7 +130275,8 @@ msgstr ""
 "\n"
 "Pendant ce temps, quelque part ailleurs sous le domaine de Harfeld, le Dr Adrian Vauclair se prépare à réveiller un dragon et à le lâcher sur un Berlin qui ne s'y attend pas."
 
-#: /data/scenes/a3_endgame_s5.srt:SceneDef:scene_synopsis (haven, valeur par défaut)
+#: /data/scenes/a3_endgame_s5.srt:SceneDef:scene_synopsis (haven, valeur par
+#: défaut)
 msgid "You step out of the van, climbing down into the tunnel leading back to your safehouse."
 msgstr "Vous sortez de la camionnette et descendez par le tunnel qui ramène à votre planque."
 
@@ -130257,6 +130290,35 @@ msgstr ""
 "\n"
 "Vous sortez de la camionnette et descendez par le tunnel qui ramène à votre planque."
 
-#: /data/scenes/a3_endgame_s5.srt:SceneDef:scene_synopsis (haven, post-endgame, épilogue)
+#: /data/scenes/a3_endgame_s5.srt:SceneDef:scene_synopsis (haven, post-endgame,
+#: épilogue)
 msgid "It’s finally over. Your team, and your kiez, are safe once again."
 msgstr "C’est enfin terminé. Votre équipe, et votre kiez, sont à nouveau en sécurité."
+
+#: /data/misc/epilogue_earlyexit.bytes
+msgid "You chose to leave town with nothing but a credstick, your wits, and your damaged reputation.\n\nOh, and your dog. He decided to stick around.\n\nOne year later, you die in an alley. The official story is, \"Cram overdose.\" But what do those autopsy technicians know, anyways? Just a little huff every once in a while never hurt anybody. \n\nOh, and the rest of your team died trying to avenge Monika without you. Good job, hero."
+msgstr "Vous avez choisi de quitter la ville avec pour seule richesse une puces-de-crédit, votre aplomb et votre réputation entachée.\n\nOh, et votre chien. Lui, il a décidé de rester.\n\nUn an plus tard, vous mourez dans une ruelle. La version officielle : « overdose de cram ». Mais que savent ces techniciens légistes, après tout ? Un petit rail de temps en temps, ça n'a jamais fait de mal à personne.\n\nOh, et le reste de votre équipe est mort en tentant de venger Monika sans vous. Beau travail, héros."
+
+#: /data/misc/epilogue_labintact_fwingapex.bytes
+msgid "Berlin NewsFax contains just one report of a shootout in an abandoned holdfast in the countryside, east of Berlin. In a matter of hours, the report vanishes without a trace, as do several prominent deckers who attempt to dig deeper into the event. \nThe Flux State's anarchist rule remains until 2055 when joint corporate forces, acting with the support of the German government, invade the city. It's widely known that the Great Dragon Lofywr is responsible for orchestrating this action; the Golden Wyrm is said to be surprised by the speed and ferocity with which the F-State assembles to repel the attack. In 2060, rumors surface of Lofwyr meeting with an unknown representative of the Flux State. Hostilities abruptly cease - a truce is signed the same year, and Berlin is again divided by a wall.\nThe Great Dragon Dunkelzahn is elected President of the United Canadian and American States in 2057. He is promptly assassinated as he leaves an inauguration party at the Watergate Hotel while in human form. Popular opinion is that another great dragon is responsible, as \"only a dragon can kill a dragon\"... but those in the shadows hint that an act of powerful blood magic is the cause.\nRumors of an exchange between a \"godlike\" artificial intelligence and the feathered serpent Mujaji, ruler of Azania, first begin to surface in 2061. A decker named Tolstoi claims that this is a new stage in ongoing negotiations between the AI and dragonkind, but this claim cannot be confirmed.\nThe name of Dr. Adrian Vauclair has since been lost to the shadows...\n"
+msgstr "Le Berlin NewsFax ne consacre qu'un seul reportage à une fusillade survenue dans une forteresse abandonnée de la campagne, à l'est de Berlin. En quelques heures, le reportage disparaît sans laisser de trace, tout comme plusieurs deckers de renom qui avaient tenté de creuser l'affaire.\n\nLa règle anarchiste de l'État-flux perdure jusqu'en 2055, lorsque des forces corporatistes conjointes, avec l'appui du gouvernement allemand, envahissent la ville. Tout le monde sait que le Grand Dragon Lofwyr en est l'orchestrateur ; on prétend que le Wyrm doré a été surpris par la vitesse et la férocité avec lesquelles le F-État s'est dressé pour repousser l'assaut. En 2060, des rumeurs font état d'une rencontre entre Lofwyr et un représentant inconnu de l'État-flux. Les hostilités cessent brutalement : une trêve est signée la même année, et Berlin est à nouveau divisée par un mur.\n\nLe Grand Dragon Dunkelzahn est élu président des États-Unis canado-américains en 2057. Il est assassiné sans plus attendre alors qu'il quitte en forme humaine une fête d'investiture à l'hôtel Watergate. L'opinion publique accuse un autre grand dragon, car « seul un dragon peut tuer un dragon »... mais dans l'ombre, on murmure qu'un acte de puissante magie du sang en est la cause.\n\nDes rumeurs d'échange entre une intelligence artificielle « divine » et le serpent à plumes Mujaji, souverain de l'Azanie, commencent à filtrer en 2061. Un decker nommé Tolstoi prétend qu'il s'agit d'une nouvelle étape dans des négociations en cours entre l'IA et l'espèce des dragons, mais l'affirmation ne peut être confirmée.\n\nLe nom du Dr Adrian Vauclair, depuis, s'est perdu dans les ombres..."
+
+#: /data/misc/epilogue_thehorrors.bytes
+msgid "By the year 2065, metahumanity has been reduced to an endangered species.\nHuddling in sewers, subway tunnels and underground bunkers, desperate clusters of survivors fight with one another over dwindling supplies of food and water. They have long since learned to carry out their conflicts in silence; noise can attract the predators that now dominate the Earth's surface. To draw the attention of a Horror is to invite a hideous death.\nOn the surface, the Horrors congregate in roiling swarms. They slither, scuttle, and crawl over the bones of metahuman civilization, hunting in packs and eviscerating anything with a heartbeat.\nThe largest of these monstrosities hang impossibly in the sky above the ruins of the world's great cities, casting shadows that stretch miles across. These godlike leviathans gorge themselves on the residual misery of the long dead. Slowly but surely, they pick the carcass of mankind's reign clean.\nHope is a thing of the past. Metahumanity has reached its end.\nBut the scourge that has replaced it has just begun.\n"
+msgstr "En l'an 2065, la métahumanité s'est réduite à une espèce en voie de disparition.\n\nBlottis dans les égouts, les tunnels de métro et les bunkers souterrains, des groupes désespérés de survivants se battent entre eux pour des réserves de nourriture et d'eau qui s'amenuisent. Ils ont appris depuis longtemps à mener leurs conflits en silence : le bruit attire les prédateurs qui dominent désormais la surface de la Terre. Attirer l'attention d'un Horror, c'est inviter une mort atroce.\n\nÀ la surface, les Horrors se regroupent en essaims tournoyants. Ils rampent, fourmillent et grouillent sur les os de la civilisation métahumaine, chassant en meute et éviscérant tout ce qui a un cœur.\n\nLes plus vastes de ces monstruosités planent, défiant les lois de la nature, dans le ciel au-dessus des ruines des grandes villes du monde, projetant des ombres qui s'étirent sur des kilomètres. Ces léviathans divins se gavent de la misère résiduelle des morts de longue date. Lentement mais sûrement, ils nettoiient la carcasse du règne de l'humanité jusqu'à l'os.\n\nL'espoir appartient au passé. La métahumanité a atteint sa fin.\n\nMais le fléau qui l'a remplacée ne fait que commencer.\n"
+
+#: /data/misc/epilogue_labdestroyed_fwingkilled.bytes
+msgid "Berlin NewsFax contains just one report of a large-scale explosion in the countryside east of Berlin. An abandoned castle is reportedly consumed in a massive fireball that shakes the countryside and leaves a crater 60 feet deep. A natural gas leak is suspected, and the location is soon cordoned off by unidentified corporate forces. This news is eclipsed when Saeder-Krupp announces its acquisition of Arianespace, the last remaining arm of the European space program. \nThe Flux State's anarchist rule remains until 2055 when joint corporate forces, acting with the support of the German government, invade the city. It\ns widely known that the Great Dragon Lofywr is responsible for orchestrating this action. After weeks of fighting, the surviving anarchists are forced to retreat to the eastern part of the city. A truce is signed in 2060 and Berlin is again divided by a wall.\nThe Great Dragon Dunkelzahn is elected President of the United Canadian and American States in 2057. He is promptly assassinated as he leaves an inauguration party at the Watergate Hotel while in human form. Popular opinion is that another great dragon is responsible, as \"only a dragon can kill a dragon\"... but those in the shadows hint that an act of powerful blood magic is the cause.\nMemories of Feuerschwinge and of the Dragonfall fade further into obscurity, replaced by the media's fascination with the dating habits of the latest simsense stars.\n"
+msgstr "Le Berlin NewsFax ne consacre qu'un seul reportage à une explosion de grande ampleur dans la campagne à l'est de Berlin. Un château abandonné aurait été englouti par une boule de feu colossale qui a secoué la région et laissé un cratère de vingt mètres de profondeur. On évoque une fuite de gaz naturel, et le site est rapidement bouclé par des forces corporatistes non identifiées. L'information est éclipsée lorsque Saeder-Krupp annonce l'acquisition d'Arianespace, le dernier avatar du programme spatial européen.\n\nLa règle anarchiste de l'État-flux perdure jusqu'en 2055, lorsque des forces corporatistes conjointes, avec l'appui du gouvernement allemand, envahissent la ville. Tout le monde sait que le Grand Dragon Lofwyr en est l'orchestrateur. Après des semaines de combats, les anarchistes survivants doivent se replier vers l'est de la ville. Une trêve est signée en 2060 et Berlin est à nouveau divisée par un mur.\n\nLe Grand Dragon Dunkelzahn est élu président des États-Unis canado-américains en 2057. Il est assassiné sans plus attendre alors qu'il quitte en forme humaine une fête d'investiture à l'hôtel Watergate. L'opinion publique accuse un autre grand dragon, car « seul un dragon peut tuer un dragon »... mais dans l'ombre, on murmure qu'un acte de puissante magie du sang en est la cause.\n\nLes souvenirs de Feuerschwinge et du Dragonfall s'enfoncent toujours plus dans l'oubli, remplacés par la fascination des médias pour les habitudes sentimentales des dernières stars du simsense.\n"
+
+#: /data/misc/epilogue_labdestroyed_fwingreleased.bytes
+msgid "Berlin NewsFax contains just one report of a large-scale explosion in the countryside east of Berlin. An abandoned castle is reportedly consumed in a massive fireball that shakes the countryside and leaves a crater 60 feet deep. A natural gas leak is suspected, and the location is soon cordoned off by unidentified corporate forces. This news is eclipsed when Saeder-Krupp announces its acquisition of Arianespace, the last remaining arm of the European space program. \nThe Flux State's anarchist rule remains until 2055 when joint corporate forces, acting with the support of the German government, invade the city. It\ns widely known that the Great Dragon Lofywr is responsible for orchestrating this action. After weeks of fighting, the surviving anarchists are forced to retreat to the eastern part of the city. A truce is signed in 2060 and Berlin is again divided by a wall.\nThe Great Dragon Dunkelzahn is elected President of the United Canadian and American States in 2057. He is promptly assassinated as he leaves an inauguration party at the Watergate Hotel while in human form. Popular opinion is that another great dragon is responsible, as \"only a dragon can kill a dragon\"... but those in the shadows hint that an act of powerful blood magic is the cause.\nGrainy photographs of a large winged creature crossing a full moon above the Harz Mountains circulate in Germany for several years. Conspiracy theorists take this as evidence that a new Great Dragon has emerged... but when no further sightings are reported, interest wanes.\nThe name of Dr. Adrian Vauclair has since been lost to the shadows...\n"
+msgstr "Le Berlin NewsFax ne consacre qu'un seul reportage à une explosion de grande ampleur dans la campagne à l'est de Berlin. Un château abandonné aurait été englouti par une boule de feu colossale qui a secoué la région et laissé un cratère de vingt mètres de profondeur. On évoque une fuite de gaz naturel, et le site est rapidement bouclé par des forces corporatistes non identifiées. L'information est éclipsée lorsque Saeder-Krupp annonce l'acquisition d'Arianespace, le dernier avatar du programme spatial européen.\n\nLa règle anarchiste de l'État-flux perdure jusqu'en 2055, lorsque des forces corporatistes conjointes, avec l'appui du gouvernement allemand, envahissent la ville. Tout le monde sait que le Grand Dragon Lofwyr en est l'orchestrateur. Après des semaines de combats, les anarchistes survivants doivent se replier vers l'est de la ville. Une trêve est signée en 2060 et Berlin est à nouveau divisée par un mur.\n\nLe Grand Dragon Dunkelzahn est élu président des États-Unis canado-américains en 2057. Il est assassiné sans plus attendre alors qu'il quitte en forme humaine une fête d'investiture à l'hôtel Watergate. L'opinion publique accuse un autre grand dragon, car « seul un dragon peut tuer un dragon »... mais dans l'ombre, on murmure qu'un acte de puissante magie du sang en est la cause.\n\nPendant plusieurs années, des photographies granuleuses d'une grande créature ailée croisant la pleine lune au-dessus du massif du Harz circulent en Allemagne. Les adeptes de la conspiration y voient la preuve de l'émergence d'un nouveau Grand Dragon... mais comme plus aucune apparition n'est signalée, l'intérêt retombe.\n\nLe nom du Dr Adrian Vauclair, depuis, s'est perdu dans les ombres...\n"
+
+#: /data/misc/epilogue_labintact_fwingkilled.bytes (et jumeau epilogue_labintact_fwingleftbehind.bytes, texte identique)
+msgid "Berlin NewsFax contains just one report of a shootout in an abandoned holdfast in the countryside east of Berlin. The identity of the combatants remains unknown, though several rival political factions are suspected, and the location is soon cordoned off by unidentified corporate forces. This news is eclipsed when Saeder-Krupp announces its acquisition of Arianespace, the last remaining arm of the European space program. \nThe Flux State's anarchist rule remains until 2055 when joint corporate forces, acting with the support of the German government, invade the city. It\ns widely known that the Great Dragon Lofywr is responsible for orchestrating this action. After weeks of fighting, the surviving anarchists are forced to retreat to the eastern part of the city. A truce is signed in 2060 and Berlin is again divided by a wall.\nThe Great Dragon Dunkelzahn is elected President of the United Canadian and American States in 2057. He is promptly assassinated as he leaves an inauguration party at the Watergate Hotel while in human form. Popular opinion is that another great dragon is responsible, as \"only a dragon can kill a dragon\"... but those in the shadows hint that an act of powerful blood magic is the cause.\nMemories of Feuerschwinge and of the Dragonfall fade further into obscurity, replaced by the media's fascination with the dating habits of the latest simsense stars.\nThe name of Dr. Adrian Vauclair has since been lost to the shadows...\n"
+msgstr "Le Berlin NewsFax ne consacre qu'un seul reportage à une fusillade survenue dans une forteresse abandonnée de la campagne, à l'est de Berlin. L'identité des combattants reste inconnue, quoique plusieurs factions politiques rivales soient suspectées, et le site est rapidement bouclé par des forces corporatistes non identifiées. L'information est éclipsée lorsque Saeder-Krupp annonce l'acquisition d'Arianespace, le dernier avatar du programme spatial européen.\n\nLa règle anarchiste de l'État-flux perdure jusqu'en 2055, lorsque des forces corporatistes conjointes, avec l'appui du gouvernement allemand, envahissent la ville. Tout le monde sait que le Grand Dragon Lofwyr en est l'orchestrateur. Après des semaines de combats, les anarchistes survivants doivent se replier vers l'est de la ville. Une trêve est signée en 2060 et Berlin est à nouveau divisée par un mur.\n\nLe Grand Dragon Dunkelzahn est élu président des États-Unis canado-américains en 2057. Il est assassiné sans plus attendre alors qu'il quitte en forme humaine une fête d'investiture à l'hôtel Watergate. L'opinion publique accuse un autre grand dragon, car « seul un dragon peut tuer un dragon »... mais dans l'ombre, on murmure qu'un acte de puissante magie du sang en est la cause.\n\nLes souvenirs de Feuerschwinge et du Dragonfall s'enfoncent toujours plus dans l'oubli, remplacés par la fascination des médias pour les habitudes sentimentales des dernières stars du simsense.\n\nLe nom du Dr Adrian Vauclair, depuis, s'est perdu dans les ombres...\n"
+
+#: /data/misc/epilogue_labintact_fwingreleased.bytes
+msgid "Berlin NewsFax contains just one report of a shootout in an abandoned holdfast in the countryside east of Berlin. The identity of the combatants remains unknown, though several rival political factions are suspected, and the location is soon cordoned off by unidentified corporate forces. This news is eclipsed when Saeder-Krupp announces its acquisition of Arianespace, the last remaining arm of the European space program. \nThe Flux State's anarchist rule remains until 2055 when joint corporate forces, acting with the support of the German government, invade the city. It's widely known that the Great Dragon Lofywr is responsible for orchestrating this action. After weeks of fighting, the surviving anarchists are forced to retreat to the eastern part of the city. A truce is signed in 2060 and Berlin is again divided by a wall.\nThe Great Dragon Dunkelzahn is elected President of the United Canadian and American States in 2057. He is promptly assassinated as he leaves an inauguration party at the Watergate Hotel while in human form. Popular opinion is that another great dragon is responsible, as \"only a dragon can kill a dragon\"... but those in the shadows hint that an act of powerful blood magic is the cause.\nGrainy photographs of a large winged creature crossing a full moon above the Harz Mountains circulate in Germany for several years. Conspiracy theorists take this as evidence that a new Great Dragon has emerged... but when no further sightings are reported, interest wanes.\nThe name of Dr. Adrian Vauclair has since been lost to the shadows...\n"
+msgstr "Le Berlin NewsFax ne consacre qu'un seul reportage à une fusillade survenue dans une forteresse abandonnée de la campagne, à l'est de Berlin. L'identité des combattants reste inconnue, quoique plusieurs factions politiques rivales soient suspectées, et le site est rapidement bouclé par des forces corporatistes non identifiées. L'information est éclipsée lorsque Saeder-Krupp annonce l'acquisition d'Arianespace, le dernier avatar du programme spatial européen.\n\nLa règle anarchiste de l'État-flux perdure jusqu'en 2055, lorsque des forces corporatistes conjointes, avec l'appui du gouvernement allemand, envahissent la ville. Tout le monde sait que le Grand Dragon Lofwyr en est l'orchestrateur. Après des semaines de combats, les anarchistes survivants doivent se replier vers l'est de la ville. Une trêve est signée en 2060 et Berlin est à nouveau divisée par un mur.\n\nLe Grand Dragon Dunkelzahn est élu président des États-Unis canado-américains en 2057. Il est assassiné sans plus attendre alors qu'il quitte en forme humaine une fête d'investiture à l'hôtel Watergate. L'opinion publique accuse un autre grand dragon, car « seul un dragon peut tuer un dragon »... mais dans l'ombre, on murmure qu'un acte de puissante magie du sang en est la cause.\n\nPendant plusieurs années, des photographies granuleuses d'une grande créature ailée croisant la pleine lune au-dessus du massif du Harz circulent en Allemagne. Les adeptes de la conspiration y voient la preuve de l'émergence d'un nouveau Grand Dragon... mais comme plus aucune apparition n'est signalée, l'intérêt retombe.\n\nLe nom du Dr Adrian Vauclair, depuis, s'est perdu dans les ombres...\n"
