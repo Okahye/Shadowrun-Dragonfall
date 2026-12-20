@@ -132399,6 +132399,41 @@ msgstr "Les orks sont la race qui se reproduit le plus vite et ne sont désormai
 msgid "Trolls are the largest metahuman race. Heavy prejudice against them has led people to assume trolls have lowered intelligence but in reality, there is no proof to this. Trolls have pointed ears, intimidating teeth or tusks and many have horn-like growths that other metahumans do not manifest."
 msgstr "Les trolls sont la plus grande des races métahumaines. Les forts préjugés à leur encontre ont fait croire qu'ils étaient moins intelligents, mais en réalité, rien ne le prouve. Les trolls ont les oreilles pointues, des dents ou défenses impressionnantes, et beaucoup portent des excroissances cornues qu'aucune autre race métahumaine ne manifeste."
 
+#. TRADFR v3 20/12 : description de race COMPLETE (CharacterCreationScreen.cs
+#. l.555-563), le msgid v135 etait tronque avant le bloc stats (cle morte).
+msgid "Humans were the only race on earth until the Awakening in 2012. Now they find themselves the definition of average or even normal. They are still the most populous race in world and thus control many of the most powerful, monied, and important positions in society.\n\nAll Humans have a +3 to Karma to start the game\nMaximum Stats: Body: 9  Quickness: 9  Strength: 9 Charisma: 9  Intelligence: 9 Willpower: 9"
+msgstr "Les humains étaient la seule race sur Terre jusqu'à l'Éveil de 2012. Aujourd'hui, ils incarnent la norme, voire la moyenne. Ils restent la race la plus nombreuse au monde et contrôlent donc bon nombre des positions les plus puissantes, les plus riches et les plus importantes de la société.\n\nTous les humains ont un bonus de +3 Karma au début du jeu\nStats max. : Constitution 9  Rapidité 9  Force 9  Charisme 9  Intelligence 9  Volonté 9"
+
+#. TRADFR v3 20/12 : description de race COMPLETE (CharacterCreationScreen.cs
+#. l.555-563), le msgid v135 etait tronque avant le bloc stats (cle morte).
+msgid "Many people, especially other metahuman races, see elves as the most fortunate metahumans. They are more attractive and socially acceptable than the other metahumans. Elves are taller than humans but have a more slender build. Their hair is usually thicker, longer, and more luxurious than average and their ears come to a point.\n\nAll Elves have a +1 to Charisma\t\nMaximum Stats: Body: 9  Quickness: 11  Strength: 9 Charisma: 12  Intelligence: 9 Willpower: 9"
+msgstr "Beaucoup de gens, et surtout les autres races métahumaines, voient les elfes comme les métahumains les plus chanceux. Ils sont plus séduisants et mieux acceptés socialement que les autres métahumains. Les elfes sont plus grands que les humains, mais de constitution plus élancée. Leurs cheveux sont généralement plus épais, plus longs et plus soyeux que la moyenne, et leurs oreilles se terminent en pointe.\n\nTous les elfes ont un bonus de +1 en Charisme\t\nStats max. : Constitution 9  Rapidité 11  Force 9  Charisme 12  Intelligence 9  Volonté 9"
+
+#. TRADFR v3 20/12 : description de race COMPLETE (CharacterCreationScreen.cs
+#. l.555-563), le msgid v135 etait tronque avant le bloc stats (cle morte).
+msgid "Dwarves are the shortest of the metahuman races. To compensate, their torsos and shoulders are wider than their size would indicate. Thus their strength is equal to, and sometimes greater than, the larger races.  A side effect of their metahuman nature is increased resistance to pathogens and magic that attacks from within.\n\nAll Dwarves have a +1 to Willpower\nMaximum Stats: Body: 11 Quickness: 9 Strength: 12 Charisma: 9 Intelligence: 9 Willpower: 11"
+msgstr "Les nains sont les plus petits des races métahumaines. En compensation, leur torse et leurs épaules sont plus larges que leur taille ne le suggère. Leur force est ainsi égale, et parfois supérieure, à celle des races plus grandes. Un effet secondaire de leur nature métahumaine est une résistance accrue aux agents pathogènes et à la magie qui attaque de l'intérieur.\n\nTous les nains ont un bonus de +1 en Volonté\nStats max. : Constitution 11  Rapidité 9  Force 12  Charisme 9  Intelligence 9  Volonté 11"
+
+#. TRADFR v3 20/12 : description de race COMPLETE (CharacterCreationScreen.cs
+#. l.555-563), le msgid v135 etait tronque avant le bloc stats (cle morte).
+msgid "Orks are the fastest-breeding race and now are second only to humans in world population. Their size leads to an intimidating silhouette and a body that can take more physical damage than the average. Orks have pointed ears and intimidating teeth or tusks.\n\nAll Orks have a +1 to Body\nMaximum Stats: Body: 14  Quickness: 9 Strength: 12 Charisma: 8  Intelligence: 8 Willpower: 9"
+msgstr "Les orks sont la race qui se reproduit le plus vite et ne sont désormais dépassés que par les humains en population mondiale. Leur taille leur donne une silhouette imposante et un corps qui encaisse plus de dégâts physiques que la moyenne. Les orks ont des oreilles pointues et des dents ou défenses impressionnantes.\n\nTous les orks ont un bonus de +1 en Constitution\nStats max. : Constitution 14  Rapidité 9  Force 12  Charisme 8  Intelligence 8  Volonté 9"
+
+#. TRADFR v3 20/12 : description de race COMPLETE (CharacterCreationScreen.cs
+#. l.555-563), le msgid v135 etait tronque avant le bloc stats (cle morte).
+msgid "Trolls are the largest metahuman race. Heavy prejudice against them has led people to assume trolls have lowered intelligence but in reality, there is no proof to this. Trolls have pointed ears, intimidating teeth or tusks and many have horn-like growths that other metahumans do not manifest.\n\nAll Trolls have a +1 to Body and +1 to Strength\nMaximum Stats: Body: 17  Quickness: 8 Strength: 15 Charisma: 6  Intelligence: 6 Willpower: 9"
+msgstr "Les trolls sont la plus grande des races métahumaines. Les forts préjugés à leur encontre ont fait croire qu'ils étaient moins intelligents, mais en réalité, rien ne le prouve. Les trolls ont des oreilles pointues, des dents ou défenses impressionnantes et beaucoup portent des excroissances cornues qu'aucune autre race métahumaine ne manifeste.\n\nTous les trolls ont un bonus de +1 en Constitution et de +1 en Force\nStats max. : Constitution 17  Rapidité 8  Force 15  Charisme 6  Intelligence 6  Volonté 9"
+
+#. TRADFR v3 20/12 : popup de rechargement, composite "Reload for {0}?" absent
+#. du PO, remplace le fallback HBS (HawK-EyE).
+msgid "Reload for {0}?"
+msgstr "Recharger pour {0} PA ?"
+
+#. TRADFR v3 20/12 : bouton Continuer de l'ecran d'epilogue (EpilogueScreen.cs l.34),
+#. cle absente du PO (HawK-EyE).
+msgid "Continue"
+msgstr "Continuer"
+
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Street Samurai is a freelance operative who follows a code of street honor. They are learned in the ways of the traditional samurai warrior and in the practices of modern combat. Samurai sell their skills for profit and work to take out the dishonorable scum that seem to breed in the urban sprawl."
 msgstr "Le samouraï des rues est un opérateur indépendant qui suit un code d'honneur des rues. Il connaît les voies du guerrier samouraï traditionnel comme les pratiques du combat moderne. Les samouraïs vendent leurs compétences et s'emploient à éliminer la vermine sans honneur qui prospère dans la jungle urbaine."
@@ -136371,11 +136406,11 @@ msgstr "Déchiqueter l'armure : retire 3 points d'armure à la cible. Précision
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Spray and Pray: Hits adjacent targets, but accuracy is reduced"
-msgstr "Tir de suppression : touche les cibles adjacentes, mais la précision est réduite"
-#. TRADFR v3 20/12 : capacité d'arme Spray and Pray, nom harmonisé sur l'État déjà
-#.  canon (Tir de suppression), descriptions HBS Seattle (HawK-EyE, arbitrage HawK-EyE).
+msgstr "Arroser et prier : touche les cibles adjacentes, mais la précision est réduite"
+#. TRADFR v3 20/12 : capacité d'arme Spray and Pray renommée « Arroser et prier »
+#. (arbitrage du 20/12, remplace « Tir de suppression »), descriptions HBS Seattle (HawK-EyE).
 msgid "Spray and Pray"
-msgstr "Tir de suppression"
+msgstr "Arroser et prier"
 msgid "2 attacks with less chance for a critical. May hit adjacent characters. Uses 6 bullets."
 msgstr "2 attaques avec possibilités réduites de dégât critique. Susceptible de toucher des personnages adjacents. Utilise 6 balles."
 msgid "2 attacks with less chance for critical DMG. May hit adjacent characters. Uses 8 bullets."
