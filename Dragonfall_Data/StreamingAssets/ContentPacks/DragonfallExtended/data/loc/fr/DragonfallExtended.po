@@ -542,7 +542,7 @@ msgstr ""
 
 #: /data/convos/521289d63030314008002d2b.convo:ConversationLink:responsetext
 msgid "Eiger's right, Monika. We should have a second in command... just in case."
-msgstr "Eiger à raison, Monika. Nous devrions avoir un commandant en second... juste au cas où."
+msgstr "Eiger a raison, Monika. Nous devrions avoir un commandant en second... juste au cas où."
 
 #: /data/convos/521289d63030314008002d2b.convo:ConversationLink:responsetext
 msgid "I agree with Dietrich. If someone needs to take charge, it'll happen. "
@@ -19169,7 +19169,7 @@ msgid ""
 msgstr ""
 "{{GM}}Il esquisse un sourire mince.{{/GM}}\n"
 "\n"
-"Très bien. J'aime les $(l.man) qui savent ce que $(l.he) est et ce que $(l.he) veut.\n"
+"Très bien. J'aime les $(l.man) qui savent ce qu'$(l.he) est et ce qu'$(l.he) veut.\n"
 "\n"
 "Alors ? Qu'avez-vous retenu de cette discussion ? J'aimerais connaître votre avis."
 
@@ -51811,7 +51811,7 @@ msgid ""
 msgstr ""
 "$(l.name). Mon arme secrète.\n"
 "\n"
-"J'ai assez couru avec $(l.name) pour savoir que $(l.he) est digne de confiance. Bon en combat, aussi. Mais par-delà tout ça, c'est simplement bon de revoir $(l.name)."
+"J'ai assez couru avec $(l.name) pour savoir qu'$(l.he) est digne de confiance. Bon en combat, aussi. Mais par-delà tout ça, c'est simplement bon de revoir $(l.name)."
 
 #: /data/convos/527abf9e636134b83400302e.convo:ConversationNode:text
 msgid ""
@@ -51843,7 +51843,7 @@ msgid ""
 "\n"
 "It's not what Eiger would want. But it is what would be best for the team."
 msgstr ""
-"Dans tous les cas, s'il m'arrive quelque chose, c'est bon de savoir que $(l.he) sera là pour reprendre mon rôle.\n"
+"Dans tous les cas, s'il m'arrive quelque chose, c'est bon de savoir qu'$(l.he) sera là pour reprendre mon rôle.\n"
 "\n"
 "Ce n'est pas ce qu'Eiger voudrait. Mais c'est ce qui serait le mieux pour l'équipe."
 
@@ -80926,7 +80926,7 @@ msgid ""
 "\n"
 "How adorable."
 msgstr ""
-"Le sh-shadowrunner pense que $(l.he) peut me f-faire peur.\n"
+"Le sh-shadowrunner pense qu'$(l.he) peut me f-faire peur.\n"
 "\n"
 "{{GM}}Sa voix prend plus d'assurance maintenant. Le bégaiement qui entachait son discours a presque complètement disparu.{{/GM}}\n"
 "\n"
@@ -85155,7 +85155,7 @@ msgid ""
 msgstr ""
 "Réfléchis deux secondes, mon gars. Le nom de $(l.name) figurait sur la liste. Donc, qui diable a pu le donner à Plotz ?\n"
 "\n"
-"En dehors de toi, Grinder et moi, qui pouvait donc savoir que $(l.he) viendrait ici ce soir ?"
+"En dehors de toi, Grinder et moi, qui pouvait donc savoir qu'$(l.he) viendrait ici ce soir ?"
 
 #: /data/convos/5359c8b7373937e81a004d1a.convo:ConversationNode:text
 msgid "Hasenkamp falls silent, but his mouth curls into a frown."
@@ -85477,7 +85477,7 @@ msgid ""
 msgstr ""
 "Je ne sais pas, mec. Mais une chose que je peux vous dire : *quelqu'un* a filé à Plotz cette info sur nous. Et le nom de $(l.name) était sur cette liste.\n"
 "\n"
-"Maintenant, dis moi : qui d'autre que toi, Grinder ou moi, a pu savoir que $(l.he) allait venir ici ce soir ? Et pourquoi le nom de Grinder ne figurait pas sur la liste à abattre de Plotz ?"
+"Maintenant, dis moi : qui d'autre que toi, Grinder ou moi, a pu savoir qu'$(l.he) allait venir ici ce soir ? Et pourquoi le nom de Grinder ne figurait pas sur la liste à abattre de Plotz ?"
 
 #: /data/convos/5359c8b7373937e81a004d1a.convo:ConversationNode:text
 msgid ""
@@ -100313,6 +100313,7 @@ msgid "Security Guard"
 msgstr "Garde de sécurité"
 
 #: /data/scenes/a1_intro_s1.srt:SceneDef:scene_synopsis
+#. TRADFR v3 v152 19/12 : Harfeld, suppression du saut avant « Par chance » pour obtenir 3 paragraphes au total (HawK-EyE).
 msgid ""
 "Life was good. Easy jobs, regular pay, a reliable crew. But things went south and you had to drop off the grid. Put a bullet in the past and start fresh somewhere new.\n"
 "\n"
@@ -100324,7 +100325,7 @@ msgid ""
 msgstr ""
 "La vie était belle. Des boulots faciles, une paie régulière et une équipe fiable. Mais les choses se sont gâtées et vous avez dû disparaitre des radars. Tirer un trait sur le passé pour mieux redémarrer ailleurs.\n"
 "\n"
-"La promesse de l'anonymat vous a attiré dans la cité libre de Berlin : le Flux State, une expérience grandiose d'un nouvel ordre social. Les Corpos font preuve de prudence ici. Même le Grand Dragon Lofwyr n'a que peu d'emprise sur les évolutions constantes de la structure de pouvoir de Berlin. Idéal pour un shadowrunner souhaitant partir sur de nouvelles bases.\n"
+"La promesse de l'anonymat vous a attiré dans la cité libre de Berlin : le Flux State, une expérience grandiose d'un nouvel ordre social. Les Corpos font preuve de prudence ici. Même le Grand Dragon Lofwyr n'a que peu d'emprise sur les évolutions constantes de la structure de pouvoir de Berlin. Idéal pour un shadowrunner souhaitant partir sur de nouvelles bases. "
 "Par chance, c'est aussi la ville de votre ancienne complice, Monika Schäfer.\n"
 "\n"
 "C'est votre troisième run avec Monika et sa bande. Un ancien château, à une heure à l'Est de Berlin, perché en haut d'une colline et surplombant la campagne environnante. Le boulot est un casse classique : forcer le coffre, récupérer les données et sortir indemne. Une paie médiocre, mais un job est un job. Alors que l'équipe se réunit pour le briefing de Monika, vous marquez une pause pour observer les alentours..."
@@ -101489,7 +101490,7 @@ msgstr "Paul Amsel"
 
 #: /data/scenes/a2_lightsout_s1.srt:SceneGoal:name
 msgid "Escape"
-msgstr "Échappez-vous"
+msgstr "S'échapper"
 
 #: /data/scenes/a2_lightsout_s1.srt:CharacterInstance:char_name
 msgid "Hired Mage"
@@ -104153,7 +104154,7 @@ msgstr "Soigner les personnes ciblées."
 
 #: /data/abilities/usedogtreat.ab:UIRep:name
 msgid "Heal"
-msgstr "Soigner"
+msgstr "Soins"
 
 #: /data/items/a1_haven-memorystick.item:UIRep:description
 msgid "A well-worn memory stick, designed with a universal adapter to connect with any consumer-grade computer."
@@ -105089,7 +105090,7 @@ msgstr "Explosion magique qui inflige -1 PA."
 
 #: /data/items/berlin_spell dark aoe stun.item:UIRep:name
 msgid "Stunball 1"
-msgstr "Stunball 1"
+msgstr "Sphère étourdissante 1"
 
 #: /data/items/berlin_spell dark flame (seeker) 1.item:UIRep:name
 msgid "Dark Flame (Seeker)"
@@ -105173,7 +105174,7 @@ msgstr "Déséquilibré par Décharge nerveuse"
 
 #: /data/items/berlin_spell spirit copy flamethrower.item:UIRep:name
 msgid "Flamethrower 1"
-msgstr "Lance-flammes 1"
+msgstr "Napalm 1"
 
 #: /data/items/berlin_spell spirit copy powerbolt 1.item:UIRep:name
 msgid "Powerbolt 1"
@@ -112135,7 +112136,7 @@ msgid ""
 "\n"
 "Our Great Master's offer was to you, child. Accept, and everything that you desire will be yours.>"
 msgstr ""
-"<Ton amie peut faire ce que $(l.he) veut. Nous n'interviendrons pas contre $(l.him) à moins que $(l.he) ne nous provoque.\n"
+"<Ton amie peut faire ce qu'$(l.he) veut. Nous n'interviendrons pas contre $(l.him) à moins qu'$(l.he) ne nous provoque.\n"
 "\n"
 "L'offre de notre Grand Maître s'adressait à toi, mon enfant. Accepte, et tout ce que tu désires sera à toi.>"
 
@@ -115056,7 +115057,7 @@ msgid "Who are the Schockwellenreiter?"
 msgstr "Qui sont les Schockwellenreiter ?"
 
 msgid "I think you have the wrong $(s.guy)."
-msgstr "Je crois que vous avez le mauvais $(s.guy)."
+msgstr "Je crois que vous avez le mauvais numéro."
 
 msgid ""
 "We have phone booths in strategic locations throughout the city. Within each one you may find a request posted for specific information. \n"
@@ -120112,7 +120113,7 @@ msgid ""
 msgstr ""
 "« Parce que je le dis », ça ne suffit pas, Doc. Pas quand les enjeux sont aussi élevés.\n"
 "\n"
-"Vous êtes peut-être fou, mais vous n'êtes pas stupide. Vous savez parfaitement que $(l.he) tient un raisonnement sensé."
+"Vous êtes peut-être fou, mais vous n'êtes pas stupide. Vous savez parfaitement qu'$(l.he) tient un raisonnement sensé."
 
 msgid ""
 "\"Because I said so\" isn't good enough. That kind of argument wouldn't hold up in any lab on the planet, and it sure as hell doesn't cut it here.\n"
@@ -131960,7 +131961,7 @@ msgstr "Vitrine"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Kreuzberg. Home to nearly a half a million people and, until very recently, Monika Schäfer. Once a melting pot of cultural diversity, it's now a chaotic mess of wealth and poverty, crime and commerce, anarchy and control. It's also home to your own little slice of Berlin, a neighborhood that locals call "the Kreuzbasar" - a safe port in the eye of a storm.\n\nThe ride back to the Kreuzbasar is quiet. No one is in a talking mood. As the van veers past potholes and garbage piles, the glare of streetlights and neon signs plays across your window, painting the world in a kaleidoscope of garish colors.\n\nSoon, the van rounds a corner and skids to a halt in a narrow, crumbling alley. This is as far as Berlin's chaotic streets will take you. Your team wordlessly debarks the vehicle and climbs down into a disused section of the U-Bahn tunnel system - a well-kept secret, providing your team safe passage into the Kreuzbasar.\n\nYour safehouse waits on the other side."
-msgstr "Kreuzberg. Près d'un demi-million d'habitants. Et, jusqu'à très récemment, Monika Schäfer. Autrefois creuset de cultures, c'est aujourd'hui un chaos de richesse et de pauvreté, de crime et de commerce, d'anarchie et de contrôle. C'est aussi chez vous, dans votre petite part de Berlin : un quartier que les gens d'ici appellent « le Kreuzbasar », un port dans la tempête.\n\nLe trajet de retour vers le Kreuzbasar est silencieux. Personne n'a envie de bavarder. La camionnette slalome entre les nids-de-poule et les tas d'ordures, et les néons des enseignes et des lampadaires balaient votre vitre de couleurs criardes.\n\nBientôt, le véhicule tourne un coin et freine brutalement dans une ruelle étroite et délabrée. Les rues de Berlin ne vous mèneront pas plus loin. Sans dire un mot, l'équipe descend dans une section désaffectée du métro : un passage sûr vers le Kreuzbasar, aussi secret que bien gardé.\n\nVotre planque attend de l'autre côté."
+msgstr "Kreuzberg. Près d'un demi-million d'habitants. Et, jusqu'à très récemment, Monika Schäfer. Autrefois creuset de cultures, c'est aujourd'hui un chaos de richesse et de pauvreté, de crime et de commerce, d'anarchie et de contrôle. C'est aussi chez vous, dans votre petite part de Berlin : un quartier que les gens d'ici appellent « le Kreuzbasar », un havre de paix au cœur de la tempête.\n\nLe trajet de retour vers le Kreuzbasar est silencieux. Personne n'a envie de bavarder. La camionnette slalome entre les nids-de-poule et les tas d'ordures, et les néons des enseignes et des lampadaires balaient votre vitre de couleurs criardes.\n\nBientôt, le véhicule tourne un coin et freine brutalement dans une ruelle étroite et délabrée. Les rues de Berlin ne vous mèneront pas plus loin. Sans dire un mot, l'équipe descend dans une section désaffectée du métro : un passage sûr vers le Kreuzbasar, aussi secret que bien gardé.\n\nVotre planque attend de l'autre côté."
 
 #. TRADFR-TABLE-MIGRATION v135
 #. TRADFR-TABLE-MIGRATION v135
@@ -133568,7 +133569,7 @@ msgstr "Feu d'esprit"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Inferno"
-msgstr "Brasier"
+msgstr "Explosion infernale"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Living Area Door"
@@ -136803,7 +136804,6 @@ msgstr "Combat 2"
 msgid "Turn-Based Combat"
 msgstr "Combat au tour par tour"
 
-
 # ═══ FUSION SORTILÈGES (SR6 strict) — 20/12/2026, HawK-EyE ═══
 # La famille des noms de sorts, absente du canon (clés romaines), fusionnée
 # depuis berlin.po avec les NOMS DU GRIMOIRE SR6 VF (hiérarchie v73 niveau 1) :
@@ -136869,16 +136869,16 @@ msgid "Heal Wound II"
 msgstr "Guérison II"
 
 msgid "Lightning Bolt 2"
-msgstr "Éclair de foudre 2"
+msgstr "Foudre 2"
 
 msgid "Lightning Bolt I"
-msgstr "Éclair de foudre I"
+msgstr "Foudre I"
 
 msgid "Lightning Bolt II"
-msgstr "Éclair de foudre II"
+msgstr "Foudre II"
 
 msgid "Lightning Bolt III"
-msgstr "Éclair de foudre III"
+msgstr "Foudre III"
 
 msgid "Manaball I"
 msgstr "Sphère mana I"
@@ -136935,7 +136935,7 @@ msgid "Cast AOE Buffs."
 msgstr "Jette des Buffs à aire d'effet."
 
 msgid "Cast Ball Lightning"
-msgstr "Globe de foudre"
+msgstr "Sphère de foudre"
 
 msgid "Cast Blindness"
 msgstr "Aveuglement"
@@ -136956,13 +136956,13 @@ msgid "Cast Flamethrower"
 msgstr "Napalm"
 
 msgid "Cast Glue"
-msgstr "Glue"
+msgstr "Colle"
 
 msgid "Cast Inferno Power"
 msgstr "Puissance Inferno"
 
 msgid "Cast Lightning Bolt"
-msgstr "Éclair de foudre"
+msgstr "Foudre"
 
 msgid "Cast Mana Static"
 msgstr "Brouillage du mana"
@@ -137277,9 +137277,6 @@ msgstr "Les dégâts des attaques reçues sont réduits de 15. Cet effet dure 4 
 msgid "Shield: All Incoming DMG -15"
 msgstr "Bouclier : Tous les dégâts reçus -15"
 
-
-
-
 # ═══ FUSION BERLIN (CP-003) — 20/12/2026, HawK-EyE ═══
 # 761 entrées héritées de berlin.po (pack Berlin, data/loc/fr) dont la clé
 # msgid est absente du canon. Ces clés restaient affichées en anglais car
@@ -137308,7 +137305,7 @@ msgstr "Réduit l'Armure de la cible de 6. Partage un temps de recharge avec les
 
 #: /data/items/berlin_spell weaken armor 3.item:UIRep:name
 msgid "Armor Stripped: Armor -3"
-msgstr "Armure arrachée : Armure -3"
+msgstr "Désintégration d'armure : Armure -3"
 
 #: /data/items/berlin_player_outfit_combat3dps.item:UIRep:name
 msgid "Camouflaged Full Suit"
@@ -137329,7 +137326,7 @@ msgstr "Réduit l'Armure de la cible de 4. Partage un temps de recharge avec les
 #: /data/items/berlin_spell weaken armor 2.item:UIRep:name
 #: /data/items/enemy_spell
 msgid "Armor Stripped: Armor -4"
-msgstr "Armure arrachée : Armure -4"
+msgstr "Désintégration d'armure : Armure -4"
 
 #: /data/items/berlin_ar 2 fn har (smartlink).item:UIRep:description
 msgid "Rifle: An assault rifle used by CorpSec units. Pierces up to 2 Armor, with a Smartlink to improve accuracy."
@@ -137362,7 +137359,7 @@ msgstr "Réduit l'Armure de la cible de 2. Partage un temps de recharge avec les
 #: /data/items/berlin_spell weaken armor 1.item:UIRep:name
 #: /data/items/enemy_spell
 msgid "Armor Stripped: Armor -2"
-msgstr "Armure arrachée : Armure -2"
+msgstr "Désintégration d'armure : Armure -2"
 
 #: /data/items/berlin_stride.item:UIRep:name
 msgid "Stride"
@@ -137670,7 +137667,7 @@ msgstr "Réduit l'Armure de la cible de 6."
 
 #: /data/items/enemy_spell weaken armor 3.item:UIRep:name
 msgid "Armor Stripped: Armor -6"
-msgstr "Armure arrachée : Armure -6"
+msgstr "Désintégration d'armure : Armure -6"
 
 #: /data/items/berlin_scorpyrine mid ranged.item:UIRep:description
 msgid "A venom spray that causes -16 HP DMG and does -2 HP DMG that last for 2 RNDS."
@@ -139220,7 +139217,7 @@ msgstr "Jazz : Rapidité +2, PA +1"
 
 #: /data/items/berlin_spell mind wipe.item:UIRep:name
 msgid "Mind Wipe"
-msgstr "Effacement d'esprit"
+msgstr "Lavage de cerveau"
 
 #: /data/items/berlin_spell mind wipe.item:UIRep:description
 msgid "Target ignores all enemies. Lasts 2 RNDS."
@@ -139228,7 +139225,7 @@ msgstr "La cible ignore tous les ennemis. Cet effet dure 2 tours."
 
 #: /data/items/berlin_spell mind wipe.item:UIRep:name
 msgid "Mind Wiped: Ignores All Enemies"
-msgstr "Esprit effacé : Ignore tous les ennemis"
+msgstr "Lavage de cerveau : Ignore tous les ennemis"
 
 #: /data/items/berlin_player_classlessstarter.item:UIRep:name
 msgid "Secure Clothing"
@@ -140671,3 +140668,540 @@ msgstr "Defiance Super Shock"
 msgid "Orthoskin"
 msgstr "Orthoderme"
 
+# ═══ AJOUTS FILE D'ATTENTE — v153 (20/12/2026, HawK-EyE) ═══
+
+#. TRADFR v3 19/12 : confirmation de déconnexion, ajout de l'espace entre « pendant » et {0} (HawK-EyE).
+#: engine/StringManager_DEPRECATED.cs
+msgid "Jacking out will cause you to be stunned for {0} AP. Proceed?"
+msgstr "Si vous vous débranchez, vous serez étourdi pendant {0} PA. Continuer ?"
+
+#. TRADFR v3 19/12 : description Seattle de Renraku Kraftwerk-1, clé absente du PO (HawK-EyE).
+#: Seattle HBS - seattle.mo.vanilla-hbs
+msgid "Renraku's best deck and easily modified for the streets."
+msgstr "Le meilleur deck de Renraku, facilement adaptable pour être utilisé dans la rue."
+
+#. TRADFR v3 20/12 : tooltips Seattle Electro Current et Wind Blast, clés absentes du PO (HawK-EyE).
+#. SOURCE : ATELIER/RESSOURCES/seattle_mo.tsv, lignes 11, 12, 54, 428 et 1235.
+msgid "Electro Current"
+msgstr "Courant électrique"
+
+msgid "A blast of lightning that also does ongoing -10 HP. Lasts 2 RNDS."
+msgstr "Une explosion foudroyante qui entraîne une perte continue de -10 PV. Cet effet dure 2 tours."
+
+msgid "Wind Blast"
+msgstr "Coup de vent"
+
+msgid "A powerful blast of wind."
+msgstr "Un coup de vent dévastateur."
+
+msgid "A blast of wind."
+msgstr "Un gros coup de vent."
+
+#. TRADFR v3 20/12 : abilities Electro Current/Wind Blast et état Lightning (HawK-EyE).
+msgid "Wind Blast 1"
+msgstr "Coup de vent 1"
+
+msgid "Wind Blast 2"
+msgstr "Coup de vent 2"
+
+msgid "Wind Blast 3"
+msgstr "Coup de vent 3"
+
+msgid "Exploding Electro Current."
+msgstr "Courant électrique explosif."
+
+msgid "On-going electric damage."
+msgstr "Dommage électrique continu."
+
+msgid "Lightning: HP -10 per RND"
+msgstr "Foudre : -10 PV par tour"
+
+#. TRADFR v3 20/12 : noms Seattle arabes, SR6 VF en priorité (HawK-EyE).
+msgid "Acid Stream 1"
+msgstr "Flot acide 1"
+
+msgid "Acid Stream 2"
+msgstr "Flot acide 2"
+
+msgid "Armor 1"
+msgstr "Armure 1"
+
+msgid "Armor 2"
+msgstr "Armure 2"
+
+msgid "Armor 3"
+msgstr "Armure 3"
+
+msgid "Aim 1"
+msgstr "Visée 1"
+
+msgid "Aim 2"
+msgstr "Visée 2"
+
+msgid "Aim 3"
+msgstr "Visée 3"
+
+msgid "Ball Lightning 1"
+msgstr "Sphère de foudre 1"
+
+msgid "Ball Lightning 2"
+msgstr "Sphère de foudre 2"
+
+msgid "Fireball 1"
+msgstr "Sphère de feu 1"
+
+msgid "Fireball 2"
+msgstr "Sphère de feu 2"
+
+msgid "Flamethrower 2"
+msgstr "Napalm 2"
+
+msgid "Flamethrower 3"
+msgstr "Napalm 3"
+
+msgid "Heal 1"
+msgstr "Soins 1"
+
+msgid "Heal 2"
+msgstr "Soins 2"
+
+msgid "Heal 3"
+msgstr "Soins 3"
+
+msgid "Heal 4"
+msgstr "Soins 4"
+
+msgid "Heal 5"
+msgstr "Soins 5"
+
+msgid "Manaball 1"
+msgstr "Sphère mana 1"
+
+msgid "Manaball 2"
+msgstr "Sphère mana 2"
+
+msgid "Manaball 3"
+msgstr "Sphère mana 3"
+
+msgid "Manabolt 1"
+msgstr "Éclair mana 1"
+
+msgid "Manabolt 2"
+msgstr "Éclair mana 2"
+
+msgid "Manabolt 3"
+msgstr "Éclair mana 3"
+
+msgid "Slow 1"
+msgstr "Lenteur 1"
+
+msgid "Slow 2"
+msgstr "Lenteur 2"
+
+msgid "Slow 3"
+msgstr "Lenteur 3"
+
+msgid "Stunball"
+msgstr "Sphère étourdissante"
+
+msgid "Stunbolt"
+msgstr "Éclair étourdissant"
+
+msgid "Weaken Armor 1"
+msgstr "Affaiblissement d'armure 1"
+
+msgid "Weaken Armor 2"
+msgstr "Affaiblissement d'armure 2"
+
+msgid "Weaken Armor 3"
+msgstr "Affaiblissement d'armure 3"
+
+msgid "Distraction 1"
+msgstr "Distraction 1"
+
+msgid "Distraction 2"
+msgstr "Distraction 2"
+
+msgid "Distraction 3"
+msgstr "Distraction 3"
+
+msgid "Powerbolt"
+msgstr "Éclair de force"
+
+msgid "Heal Wound"
+msgstr "Soins de blessures"
+
+#. TRADFR v3 20/12 : descriptions d'abilities magiques Seattle (HawK-EyE).
+msgid "Direct acid attack"
+msgstr "Attaque directe à base d'acide"
+
+msgid "Magic Punch Attack"
+msgstr "Attaque magique de type punch"
+
+msgid "Magic Quick Strike"
+msgstr "Frappe rapide magique"
+
+msgid "target cannot see"
+msgstr "La cible ne peut pas voir."
+
+msgid "Buff"
+msgstr "Buff"
+
+msgid "Use Buff"
+msgstr "Utiliser Buff"
+
+msgid "Dispel Spell"
+msgstr "Dissipation"
+
+msgid "Target changes faction"
+msgstr "La cible change de faction"
+
+msgid "Debuff"
+msgstr "Affaiblissement"
+
+msgid "Casting Debuff Spells"
+msgstr "Sorts d'Affaiblissement"
+
+msgid "Direct ongoing fire damage attack"
+msgstr "Attaque de feu directe et continue"
+
+msgid "Direct fire attack"
+msgstr "Attaque de feu directe"
+
+msgid "Can't Move"
+msgstr "Ne peut pas bouger"
+
+msgid "Use Heal"
+msgstr "Utiliser Soins"
+
+msgid "Heal last damage taken."
+msgstr "Guérit les derniers dégâts encaissés."
+
+msgid "AOE AP attack"
+msgstr "Attaque PA à aire d'effet"
+
+msgid "AOE Magic Attack"
+msgstr "Attaque magique à aire d'effet"
+
+msgid "Magic Attack"
+msgstr "Attaque magique"
+
+msgid "Changes target threat list"
+msgstr "Change la liste de menaces de la cible"
+
+msgid "Exploding Movement."
+msgstr "Mouvement explosif."
+
+msgid "Can't Move or use AP"
+msgstr "Ne peut pas bouger ni se servir de ses PA"
+
+msgid "Exploding fireball."
+msgstr "Sphère de feu explosive."
+
+msgid "Spirit's power that's disarms enemies"
+msgstr "Pouvoir spirituel capable de désarmer l'ennemi"
+
+msgid "Direct on-going fire damage attack"
+msgstr "Attaque enflammée directe et continue"
+
+msgid "Soul Drain"
+msgstr "Fuite d'âme"
+
+msgid "Using Soul Drain Power"
+msgstr "Utiliser le pouvoir Fuite d'âme"
+
+msgid "Exploding Stealth."
+msgstr "Furtivité explosive."
+
+msgid "AOE sleep attack"
+msgstr "Crise de sommeil AE"
+
+msgid "Sleep Attack"
+msgstr "Crise de sommeil"
+
+#. TRADFR v3 20/12 : descriptions Seattle de sorts, HBS ou adaptation explicite (HawK-EyE).
+msgid "A stream of acid that also does ongoing -6 HP for 1 RND."
+msgstr "Un torrent d'acide qui provoque une perte continue de -6 PV pendant 1 tour."
+
+msgid "A stream of acid that also does ongoing -6 HP for 2 RNDS."
+msgstr "Un torrent d'acide qui provoque une perte continue de -6 PV pendant 2 tours."
+
+msgid "A stream of acid that also does ongoing 6 HP DMG for 2 RNDS. Strips 1 Armor from the target."
+msgstr "Un jet d'acide qui inflige aussi 6 PV continus pendant 2 tours. Retire 1 Armure à la cible."
+
+msgid "Target gains +1 Armor. Lasts 2 RNDS."
+msgstr "La cible gagne +1 en Armure. Cet effet dure 2 tours."
+
+msgid "Target gains +1 Armor. Lasts 2 Rounds."
+msgstr "La cible gagne +1 en Armure. Cet effet dure 2 tours."
+
+msgid "Target gains +2 Armor. Lasts 3 RNDS."
+msgstr "La cible gagne +2 en Armure. Cet effet dure 3 tours."
+
+msgid "Target gains +2 Armor. Lasts 3 rounds."
+msgstr "La cible gagne +2 en Armure. Cet effet dure 3 tours."
+
+msgid "Target gains +3 Armor. Lasts 4 RNDS."
+msgstr "La cible gagne +3 en Armure. Cet effet dure 4 tours."
+
+msgid "Target gains +3 Armor. Lasts 4 rounds."
+msgstr "La cible gagne +3 en Armure. Cet effet dure 4 tours."
+
+msgid "Increases the target's to hit chance by 12%. Lasts 2 RNDS."
+msgstr "Augmente de 12% les chances de toucher. Cet effet dure 2 tours."
+
+msgid "Increases the target's to hit chance by 15%. Lasts 4 RNDS."
+msgstr "Augmente de 15 % les chances de toucher la cible. Cet effet dure 4 tours."
+
+msgid "Increases the target's to hit chance by 18%. Lasts 6 RNDS."
+msgstr "Augmente de 18 % les chances de toucher. Cet effet dure 6 tours."
+
+msgid "Lightning explosion that also does -1 AP. Ongoing -5 HP & -1 AP for 1 RND."
+msgstr "Foudre explosive qui inflige -1 PA. -5 PV & -1 PA continus pendant 1 tour."
+
+msgid "Lightning explosion that also does -1 AP. Ongoing -5 HP & -1 AP for 2 RNDS."
+msgstr "Foudre explosive qui inflige -1 PA. -5 PV & -1 PA continus pendant 2 tours."
+
+msgid "A fiery explosion that also does ongoing -10 HP for 1 RNDS."
+msgstr "Une explosion ardente qui provoque une perte continue de -10 PV pendant 1 tour."
+
+msgid "A fiery explosion that also does ongoing 10 HP DMG for 2 RNDS. Strips 1 Armor from the target."
+msgstr "Une explosion de flammes qui inflige aussi 10 PV continus pendant 2 tours. Retire 1 Armure à la cible."
+
+msgid "The target cannot move but can still use AP to attack. Last 2 RNDS."
+msgstr "La cible est immobilisée mais peut quand même utiliser ses PA pour attaquer. Cet effet dure 2 tours."
+
+msgid "Dispels any target's on-going magical effect."
+msgstr "Dissipe tous les effets magiques continus que subit une cible donnée."
+
+msgid "Heals yourself or a friendly target for  50 HP."
+msgstr "Permet de vous soigner vous-même ou une cible alliée de 50 PV."
+
+msgid "Heals all of the damage from the most recent attack."
+msgstr "Soigne tous les dégâts provoqués par la dernière attaque."
+
+msgid "Ignores armor and targets Willpower and does ongoing -10 HP that lasts 1 RND."
+msgstr "Ignore l'armure et cible la Volonté, en infligeant des dégâts continus de -10 PV pendant 1 tour."
+
+msgid "Ignores armor and targets Willpower and does ongoing -10 HP that lasts 2 RNDS."
+msgstr "Ignore l'armure et cible la Volonté, inflige des dégâts continus de -10 PV pendant 2 tours."
+
+msgid "A powerful magical bolt that ignores normal armor and targets Willpower."
+msgstr "Un éclair magique puissant qui ignore les armures normales et qui vise la Volonté."
+
+msgid "Area of effect mana-explosion that does ongoing 10 HP DMG for 2 RNDS. Pierces up to 2 Armor. Ongoing DMG ignores Armor."
+msgstr "Une explosion de mana à effet de zone qui inflige aussi 10 PV continus pendant 2 tours. Perce jusqu'à 2 points d'Armure. Les dégâts continus ignorent l'Armure."
+
+msgid "Creates a shadow zone in which characters cannot be targeted, nor target others. Lasts for 3 RNDS."
+msgstr "Crée une zone d'ombre dans laquelle les personnages ne peuvent ni être pris pour cibles, ni viser d'autres personnages. Cet effet dure 3 tours."
+
+msgid "Decreases the target's movement by 1 for 3 RNDS."
+msgstr "Réduit les mouvements de la cible de 1 pendant 3 tours."
+
+msgid "Decreases the target's movement by 2 for 3 RNDS."
+msgstr "Réduit les mouvements de la cible de 2 pendant 3 tours."
+
+msgid "Decreases the target's movement by 3 for 4 RNDS."
+msgstr "Réduit les mouvements de la cible de 3 points pendant 4 tours."
+
+msgid "Decreases the target's Armor by 1. Lasts 2 RNDS."
+msgstr "Réduit l'Armure de la cible de 1. Dure 2 tours."
+
+msgid "Decreases the target's Armor by 2. Lasts 4 RNDS."
+msgstr "Réduit l'Armure de la cible de 2. Dure 4 tours."
+
+msgid "Decreases the target's Armor by 3. Lasts 4 RNDS."
+msgstr "Réduit l'Armure de la cible de 3. Dure 4 tours."
+
+msgid "Decreases the target's Armor by 1."
+msgstr "Réduit l'Armure de la cible de 1."
+
+msgid "Decreases the target's Armor by 3."
+msgstr "Réduit l'Armure de la cible de 3."
+
+msgid "Target enemy forgets who to attack. Lasts 2 RNDS."
+msgstr "La cible ennemie oublie qui elle est censée attaquer. Cet effet dure 2 tours."
+
+msgid "Target enemy switches to your team and you control them. Lasts 2 RNDS."
+msgstr "La cible ennemie passe dans votre camp et vous la contrôlez. Cet effet dure 2 tours."
+
+#. TRADFR v3 20/12 : noms et descriptions des pouvoirs spirituels Seattle (HawK-EyE).
+msgid "Accident"
+msgstr "Accident"
+
+msgid "Acid Burst"
+msgstr "Rafale d'acide"
+
+msgid "Bark Skin"
+msgstr "Peau d'écorce"
+
+msgid "Big Wave"
+msgstr "Onde géante"
+
+msgid "Cudgel"
+msgstr "Massue"
+
+msgid "Devour"
+msgstr "Dévoreur"
+
+msgid "Disease"
+msgstr "Maladie"
+
+msgid "Fire Arrow"
+msgstr "Flèche enflammée"
+
+msgid "Heat Wave"
+msgstr "Vague de chaleur"
+
+msgid "Hydro Daggers"
+msgstr "Dagues Hydro"
+
+msgid "Jetstream"
+msgstr "Courant Jet"
+
+msgid "Poison Darts"
+msgstr "Fléchettes empoisonnées"
+
+msgid "Protect"
+msgstr "Protéger"
+
+msgid "Rock Fist"
+msgstr "Poing de roche"
+
+msgid "Stone Body"
+msgstr "Corps de Pierre"
+
+msgid "Enemies within a range of 3 squares have their action costs go up by 1 AP. Lasts 3 RNDS"
+msgstr "Le coût des actions des ennemis se trouvant dans un rayon de 3 cases augmente de 1 PA. Cet effet dure 3 tours"
+
+msgid "A explosion of acid that does 10 HP DMG, and an ongoing 5 HP DMG. Strips 1 Armor from the target. Lasts 2 RNDS."
+msgstr "Une explosion d'acide qui inflige 10 PV de dégâts, puis 5 PV continus. Retire 1 Armure à la cible. Cet effet dure 2 tours."
+
+msgid "Increases the target's Armor by 2. Lasts 3 RNDS."
+msgstr "Augmente l'Armure de la cible de 2 points. Dure 3 tours."
+
+msgid "Target gains +2 Dodge. Lasts 3 RNDS."
+msgstr "La cible gagne +2 en Esquive. Cet effet dure 3 tours."
+
+msgid "Giant wooden club of doom."
+msgstr "Énorme gourdin en bois mortel."
+
+msgid "A giant bite from the maw of the abomination."
+msgstr "Morsure géante de la gueule de l'abomination."
+
+msgid "The spirit's very nature will cause the target to drop their weapon."
+msgstr "La nature même de l'esprit poussera la cible à lâcher son arme."
+
+msgid "All enemies within a range of 3 squares of the spirit are infected for -5 HP."
+msgstr "Tous les ennemis se trouvant dans un rayon de 3 cases autour de l'esprit sont contaminés et perdent -5 PV."
+
+msgid "An arrow of fire."
+msgstr "Une flèche de feu."
+
+msgid "Friends within a range of 3 squares gain Medium cover. Last 4 RNDS."
+msgstr "Les alliés se trouvant dans un rayon de 3 cases gagnent une Couverture moyenne. Cet effet dure 4 tours."
+
+msgid "Enemies within a range of 5 squares have a -10% to hit. Lasts 3 RNDS."
+msgstr "Les ennemis se trouvant dans un rayon de 5 cases ont -10 % de chances de toucher leurs cibles. Cet effet dure 3 tours."
+
+msgid "A powerful shot of water."
+msgstr "Un tir puissant à base d'eau."
+
+msgid "Fire controlled by the spirit and directed at one target. Target takes ongoing -10 HP DMG for 4 RNDS."
+msgstr "Feu contrôlé par l'esprit et dirigé contre une cible. La cible subit 10 PV de dégâts continus pendant 4 tours."
+
+msgid "Friendly target gains +3 Quickness. Lasts 3 RNDS."
+msgstr "La cible alliée gagne +3 en Rapidité. Cet effet dure 3 tours."
+
+msgid "Spitting darts of poison."
+msgstr "Débite des fléchettes enduites de poison."
+
+msgid "Friends within a range of 3 squares gain Heavy Cover. Lasts 4 RNDS."
+msgstr "Les alliés se trouvant dans un rayon de 3 cases gagnent une Grande couverture. Cet effet dure 4 tours."
+
+msgid "Giant fist of rock for crushing."
+msgstr "Poing de roche géant qui écrase tout."
+
+msgid "Increases a Target's Body by 3. Lasts 3 rounds."
+msgstr "Augmente de 3 la Constitution de la cible. Dure 3 tours."
+
+#. TRADFR v3 20/12 : sorts Dead Man's Switch, français HBS DMS (HawK-EyE).
+msgid "Constrict"
+msgstr "Contrainte"
+
+msgid "Decreases the target's Dodge by 10. Lasts 0 RNDS."
+msgstr "Réduit l'Esquive de la cible de 10. Dure 0 tours."
+
+msgid "Corrupted Blast 1"
+msgstr "Souffle corrompu 1"
+
+msgid "A ball of corruption."
+msgstr "Une sphère de corruption."
+
+msgid "Ignore Armor"
+msgstr "Ignore l'Armure"
+
+msgid "Decreases the target's Armor by 10. Lasts 0 RNDS."
+msgstr "Réduit l'Armure de la cible de 10. Dure 0 tours."
+
+msgid "Insect Shaman that heals her bug friends 20 HP."
+msgstr "Chaman insecte qui soigne ses alliés de 20 PV."
+
+msgid "The target has movement increased by 15 with 50% penalty to aim loss of 1 AP"
+msgstr "La cible voit son mouvement amélioré de 15 avec une pénalité à la précision de 50 %, perte d'un PA."
+
+msgid "Constricted: Dodge -10"
+msgstr "Contraint : Esquive -10"
+
+msgid "Armor Stripped: Armor -10"
+msgstr "Désintégration d'armure : Armure -10"
+
+msgid "Escape: Movement +15, Accuracy -50%, AP -1"
+msgstr "S'échapper : Mouvement +15, Précision -50 %, -1 PA"
+
+#. TRADFR v3 20/12 : états de sorts Seattle, français HBS (HawK-EyE).
+msgid "Accident: All Actions AP Cost +1"
+msgstr "Accident : Toutes les actions coûtent +1 PA"
+
+msgid "Armor Stripped: Armor -1"
+msgstr "Désintégration d'armure : Armure -1"
+
+msgid "Bark Skin: Armor +2"
+msgstr "Peau d'écorce : Armure +2"
+
+msgid "Big Wave: Dodge +2"
+msgstr "Onde géante : +2 en Esquive"
+
+msgid "Guard: Medium Cover"
+msgstr "Gardien : Couverture moyenne"
+
+msgid "Heatwave: Accuracy -10%"
+msgstr "Vague de chaleur : Précision -10 %"
+
+msgid "Inferno: HP -10 per RND"
+msgstr "Explosion infernale : -10 PV par tour"
+
+msgid "Mind Wiped: Can't Find Target"
+msgstr "Lavage de cerveau : Ne peut pas trouver la cible"
+
+msgid "Protect: Heavy Cover"
+msgstr "Protéger : Grande couverture"
+
+msgid "Protected: Armor +1"
+msgstr "Protégé : Armure +1"
+
+msgid "Slow: -1 Movement"
+msgstr "Lenteur : -1 en Mouvement"
+
+msgid "Slow: Movement -1"
+msgstr "Lenteur : Mouvement -1"
+
+msgid "Slow: Movement -3"
+msgstr "Lenteur : Mouvement -3"
+
+#. TRADFR v3 19/12 : Lightning Bolt -> Foudre (SR6), arbitrage HawK-EyE.
+msgid "Lightning Bolt 1"
+msgstr "Foudre 1"
+
+msgid "Lightning Bolt 3"
+msgstr "Foudre 3"

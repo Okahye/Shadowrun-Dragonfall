@@ -68,6 +68,7 @@ Bonnes runs dans les ombres.
 
 ## Changelog
 
+- **20/12/2026, v152-v153** : file d'attente traitée (174 ajouts, 29 corrections SR6/élision), PO+MO v153, 20 987 entrées.
 - **19/12/2026, v133 à v151** : architecture v3 native sans BepInEx, pont DLL pour l'interface et le contenu, finales et épilogues traduits, relecture outillée, Berlin consolidé dans `DragonfallExtended.po` / `.mo` avec retrait de `berlin.po` / `.mo`, harmonisations SR6 et corrections d'affichage.
 - **18/12/2026 — v132** : sortie Blitz relue en jeu, 12 écrans de fin traduits, harmonisation hacker/contourner, hub complet (café, boutiques, portes), « Faire le ménage » couverte, correctifs de chargement.
 - **16/12/2026 — v131** : mission de confiance de Blitz (braquage : interacteurs, écran de fin, compteur HUD « Bits de contrôle ») ; harmonisation matrice au canon SR6 (CI Cerbère, CI Guetteur) ; relectures (vouvoiements Glory/Blitz, faux amis, marchand de talismans) ; écran de fin de Glory (3 variantes).
