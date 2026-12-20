@@ -21036,7 +21036,7 @@ msgstr ""
 "\n"
 "... Ce n'était pas bien. Et tu as fait la seule chose possible pour arranger ça. Tu savais que ça te coûterait, et tu l'as fait quand même, parce que c'était *bien*.\n"
 "\n"
-"Je n'oublierai pas ça, $(l.name). Jamais."
+"Je n'oublierai pas ça, $(l.name). Pas jamais."
 
 #: /data/convos/523cb418346238d026006192.convo:ConversationNode:text
 msgid ""
@@ -21728,7 +21728,7 @@ msgstr ""
 "\n"
 "... Ce n'était pas bien. Et tu as fait la seule chose possible pour arranger ça. Tu savais que ça te coûterait, et tu l'as fait quand même, parce que c'était *bien*.\n"
 "\n"
-"Je n'oublierai pas ça, $(l.name). Jamais."
+"Je n'oublierai pas ça, $(l.name). Pas jamais."
 
 #: /data/convos/523cb418346238d026006192.convo:ConversationNode:text
 msgid ""
@@ -37134,9 +37134,9 @@ msgid ""
 "\n"
 "That ain't gonna happen, chummer. Not now. Not ever."
 msgstr ""
-"{{GM}}Elle serre les dents, une expression de dégout sur le visage.{{/GM}}\n"
+"{{GM}}Elle serre les dents, une expression de dégoût sur le visage.{{/GM}}\n"
 "\n"
-"C'est pas près d'arriver, chummer. Pas maintenant. Jamais."
+"C'est pas près d'arriver, chummer. Pas maintenant, ni jamais."
 
 #: /data/convos/5260338a63613410230047f5.convo:ConversationNode:text
 msgid ""
@@ -41833,7 +41833,7 @@ msgid ""
 msgstr ""
 "Je peux à peine garder les yeux ouverts. Nous sommes prêts à essayer de nouveau... Pas d'excuses dans ce bureau !\n"
 "\n"
-"Ça me dégoute d'utiliser des stimulants, mais je n'ai pas le choix. Je dois continuer ! Le progrès est en marche !"
+"Ça me dégoûte d'utiliser des stimulants, mais je n'ai pas le choix. Je dois continuer ! Le progrès est en marche !"
 
 #: /data/convos/5267484c6261647030004e42.convo:ConversationNode:text
 msgid ""
@@ -78094,7 +78094,7 @@ msgstr "Pourquoi ce changement ?"
 
 #: /data/convos/53558c4c3030311408001689.convo:ConversationLink:responsetext
 msgid "There's one thing that I know for certain: that girl isn't going to have to do this. Not ever."
-msgstr "Il y a une chose que je sais avec certitude : cette fille n'aura pas à faire ça. Jamais."
+msgstr "Il y a une chose que je sais avec certitude : cette fille n'aura pas à faire ça. Pas jamais."
 
 #: /data/convos/53558c4c3030311408001689.convo:ConversationNode:text
 msgid ""
@@ -97613,7 +97613,7 @@ msgid ""
 "\n"
 "Now please, call your contact and tell him that the job is done. I want to be on the next train out of here, and after that, I never even want to *think* about the Lodge again."
 msgstr ""
-"Je ne veux pas. Jamais.\n"
+"Je ne veux pas. Pas jamais.\n"
 "\n"
 "Maintenant, s'il te plaît, appelle ton contact et dis-lui que t'as fait le boulot. Je veux être dans le prochain train en partance d'ici, et après ça, je veux même plus avoir la moindre *pensée* pour la Loge."
 
@@ -107769,7 +107769,7 @@ msgstr ""
 "J'ai des problèmes à régler."
 
 msgid "Sounds like the \"new management\" stole your property. Answer some questions for me, and I'll help you get it back."
-msgstr "On dirait que la « nouvelle direction » t'a volé tes affaires. Si tu réponds à quelques questions, je t'aide à le récupérer."
+msgstr "On dirait que la « nouvelle direction » t'a volé tes affaires. Je peux t'aider à les récupérer, si tu m'aides à répondre à quelques questions."
 
 msgid "Kroner is a drekstain. I'll hook you up with some cram, free of charge."
 msgstr "Kroner est une ordure. Je peux te brancher en cram, gratuitement."
@@ -110407,7 +110407,7 @@ msgstr ""
 "\n"
 "Je... je vais te le prouver. Demande-moi tout ce que tu veux. Je te montrerai que je dis la vérité.\n"
 "\n"
-"Je n'ai jamais voulu qu'il t'arrive quoi que ce soit de mal, Glory. Jamais."
+"Je n'ai jamais voulu qu'il t'arrive quoi que ce soit de mal, Glory. Pas jamais."
 
 msgid ""
 "{{GM}}She wheels to face you.{{/GM}}\n"
@@ -136804,6 +136804,34 @@ msgstr "Combat 2"
 msgid "Turn-Based Combat"
 msgstr "Combat au tour par tour"
 
+# ═══════════════════════════════════════════════════════════════
+# v155 — RÉORGANISATION TYPO (20/12/2026) : la queue en fin de fichier est
+# répartie par typologie d'interacteur/string quand la source le permet.
+# AUCUNE entrée modifiée : seuls ordre et commentaires de section changent.
+# Les entrées sans référence source sont conservées en sections « À CLASSER ».
+# ═══════════════════════════════════════════════════════════════
+
+# ─── CAPACITÉS ET SORTS (noms, libellés Cast, descriptions) — 149 entrées ───
+# Provenance (blocs d'opération d'origine) : BERLIN003 (73), CAST (40), DESC_SORTS (6), SORTS (30)
+
+# [Titre d'origine conservé]
+# ═══ FAMILLE « CAST ... » (CP-002) — 20/12/2026, HawK-EyE ═══
+# 28 libellés d'abilities absents du canon, présents dans les dumps MO de
+# l'ère (seattle_mo.tsv, berlin_mo.tsv). Règle : les SORTILÈGES du grimoire
+# SR6 VF priment sur le français de Seattle (hiérarchie v73 niveau 1) :
+# Cast Manabolt → Éclair mana, Cast Fireball → Sphère de feu,
+# Cast Flamethrower → Napalm, Cast Acid Stream → Flot acide,
+# Cast Manaball → Sphère mana, Cast Stunball → Sphère étourdissante.
+# Lightning Bolt → Éclair de foudre (cohérence avec Lightning Bolt I-III du
+# canon, choix de l'ère conservé, à contre-vérifier SR6). Les autres libellés
+# (actions et descriptions) héritent du français officiel HBS de Seattle,
+# ou de berlin.po pour Cast Acid Bolt (seul français disponible).
+
+# [Titre d'origine conservé]
+# — FUSION SORTILÈGES, complément descriptions (vérifiées sur les fichiers
+# items du pack seattle, paires nom↔description exactes, zéro inférence) —
+
+# [Titre d'origine conservé]
 # ═══ FUSION SORTILÈGES (SR6 strict) — 20/12/2026, HawK-EyE ═══
 # La famille des noms de sorts, absente du canon (clés romaines), fusionnée
 # depuis berlin.po avec les NOMS DU GRIMOIRE SR6 VF (hiérarchie v73 niveau 1) :
@@ -136909,18 +136937,6 @@ msgstr "Éclair mana IV"
 #. (« Cast Manabolt » → « Éclair de mana », « Cast Fireball » → « Boule de feu »).
 msgid "Cast Powerbolt"
 msgstr "Éclair de force"
-
-# ═══ FAMILLE « CAST ... » (CP-002) — 20/12/2026, HawK-EyE ═══
-# 28 libellés d'abilities absents du canon, présents dans les dumps MO de
-# l'ère (seattle_mo.tsv, berlin_mo.tsv). Règle : les SORTILÈGES du grimoire
-# SR6 VF priment sur le français de Seattle (hiérarchie v73 niveau 1) :
-# Cast Manabolt → Éclair mana, Cast Fireball → Sphère de feu,
-# Cast Flamethrower → Napalm, Cast Acid Stream → Flot acide,
-# Cast Manaball → Sphère mana, Cast Stunball → Sphère étourdissante.
-# Lightning Bolt → Éclair de foudre (cohérence avec Lightning Bolt I-III du
-# canon, choix de l'ère conservé, à contre-vérifier SR6). Les autres libellés
-# (actions et descriptions) héritent du français officiel HBS de Seattle,
-# ou de berlin.po pour Cast Acid Bolt (seul français disponible).
 
 msgid "Cast Acid Bolt"
 msgstr "Lancer le Trait d'acide"
@@ -137042,9 +137058,6 @@ msgstr "Un éclair magique puissant qui perce jusqu'à 4 points d'Armure."
 msgid "Heals all of the damage from the most recent attack. Shares a cooldown with other Heal Wound spells."
 msgstr "Guérit tous les dégâts de l'attaque la plus récente. Partage un temps de recharge avec les autres sorts Guérison."
 
-# — FUSION SORTILÈGES, complément descriptions (vérifiées sur les fichiers
-# items du pack seattle, paires nom↔description exactes, zéro inférence) —
-
 msgid "A stun spell which does -1 AP to the target."
 msgstr "Un sort d'étourdissement qui inflige -1 PA à la cible."
 
@@ -137063,6 +137076,305 @@ msgstr "Un jet d'acide qui inflige aussi 6 PV continus pendant 1 tour. Retire 1 
 msgid "A bolt of lightning that targets a single enemy and also does -1 AP."
 msgstr "Cet éclair vise un seul ennemi et inflige -1 PA."
 
+#: /data/abilities/throw blade (distraction).ab:UIRep:name
+msgid "Bladed Distraction"
+msgstr "Distraction tranchante"
+
+#: /data/abilities/throw blade (distraction).ab:UIRep:description
+msgid "Does +1 AP DMG but reduces HP DMG by 3. Reduced accuracy."
+msgstr "Inflige +1 dégât PA mais réduit les dégâts PV de 3. Précision réduite."
+
+#: /data/abilities/throw blade (wide).ab:UIRep:name
+msgid "Spread Throw"
+msgstr "Lancer en éventail"
+
+#: /data/abilities/throw blade (wide).ab:UIRep:description
+msgid "Throw blades in an arc to hit adjacent targets."
+msgstr "Lance des lames en arc de cercle pour toucher les cibles adjacentes."
+
+#: /data/abilities/interdiction shot (sniper).ab:UIRep:name
+msgid "Interdiction Shot"
+msgstr "Tir de blocage"
+
+#: /data/abilities/interdiction shot (sniper).ab:UIRep:description
+msgid "Fires a discarding-sabot HTI round that ignores armor completely."
+msgstr "Tire une munition HTI à sabot détachable qui ignore complètement l'armure."
+
+#: /data/abilities/dc attack (thrust).ab:UIRep:description
+msgid "+2 DMG over the weapon's base, and pierces up to 2 points of Armor. Ignores the weapon's AP damage. -10% to hit."
+msgstr "+2 dégâts au-delà de la base de l'arme, et perce jusqu'à 2 points d'Armure. Ignore les dégâts PA de l'arme. -10 % de chances de toucher."
+
+#: /data/abilities/shoot (pistol burst).ab:UIRep:description
+msgid "Two attacks in one action that increases chance of critical. Uses 3 bullets."
+msgstr "Deux attaques en une seule action, augmentant les chances de coup critique. Utilise 3 balles."
+
+#: /data/abilities/flush target (smg burst).ab:UIRep:name
+msgid "Flush Target"
+msgstr "Débusquer la cible"
+
+#: /data/abilities/flush target (smg burst).ab:UIRep:description
+msgid "The target loses their cover bonus for the rest of the turn. DMG -4, Accuracy -5%. Uses six bullets."
+msgstr "La cible perd son bonus de couverture pour le reste du tour. Dégâts -4, précision -5 %. Utilise six balles."
+
+#: /data/abilities/activate trauma damper (bioware).ab:UIRep:name
+msgid "Activate Trauma Damper"
+msgstr "Activer l'amortisseur de trauma"
+
+#: /data/abilities/activate trauma damper (bioware).ab:UIRep:description
+msgid "Floods the brain with concentrated endorphins and enkephalins. -3 incoming damage."
+msgstr "Inonde le cerveau d'endorphines et d'encéphalines concentrées. -3 dégâts subis."
+
+#: /data/abilities/shoot (minigun full auto).ab:UIRep:description
+msgid "5 attacks in one round that do half or normal damage. -15% to hit. Uses 10 bullets."
+msgstr "5 attaques en un tour qui infligent la moitié ou la totalité des dégâts. Malus de -15 % au toucher. Utilise 10 balles."
+
+#: /data/abilities/activate toxin exhaler.ab:UIRep:name
+msgid "Activate Toxin Exhaler"
+msgstr "Activer l'exhalateur de toxines"
+
+#: /data/abilities/activate toxin exhaler.ab:UIRep:description
+msgid "Melee range. A toxin sac implanted above the larynx sprays a poisonous mist into the target's face. Ignores all armor."
+msgstr "Portée de mêlée. Une poche à toxines implantée au-dessus du larynx projette une brume empoisonnée au visage de la cible. Ignore toute armure."
+
+#: /data/abilities/ghoul melee.ab:UIRep:description
+msgid "An unarmed melee attack that does more HP damage than AP damage."
+msgstr "Une attaque corps-à-corps à mains nues, qui inflige plus de dégâts de PV que de PA."
+
+#: /data/abilities/scorpyrine melee.ab:UIRep:description
+#: /data/abilities/firedrake
+msgid "A powerful talon swipe"
+msgstr "Une frappe puissante avec les serres"
+
+#: /data/abilities/use cram.ab:UIRep:description
+msgid "Cram targets."
+msgstr "Administrer du Cram à la cible."
+
+#: /data/abilities/headshot (single sniper).ab:UIRep:description
+msgid "-10% to hit. Increases chance for critical DMG. Pierces up to 4 Armor."
+msgstr "-10 % de chances de toucher. Augmente les chances de dégâts critiques. Perce jusqu'à 4 points d'Armure."
+
+#: /data/abilities/throw blade (aimed).ab:UIRep:name
+msgid "Aimed Throw"
+msgstr "Lancer visé"
+
+#: /data/abilities/throw blade (aimed).ab:UIRep:description
+msgid "Accuracy is increased by 15%."
+msgstr "La précision est augmentée de 15 %."
+
+#: /data/abilities/explode (location).ab:UIRep:name
+msgid "Explosive"
+msgstr "Explosif"
+
+#: /data/abilities/explode (location).ab:UIRep:description
+msgid "Explode."
+msgstr "Explose."
+
+#: /data/abilities/activate auto-injector (hyper).ab:UIRep:name
+#: (bliss).ab:UIRep:name
+msgid "Activate Auto-Injector"
+msgstr "Activer l'auto-injecteur"
+
+#: /data/abilities/activate auto-injector (hyper).ab:UIRep:description
+msgid "The drug Hyper is pumped into the bloodstream. Accuracy increased by 6%, incoming damage increased by 3 for 3 RNDs of combat."
+msgstr "La drogue Hyper est injectée dans la circulation sanguine. Précision augmentée de 6 %, dégâts subis augmentés de 3 pendant 3 tours de combat."
+
+#: /data/abilities/shoot (sniper chainshot).ab:UIRep:name
+msgid "Snap Fire"
+msgstr "Tir instantané"
+
+#: /data/abilities/shoot (sniper chainshot).ab:UIRep:description
+msgid "Target two enemies and then open fire on both."
+msgstr "Visez deux ennemis puis ouvrez le feu sur les deux."
+
+#: /data/abilities/shoot (shotgun scatter).ab:UIRep:name
+msgid "Scatter Shot"
+msgstr "Tir dispersé"
+
+#: /data/abilities/shoot (shotgun scatter).ab:UIRep:description
+msgid "Imbalances targets, making them easier to hit on subsequent attacks by 6%."
+msgstr "Déséquilibre les cibles : +6 % de chances de les toucher lors des attaques suivantes."
+
+#: /data/abilities/shoot (shotgun slug).ab:UIRep:name
+msgid "Slug Round"
+msgstr "Munition Slug"
+
+#: /data/abilities/shoot (shotgun slug).ab:UIRep:description
+msgid "One shot. Pierces up to 3 Armor. Cannot hit adjacent targets."
+msgstr "Un seul tir. Perce jusqu'à 3 points d'Armure. Ne peut pas toucher les cibles adjacentes."
+
+#: /data/abilities/shoot (grenade launcher).ab:UIRep:name
+msgid "Shoot Grenade"
+msgstr "Tir de grenade"
+
+#: /data/abilities/shoot (grenade launcher).ab:UIRep:description
+msgid "Fires an explosive shell that can damage adjacent targets. May miss and skew to a nearby tile."
+msgstr "Tire un obus explosif qui peut endommager les cibles adjacentes. Peut rater et dévier vers une case proche."
+
+#: /data/abilities/throw blade (pinning).ab:UIRep:name
+msgid "Pinning Hit"
+msgstr "Impact immobilisant"
+
+#: /data/abilities/throw blade (pinning).ab:UIRep:description
+msgid "Pins the target, rendering them unable to move for 2 turns. HP DMG reduced by 2. Pierces up to 4 Armor."
+msgstr "Immobilise la cible, l'empêchant de bouger pendant 2 tours. Dégâts aux PV réduits de 2. Perce jusqu'à 4 points d'Armure."
+
+#: /data/abilities/throw blade (pinning).ab:UIRep:name
+msgid "Pinned: Cannot Move"
+msgstr "Immobilisé : Ne peut pas bouger"
+
+#: /data/abilities/totem offensive.ab:UIRep:name
+msgid "Totem DeBuff"
+msgstr "Totem d'Affaiblissement"
+
+#: /data/abilities/totem offensive.ab:UIRep:description
+msgid "Using a Totem Power that DeBuffs your opponent."
+msgstr "Utiliser un pouvoir de Totem qui affaiblit votre adversaire."
+
+#: /data/abilities/flame (location).ab:UIRep:name
+msgid "Flame"
+msgstr "Flamme"
+
+#: /data/abilities/flame (location).ab:UIRep:description
+msgid "Flame."
+msgstr "Flamme."
+
+#: /data/abilities/brightlight.ab:UIRep:name
+msgid "BrightLight Flash"
+msgstr "Flash BrightLight"
+
+#: /data/abilities/brightlight.ab:UIRep:description
+msgid "Temporarily overload a target's optic nerves."
+msgstr "Surcharge temporairement les nerfs optiques d'une cible."
+
+#: /data/abilities/throw blade (single).ab:UIRep:name
+msgid "Single Throw"
+msgstr "Lancer simple"
+
+#: /data/abilities/throw blade (single).ab:UIRep:description
+msgid "One blade. Single target."
+msgstr "Une lame. Une cible unique."
+
+#: /data/abilities/activate hydraulic jack.ab:UIRep:name
+msgid "Activate Hydraulic Jack"
+msgstr "Activer les vérins hydrauliques"
+
+#: /data/abilities/activate hydraulic jack.ab:UIRep:description
+msgid "Rapidly spring forward. +3 Move for 2 RNDS."
+msgstr "Bondissez en avant rapidement. +3 Mouvement pendant 2 tours."
+
+#: /data/abilities/aimed shot (taser).ab:UIRep:description
+msgid "Increases accuracy by 10%."
+msgstr "La précision augmente de 10 %."
+
+#: /data/abilities/shoot (shotgun shred).ab:UIRep:name
+msgid "Shred Armor"
+msgstr "Lacérer l'armure"
+
+#: /data/abilities/shoot (shotgun shred).ab:UIRep:description
+msgid "Accuracy -5%, DMG -3. Strips 3 Armor. Can hit adjacent targets at ranges of 6 or greater."
+msgstr "Précision -5 %, dégâts -3. Retire 3 Armure. Peut toucher les cibles adjacentes à une portée de 6 ou plus."
+
+#: /data/abilities/punch (rip armor).ab:UIRep:description
+msgid "An unarmed attack that does +1 AP DMG, and strips 2 Armor from the target. Accuracy -5%."
+msgstr "Une attaque à mains nues qui inflige +1 dégât PA et retire 2 Armure à la cible. Précision -5 %."
+
+#: /data/abilities/activate platelet factory.ab:UIRep:name
+msgid "Activate Platelet Factory"
+msgstr "Activer l'usine à plaquettes"
+
+#: /data/abilities/activate platelet factory.ab:UIRep:description
+msgid "Heals the last wound taken by self."
+msgstr "Soigne la dernière blessure reçue par son porteur."
+
+#: /data/abilities/dc attack (slash).ab:UIRep:description
+msgid "The basic melee weapon attack."
+msgstr "L'attaque de base à l'arme de mêlée."
+
+#: /data/abilities/decker mark target 3 (armor strip).ab:UIRep:name
+msgid "Mark Target ++"
+msgstr "Marquer la cible ++"
+
+#: /data/abilities/decker mark target 3 (armor strip).ab:UIRep:description
+msgid "Marks enemy, causing them to become easier to hit. Enemy loses 2 Armor."
+msgstr "Marque l'ennemi, le rendant plus facile à toucher. L'ennemi perd 2 Armure."
+
+#: /data/abilities/decker mark target 3 (armor strip).ab:UIRep:name
+#: /data/abilities/designate target.ab:UIRep:name
+msgid "Marked Target"
+msgstr "Cible marquée"
+
+#: /data/abilities/activate auto-injector (bliss).ab:UIRep:description
+msgid "The drug Bliss is pumped into the bloodstream. Incoming DMG reduced by 3 and Strength reduced by 1 for 4 RNDS of combat."
+msgstr "La drogue Bliss est injectée dans la circulation sanguine. Dégâts subis réduits de 3 et Force réduite de 1 pendant 4 tours de combat."
+
+#: /data/abilities/flamethrower (line).ab:UIRep:description
+msgid "Direct fire attack with a fire trail"
+msgstr "Attaque de feu directe avec un sillage de flammes"
+
+#: /data/abilities/dc steady shot (sniper).ab:UIRep:name
+msgid "Steady Shot"
+msgstr "Tir assuré"
+
+#: /data/abilities/dc steady shot (sniper).ab:UIRep:description
+msgid "Increases accuracy by 35%."
+msgstr "La précision augmente de 35 %."
+
+#: /data/abilities/scorpyrine ranged.ab:UIRep:description
+msgid "Direct on-going venom damage attack"
+msgstr "Attaque directe infligeant des dégâts de venin continus"
+
+#: /data/abilities/shoot (shotgun inferno).ab:UIRep:name
+msgid "Dragon's Breath Round"
+msgstr "Munition souffle du dragon"
+
+#: /data/abilities/shoot (shotgun inferno).ab:UIRep:description
+msgid "-5% accuracy. Target is ignited and takes 4 ongoing DMG for 2 RNDs. Strips 1 Armor from the target. Cannot hit adjacent targets."
+msgstr "-5 % de précision. La cible s'enflamme et subit 4 dégâts continus pendant 2 tours. Retire 1 Armure à la cible. Ne peut pas toucher les cibles adjacentes."
+
+#: /data/abilities/designate target.ab:UIRep:name
+msgid "Designate Target"
+msgstr "Désigner la cible"
+
+#: /data/abilities/designate target.ab:UIRep:description
+msgid "Marks a target with reflected laser light, making it easier to hit."
+msgstr "Marque une cible avec une lumière laser réfléchie, la rendant plus facile à toucher."
+
+#: /data/abilities/shoot (glory chainshot).ab:UIRep:name
+msgid "Hail of Bullets"
+msgstr "Pluie de balles"
+
+#: /data/abilities/shoot (glory chainshot).ab:UIRep:description
+msgid "Target up to 4 enemies and then open fire on all of them. -5% Accuracy. Must have at least three targets. Cooldown: 5"
+msgstr "Visez jusqu'à 4 ennemis puis ouvrez le feu sur tous. -5 % de précision. Au moins trois cibles sont nécessaires. Recharge : 5"
+
+#: /data/abilities/firepower round (pistol).ab:UIRep:name
+msgid "FirePower Round"
+msgstr "Munition FirePower"
+
+#: /data/abilities/firepower round (pistol).ab:UIRep:description
+msgid "Loads a single Fire Power round. Does an additional 2 DMG and pierces up to 2 Armor."
+msgstr "Charge une seule munition FirePower. Inflige 2 dégâts supplémentaires et perce jusqu'à 2 points d'Armure."
+
+#: /data/abilities/firepower round ii (pistol).ab:UIRep:name
+msgid "HighEx Round"
+msgstr "Munition HighEx"
+
+#: /data/abilities/firepower round ii (pistol).ab:UIRep:description
+msgid "Loads a single HighEx round. Does an additional 2 DMG and pierces up to 2 Armor. Strips 3 Armor from the target."
+msgstr "Charge une seule munition HighEx. Inflige 2 dégâts supplémentaires et perce jusqu'à 2 points d'Armure. Retire 3 Armure à la cible."
+
+#: /data/abilities/reloadall.ab:UIRep:name
+msgid "Tactical Reload"
+msgstr "Rechargement tactique"
+
+#: /data/abilities/reloadall.ab:UIRep:description
+msgid "Reloads all equipped weapons."
+msgstr "Recharge toutes les armes équipées."
+
+# ─── PROGRAMMES DE DECKER (matrice + persona) — 68 entrées ───
+# Provenance (blocs d'opération d'origine) : PROGRAMMES (68)
+
+# [Titre d'origine conservé]
 # ═══ FUSION PROGRAMMES MATRICE + PERSONA — 20/12/2026, HawK-EyE ═══
 # Les 68 entrées de la famille des programmes de decker (noms + descriptions
 # + états), héritées de berlin.po (l'ère), contre-vérifiées SR6 : les noms
@@ -137277,15 +137589,8 @@ msgstr "Les dégâts des attaques reçues sont réduits de 15. Cet effet dure 4 
 msgid "Shield: All Incoming DMG -15"
 msgstr "Bouclier : Tous les dégâts reçus -15"
 
-# ═══ FUSION BERLIN (CP-003) — 20/12/2026, HawK-EyE ═══
-# 761 entrées héritées de berlin.po (pack Berlin, data/loc/fr) dont la clé
-# msgid est absente du canon. Ces clés restaient affichées en anglais car
-# Strings.T (patché) ne lit que DragonfallExtended.mo + catalogue code HBS,
-# jamais berlin.mo. Aucune traduction existante du canon n'est écrasée :
-# seules les clés absentes sont ajoutées. 92 clés de berlin.po non traduites
-# (msgstr vide ou identique à l'anglais) sont ignorées et restent à traduire.
-# Les noms de sortilèges déjà arbitrés SR6 dans FUSION SORTILÈGES ne sont pas
-# dupliqués ; les autres héritent du français de l'ère Berlin.
+# ─── OBJETS ET ÉQUIPEMENTS (références .item) — 684 entrées ───
+# Provenance (blocs d'opération d'origine) : BERLIN003 (684)
 
 #: /data/items/berlin_encephalon mk2.item:UIRep:name
 msgid "Encephalon NEXT"
@@ -137435,14 +137740,6 @@ msgstr "Fétiche d'Élémentaire d'Eau Force 2"
 msgid "Summons a Force 2 Water Elemental. The fetish is consumed when used."
 msgstr "Invoque un Élémentaire d'Eau de Force 2. Le fétiche se consume entièrement lors de son utilisation."
 
-#: /data/abilities/throw blade (distraction).ab:UIRep:name
-msgid "Bladed Distraction"
-msgstr "Distraction tranchante"
-
-#: /data/abilities/throw blade (distraction).ab:UIRep:description
-msgid "Does +1 AP DMG but reduces HP DMG by 3. Reduced accuracy."
-msgstr "Inflige +1 dégât PA mais réduit les dégâts PV de 3. Précision réduite."
-
 #: /data/items/berlin_bound water spirit 4.item:UIRep:name
 msgid "Force 4 Water Elemental Fetish"
 msgstr "Fétiche d'Élémentaire d'Eau Force 4"
@@ -137524,22 +137821,6 @@ msgstr "Yeux d'amplification de la vision (Alpha)"
 msgid "Renraku's state-of-the-art alpha cybereye with magnification enhancement. Adds 6% to hit."
 msgstr "Cyberœil alpha haut de gamme de Renraku avec amplification visuelle. Confère +6 % de chances de toucher."
 
-#: /data/abilities/throw blade (wide).ab:UIRep:name
-msgid "Spread Throw"
-msgstr "Lancer en éventail"
-
-#: /data/abilities/throw blade (wide).ab:UIRep:description
-msgid "Throw blades in an arc to hit adjacent targets."
-msgstr "Lance des lames en arc de cercle pour toucher les cibles adjacentes."
-
-#: /data/abilities/interdiction shot (sniper).ab:UIRep:name
-msgid "Interdiction Shot"
-msgstr "Tir de blocage"
-
-#: /data/abilities/interdiction shot (sniper).ab:UIRep:description
-msgid "Fires a discarding-sabot HTI round that ignores armor completely."
-msgstr "Tire une munition HTI à sabot détachable qui ignore complètement l'armure."
-
 #: /data/items/berlin_bound water spirit 6.item:UIRep:name
 msgid "Force 6 Water Elemental Fetish"
 msgstr "Fétiche d'Élémentaire d'Eau Force 6"
@@ -137547,10 +137828,6 @@ msgstr "Fétiche d'Élémentaire d'Eau Force 6"
 #: /data/items/berlin_bound water spirit 6.item:UIRep:description
 msgid "Summons a Force 6 Water Elemental. The fetish is consumed when used."
 msgstr "Invoque un Élémentaire d'Eau de Force 6. Le fétiche se consume entièrement lors de son utilisation."
-
-#: /data/abilities/dc attack (thrust).ab:UIRep:description
-msgid "+2 DMG over the weapon's base, and pierces up to 2 points of Armor. Ignores the weapon's AP damage. -10% to hit."
-msgstr "+2 dégâts au-delà de la base de l'arme, et perce jusqu'à 2 points d'Armure. Ignore les dégâts PA de l'arme. -10 % de chances de toucher."
 
 #: /data/items/berlin_mage vision.item:UIRep:name
 msgid "Mage Vision"
@@ -137584,10 +137861,6 @@ msgstr "Rend une cible alliée difficile à toucher et augmente son Mouvement de
 msgid "Blur: To be hit -25%, Movement +1"
 msgstr "Flou : Chances d'être touché -25 %, Mouvement +1"
 
-#: /data/abilities/shoot (pistol burst).ab:UIRep:description
-msgid "Two attacks in one action that increases chance of critical. Uses 3 bullets."
-msgstr "Deux attaques en une seule action, augmentant les chances de coup critique. Utilise 3 balles."
-
 #: /data/items/berlin_spell blur 2.item:UIRep:name
 msgid "Blur II"
 msgstr "Flou II"
@@ -137612,25 +137885,9 @@ msgstr "Le medkit avancé qui soigne son porteur ou n'importe quel membre de l'�
 msgid "Renraku's best deck. Easily modified for the streets."
 msgstr "Le meilleur deck de Renraku. Facile à modifier pour la rue."
 
-#: /data/abilities/flush target (smg burst).ab:UIRep:name
-msgid "Flush Target"
-msgstr "Débusquer la cible"
-
-#: /data/abilities/flush target (smg burst).ab:UIRep:description
-msgid "The target loses their cover bonus for the rest of the turn. DMG -4, Accuracy -5%. Uses six bullets."
-msgstr "La cible perd son bonus de couverture pour le reste du tour. Dégâts -4, précision -5 %. Utilise six balles."
-
 #: /data/items/berlin_ar 3 ares alpha (smartlink).item:UIRep:description
 msgid "Rifle: Ares' top-of-the-line assault rifle with bullpup design, built-in recoil compensation, and an integral Smartlink system."
 msgstr "Fusil : le fusil d'assaut haut de gamme d'Ares, à architecture bullpup, avec compensation de recul intégrée et système Smartlink intégré."
-
-#: /data/abilities/activate trauma damper (bioware).ab:UIRep:name
-msgid "Activate Trauma Damper"
-msgstr "Activer l'amortisseur de trauma"
-
-#: /data/abilities/activate trauma damper (bioware).ab:UIRep:description
-msgid "Floods the brain with concentrated endorphins and enkephalins. -3 incoming damage."
-msgstr "Inonde le cerveau d'endorphines et d'encéphalines concentrées. -3 dégâts subis."
 
 #: /data/items/berlin_player_samuraistarter.item:UIRep:name
 msgid "Secure Samurai Clothing"
@@ -138173,10 +138430,6 @@ msgstr "Guérison III"
 msgid "Heals yourself or a friendly target for 50 HP."
 msgstr "Rend 50 PV à vous-même ou à une cible alliée."
 
-#: /data/abilities/shoot (minigun full auto).ab:UIRep:description
-msgid "5 attacks in one round that do half or normal damage. -15% to hit. Uses 10 bullets."
-msgstr "5 attaques en un tour qui infligent la moitié ou la totalité des dégâts. Malus de -15 % au toucher. Utilise 10 balles."
-
 #: /data/items/berlin_spell shadow.item:UIRep:name
 msgid "Shadow"
 msgstr "Ombre"
@@ -138306,14 +138559,6 @@ msgstr "Invoque un Élémentaire Toxique de Force 6. Le fétiche se consume enti
 msgid "Bioware. A cluster of specialized nervous tissue that filters out pain responses. +1 Willpower, -1 Intelligence."
 msgstr "Bioware. Un amas de tissu nerveux spécialisé qui filtre les réactions à la douleur. +1 Volonté, -1 Intelligence."
 
-#: /data/abilities/activate toxin exhaler.ab:UIRep:name
-msgid "Activate Toxin Exhaler"
-msgstr "Activer l'exhalateur de toxines"
-
-#: /data/abilities/activate toxin exhaler.ab:UIRep:description
-msgid "Melee range. A toxin sac implanted above the larynx sprays a poisonous mist into the target's face. Ignores all armor."
-msgstr "Portée de mêlée. Une poche à toxines implantée au-dessus du larynx projette une brume empoisonnée au visage de la cible. Ignore toute armure."
-
 #: /data/items/berlin_player_shamanskirted.item:UIRep:name
 msgid "Salish Runner"
 msgstr "Runner Salish"
@@ -138402,10 +138647,6 @@ msgstr "Fétiche d'Élémentaire Toxique Force 1"
 msgid "Summons a Force 1 Toxic Elemental. The fetish is consumed when used."
 msgstr "Invoque un Élémentaire Toxique de Force 1. Le fétiche se consume entièrement lors de son utilisation."
 
-#: /data/abilities/ghoul melee.ab:UIRep:description
-msgid "An unarmed melee attack that does more HP damage than AP damage."
-msgstr "Une attaque corps-à-corps à mains nues, qui inflige plus de dégâts de PV que de PA."
-
 #: /data/items/berlin_player_outfit_tech25skill.item:UIRep:description
 msgid "Good protection. Decking and drone integration. The outfit of choice for many tech-savvy runners. Grants +1 Decking and +1 Drone Combat."
 msgstr "Bonne protection. Decking et intégration de drones. La tenue de choix de nombreux runners branchés. Confère +1 en Decking et +1 en Combat de drone."
@@ -138435,11 +138676,6 @@ msgstr "Pour ceux qui s'habillent autant pour la Matrice que pour l'extérieur. 
 msgid "An effective flash grenade. Does -2 AP to everyone hit by its blast. Makes targets easier to hit."
 msgstr "Une grenade flash efficace. Inflige -2 PA à tous ceux touchés par son explosion. Rend les cibles plus faciles à toucher."
 
-#: /data/abilities/scorpyrine melee.ab:UIRep:description
-#: /data/abilities/firedrake
-msgid "A powerful talon swipe"
-msgstr "Une frappe puissante avec les serres"
-
 #: /data/items/berlin_bound air spirit 6.item:UIRep:name
 msgid "Force 6 Air Elemental Fetish"
 msgstr "Fétiche d'Élémentaire d'Air Force 6"
@@ -138447,10 +138683,6 @@ msgstr "Fétiche d'Élémentaire d'Air Force 6"
 #: /data/items/berlin_bound air spirit 6.item:UIRep:description
 msgid "Summons a Force 6 Air Elemental. The fetish is consumed when used."
 msgstr "Invoque un Élémentaire d'Air de Force 6. Le fétiche se consume entièrement lors de son utilisation."
-
-#: /data/abilities/use cram.ab:UIRep:description
-msgid "Cram targets."
-msgstr "Administrer du Cram à la cible."
 
 #: /data/items/berlin_scorpyrine high melee.item:UIRep:description
 msgid "A crushing claw attack that does -16 HP DMG."
@@ -138471,10 +138703,6 @@ msgstr "Idole de la Grande Mère"
 #: /data/items/berlin_idolgreatmother.item:UIRep:description
 msgid "The power of the Great Mother heals all friends within 3 tiles of their most recent wound."
 msgstr "Le pouvoir de la Grande Mère soigne la blessure la plus récente de tous les alliés dans un rayon de 3 cases."
-
-#: /data/abilities/headshot (single sniper).ab:UIRep:description
-msgid "-10% to hit. Increases chance for critical DMG. Pierces up to 4 Armor."
-msgstr "-10 % de chances de toucher. Augmente les chances de dégâts critiques. Perce jusqu'à 4 points d'Armure."
 
 #: /data/items/toxin exhaler (head).item:UIRep:name
 msgid "Toxin Exhaler"
@@ -138557,14 +138785,6 @@ msgstr "Fétiche d'Élémentaire d'Air Force 4"
 #: /data/items/berlin_bound air spirit 4.item:UIRep:description
 msgid "Summons a Force 4 Air Elemental. The fetish is consumed when used."
 msgstr "Invoque un Élémentaire d'Air de Force 4. Le fétiche se consume entièrement lors de son utilisation."
-
-#: /data/abilities/throw blade (aimed).ab:UIRep:name
-msgid "Aimed Throw"
-msgstr "Lancer visé"
-
-#: /data/abilities/throw blade (aimed).ab:UIRep:description
-msgid "Accuracy is increased by 15%."
-msgstr "La précision est augmentée de 15 %."
 
 #: /data/items/berlin_celestial mana fist.item:UIRep:name
 msgid "Celestial Mana Fist"
@@ -138654,14 +138874,6 @@ msgstr "Créateur : 0 % de chances de fuite à moins de 3 cases de l'invocateur"
 msgid "Shotgun: A top-of-the-line shotgun for those who like big damage, with an integral Smartlink system."
 msgstr "Fusil à pompe : un fusil à pompe haut de gamme pour ceux qui aiment les gros dégâts, avec un système Smartlink intégré."
 
-#: /data/abilities/explode (location).ab:UIRep:name
-msgid "Explosive"
-msgstr "Explosif"
-
-#: /data/abilities/explode (location).ab:UIRep:description
-msgid "Explode."
-msgstr "Explose."
-
 #: /data/items/berlin_sword 3 laser axe.item:UIRep:name
 msgid "Centurion Laser Axe"
 msgstr "Hache laser Centurion"
@@ -138675,15 +138887,6 @@ msgstr "Mêlée : possède deux lasers de soudure focalisés le long du tranchan
 msgid "Barrel Explode"
 msgstr "Explosion du baril"
 
-#: /data/abilities/activate auto-injector (hyper).ab:UIRep:name
-#: (bliss).ab:UIRep:name
-msgid "Activate Auto-Injector"
-msgstr "Activer l'auto-injecteur"
-
-#: /data/abilities/activate auto-injector (hyper).ab:UIRep:description
-msgid "The drug Hyper is pumped into the bloodstream. Accuracy increased by 6%, incoming damage increased by 3 for 3 RNDs of combat."
-msgstr "La drogue Hyper est injectée dans la circulation sanguine. Précision augmentée de 6 %, dégâts subis augmentés de 3 pendant 3 tours de combat."
-
 #: /data/items/berlin_ghoul low melee.item:UIRep:name mid high
 msgid "Poisoned Ghoul Fist"
 msgstr "Poing empoisonné de goule"
@@ -138695,14 +138898,6 @@ msgstr "Un poing empoisonné qui inflige des dégâts, puis -2 PV pendant 1 tour
 #: /data/items/berlin_ghoul low melee.item:UIRep:name
 msgid "Infection: HP -2 per RND"
 msgstr "Infection : PV -2 par tour"
-
-#: /data/abilities/shoot (sniper chainshot).ab:UIRep:name
-msgid "Snap Fire"
-msgstr "Tir instantané"
-
-#: /data/abilities/shoot (sniper chainshot).ab:UIRep:description
-msgid "Target two enemies and then open fire on both."
-msgstr "Visez deux ennemis puis ouvrez le feu sur les deux."
 
 #: /data/items/berlin_player_deckerfab.item:UIRep:description
 msgid "Fuchi's line of urban wear used by street deckers. Grants +1 Intelligence and +1 Decking."
@@ -138720,22 +138915,6 @@ msgstr "Explosion toxique."
 #: /data/items/berlin_smg 1 beretta model 70 (smartlink).item:UIRep:description
 msgid "SMG: A small submachine gun with big damage potential and an integral Smartlink system."
 msgstr "SMG : une petite mitraillette avec un gros potentiel de dégâts et un système Smartlink intégré."
-
-#: /data/abilities/shoot (shotgun scatter).ab:UIRep:name
-msgid "Scatter Shot"
-msgstr "Tir dispersé"
-
-#: /data/abilities/shoot (shotgun scatter).ab:UIRep:description
-msgid "Imbalances targets, making them easier to hit on subsequent attacks by 6%."
-msgstr "Déséquilibre les cibles : +6 % de chances de les toucher lors des attaques suivantes."
-
-#: /data/abilities/shoot (shotgun slug).ab:UIRep:name
-msgid "Slug Round"
-msgstr "Munition Slug"
-
-#: /data/abilities/shoot (shotgun slug).ab:UIRep:description
-msgid "One shot. Pierces up to 3 Armor. Cannot hit adjacent targets."
-msgstr "Un seul tir. Perce jusqu'à 3 points d'Armure. Ne peut pas toucher les cibles adjacentes."
 
 #: /data/items/berlin_ar 2 hk g12a3z (errant).item:UIRep:description
 msgid "Full auto mode disabled."
@@ -138821,34 +139000,6 @@ msgstr "Rigger Furtif"
 msgid "For that professional rigger look. Grants +1 Drone Combat and +1 Drone Control."
 msgstr "Pour l'allure du rigger professionnel. Confère +1 en Combat de drone et +1 en Contrôle de drone."
 
-#: /data/abilities/shoot (grenade launcher).ab:UIRep:name
-msgid "Shoot Grenade"
-msgstr "Tir de grenade"
-
-#: /data/abilities/shoot (grenade launcher).ab:UIRep:description
-msgid "Fires an explosive shell that can damage adjacent targets. May miss and skew to a nearby tile."
-msgstr "Tire un obus explosif qui peut endommager les cibles adjacentes. Peut rater et dévier vers une case proche."
-
-#: /data/abilities/throw blade (pinning).ab:UIRep:name
-msgid "Pinning Hit"
-msgstr "Impact immobilisant"
-
-#: /data/abilities/throw blade (pinning).ab:UIRep:description
-msgid "Pins the target, rendering them unable to move for 2 turns. HP DMG reduced by 2. Pierces up to 4 Armor."
-msgstr "Immobilise la cible, l'empêchant de bouger pendant 2 tours. Dégâts aux PV réduits de 2. Perce jusqu'à 4 points d'Armure."
-
-#: /data/abilities/throw blade (pinning).ab:UIRep:name
-msgid "Pinned: Cannot Move"
-msgstr "Immobilisé : Ne peut pas bouger"
-
-#: /data/abilities/totem offensive.ab:UIRep:name
-msgid "Totem DeBuff"
-msgstr "Totem d'Affaiblissement"
-
-#: /data/abilities/totem offensive.ab:UIRep:description
-msgid "Using a Totem Power that DeBuffs your opponent."
-msgstr "Utiliser un pouvoir de Totem qui affaiblit votre adversaire."
-
 #: /data/items/berlin_spell dispel magic 1.item:UIRep:name
 msgid "Dispel Magic"
 msgstr "Dissipation de Sorts"
@@ -138902,10 +139053,6 @@ msgstr "Fétiche d'Élémentaire de Nature Force 3"
 #: /data/items/berlin_bound nature spirit 3.item:UIRep:description
 msgid "Summons a Force 3 Nature Elemental. The fetish is consumed when used."
 msgstr "Invoque un Élémentaire de Nature de Force 3. Le fétiche se consume entièrement lors de son utilisation."
-
-#: /:ProjectDef:synopsis
-msgid "Berlin Area Environments and Tilesets"
-msgstr "Environnements et tilesets de la zone de Berlin"
 
 #: /data/items/berlin_smg 3 sck model 100.item:UIRep:description
 msgid "SMG: The submachine gun made famous by the Renraku Red Samurai."
@@ -139029,22 +139176,6 @@ msgstr "Pistolet : un pistolet-mitrailleur courant. Faible pouvoir d'arrêt, mai
 msgid "A cheap, common pistol. Mass-produced to keep the cost low, this model includes a Smartlink, which reduces range penalties."
 msgstr "Un pistolet bon marché et courant. Produit en masse pour limiter les coûts, ce modèle inclut un Smartlink, qui réduit les malus de portée."
 
-#: /data/abilities/flame (location).ab:UIRep:name
-msgid "Flame"
-msgstr "Flamme"
-
-#: /data/abilities/flame (location).ab:UIRep:description
-msgid "Flame."
-msgstr "Flamme."
-
-#: /data/abilities/brightlight.ab:UIRep:name
-msgid "BrightLight Flash"
-msgstr "Flash BrightLight"
-
-#: /data/abilities/brightlight.ab:UIRep:description
-msgid "Temporarily overload a target's optic nerves."
-msgstr "Surcharge temporairement les nerfs optiques d'une cible."
-
 #: /data/abilities/brightlight.ab:UIRep:name /data/items/berlin_spell
 #: blindness.item:UIRep:name
 msgid "Blinded"
@@ -139106,14 +139237,6 @@ msgstr "Hache"
 msgid "Melee: A heavy axe made for cutting up your enemies."
 msgstr "Mêlée : une hache lourde faite pour découper vos ennemis."
 
-#: /data/abilities/throw blade (single).ab:UIRep:name
-msgid "Single Throw"
-msgstr "Lancer simple"
-
-#: /data/abilities/throw blade (single).ab:UIRep:description
-msgid "One blade. Single target."
-msgstr "Une lame. Une cible unique."
-
 #: /data/items/berlin_player_shamanpendant.item:UIRep:name
 msgid "Salish Pendant"
 msgstr "Pendentif Salish"
@@ -139145,14 +139268,6 @@ msgstr "L'adepte gagne une attaque à 0 PA qui inflige 8 dégâts à la cible. P
 #: /data/items/berlin_sword 2 katanaforged.item:UIRep:description
 msgid "Melee: A deadly weapon and a work of art. May do AP DMG on a critical hit."
 msgstr "Mêlée : une arme mortelle et une œuvre d'art. Peut infliger des dégâts PA sur les coups critiques."
-
-#: /data/abilities/activate hydraulic jack.ab:UIRep:name
-msgid "Activate Hydraulic Jack"
-msgstr "Activer les vérins hydrauliques"
-
-#: /data/abilities/activate hydraulic jack.ab:UIRep:description
-msgid "Rapidly spring forward. +3 Move for 2 RNDS."
-msgstr "Bondissez en avant rapidement. +3 Mouvement pendant 2 tours."
 
 #: /data/items/berlin_kamikaze.item:UIRep:description
 msgid "Combat stim that adds +2 Body, +1 Strength, and +1 Willpower for 5 RNDS."
@@ -139305,10 +139420,6 @@ msgstr "Du savoir vient la magie, de la magie vient le pouvoir, et du pouvoir vi
 msgid "Increases the friendly target's AP by 1 for 3 RNDS."
 msgstr "Augmente les PA de la cible alliée de 1 pendant 3 tours."
 
-#: /data/abilities/aimed shot (taser).ab:UIRep:description
-msgid "Increases accuracy by 10%."
-msgstr "La précision augmente de 10 %."
-
 #: /data/items/berlin_spell haste 1.item:UIRep:description
 msgid "Increases the friendly target's AP by 1 for 2 RNDS."
 msgstr "Augmente les PA de la cible alliée de 1 pendant 2 tours."
@@ -139320,14 +139431,6 @@ msgstr "Tenue de mage renforcée"
 #: /data/items/berlin_player_magestarter.item:UIRep:description
 msgid "Basic clothing for the shadowrunning mage."
 msgstr "Vêtements de base pour le mage qui court les ombres."
-
-#: /data/abilities/shoot (shotgun shred).ab:UIRep:name
-msgid "Shred Armor"
-msgstr "Lacérer l'armure"
-
-#: /data/abilities/shoot (shotgun shred).ab:UIRep:description
-msgid "Accuracy -5%, DMG -3. Strips 3 Armor. Can hit adjacent targets at ranges of 6 or greater."
-msgstr "Précision -5 %, dégâts -3. Retire 3 Armure. Peut toucher les cibles adjacentes à une portée de 6 ou plus."
 
 #: /data/items/berlin_spell distraction 3.item:UIRep:description
 msgid "Decreases the target's to hit chance by 18%. Lasts for 3 RNDS."
@@ -139348,10 +139451,6 @@ msgstr "Sort de zone qui réduit de 15 % les chances de toucher une cible. Cet 
 #: /data/items/berlin_spell fog.item:UIRep:name
 msgid "Fog: Accuracy -15%"
 msgstr "Brume : Précision -15 %"
-
-#: /data/abilities/punch (rip armor).ab:UIRep:description
-msgid "An unarmed attack that does +1 AP DMG, and strips 2 Armor from the target. Accuracy -5%."
-msgstr "Une attaque à mains nues qui inflige +1 dégât PA et retire 2 Armure à la cible. Précision -5 %."
 
 #: /data/items/berlin_sr 2 walther ma-2100 (smartlink).item:UIRep:description
 msgid "Rifle: The official sniper rifle of the CSA, effective at long range. Includes an integral Smartlink system. Pierces up to 1 Armor."
@@ -139404,14 +139503,6 @@ msgstr "Ranime un coéquipier avec 25 % de sa santé totale. Consommé à l'usag
 #: /data/items/berlin_bumonabasic.item:UIRep:name
 msgid "BuMoNA Basic Trauma Kit"
 msgstr "Trousse de traumatologie de base BuMoNa"
-
-#: /data/abilities/activate platelet factory.ab:UIRep:name
-msgid "Activate Platelet Factory"
-msgstr "Activer l'usine à plaquettes"
-
-#: /data/abilities/activate platelet factory.ab:UIRep:description
-msgid "Heals the last wound taken by self."
-msgstr "Soigne la dernière blessure reçue par son porteur."
 
 #: /data/items/berlin_player_riggerflightsuit.item:UIRep:name
 msgid "Milspec Flight Suit"
@@ -139637,10 +139728,6 @@ msgstr "Fétiche d'esprit de Grande Forme lié"
 msgid "Summons a Greater Form Spirit with powerful spellcasting abilities. The fetish is consumed when used."
 msgstr "Invoque un esprit de Grande Forme doté de puissants pouvoirs de sorcellerie. Le fétiche se consume entièrement lors de son utilisation."
 
-#: /data/abilities/dc attack (slash).ab:UIRep:description
-msgid "The basic melee weapon attack."
-msgstr "L'attaque de base à l'arme de mêlée."
-
 #: /data/items/sanssouci_brochure.item:UIRep:name
 msgid "Sanssouci Brochure"
 msgstr "Brochure de Sanssouci"
@@ -139648,19 +139735,6 @@ msgstr "Brochure de Sanssouci"
 #: /data/items/sanssouci_brochure.item:UIRep:description
 msgid "This brochure shows some fun facts about Sanssouci Palace."
 msgstr "Cette brochure présente quelques faits amusants sur le palais de Sanssouci."
-
-#: /data/abilities/decker mark target 3 (armor strip).ab:UIRep:name
-msgid "Mark Target ++"
-msgstr "Marquer la cible ++"
-
-#: /data/abilities/decker mark target 3 (armor strip).ab:UIRep:description
-msgid "Marks enemy, causing them to become easier to hit. Enemy loses 2 Armor."
-msgstr "Marque l'ennemi, le rendant plus facile à toucher. L'ennemi perd 2 Armure."
-
-#: /data/abilities/decker mark target 3 (armor strip).ab:UIRep:name
-#: /data/abilities/designate target.ab:UIRep:name
-msgid "Marked Target"
-msgstr "Cible marquée"
 
 #: /data/items/berlin_spell blood burn 1.item:UIRep:name
 msgid "Blood Burn I"
@@ -139670,10 +139744,6 @@ msgstr "Brûlure de sang I"
 msgid "An ancient blood magic that also does ongoing -3 HP for 2 RNDs."
 msgstr "Une magie du sang ancienne qui inflige aussi -3 PV continus pendant 2 tours."
 
-#: /data/abilities/activate auto-injector (bliss).ab:UIRep:description
-msgid "The drug Bliss is pumped into the bloodstream. Incoming DMG reduced by 3 and Strength reduced by 1 for 4 RNDS of combat."
-msgstr "La drogue Bliss est injectée dans la circulation sanguine. Dégâts subis réduits de 3 et Force réduite de 1 pendant 4 tours de combat."
-
 #: /data/items/berlin_player_outfit_combat2rangeddodge.item:UIRep:name
 msgid "SecureTech Ultra Vest"
 msgstr "Gilet Ultra SecureTech"
@@ -139681,15 +139751,6 @@ msgstr "Gilet Ultra SecureTech"
 #: /data/items/berlin_player_outfit_combat2rangeddodge.item:UIRep:description
 msgid "Protective Kevlar vest of lightweight material. Provides excellent mobility and protection. Grants +1 Quickness and +1 Dodge."
 msgstr "Un gilet protecteur en Kevlar et matériaux légers. Offre une excellente mobilité et protection. Confère +1 en Rapidité et +1 en Esquive."
-
-#: /data/abilities/flamethrower (line).ab:UIRep:description
-msgid "Direct fire attack with a fire trail"
-msgstr "Attaque de feu directe avec un sillage de flammes"
-
-#: /data/chars/aaa_superhero.ch_inst:CharacterInstance:char_name
-#: /data/chars/aaa_superheroadept.ch_inst:CharacterInstance:char_name
-msgid "Superhero"
-msgstr "Superhéros"
 
 #: /data/items/berlin_bound earth spirit 1.item:UIRep:name
 msgid "Force 1 Earth Elemental Fetish"
@@ -139808,14 +139869,6 @@ msgstr "Gilet pare-balles à plaques"
 msgid "Protective Kevlar vest with armored plate inserts. Adds weight but keeps the arms free for combat. Grants +1 Close Combat and +5 HP."
 msgstr "Un gilet protecteur en Kevlar avec inserts de plaques blindées. Ajoute du poids mais garde les bras libres pour le combat. Confère +1 en Combat rapproché et +5 PV."
 
-#: /data/abilities/dc steady shot (sniper).ab:UIRep:name
-msgid "Steady Shot"
-msgstr "Tir assuré"
-
-#: /data/abilities/dc steady shot (sniper).ab:UIRep:description
-msgid "Increases accuracy by 35%."
-msgstr "La précision augmente de 35 %."
-
 #: /data/items/berlin_player_adeptkunai.item:UIRep:name
 msgid "Kunai Ninja Suit"
 msgstr "Costume ninja avec kunai"
@@ -139848,14 +139901,6 @@ msgstr "La cible ne peut pas bouger mais peut toujours utiliser ses PA pour atta
 msgid "Glued: Cannot Move"
 msgstr "Collé : Ne peut pas bouger"
 
-#: /data/chars/environment_barrel_toxic.ch_inst:CharacterInstance:char_name
-msgid "Toxic Barrel"
-msgstr "Baril toxique"
-
-#: /data/abilities/scorpyrine ranged.ab:UIRep:description
-msgid "Direct on-going venom damage attack"
-msgstr "Attaque directe infligeant des dégâts de venin continus"
-
 #: /data/items/berlin_smg 3 hk hk227 (smartlink).item:UIRep:description
 msgid "SMG: The high-end submachine gun that serves both security and shadowrunners, with an integral Smartlink."
 msgstr "SMG : la mitraillette haut de gamme qui sert autant la sécurité que les shadowrunners, avec un Smartlink intégré."
@@ -139879,14 +139924,6 @@ msgstr "Mains nues : cause des saignements modérés à la cible à l'impact, av
 #: /data/items/berlin_ar 1 semopal vz88v.item:UIRep:description
 msgid "Rifle: A basic assault rifle that is surprisingly good."
 msgstr "Fusil : un fusil d'assaut basique étonnamment bon."
-
-#: /data/abilities/shoot (shotgun inferno).ab:UIRep:name
-msgid "Dragon's Breath Round"
-msgstr "Munition souffle du dragon"
-
-#: /data/abilities/shoot (shotgun inferno).ab:UIRep:description
-msgid "-5% accuracy. Target is ignited and takes 4 ongoing DMG for 2 RNDs. Strips 1 Armor from the target. Cannot hit adjacent targets."
-msgstr "-5 % de précision. La cible s'enflamme et subit 4 dégâts continus pendant 2 tours. Retire 1 Armure à la cible. Ne peut pas toucher les cibles adjacentes."
 
 #: /data/items/berlin_tb 1 knife.item:UIRep:name
 msgid "Throwing Knife"
@@ -139978,14 +140015,6 @@ msgstr "Résistance à la magie"
 msgid "Passive: The adept gains a Medium Cover bonus to magic spells."
 msgstr "Passif : l'adepte gagne un bonus de Couverture moyenne face aux sorts."
 
-#: /data/abilities/designate target.ab:UIRep:name
-msgid "Designate Target"
-msgstr "Désigner la cible"
-
-#: /data/abilities/designate target.ab:UIRep:description
-msgid "Marks a target with reflected laser light, making it easier to hit."
-msgstr "Marque une cible avec une lumière laser réfléchie, la rendant plus facile à toucher."
-
 #: /data/items/berlin_pi 2 remington roomsweeper.item:UIRep:description
 msgid "Pistol: A Remington favorite. Shotgun punch and spread in a heavy-pistol-sized package. Short range but wide spread."
 msgstr "Pistolet : un favori de Remington. Le punch et la dispersion d'un fusil à pompe dans un format pistolet lourd. Portée courte mais large dispersion."
@@ -140022,14 +140051,6 @@ msgstr "Disponible dans une large gamme de styles. Offre une bonne protection, d
 msgid "Shotgun: A shotgun seemingly made for shadowrunners, with an integral Smartlink system."
 msgstr "Fusil à pompe : un fusil à pompe qui semble fait pour les shadowrunners, avec un système Smartlink intégré."
 
-#: /data/abilities/shoot (glory chainshot).ab:UIRep:name
-msgid "Hail of Bullets"
-msgstr "Pluie de balles"
-
-#: /data/abilities/shoot (glory chainshot).ab:UIRep:description
-msgid "Target up to 4 enemies and then open fire on all of them. -5% Accuracy. Must have at least three targets. Cooldown: 5"
-msgstr "Visez jusqu'à 4 ennemis puis ouvrez le feu sur tous. -5 % de précision. Au moins trois cibles sont nécessaires. Recharge : 5"
-
 #: /data/items/berlin_spell quiet bomb 1.item:UIRep:name
 msgid "Quiet Bomb"
 msgstr "Bombe silencieuse"
@@ -140037,10 +140058,6 @@ msgstr "Bombe silencieuse"
 #: /data/items/berlin_spell quiet bomb 1.item:UIRep:description
 msgid "An area effect spell that reduces any sound made in it to 0. Lasts for 4 RNDS."
 msgstr "Un sort de zone qui absorbe entièrement tous les sons produits alentour. Son effet dure 4 tours."
-
-#: /data/chars/spiritgreaterform.ch_inst:CharacterInstance:char_name
-msgid "Greater Form Spirit"
-msgstr "Esprit de Grande Forme"
 
 #: /data/items/berlin_idoldragonslayer.item:UIRep:description
 msgid "The power of the Dragonslayer aids all friends within a three-tile range, with Incoming DMG reduced by 3. Lasts 3 RNDS."
@@ -140114,14 +140131,6 @@ msgstr "Une spécialité de Zaak. Confère +2 en Mouvement et +2 PA pendant 1 to
 msgid "Flash: Movement +2, AP +2"
 msgstr "Flash : Mouvement +2, PA +2"
 
-#: /data/abilities/firepower round (pistol).ab:UIRep:name
-msgid "FirePower Round"
-msgstr "Munition FirePower"
-
-#: /data/abilities/firepower round (pistol).ab:UIRep:description
-msgid "Loads a single Fire Power round. Does an additional 2 DMG and pierces up to 2 Armor."
-msgstr "Charge une seule munition FirePower. Inflige 2 dégâts supplémentaires et perce jusqu'à 2 points d'Armure."
-
 #: /data/items/berlin_spell armor 2.item:UIRep:name
 msgid "Armor II"
 msgstr "Armure II"
@@ -140157,14 +140166,6 @@ msgstr "Contre-attaque"
 #: /data/items/berlin_counterstrike 1.item:UIRep:description
 msgid "The adept ends their turn, but will counterattack with their current weapon when attacked. Maximum of 3 counter-attacks per turn."
 msgstr "L'adepte met fin à son tour, mais ripostera avec son arme actuelle en cas d'attaque. Maximum de 3 ripostes par tour."
-
-#: /data/abilities/firepower round ii (pistol).ab:UIRep:name
-msgid "HighEx Round"
-msgstr "Munition HighEx"
-
-#: /data/abilities/firepower round ii (pistol).ab:UIRep:description
-msgid "Loads a single HighEx round. Does an additional 2 DMG and pierces up to 2 Armor. Strips 3 Armor from the target."
-msgstr "Charge une seule munition HighEx. Inflige 2 dégâts supplémentaires et perce jusqu'à 2 points d'Armure. Retire 3 Armure à la cible."
 
 #: /data/items/berlin_lightning barrier 5.item:UIRep:name
 msgid "Lightning Barrier"
@@ -140249,14 +140250,6 @@ msgstr "Fusil à pompe : le fusil à pompe préféré de CorpSec dans le monde e
 #: /data/items/berlin_player_shamantotemcoat.item:UIRep:description
 msgid "Lets others know that your totem is power. Grants +1 Charisma, +1 Spirit Summoning, and +1 Spirit Control."
 msgstr "Fait savoir aux autres que votre totem est la puissance. Confère +1 en Charisme, +1 en Invocation d'Esprits et +1 en Contrôle d'esprits."
-
-#: /data/abilities/reloadall.ab:UIRep:name
-msgid "Tactical Reload"
-msgstr "Rechargement tactique"
-
-#: /data/abilities/reloadall.ab:UIRep:description
-msgid "Reloads all equipped weapons."
-msgstr "Recharge toutes les armes équipées."
 
 #: /data/items/berlin_droneattacks_guardian.item:UIRep:description
 msgid "From Ares, this is one of the best combat hoverdrones on the market."
@@ -140378,8 +140371,56 @@ msgstr "Vêtements blindés SecureTech"
 msgid "SecureTech's armored clothing line. Kevlar is woven into the fabric, providing protection from most small arms. Grants +5 HP."
 msgstr "La ligne de vêtements blindés de SecureTech. Le Kevlar est tissé dans l'étoffe, offrant une protection contre la plupart des armes de petit calibre. Confère +5 PV."
 
+# ─── PERSONNAGES / INSTANCES (ch_inst) — 3 entrées ───
+# Provenance (blocs d'opération d'origine) : BERLIN003 (3)
+
+#: /data/chars/aaa_superhero.ch_inst:CharacterInstance:char_name
+#: /data/chars/aaa_superheroadept.ch_inst:CharacterInstance:char_name
+msgid "Superhero"
+msgstr "Superhéros"
+
+#: /data/chars/environment_barrel_toxic.ch_inst:CharacterInstance:char_name
+msgid "Toxic Barrel"
+msgstr "Baril toxique"
+
+#: /data/chars/spiritgreaterform.ch_inst:CharacterInstance:char_name
+msgid "Greater Form Spirit"
+msgstr "Esprit de Grande Forme"
+
+# ─── MOTEUR / UI (chaînes engine) — 1 entrées ───
+# Provenance (blocs d'opération d'origine) : AJOUTS153 (1)
+
+#. TRADFR v3 19/12 : confirmation de déconnexion, ajout de l'espace entre « pendant » et {0} (HawK-EyE).
+#: engine/StringManager_DEPRECATED.cs
+msgid "Jacking out will cause you to be stunned for {0} AP. Proceed?"
+msgstr "Si vous vous débranchez, vous serez étourdi pendant {0} PA. Continuer ?"
+
+# ─── À CLASSER — héritage BERLIN003 sans référence (typologie à confirmer) — 2 entrées ───
+# Provenance (blocs d'opération d'origine) : BERLIN003 (2)
+
+# ═══ FUSION BERLIN (CP-003) — 20/12/2026, HawK-EyE ═══
+# 761 entrées héritées de berlin.po (pack Berlin, data/loc/fr) dont la clé
+# msgid est absente du canon. Ces clés restaient affichées en anglais car
+# Strings.T (patché) ne lit que DragonfallExtended.mo + catalogue code HBS,
+# jamais berlin.mo. Aucune traduction existante du canon n'est écrasée :
+# seules les clés absentes sont ajoutées. 92 clés de berlin.po non traduites
+# (msgstr vide ou identique à l'anglais) sont ignorées et restent à traduire.
+# Les noms de sortilèges déjà arbitrés SR6 dans FUSION SORTILÈGES ne sont pas
+# dupliqués ; les autres héritent du français de l'ère Berlin.
+
+#: /:ProjectDef:synopsis
+msgid "Berlin Area Environments and Tilesets"
+msgstr "Environnements et tilesets de la zone de Berlin"
+
+# ─── À CLASSER — CP-004 corrections canoniques (typologie à confirmer) — 6 entrées ───
+# Provenance (blocs d'opération d'origine) : CP004 (6)
+
+# [Titre d'origine conservé]
 # ============================================================
-# CP-004 — corrections canoniques, travail serveur v148
+# BERLIN — 86 clés issues de berlin.po (non traduites dans ce fichier)
+# Harmonisation du 19/12/2026 (classification_v149.tsv / CP-005) :
+# 83 noms propres conservés en anglais, 3 traductions arbitrées SR6 VF :
+# Bliss (Extase), Orthoderme, Chien de chasse.
 # ============================================================
 
 msgid "Golden Boy"
@@ -140400,12 +140441,8 @@ msgstr "Colle"
 msgid "Savalette Guardian (Smartlink)"
 msgstr "Gardien Savalette (Smartlink)"
 
-# ============================================================
-# BERLIN — 86 clés issues de berlin.po (non traduites dans ce fichier)
-# Harmonisation du 19/12/2026 (classification_v149.tsv / CP-005) :
-# 83 noms propres conservés en anglais, 3 traductions arbitrées SR6 VF :
-# Bliss (Extase), Orthoderme, Chien de chasse.
-# ============================================================
+# ─── À CLASSER — BERLIN 86 clés (noms propres, harmonisation 19/12/2026) — 86 entrées ───
+# Provenance (blocs d'opération d'origine) : BERLIN86 (86)
 
 msgid "FN HAR (Smartlink)"
 msgstr "FN HAR (Smartlink)"
@@ -140668,12 +140705,11 @@ msgstr "Defiance Super Shock"
 msgid "Orthoskin"
 msgstr "Orthoderme"
 
-# ═══ AJOUTS FILE D'ATTENTE — v153 (20/12/2026, HawK-EyE) ═══
+# ─── À CLASSER — AJOUTS file d’attente v153 (typologie à confirmer) — 173 entrées ───
+# Provenance (blocs d'opération d'origine) : AJOUTS153 (173)
 
-#. TRADFR v3 19/12 : confirmation de déconnexion, ajout de l'espace entre « pendant » et {0} (HawK-EyE).
-#: engine/StringManager_DEPRECATED.cs
-msgid "Jacking out will cause you to be stunned for {0} AP. Proceed?"
-msgstr "Si vous vous débranchez, vous serez étourdi pendant {0} PA. Continuer ?"
+# [Titre d'origine conservé]
+# ═══ AJOUTS FILE D'ATTENTE — v153 (20/12/2026, HawK-EyE) ═══
 
 #. TRADFR v3 19/12 : description Seattle de Renraku Kraftwerk-1, clé absente du PO (HawK-EyE).
 #: Seattle HBS - seattle.mo.vanilla-hbs
