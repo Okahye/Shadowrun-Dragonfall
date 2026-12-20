@@ -1168,3 +1168,26 @@ Faux termes issus du découpage statistique (mots courants, fragments de phrase,
 - **MUSIC VOLUME → « VOLUME MUSIQUE »** (20/12/2026, HawK-EyE) : l'ancien
   « VOLUME DE LA MUSIQUE » était tronqué à l'écran (« VOLUME DE LA MUSIQU.. »).
   Forme courte, tout le monde comprend — et l'écran n'élague plus.
+
+- **Astral Perception → « Perception astrale »** (harmonisé 20/12/2026, arbitrage
+  suite à signalement en jeu) : terme OFFICIEL confirmé au Grimoire des Ombres /
+  errata La Magie des Ombres (p. 24) et glossaire SR-JDR. Convention : majuscule au
+  nom du pouvoir (« Perception »), minuscule à l'adjectif (« astrale ») — JAMAIS
+  « Astrale » ni « Astral » seul, et jamais laissée en anglais. Formule harmonisée
+  des jets de compétences : « Utilisez votre Perception astrale pour... ».
+
+## Pseudonymes (convention)
+- **The Smiling Bandit** → « Le bandit souriant », signature complète : « - Le bandit souriant <Frappe à nouveau !/Ha-Ha-Ha> » (insécable avant !). Vocatifs dans les fils : « Bandit ». Règle : traduire un pseudonyme seulement si une forme FR existe déjà dans le corpus, sinon le conserver.
+
+## Versionnage (convention du projet, 20/12/2026)
+- Pré-release : **0.xxx** (aucune release publiée à ce jour).
+- Première release publique : **1.0**, puis 1.1.xxx.
+- Chainage interne : v161-v169 (Drive/E:) = 0.161-0.169 ; v159/v160 (GitHub) gardent leur étiquette.
+
+## Règles P2 (0.170)
+- **smartlink** : minuscule en texte courant (canon SR6 VF p.50) ; suffixe « (Smartlink) » des noms d'objets conservé.
+- **Policlub Humanis** : l'organisation en majuscules ; « policlub » générique en minuscule.
+- **Schéma Panel** : Console de contrôle (contrôle), Boîtier de commande (portes), Lecteur (badges/cartes), Panneau (électrique/ascenseur), Tableau (électrique).
+
+## Ghost Rats (canon SOX VF)
+- **Ghost Rat / Geisterratten** → **Geistratte** (une Geistratte, le collectif : les Geistratten). Convention du lore officiel : les francophones gardent le nom allemand (cf. « SOX — Ombres radioactives d'Europe », Black Book ; Shadowhelix).

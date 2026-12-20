@@ -67,6 +67,8 @@ Ce travail est le fruit d'une collaboration entre un passionné de longue date e
 Bonnes runs dans les ombres.
 
 ## Changelog
+- **20/12/2026 — 0.161-0.178** : grande relecture byte-exact : clés U+2019 (synopsis, épilogues), audit complet des écrans de retour (25/25), épilogues réécrits en français dans les .bytes (8 fichiers) + carte finale « Vent A/B » ; harmonisations (smartlink, Policlub Humanis, schéma Panneau), variables de genre neutralisées, « Geistratte » (canon SOX), insécables R6 (517 chaînes) ; 21 581 entrées.
+
 - **20/12/2026 — v159** : 15 dossiers de relecture (141 lignes) : « fusil de précision », « fusil à pompe », focus courts de l'écran de progression, Sorcellerie/Conjuration partout, porte « Les Ombres », ANTICRÉNELAGE, « crypté », descriptions de magasin raccourcies, échappements Unicode de l'interface décodés, canon des notifications (Bras g./d., Jambe g./d.), tutoiement de Blitz et contresens « rough country » corrigés ; DLL : correctifs de survol de la progression et des boutons (21 564 entrées).
 
 - **20/12/2026, v154-v158** : v154 correctifs de relecture ; v155 reorganisation typologique (aucune entree modifiee) ; v156 reponses Silke et coquilles (9 lignes) ; v157 fusion Seattle (551 cles) + ecrans de chargement du hub (7 cles), 21 557 entrees ; v158 popup de rechargement, descriptions des races, « Arroser et prier », bouton Continuer (21 564 entrees) et 2 correctifs DLL : boutons Confirmer/Annuler du rechargement, POST-TRAITEMENT et SANG ET VIOLENCE ACCRUS du PDA.
