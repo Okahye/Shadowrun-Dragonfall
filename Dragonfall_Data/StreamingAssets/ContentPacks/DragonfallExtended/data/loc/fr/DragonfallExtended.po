@@ -134694,7 +134694,7 @@ msgstr "Version :"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Tags:"
-msgstr "Étiquettes :"
+msgstr "Tags :"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Supported Languages:"
@@ -134921,7 +134921,7 @@ msgstr "GENRE"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "CUSTOM"
-msgstr "PERSONNALISÉ"
+msgstr "PERSO"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "IMPORT CHARACTER"
@@ -135068,7 +135068,7 @@ msgstr "TRÈS DIFFICILE"
 #. avalé par la migration TSV tronquait l'affichage (« Sorti » au bouton) ; le verbe
 #. comme le reste des boutons (CharacterCreationScreen.cs:533)
 msgid "Exit"
-msgstr "Sortir"
+msgstr "Quitter"
 
 # ═══════════════════════════════════════════════════════════════
 # SECTION UI FICHE PERSONNAGE — 42 entrées
@@ -135167,7 +135167,7 @@ msgstr "Général"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "ESP Control"
-msgstr "Contrôle des PEE"
+msgstr "Contrôle ESP"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Decking"
@@ -135199,7 +135199,7 @@ msgstr "Combat de drone"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Throwing Weapons"
-msgstr "Armes de jet"
+msgstr "Armes de lancer"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Melee Weapons"
@@ -135235,7 +135235,7 @@ msgstr "Mitraillette"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Unarmed"
-msgstr "Sans arme"
+msgstr "Mains nues"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Dodge"
@@ -135267,7 +135267,7 @@ msgstr "OPTIONS"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "CONTENT"
-msgstr "CONTENUS"
+msgstr "CONTENU"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "CREDITS"
@@ -135283,7 +135283,7 @@ msgstr "Sauvegarde en cours..."
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Autosaved"
-msgstr "Sauvegarde automatique effectuée"
+msgstr "Sauvegardé automatiquement"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Game Autosaved."
@@ -135573,7 +135573,7 @@ msgstr "DÉGÂTS"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "AOE"
-msgstr "ZAE"
+msgstr "AE"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Current Essence:"
@@ -135645,7 +135645,7 @@ msgstr "Équipement"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Equipment in Stash"
-msgstr "Équipement dans la réserve"
+msgstr "Équipement en réserve"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Weapons"
@@ -135693,7 +135693,7 @@ msgstr "Munitions"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Out of Ammo"
-msgstr "Plus de munitions"
+msgstr "À court de munitions"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "JACKING IN..."
@@ -135713,7 +135713,7 @@ msgstr "Coût total :"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Total Profit:"
-msgstr "Profit total :"
+msgstr "Bénéfice total :"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Confirm?"
@@ -135761,7 +135761,7 @@ msgstr "Drones"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "ESPs"
-msgstr "PEE"
+msgstr "ESP"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Evasion"
@@ -135836,7 +135836,7 @@ msgstr "Envoyer le code."
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Persona"
-msgstr "persona"
+msgstr "Persona"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Dispelled!"
@@ -135868,7 +135868,7 @@ msgstr "Impossible de sauvegarder votre partie sur le Steam Cloud. Cela peut ven
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "MISSION FAILED!"
-msgstr "MISSION ÉCHOUÉE !"
+msgstr "ÉCHEC DE LA MISSION !"
 
 # ═══════════════════════════════════════════════════════════════
 # SECTION UI PDA/MENUS IN-GAME — 44 entrées
@@ -135925,7 +135925,7 @@ msgstr "TEXTURES HD"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "HI RES SCALE MODE"
-msgstr "MODE DE MISE À L'ÉCHELLE HAUTE RÉSOLUTION"
+msgstr "MODE HAUTE RÉSOLUTION"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "CAMERA MODE"
@@ -135953,7 +135953,7 @@ msgstr "VOLUME GÉNÉRAL"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "MUSIC VOLUME"
-msgstr "VOLUME DE LA MUSIQUE"
+msgstr "VOLUME MUSIQUE"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "AMBIENT VOLUME"
@@ -136088,11 +136088,11 @@ msgstr "Supprimer la sauvegarde"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "(Auto Save)"
-msgstr "(Sauvegarde automatique)"
+msgstr "(Sauvegarde auto)"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "(Autosave)"
-msgstr "(Sauvegarde automatique)"
+msgstr "(Sauvegarde auto)"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "(Quick Save)"
@@ -136426,7 +136426,7 @@ msgstr "Estocade : +2 dégâts aux PV, -10 % au toucher. Perce jusqu'à 2 points
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Wide Load: Wider than normal spread, reduced critical chance"
-msgstr "Charge lourde : dispersion plus large que la normale, chances de coup critique réduites"
+msgstr "Dispersion élargie : éventail plus large que la normale, chances de coup critique réduites"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Defense Bonus: Gain a defense bonus to all non-magical ranged attacks made at close range"
@@ -136813,7 +136813,7 @@ msgstr "Attention : le réglage de difficulté est global et affecte toutes les 
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "REWARD CODE UNLOCK"
-msgstr "DÉBLOCAGE PAR CODE PREMIUM"
+msgstr "DÉBLOCAGE PAR CODE DE RÉCOMPENSE"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Reward Code Submit"

@@ -1144,3 +1144,27 @@ Faux termes issus du découpage statistique (mots courants, fragments de phrase,
 
 - **Shotgun → fusil à pompe** (20/12/2026) : ARBITRAGE FINAL HawK-EyE — « fusil à pompe » partout (labels, focus « Fusil à pompe I/II/III », descriptions, dialogues ; 37 occurrences harmonisées, l'ancienne variante « fusil de chasse » éradiquée : 0 restante). Arbitre aussi la revue type 15 (le canot HBS disait « Fusil de chasse »).
 - **Street (étiquette) → Gamin des Rues** (20/12/2026) : arbitré face au canot HBS « Rue » lors de la revue type 15 — on garde notre formulation.
+
+- **Revue type 15 T4 — le jargon d'interface** (arbitré 20/12/2026, revue à deux HawK-EyE) :
+  AOE → **AE** (abandon ZAE) ; RNG → **PORTÉE** ; Cooldown → **Recharge** (court,
+  lisible en combat) ; L./R. Arm, L./R. Leg → **Bras g./Bras d./Jambe g./Jambe d.** ;
+  Unarmed → **Mains nues** ; Throwing Weapons → **Armes de lancer** ; ESP/PEE →
+  **ESP** (l'usage standard FR, PEE abandonné) ; Persona → **Persona** (majuscule) ;
+  (Auto Save) → **(Sauvegarde auto)** ; Autosaved → **Sauvegardé automatiquement** ;
+  HI RES SCALE MODE → **MODE HAUTE RÉSOLUTION** ; CUSTOM → **PERSO** ; Exit →
+  **Quitter** (cohérent avec « Quitter le jeu ») ; Gender → **Genre** (traduction
+  2026, assumer le terme moderne) ; CONTENT → **CONTENU** ; Class (drones) →
+  **Classe** ; REWARD CODE UNLOCK → **DÉBLOCAGE PAR CODE DE RÉCOMPENSE** (« premium »
+  était une invention) ; Tags → **Tags** (contexte UGC) ; Out of Ammo → **À court
+  de munitions** ; MISSION FAILED → **ÉCHEC DE LA MISSION !** ; Total Profit →
+  **Bénéfice total :** ; Equipment in Stash → **Équipement en réserve** (harmonisé
+  avec IN STASH → EN RÉSERVE) ; Wide Load → **Dispersion élargie** (les deux
+  traductions précédentes étaient fausses) ; Spray and Pray → **Arroser et prier**
+  (gardé, la couleur de l'ère).
+  Garde du canon confirmée : Corps, Compétences, Vigilance, ligne de ley
+  (VÉRIFIÉ : la Magie des Ombres p.114 — « lignes ley » = le nom européen,
+  exact pour Berlin), Armes de mêlée, Soigné/Réanimé/Vidé, Incantation, persona
+  matriciel, Ligne de ley partout.
+- **MUSIC VOLUME → « VOLUME MUSIQUE »** (20/12/2026, HawK-EyE) : l'ancien
+  « VOLUME DE LA MUSIQUE » était tronqué à l'écran (« VOLUME DE LA MUSIQU.. »).
+  Forme courte, tout le monde comprend — et l'écran n'élague plus.
