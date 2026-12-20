@@ -1567,7 +1567,7 @@ msgid ""
 "\n"
 "...Yeah. I know."
 msgstr ""
-"{{GM}}La facade se fissure, et les traits du visage de Mira se déforment.{{/GM}}\n"
+"{{GM}}La façade se fissure, et les traits du visage de Mira se déforment.{{/GM}}\n"
 "\n"
 "...Ouais. Je sais."
 
@@ -1749,7 +1749,7 @@ msgid ""
 "\n"
 "And I'm worried about Danni."
 msgstr ""
-"{{GM}}Mira vous fixe du regard, les yeux plein de méfiance. Puis quelque chose change, et la facade de bravoure se fissure. Les traits de son visage se déforment{{/GM}}\n"
+"{{GM}}Mira vous fixe du regard, les yeux plein de méfiance. Puis quelque chose change, et la façade de bravoure se fissure. Les traits de son visage se déforment{{/GM}}\n"
 "\n"
 "Ouais. Je sais.\n"
 "\n"
@@ -3366,7 +3366,7 @@ msgid ""
 msgstr ""
 "Pas de problèmes. Si j'était vous, je commencerais par essayer de trouver un chemin alternatif pour entrer dans le batiment...quelque chose loin de la vue de tous.\n"
 "\n"
-"Une fois que le complexe appele de l'aide, vous allez avoir un emploi du temps trés serré."
+"Une fois que le complexe appele de l'aide, vous allez avoir un emploi du temps très serré."
 
 #: /data/convos/522a474b3030314016001948.convo:ConversationNode:text
 msgid ""
@@ -3380,7 +3380,7 @@ msgstr ""
 "\n"
 "Comme tu voudras, $(l.name). Mais je recommande au moins d'essayer de trouver un chemin alternatif pour entrer dans le batiment...quelque chose loin de la vue de tous.\n"
 "\n"
-"Une fois que le complexe appele de l'aide, vous allez avoir un emploi du temps trés serré."
+"Une fois que le complexe appele de l'aide, vous allez avoir un emploi du temps très serré."
 
 #: /data/convos/522a474b3030314016001948.convo:ConversationNode:text
 msgid ""
@@ -3390,7 +3390,7 @@ msgid ""
 msgstr ""
 "Bien $(l.man). Je commencerais par essayer de trouver un chemin alternatif pour entrer dans le batiment...quelque chose loin de la vue de tous.\n"
 "\n"
-"Une fois que le complexe appele de l'aide, vous allez avoir un emploi du temps trés serré."
+"Une fois que le complexe appele de l'aide, vous allez avoir un emploi du temps très serré."
 
 # ──────────────────────────────────────────────
 # CONVO #? : 26000
@@ -4496,7 +4496,7 @@ msgstr "Il faisait quoi là-dedans ?"
 
 #: /data/convos/52336c1638336110170073fa.convo:ConversationLink:responsetext
 msgid "Would have saved me some running around if you had come clean."
-msgstr "Ça m'aurait éviter de tourner autour du pot si tu m'avez dit la vérité."
+msgstr "Ça m'aurait évité de tourner autour du pot si tu m'avais dit la vérité."
 
 #: /data/convos/52336c1638336110170073fa.convo:ConversationNode:text
 msgid ""
@@ -4676,7 +4676,7 @@ msgid ""
 msgstr ""
 "{{GM}}Blitz regarde le deck sur la table avec mélancolie, puis se retourne avec un soupir de résignation.{{/GM}}\n"
 "\n"
-"Je comprends. Mais essayez de faire court, d'accord chef ? J'ai des choses à faire."
+"Je comprends. Mais essaie de faire court, d'accord chef ? J'ai des choses à faire."
 
 #: /data/convos/52336c1638336110170073fa.convo:ConversationLink:responsetext
 msgid "How long were you in Drogenkippe?"
@@ -17969,7 +17969,7 @@ msgstr "Est-ce-que vous allez bien ? J'espère que vous n'avez pas été bless�
 
 #: /data/convos/523c8e98346238e41d008a36.convo:ConversationLink:responsetext
 msgid "{{CC}}Spellcasting/Conjuring{{/CC}} {{GM}}Use Astral Perception to read Absinthe's aura.{{/GM}}"
-msgstr "{{CC}}Spellcasting/Conjuring{{/CC}} {{GM}}Utiliser votre perception astrale pour lire l'aura d'Absinthe.{{/GM}}"
+msgstr "{{CC}}Sorcellerie/Conjuration{{/CC}} {{GM}}Utiliser votre perception astrale pour lire l'aura d'Absinthe.{{/GM}}"
 
 #: /data/convos/523c8e98346238e41d008a36.convo:ConversationLink:responsetext
 msgid "No cryptic messages this time? No prophecies?"
@@ -25241,7 +25241,7 @@ msgid ""
 "\n"
 "Things that go boom are fine and good, but they aren't appropriate for every situation."
 msgstr ""
-"Si tu veux du punch, j'aurai toujours mon fusil de sniper. Ou mon fusil à pompe, si je suis à courte portée. Ce que ce truc apporte, c'est de l'utilité.\n"
+"Si tu veux du punch, j'aurai toujours mon fusil de précision. Ou mon fusil à pompe, si je suis à courte portée. Ce que ce truc apporte, c'est de l'utilité.\n"
 "\n"
 "Les choses qui font boum, c'est fort honorable, mais ça ne convient pas à toutes les situations."
 
@@ -33784,7 +33784,7 @@ msgid ""
 msgstr ""
 "{{GM}}Sans un autre mot, il se tourne et tape sur le côté d'un van, un Bulldog. Un second van de même conception gronde en démarrant quelques mètres plus loin.{{/GM}}\n"
 "\n"
-"En voiture, les gars. Et préparez-vous... il y a du pays entre ici et le lieu de la réunion. Nous pourrions avoir des problèmes le long du chemin."
+"En voiture, les gars. Et préparez-vous... la route sera rude jusqu'au lieu de réunion. Nous pourrions avoir des problèmes en chemin."
 
 #: /data/convos/5257431e3030318804002ee6.convo:ConversationNode:text
 msgid ""
@@ -33812,7 +33812,7 @@ msgstr ""
 "\n"
 "{{GM}}Il tape sur le côté d'un van, un Bulldog. Un second van de même conception gronde en démarrant quelques mètres plus loin.{{/GM}}\n"
 "\n"
-"En voiture, les gars. Et préparez-vous... il y a du pays entre ici et le lieu de la réunion. Nous pourrions avoir des problèmes le long du chemin."
+"En voiture, les gars. Et préparez-vous... la route sera rude jusqu'au lieu de réunion. Nous pourrions avoir des problèmes en chemin."
 
 # ──────────────────────────────────────────────
 # CONVO #? : 100000
@@ -35885,7 +35885,7 @@ msgstr "{{GM}}Extraire un enregistrement visuel du Cyberzombie.{{/GM}}"
 
 #: /data/convos/525ccb07626164e02600603b.convo:ConversationLink:responsetext
 msgid "{{CC}}Spellcasting/Conjuring{{/CC}} {{GM}}Read the Cyberzombie's aura.{{/GM}}"
-msgstr "{{CC}}Lancer de sorts / Invocation{{/CC}} {{GM}}Lire l'aura du Cyberzombie.{{/GM}}"
+msgstr "{{CC}}Sorcellerie/Conjuration{{/CC}} {{GM}}Lire l'aura du Cyberzombie.{{/GM}}"
 
 #: /data/convos/525ccb07626164e02600603b.convo:ConversationLink:responsetext
 msgid "{{GM}}Have Glory examine the Cyberzombie's augmentations.{{/GM}}"
@@ -37878,7 +37878,7 @@ msgstr ""
 # ──────────────────────────────────────────────
 #: /data/convos/526168fe626164cc2d00133c.convo:ConversationLink:responsetext
 msgid "{{CC}}Spellcasting/Conjuring{{/CC}} {{GM}}Examine the keypad in astral space.{{/GM}}"
-msgstr "{{CC}}Sortilèges/Conjuration{{/CC}} {{GM}}Examiner le clavier dans le monde astral.{{/GM}}"
+msgstr "{{CC}}Sorcellerie/Conjuration{{/CC}} {{GM}}Examiner le clavier dans le monde astral.{{/GM}}"
 
 #: /data/convos/526168fe626164cc2d00133c.convo:ConversationNode:text
 msgid "Your third eye slips open, revealing the hidden world of the astral plane. Several of the buttons on the keypad glimmer faintly."
@@ -43319,7 +43319,7 @@ msgstr ""
 
 #: /data/convos/526839f36636619c0a001769.convo:ConversationLink:responsetext
 msgid "{{CC}}Amsel's Encoded Credstick{{/CC}} {{GM}}Insert Amsel's downpayment into the machine.{{/GM}}"
-msgstr "{{CC}}Créditube Encodé d'Amsel{{/CC}} {{GM}}Insérer l'accompte d'Amsel dans la machine.{{/GM}}"
+msgstr "{{CC}}Créditube crypté d'Amsel{{/CC}} {{GM}}Insérer l'acompte d'Amsel dans la machine.{{/GM}}"
 
 #: /data/convos/526839f36636619c0a001769.convo:ConversationNode:text
 msgid ""
@@ -51771,7 +51771,7 @@ msgid ""
 msgstr ""
 "Eiger.\n"
 "\n"
-"Que dire de Eiger ? Elle est intelligente, forte et c'est un sacré soldat. Dans un combat rapproché, je l'ai vue démonter toute une équipe de sécurité avec son fusil de chasse, et elle est encore plus dangereuse à distance. C'est utile, d'avoir un tireur d'élite entrainé dans l'équipe.\n"
+"Que dire de Eiger ? Elle est intelligente, forte et c'est un sacré soldat. Dans un combat rapproché, je l'ai vue démonter toute une équipe de sécurité avec son fusil à pompe, et elle est encore plus dangereuse à distance. C'est utile, d'avoir un tireur d'élite entraîné dans l'équipe.\n"
 "\n"
 "Dans l'ensemble, nous bénéficions d'un sacré avantage grâce à elle."
 
@@ -54388,11 +54388,11 @@ msgstr "Cet article regorge de figures magiques compliquées. Il faudrait un mag
 
 #: /data/convos/5283ebf73030319805000be5.convo:ConversationLink:responsetext
 msgid "{{CC}}Spellcasting: $(story.Global_Skillcheck_Hard){{/CC}} Study the entry."
-msgstr "{{CC}}Incantation : $(story.Global_Skillcheck_Hard){{/CC}} Etudier l'article."
+msgstr "{{CC}}Sorcellerie : $(story.Global_Skillcheck_Hard){{/CC}} Etudier l'article."
 
 #: /data/convos/5283ebf73030319805000be5.convo:ConversationLink:responsetext
 msgid "{{CC}}Spellcasting: $(story.Global_Skillcheck_Easy){{/CC}} Skim the entry."
-msgstr "{{CC}}Incantation : $(story.Global_Skillcheck_Easy){{/CC}} Parcourir l'article."
+msgstr "{{CC}}Sorcellerie : $(story.Global_Skillcheck_Easy){{/CC}} Parcourir l'article."
 
 #: /data/convos/5283ebf73030319805000be5.convo:ConversationLink:responsetext
 msgid "Attempt to read the entry."
@@ -54845,7 +54845,7 @@ msgid ""
 msgstr ""
 "Et que voulez-vous, exactement, que nous fassions ?\n"
 "\n"
-"{{GM}}Le ton d'Eiger est neutre, sa posture détendue. Mais une de ses mains vient nonchalamment se poser sur la crosse de son fusil de chasse.\n"
+"{{GM}}Le ton d'Eiger est neutre, sa posture détendue. Mais une de ses mains vient nonchalamment se poser sur la crosse de son fusil à pompe.\n"
 "\n"
 "Ullrich ne semble pas le remarquer.{{/GM}}"
 
@@ -54911,7 +54911,7 @@ msgstr "Bien. Ouais, je pense que cela fonctionnera."
 
 #: /data/convos/528519976261640406004f03.convo:ConversationNode:text
 msgid "Eiger gives you a small nod. Her hand falls away from the the stock of her shotgun."
-msgstr "Eiger vous fait un petit signe de tête. Sa main tombe de la crosse de son fusil de chasse."
+msgstr "Eiger vous fait un petit signe de tête. Sa main tombe de la crosse de son fusil à pompe."
 
 #: /data/convos/528519976261640406004f03.convo:ConversationNode:text
 msgid "You need anything else? Or are you ready to go crack some skulls?"
@@ -56857,7 +56857,7 @@ msgstr ""
 
 #: /data/convos/52869ce4636134b045006e9a.convo:ConversationLink:responsetext
 msgid "{{CC}}Spellcasting/Conjuring{{/CC}} Use Astral Perception to read Dante's aura."
-msgstr "{{CC}}Incantation / Prestidigitation{{/CC}} Utilisez la Perception Astral pour lire l'aura de Dante."
+msgstr "{{CC}}Sorcellerie/Conjuration{{/CC}} Utilisez la Perception Astral pour lire l'aura de Dante."
 
 #: /data/convos/52869ce4636134b045006e9a.convo:ConversationLink:responsetext
 msgid "{{CC}}Willpower: 4{{/CC}} Dante, come!"
@@ -58599,7 +58599,7 @@ msgstr "{{CC}}Invocation d'Esprit : 5{{/CC}} {{GM}}Sonder la pierre avec votre 
 
 #: /data/convos/529573e0303031c8150013e3.convo:ConversationLink:responsetext
 msgid "{{CC}}Spellcasting/Conjuring{{/CC}} {{GM}}Use Astral Perception to peer at the rock.{{/GM}} "
-msgstr "{{CC}}Incantation/Conjuration{{/CC}} {{GM}}Utiliser votre Perception Astrale pour scruter la roche.{{/GM}} "
+msgstr "{{CC}}Sorcellerie/Conjuration{{/CC}} {{GM}}Utiliser votre Perception Astrale pour scruter la roche.{{/GM}} "
 
 #: /data/convos/529573e0303031c8150013e3.convo:ConversationLink:responsetext
 msgid "{{GM}}Allow a member of your team to examine the rock.{{/GM}}"
@@ -60636,7 +60636,7 @@ msgid ""
 msgstr ""
 "Le district de Jewühl est tout-à-fait conforme à ce que votre client avait décrit.\n"
 "\n"
-"Des complexes corporatifs de toute sorte enchevêtrés les un dans les autres, se disputant l'espace limité du district."
+"Des complexes corporatifs de toute sorte enchevêtrès les un dans les autres, se disputant l'espace limité du district."
 
 #: /data/convos/52ab6b846361340c1900670a.convo:ConversationNode:text
 msgid ""
@@ -68510,7 +68510,7 @@ msgstr "Je pense que j'ai touché un point sensible."
 
 #: /data/convos/52c74dbd6636616c27000046.convo:ConversationLink:responsetext
 msgid "{{CC}}Spellcasting / Conjuring{{/CC}} {{GM}}Use Astral Perception to read Feuerschwinge's aura.{{/GM}}"
-msgstr "{{CC}}Spellcasting / Conjuring{{/CC}} {{GM}}Utilisez Astral Perception pour lire l'aura de Feuerschwinge.{{/GM}}"
+msgstr "{{CC}}Sorcellerie/Conjuration{{/CC}} {{GM}}Utilisez Astral Perception pour lire l'aura de Feuerschwinge.{{/GM}}"
 
 #: /data/convos/52c74dbd6636616c27000046.convo:ConversationLink:responsetext
 msgid "{{CC}}Etiquette: Academic{{/CC}} I’ve heard something like this before. It was in relation to the Sumerian shepherd-god, Dumuzi."
@@ -82344,7 +82344,7 @@ msgid ""
 "\n"
 "Longer than this. I'm going to kill Bannik when--"
 msgstr ""
-"{{GM}}Elle attrape son fusil de chasse.{{/GM}}\n"
+"{{GM}}Elle attrape son fusil à pompe.{{/GM}}\n"
 "\n"
 "Plus longtemps que ça. Je vais tuer Bannik quand--"
 
@@ -85816,7 +85816,7 @@ msgid ""
 msgstr ""
 "D'un seul geste, elle brise la chaîne. Le pendentif tombe au sol.\n"
 "\n"
-"Le Coeur de Feuerstelle baisse sa tête sans yeux, puis trace un geste élaboré dans l'air. Une lueur chaude l'enveloppe, et une lueur similaire se répand depuis Glory."
+"Le Cœur de Feuerstelle baisse sa tête sans yeux, puis trace un geste élaboré dans l'air. Une lueur chaude l'enveloppe, et une lueur similaire se répand depuis Glory."
 
 #: /data/convos/5359caba3030316403004de3.convo:ConversationNode:text
 msgid "There is a bright flash, and the spirit is gone."
@@ -85842,7 +85842,7 @@ msgid ""
 "\n"
 "There is a bright flash, and the spirit is gone."
 msgstr ""
-"Le Coeur de Feuerstelle baisse sa tête sans yeux, puis trace un geste élaboré dans l'air. Une lueur chaude l'enveloppe, et une lueur similaire se répand de Glory.\n"
+"Le Cœur de Feuerstelle baisse sa tête sans yeux, puis trace un geste élaboré dans l'air. Une lueur chaude l'enveloppe, et une lueur similaire se répand de Glory.\n"
 "\n"
 "Il y a un éclair lumineux, et l'esprit disparait."
 
@@ -86000,7 +86000,7 @@ msgid ""
 "\n"
 "We have much to atone for, as you said.>"
 msgstr ""
-"{{GM}}Le Coeur de Feuerstelle s'alarme.{{/GM}}\n"
+"{{GM}}Le Cœur de Feuerstelle s'alarme.{{/GM}}\n"
 "\n"
 "<Attends ! Nous... nous souhaitons faire plus.\n"
 "\n"
@@ -86097,7 +86097,7 @@ msgstr "Hmmm... un bit d'activation. Plus qu'à trouver un connecteur où le bra
 # ──────────────────────────────────────────────
 #: /data/convos/535d38a0303031b40d0043e9.convo:ConversationNode:text
 msgid "Weakened, the Heart of Feuerstelle stumbles backward. The barn fire stench of it intensifies, and its chorus of voices devolves into a cacophony of animal shrieking. The fluttering butterflies in your chest become razor blades, and every shriek is accompanied by a white-hot burst of pain."
-msgstr "Affaibli, le Coeur de Feuerstelle bat à grand peine. La puanteur du feu dans le hangar s'intensifie, et le son des voix résonne dans le brouhaha de cris perçants de l'animal. Les papillons voletant dans votre poitrine deviennent des lames de rasoir, et chaque cri est accompagné d'un éclat de douleur aïgue."
+msgstr "Affaibli, le Cœur de Feuerstelle bat à grand peine. La puanteur du feu dans le hangar s'intensifie, et le son des voix résonne dans le brouhaha de cris perçants de l'animal. Les papillons voletant dans votre poitrine deviennent des lames de rasoir, et chaque cri est accompagné d'un éclat de douleur aiguë."
 
 #: /data/convos/535d38a0303031b40d0043e9.convo:ConversationNode:text
 msgid "Glory is up and moving, beelining for the spirit's weakened form. Her claws glint redly in the infernal glow."
@@ -104922,7 +104922,7 @@ msgstr "Clé d'arrêt d'urgence"
 
 #: /data/items/a3_rabbithole_s1-credstick.item:UIRep:description
 msgid "An encoded credstick loaded with the funds that you raised to pay for Alice's services. ¥50,000 in Alice's hands; a paperweight in anyone else's."
-msgstr "Un créditube encodé chargé avec les fonds que vous avez récoltés pour payer les services d'Alice. 50.000¥ dans les mains d'Alice ; un vulgaire presse-papier dans les mains de n'importe qui d'autre."
+msgstr "Un créditube crypté chargé avec les fonds que vous avez récoltés pour payer les services d'Alice. 50.000¥ dans les mains d'Alice ; un vulgaire presse-papier dans les mains de n'importe qui d'autre."
 
 #: /data/items/a3_rabbithole_s1-credstick.item:UIRep:name
 msgid "Alice's Payment"
@@ -105054,7 +105054,7 @@ msgstr "Tueur de dragons : dégâts subis -5"
 
 #: /data/items/berlin_idoldragonslayer (explode).item:UIRep:description
 msgid "The Dragonslayer harms all foes within 3 tiles for 16 DMG. On subsequent RNDs, targets take 5 HP DMG and 1 AP DMG. Lasts 3 RNDS."
-msgstr "Le Tueur de dragons inflige 16 DÉG à tous les ennemis dans un rayon de 3 cases. Les tours suivants, les cibles subissent 5 dégâts PV et 1 dégât PA. Dure 3 tours."
+msgstr "Le Tueur de dragons inflige 16 DÉG aux ennemis dans un rayon de 3 cases. Tours suivants : 5 dégâts PV et 1 dégât PA. Dure 3 tours."
 
 #: /data/items/berlin_idoldragonslayer (explode).item:UIRep:name
 msgid "Lightning: HP -5, AP -1 per RND"
@@ -105190,7 +105190,7 @@ msgstr "Éclair de puissance 1"
 
 #: /data/items/berlin_sr 2 walther ma-2100 (eiger).item:UIRep:description
 msgid "Rifle: The official sniper rifle of the CSA, effective at long range. Pierces up to 1 Armor."
-msgstr "Fusil : le fusil de sniper officiel de la CSA, efficace à longue portée. Perce jusqu'à 1 point d'Armure."
+msgstr "Fusil : le fusil de précision officiel de la CSA, efficace à longue portée. Perce jusqu'à 1 point d'Armure."
 
 #: /data/items/berlin_sr 2 walther ma-2100 (eiger).item:UIRep:name
 msgid "Walther MA-2100"
@@ -105566,7 +105566,7 @@ msgstr "Veste en Cuir d'Eiger"
 
 #: /data/items/fist 1 spiked fist (pummelo).item:UIRep:description
 msgid "Causes minor bleeding to target upon impact. Damage is equal to your Strength. May do AP DMG on a critical hit."
-msgstr "Provoque un saignement léger à la cible lors de l'impact. Les dégâts sont égaux à votre Force. Peut infliger 1 dégât PA sur un coup critique."
+msgstr "Saignement léger à l'impact. Dégâts : Force. Peut infliger 1 dégât PA sur un coup critique."
 
 #: /data/items/fist 1 spiked fist (pummelo).item:UIRep:name
 msgid "Bleeding: HP -1 per RND"
@@ -105578,7 +105578,7 @@ msgstr "Poing à pointes"
 
 #: /data/items/fist 2 spiked fist (pummelo).item:UIRep:description
 msgid "Causes moderate bleeding to target upon impact. Damage is your Strength + 1. May do AP DMG on a critical hit."
-msgstr "Provoque un saignement modéré à la cible lors de l'impact. Les dégâts sont égaux à votre Force + 1. Peut infliger 1 dégât PA sur un coup critique."
+msgstr "Saignement modéré à l'impact. Dégâts : Force + 1. Peut infliger 1 dégât PA sur un coup critique."
 
 #: /data/items/fist 2 spiked fist (pummelo).item:UIRep:name
 msgid "Bleeding: HP -2 per RND"
@@ -105872,7 +105872,7 @@ msgstr "Grenade Voltaïque"
 # ═══════════════════════════════════════════════════════════════
 #: /data/chars/glory_focus_2_a.cvf:CharacterVariant:name
 msgid "Medical Specialist I"
-msgstr "Médecin spécialiste I"
+msgstr "Médecin I"
 
 #: /data/chars/glory_focus_2_a.cvf:CharacterVariant:short_desc
 msgid "Gain an upgraded medkit."
@@ -105884,7 +105884,7 @@ msgstr "Glory porte un Medkit Premium sur chaque mission, qui guérit un minimum
 
 #: /data/chars/glory_focus_2_b.cvf:CharacterVariant:name
 msgid "Trauma Specialist I"
-msgstr "Trauma spécialiste I"
+msgstr "Trauma I"
 
 #: /data/chars/glory_focus_5_a.cvf:CharacterVariant:short_desc
 msgid "Gain an upgraded BuMoNa kit."
@@ -105937,7 +105937,7 @@ msgstr "Mercenaire : Adepte"
 
 #: /data/chars/glory_focus_1_a.cvf:CharacterVariant:name
 msgid "Razor Specialist I"
-msgstr "Spécialiste des Rasoirs I"
+msgstr "Rasoirs I"
 
 #: /data/chars/glory_focus_1_a.cvf:CharacterVariant:short_desc
 msgid "Gain Ability: Compound Attack."
@@ -105949,7 +105949,7 @@ msgstr "Glory gagne une attaque de mêlée, un coup de lames, suivi par un coup 
 
 #: /data/chars/glory_focus_1_b.cvf:CharacterVariant:name
 msgid "Pistol Specialist I"
-msgstr "Spécialiste du Pistolet I"
+msgstr "Pistolet I"
 
 #: /data/chars/glory_focus_1_b.cvf:CharacterVariant:short_desc
 msgid "Gain Ability: FirePower Round"
@@ -106057,7 +106057,7 @@ msgstr "Peste"
 
 #: /data/chars/crew_lv1_eiger.ch_inst:CharacterInstance:description_bio
 msgid "Highly-trained former Special Forces commando. Marksman with a sniper rifle."
-msgstr "Ancien commando des Forces Spéciales surentraînée. Tireur d'élite avec un fusil de sniper."
+msgstr "Ancien commando des Forces Spéciales surentraînée. Tireur d'élite avec un fusil de précision."
 
 #: /data/maps/a2_agchemie_s1.srm:InteractionBehaviorRoot:InteractionBehaviorInspect:inspecttext
 msgid ""
@@ -106175,7 +106175,7 @@ msgstr "Réflexes câblés : Ajoute +1 Mouvement (passif). Une fois déclenché
 
 #: /data/chars/eiger_focus_4_a.cvf:CharacterVariant:name
 msgid "Sharpshooter"
-msgstr "Tireur d'élite"
+msgstr "Tir de précision"
 
 #: /data/chars/eiger_focus_4_a.cvf:CharacterVariant:short_desc
 msgid ""
@@ -106251,7 +106251,7 @@ msgstr "Panzerdrohne"
 
 #: /data/chars/eiger_focus_5_b.cvf:CharacterVariant:name
 msgid "Sniper Rifle Specialist III"
-msgstr "Spécialiste du fusil de tireur d'élite III"
+msgstr "Tireur d'élite III"
 
 #: /data/chars/eiger_focus_5_b.cvf:CharacterVariant:short_desc
 msgid ""
@@ -106376,7 +106376,7 @@ msgstr "Blitz gagne un cyberdeck Fairlight Excalibur, en remplacement de son anc
 
 #: /data/chars/blitz_focus_3_b.cvf:CharacterVariant:name
 msgid "Cyberware Installation"
-msgstr "Installation d'un Cyberware"
+msgstr "Installation cyberware"
 
 #: /data/chars/blitz_focus_3_b.cvf:CharacterVariant:short_desc
 msgid ""
@@ -106448,7 +106448,7 @@ msgstr "Dietrich porte désormais un fétiche Elémentaire de Terre pour chaque 
 
 #: /data/chars/eiger_focus_3_b.cvf:CharacterVariant:name
 msgid "Shotgun Ammo Mod"
-msgstr "Modification de Munition pour Fusil à Pompe"
+msgstr "Munitions fusil à pompe"
 
 #: /data/chars/eiger_focus_3_b.cvf:CharacterVariant:short_desc
 msgid ""
@@ -106480,7 +106480,7 @@ msgstr "Dietrich porte maintenant un fétiche d'élémentaire de feu à chaque m
 
 #: /data/chars/eiger_focus_3_a.cvf:CharacterVariant:name
 msgid "Sniper Specialist II"
-msgstr "Spécialiste tireur d'élite II"
+msgstr "Tireur d'élite II"
 
 #: /data/chars/eiger_focus_3_a.cvf:CharacterVariant:short_desc
 msgid ""
@@ -106536,7 +106536,7 @@ msgstr "Le sort Noyau Electrique de Dietrich retire 1 Armure des cibles affecté
 
 #: /data/chars/dietrich_focus_1_b.cvf:CharacterVariant:name
 msgid "Blade Specialist I"
-msgstr "Spécialiste des lames I"
+msgstr "Lames I"
 
 #: /data/chars/dietrich_focus_1_b.cvf:CharacterVariant:short_desc
 msgid ""
@@ -106733,7 +106733,7 @@ msgstr "Eiger porte désormais une grenade assourdissante Knight Errant à chaqu
 
 #: /data/chars/eiger_focus_2_a.cvf:CharacterVariant:name
 msgid "Frag Grenade Boost"
-msgstr "Boost de grenade à fragmentation"
+msgstr "Boost de grenades frag."
 
 #: /data/chars/eiger_focus_2_a.cvf:CharacterVariant:short_desc
 msgid "Gain Gear: Frag Grenade."
@@ -106745,7 +106745,7 @@ msgstr "Eiger emporte désormais une grenade à fragmentation Cavalier à chaque
 
 #: /data/chars/glory_focus_4_a.cvf:CharacterVariant:name
 msgid "Enhanced Adrenals"
-msgstr "Glandes surrénales améliorées"
+msgstr "Surrénales améliorées"
 
 #: /data/chars/glory_focus_4_a.cvf:CharacterVariant:short_desc
 msgid "Augment Cyberware: Adrenal Pump."
@@ -106765,7 +106765,7 @@ msgstr "Glory peut utiliser sa pompe à adrénaline sur un allié à terre pour 
 
 #: /data/chars/glory_focus_3_a.cvf:CharacterVariant:name
 msgid "Razor Specialist II"
-msgstr "Spécialiste du rasoir II"
+msgstr "Rasoirs II"
 
 #: /data/chars/glory_focus_3_a.cvf:CharacterVariant:short_desc
 msgid "Gain Ability: Fray Armor."
@@ -106777,7 +106777,7 @@ msgstr "Glory gagne une attaque au rasoir qui retire l'armure. Deux coups, et ch
 
 #: /data/chars/glory_focus_3_b.cvf:CharacterVariant:name
 msgid "Pistol Specialist II"
-msgstr "Spécialiste du pistolet II"
+msgstr "Pistolet II"
 
 #: /data/chars/glory_focus_3_b.cvf:CharacterVariant:short_desc
 msgid "Gain Ability: Hail of Bullets"
@@ -106806,7 +106806,7 @@ msgstr "Contracte les glandes surrénales, inondant le corps d'adrénaline et de
 
 #: /data/chars/eiger_focus_1_b.cvf:CharacterVariant:name
 msgid "Shotgun Specialist I"
-msgstr "Spécialiste des fusils de chasse I"
+msgstr "Fusil à pompe I"
 
 #: /data/chars/eiger_focus_1_b.cvf:CharacterVariant:short_desc
 msgid "Gain Ability: Scatter Shot"
@@ -106818,7 +106818,7 @@ msgstr "Eiger acquiert une capacité au fusil à pompe qui déséquilibre les ci
 
 #: /data/chars/eiger_focus_1_a.cvf:CharacterVariant:name
 msgid "Sniper Specialist I"
-msgstr "Spécialiste tireur d'élite I"
+msgstr "Tireur d'élite I"
 
 #: /data/chars/eiger_focus_1_a.cvf:CharacterVariant:short_desc
 msgid "Gain Ability: Steady Shot"
@@ -106826,11 +106826,11 @@ msgstr "Gain de capacité : Tir Régulier"
 
 #: /data/chars/eiger_focus_1_a.cvf:CharacterVariant:long_desc
 msgid "Eiger gains a sniper rifle ability that increases accuracy by 35% for one shot. Cost: 2 AP. Cooldown: 3."
-msgstr "Eiger gagne une capacité de fusil de sniper qui augmente la précision de 35% pour un coup. Coût : 2 PA. Temps de recharge : 3."
+msgstr "Eiger gagne une capacité de fusil de précision qui augmente la précision de 35% pour un coup. Coût : 2 PA. Temps de recharge : 3."
 
 #: /data/chars/glory_focus_5_a.cvf:CharacterVariant:name
 msgid "Trauma Specialist II"
-msgstr "Spécialiste en traumatologie II"
+msgstr "Trauma II"
 
 #: /data/chars/glory_focus_5_a.cvf:CharacterVariant:long_desc
 msgid "Glory carries a BuMoNa Platinum Trauma kit on each mission, which brings back downed characters with 100% HP. Replaces Basic/Gold BuMoNa kit."
@@ -106965,7 +106965,7 @@ msgid "Subway Door 01"
 msgstr "Porte du wagon 01"
 
 # ============================================================
-# CHA\u00ceNES MOTEUR (StringManager) \u2014 passe compl\u00e8te 14/12\n# Servies par Strings.T \u2192 notre MO (inject\u00e9 v125)\n# ============================================================
+# CHA\u00ceNES MOTEUR (StringManager) \u2014 passe complète 14/12\n# Servies par Strings.T \u2192 notre MO (injecté v125)\n# ============================================================
 #: engine/StringManager_DEPRECATED.cs
 msgid " AP. Proceed?"
 msgstr " PA. Continuer ?"
@@ -106976,19 +106976,19 @@ msgstr "(Facultatif)"
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "\\n\\nLast autosave at: "
-msgstr "\\n\\nDerni\\u00e8re sauvegarde automatique\\u00a0: "
+msgstr "\\n\\nDernière sauvegarde automatique : "
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "\\n\\nLast save was "
-msgstr "\\n\\nLa derni\\u00e8re sauvegarde date de "
+msgstr "\\n\\nLa dernière sauvegarde date de "
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "Aimed Shot: Increases To Hit by 10%, Cooldown: 3 RNDS"
-msgstr "Tir vis\\u00e9\\u00a0: augmente les chances de toucher de 10\\u00a0%. Recharge\\u00a0: 3 tours"
+msgstr "Tir visé : augmente les chances de toucher de 10 %. Recharge : 3 tours"
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "Aimed Shot: Increases To Hit by 15%, Cooldown: 3 RNDS"
-msgstr "Tir vis\\u00e9\\u00a0: augmente les chances de toucher de 15\\u00a0%. Recharge\\u00a0: 3 tours"
+msgstr "Tir visé : augmente les chances de toucher de 15 %. Recharge : 3 tours"
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "AVAILABLE"
@@ -106996,19 +106996,19 @@ msgstr "DISPONIBLE"
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "Can equip Counterstrike"
-msgstr "Peut \\u00e9quiper Contre-attaque"
+msgstr "Peut équiper Contre-attaque"
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "Can equip Magic Resistance III"
-msgstr "Peut \\u00e9quiper R\\u00e9sistance \\u00e0 la magie III"
+msgstr "Peut équiper Résistance à la magie III"
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "Chainshot: Attack three different targets in a single attack"
-msgstr "Tir en cha\\u00eene\\u00a0: attaque trois cibles diff\\u00e9rentes en une seule attaque"
+msgstr "Tir en chaîne : attaque trois cibles différentes en une seule attaque"
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "Cleave: Can Strike multiple targets in range"
-msgstr "Taillade\\u00a0: peut frapper plusieurs cibles \\u00e0 port\\u00e9e."
+msgstr "Taillade : peut frapper plusieurs cibles à portée."
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "day ago."
@@ -107016,35 +107016,35 @@ msgstr "jour."
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "Dead-eye: Increases To Hit by 20%, Cooldown: 3 RNDS"
-msgstr "\\u0152il de lynx\\u00a0: augmente les chances de toucher de 20\\u00a0%. Recharge\\u00a0: 3 tours"
+msgstr "Œil de lynx : augmente les chances de toucher de 20 %. Recharge : 3 tours"
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "Defense Bonus: Gain a defense bonus to all non-magical close combat attacks"
-msgstr "Bonus de d\\u00e9fense\\u00a0: accorde un bonus de d\\u00e9fense contre toutes les attaques non magiques de corps \\u00e0 corps"
+msgstr "Bonus de défense : accorde un bonus de défense contre toutes les attaques non magiques de corps à corps"
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "Do you want to keep these display settings? Changes will revert in 20 seconds."
-msgstr "Conserver ces r\\u00e9glages d'affichage\\u00a0? Sans confirmation, ils seront restaur\\u00e9s dans 20 secondes."
+msgstr "Conserver ces réglages d'affichage ? Sans confirmation, ils seront restaurés dans 20 secondes."
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "Dodge!"
-msgstr "Esquive\\u00a0!"
+msgstr "Esquive !"
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "Double-Tap: 2 attacks on a single target, Increased Critical Hit chance"
-msgstr "Double frappe\\u00a0: 2 attaques sur une seule cible, chances de coup critique accrues"
+msgstr "Double frappe : 2 attaques sur une seule cible, chances de coup critique accrues"
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "Escape Chance"
-msgstr "Chances d'\\u00e9vasion"
+msgstr "Chances d'évasion"
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "Grenades use reduced to 1 AP"
-msgstr "L'usage des grenades est r\\u00e9duit \\u00e0 1 PA"
+msgstr "L'usage des grenades est réduit à 1 PA"
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "Headshot: Increases chance of critical hit, reduces accuracy, Cooldown: 2 RNDS"
-msgstr "Tir \\u00e0 la t\\u00eate\\u00a0: augmente les chances de coup critique, r\\u00e9duit la pr\\u00e9cision. Recharge\\u00a0: 2 tours"
+msgstr "Tir à la tête : augmente les chances de coup critique, réduit la précision. Recharge : 2 tours"
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "hours ago."
@@ -107056,23 +107056,23 @@ msgstr "PV\\nPOUR LANCER"
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "Import Character Allowed"
-msgstr "Import de personnage autoris\\u00e9"
+msgstr "Import de personnage autorisé"
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "Import Saved Character"
-msgstr "Importer un personnage sauvegard\\u00e9"
+msgstr "Importer un personnage sauvegardé"
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "Increases the chance for a Shaman maintain control of a summoned spirit."
-msgstr "Augmente les chances qu'un chamane garde le contr\\u00f4le d'un esprit invoqu\\u00e9."
+msgstr "Augmente les chances qu'un chamane garde le contrôle d'un esprit invoqué."
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "Jacking out will cause you to be stunned for "
-msgstr "Se d\\u00e9brancher vous \\u00e9tourdira pendant "
+msgstr "Se débrancher vous étourdira pendant "
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "Kneecap: +1 AP damage, -6 HP damage, can hit multiple targets, Cooldown: 2 RNDS"
-msgstr "Coup de genou\\u00a0: +1 d\\u00e9g\\u00e2t de PA, -6 d\\u00e9g\\u00e2ts de PV, peut toucher plusieurs cibles. Recharge\\u00a0: 2 tours"
+msgstr "Coup de genou : +1 dégât de PA, -6 dégâts de PV, peut toucher plusieurs cibles. Recharge : 2 tours"
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "Less Than"
@@ -107088,7 +107088,7 @@ msgstr "Munitions faibles"
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "Mastered Etiquettes:"
-msgstr "\\u00c9tiquettes ma\\u00eetris\\u00e9es\\u00a0:"
+msgstr "Étiquettes maîtrisées :"
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "Maximum for"
@@ -107100,19 +107100,19 @@ msgstr "minute."
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "Mission Note Added: "
-msgstr "Note de mission ajout\\u00e9e\\u00a0: "
+msgstr "Note de mission ajoutée : "
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "New Character Allowed"
-msgstr "Nouveau personnage autoris\\u00e9"
+msgstr "Nouveau personnage autorisé"
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "Please Wait; Caching Assets"
-msgstr "Veuillez patienter\\u00a0; mise en cache des ressources"
+msgstr "Veuillez patienter ; mise en cache des ressources"
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "Pommel Strike: Only AP damage"
-msgstr "Coup de pommeau\\u00a0: d\\u00e9g\\u00e2ts de PA uniquement"
+msgstr "Coup de pommeau : dégâts de PA uniquement"
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "Put in Empty Slot"
@@ -107124,11 +107124,11 @@ msgstr "EN FILE D'ATTENTE"
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "Requires Game Version {requiredVersion:0.0###} or higher"
-msgstr "N\\u00e9cessite la version {requiredVersion:0.0###} du jeu ou sup\\u00e9rieure"
+msgstr "Nécessite la version {requiredVersion:0.0###} du jeu ou supérieure"
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "Resolution Changed"
-msgstr "R\\u00e9solution modifi\\u00e9e"
+msgstr "Résolution modifiée"
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "Rewind to Here"
@@ -107136,7 +107136,7 @@ msgstr "Revenir ici"
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "Roundhouse Kick: Can strike multiple targets in range"
-msgstr "Coup de pied circulaire\\u00a0: peut frapper plusieurs cibles \\u00e0 port\\u00e9e"
+msgstr "Coup de pied circulaire : peut frapper plusieurs cibles à portée"
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "seconds ago."
@@ -107152,19 +107152,19 @@ msgstr "Choisir les PA de l'esprit"
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "Story Default Character Allowed"
-msgstr "Personnage par d\\u00e9faut de l'histoire autoris\\u00e9"
+msgstr "Personnage par défaut de l'histoire autorisé"
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "Support:"
-msgstr "Assistance\\u00a0:"
+msgstr "Assistance :"
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "The more AP given to the spirit, the greater chance it will break free."
-msgstr "Plus vous donnez de PA \\u00e0 l'esprit, plus il a de chances de se lib\\u00e9rer."
+msgstr "Plus vous donnez de PA à l'esprit, plus il a de chances de se libérer."
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "Thrust: Increase HP damage, -15% to hit"
-msgstr "Estocade\\u00a0: augmente les d\\u00e9g\\u00e2ts de PV, -15\\u00a0% pour toucher"
+msgstr "Estocade : augmente les dégâts de PV, -15 % pour toucher"
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "Use Story Character"
@@ -107176,7 +107176,7 @@ msgstr "En attente de sauvegarde."
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "Wound: Increases Damage by 1"
-msgstr "Blessure\\u00a0: augmente les d\\u00e9g\\u00e2ts de 1"
+msgstr "Blessure : augmente les dégâts de 1"
 
 #: /data/misc/epilogue_earlyexit.bytes
 msgid ""
@@ -107674,7 +107674,7 @@ msgid ""
 msgstr ""
 "D'accord, d'accord, ouais... ouais, pourquoi pas.\n"
 "\n"
-"{{GM}}Elle appuie son pouce sur le créditube encodé que vous avez récupéré pour elle, et son affichage prend vie. \n"
+"{{GM}}Elle appuie son pouce sur le créditube crypté que vous avez récupéré pour elle, et son affichage prend vie. \n"
 "\n"
 "Elle le présente contre votre créditube, et 100 nuyen sont instantanément transférés de son compte vers le vôtre.{{/GM}}"
 
@@ -107701,7 +107701,7 @@ msgid ""
 "\n"
 "Enjoy the money... you earned it."
 msgstr ""
-"{{GM}}Elle jette à nouveau un coup d'œil au créditube encodé dans sa main, vérifiant le solde. Son sourire s'élargit.{{/GM}}\n"
+"{{GM}}Elle jette à nouveau un coup d'œil au créditube crypté dans sa main, vérifiant le solde. Son sourire s'élargit.{{/GM}}\n"
 "\n"
 "Tu m'as aidée quand personne d'autre ne voulait le faire. Ça compte énormément.\n"
 "\n"
@@ -125599,7 +125599,7 @@ msgid ""
 "\n"
 "...And then we kill the AI that killed Monika."
 msgstr ""
-"{{GM}}Elle regarde à travers la lunette de son fusil de sniper.{{/GM}}\n"
+"{{GM}}Elle regarde à travers la lunette de son fusil de précision.{{/GM}}\n"
 "\n"
 "...Et ensuite, on tue l'IA qui a tué Monika."
 
@@ -132500,7 +132500,7 @@ msgstr "Compétence clé : Contrôle de drone"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Key Skill: Spellcasting"
-msgstr "Compétence clé : Incantation"
+msgstr "Compétence clé : Sorcellerie"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Key Skill: Spirit Summoning (increasing this skill grants a shaman a totem benefit), Conjuring"
@@ -132588,7 +132588,7 @@ msgstr "Réinitialiser la prise de données"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Streets"
-msgstr "Kreuzbasar"
+msgstr "Les Ombres"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Take the Van"
@@ -133372,7 +133372,7 @@ msgstr "Eiger gagne un fusil de ranger SM-3 customisé. DMG : 20, CAP : 6, Perce
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Spécialiste Sniper II"
-msgstr "Spécialiste tireur d'élite II"
+msgstr "Tireur d'élite II"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Eiger gagne une capacité avec le fusil sniper. Déclenche un tir à sabot-détaché. HTI (High Target Interdiction) qui ignore l'armure complètement. Coût : 2 AP. Cooldown : 5."
@@ -135179,11 +135179,11 @@ msgstr "Conjuration"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Spellcasting"
-msgstr "Incantation"
+msgstr "Sorcellerie"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Spirit Control"
-msgstr "Contrôle d'esprit"
+msgstr "Contrôle d'esprits"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Drone Control"
@@ -135545,19 +135545,19 @@ msgstr "Jambe"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "L. Arm"
-msgstr "B. bras"
+msgstr "Bras g."
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "R. Arm"
-msgstr "D. bras"
+msgstr "Bras d."
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "L. Leg"
-msgstr "B. jambe"
+msgstr "Jambe g."
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "R. Leg"
-msgstr "D. jambe"
+msgstr "Jambe d."
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Skills"
@@ -135625,7 +135625,7 @@ msgstr "Réserve"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "IN STASH"
-msgstr "DANS LA RÉSERVE"
+msgstr "RÉSERVE"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "IN CART"
@@ -135665,7 +135665,7 @@ msgstr "Des objets seront déséquipé"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Spells Unequipped"
-msgstr "Sorts déséquipé"
+msgstr "Sorts déséquipés"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Cyberdecks"
@@ -135797,7 +135797,7 @@ msgstr "Réseau Nephilim"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Clear All"
-msgstr " Effacer"
+msgstr "Effacer"
 
 # ═══════════════════════════════════════════════════════════════
 # SECTION UI MOTEUR/ÉCRANS DE FIN — 17 entrées
@@ -136781,7 +136781,7 @@ msgstr "Chinois"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "ANTI-ALIASING"
-msgstr "ANTI-ACCRAINAGE"
+msgstr "ANTICRÉNELAGE"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "POST-PROCESSING"
@@ -137685,7 +137685,7 @@ msgstr "Combinaison de camouflage intégrale"
 
 #: /data/items/berlin_player_outfit_combat3dps.item:UIRep:description
 msgid "Excellent protection and mobility. A favorite of 'discreet' CorpSec units. Grants +1 Close Combat, +1 Ranged Combat, and +1 Dodge."
-msgstr "Excellente protection et mobilité. Très prisée des unités CorpSec « discrètes ». Confère +1 en Combat rapproché, +1 en Combat à distance et +1 en Esquive."
+msgstr "Excellente protection et mobilité, prisée des unités CorpSec « discrètes ». +1 en Combat rapproché, +1 en Combat à distance, +1 en Esquive."
 
 #: /data/items/berlin_spell weaken armor 2.item:UIRep:name
 msgid "Strip Armor II"
@@ -138285,7 +138285,7 @@ msgstr "Combinaison légère Rapid Transit Victory"
 
 #: /data/items/berlin_player_outfit_combat2fast.item:UIRep:description
 msgid "For runners on the go. Has breathable fabric, gel-based padding, and densiplast for top mobility. Grants +1 Dodge and +1 Move Speed."
-msgstr "Pour les runners pressés. Tissu respirant, rembourrage en gel et densiplast pour une mobilité maximale. Confère +1 en Esquive et +1 en Vitesse de déplacement."
+msgstr "Pour les runners pressés : tissu respirant, gel et densiplast. +1 en Esquive et +1 en Vitesse de déplacement."
 
 #: /data/items/berlin_bound abomination spirit 6.item:UIRep:name
 msgid "Force 6 Abomination Elemental Fetish"
@@ -138297,7 +138297,7 @@ msgstr "Invoque un Élémentaire Abomination de Force 6. Le fétiche se consume 
 
 #: /data/items/berlin_ar 3 colt m23.item:UIRep:description /data/items/enemy_ar
 msgid "Rifle: An easy favorite of runners, combining high stopping power with ammo capacity in a comfortable and familiar package."
-msgstr "Fusil : un grand favori des runners, alliant une forte puissance d'arrêt à une bonne capacité de munitions dans un ensemble confortable et familier."
+msgstr "Fusil : grand favori des runners, puissance d'arrêt et munitions au rendez-vous. Ensemble confortable et familier."
 
 #: /data/items/berlin_bound abomination spirit 3.item:UIRep:name
 msgid "Force 3 Abomination Elemental Fetish"
@@ -138427,7 +138427,7 @@ msgstr "Gilet de combat d'adepte"
 
 #: /data/items/berlin_player_outfit_magic25chi.item:UIRep:description
 msgid "Designed to protect adepts in heavy combat, allowing them to close on their target. Grants +1 Unarmed and +1 Willpower."
-msgstr "Conçu pour protéger les adeptes en combat rapproché, leur permettant d'atteindre leur cible. Confère +1 en Combat à mains nues et +1 en Volonté."
+msgstr "Conçu pour protéger les adeptes au corps à corps, jusqu'à leur cible. +1 en Combat à mains nues et +1 en Volonté."
 
 #: /data/items/berlin_suprathyroid (bioware).item:UIRep:name
 msgid "Suprathyroid (Bioware)"
@@ -138571,7 +138571,7 @@ msgstr "Amortisseur de trauma : Dégâts subis -3"
 
 #: /data/items/berlin_sr 1 ruger 100-s (smartlink).item:UIRep:description
 msgid "Rifle: A stock sniper rifle easily found on the black market, with an integral Smartlink system."
-msgstr "Fusil : un fusil de sniper standard facile à trouver au marché noir, avec un système Smartlink intégré."
+msgstr "Fusil : un fusil de précision standard facile à trouver au marché noir, avec un système Smartlink intégré."
 
 #: /data/items/berlin_spell slow 3.item:UIRep:name
 msgid "Slow III"
@@ -138716,7 +138716,7 @@ msgstr "Invoque un Élémentaire Toxique de Force 1. Le fétiche se consume enti
 
 #: /data/items/berlin_player_outfit_tech25skill.item:UIRep:description
 msgid "Good protection. Decking and drone integration. The outfit of choice for many tech-savvy runners. Grants +1 Decking and +1 Drone Combat."
-msgstr "Bonne protection. Decking et intégration de drones. La tenue de choix de nombreux runners branchés. Confère +1 en Decking et +1 en Combat de drone."
+msgstr "Bonne protection, Decking et intégration de drones. La tenue des runners branchés. +1 en Decking et +1 en Combat de drone."
 
 #: /data/items/berlin_dronesupportc_smoker.item:UIRep:description
 msgid "A support drone that is equipped to lay a smoke trail anywhere you need it most."
@@ -138777,7 +138777,7 @@ msgstr "Exhalateur de toxines"
 
 #: /data/items/toxin exhaler (head).item:UIRep:description
 msgid "Bioware. Implants a genetically tailored toxin sac above the larynx. Popular among assassins. Grants a close-range poison attack. 10 DMG, 4 ongoing."
-msgstr "Bioware. Implante une poche à toxines génétiquement conçue sur mesure au-dessus du larynx. Populaire chez les assassins. Offre une attaque de poison à courte portée. 10 dégâts et 4 dégâts continus."
+msgstr "Bioware : poche à toxines implantée au-dessus du larynx, prisée des assassins. Attaque de poison à courte portée : 10 dégâts, 4 continus."
 
 #: /data/items/toxin exhaler (head).item:UIRep:name
 msgid "Toxin: HP -4 per RND"
@@ -138859,7 +138859,7 @@ msgstr "Poing de mana céleste"
 
 #: /data/items/berlin_celestial mana fist.item:UIRep:description
 msgid "A powerful magical 'punch' that pierces up to 8 Armor. Shares a cooldown with other Mana Fist spells."
-msgstr "Un « coup de poing » magique puissant qui perce jusqu'à 8 points d'Armure. Partage un temps de recharge avec les autres sorts de Poing de mana."
+msgstr "« Coup de poing » magique : perce jusqu'à 8 points d'Armure. Recharge partagée avec les autres Poing de mana."
 
 #: /data/items/berlin_bound air spirit 3.item:UIRep:name
 msgid "Force 3 Air Elemental Fetish"
@@ -138915,7 +138915,7 @@ msgstr "Combinaison de la ligne Industrious"
 
 #: /data/items/berlin_player_outfit_tech2drone.item:UIRep:description
 msgid "Industrial-strength coveralls. Protects against dangers from accidents to paranormal critters. +1 Intelligence and +1 Drone Combat."
-msgstr "Une salopette renforcée pour l'industrie. Protège des dangers, des accidents aux créatures paranormales. +1 en Intelligence et +1 en Combat de drone."
+msgstr "Salopette renforcée : protège des accidents comme des créatures paranormales. +1 en Intelligence et +1 en Combat de drone."
 
 #: /data/items/berlin_player_outfit_tech3drone.item:UIRep:name
 msgid "Victory Industrious Coverall"
@@ -138923,7 +138923,7 @@ msgstr "Salopette Industrious Victory"
 
 #: /data/items/berlin_player_outfit_tech3drone.item:UIRep:description
 msgid "Top-of-the-line Industrious protective gear. Room for tools, too. Grants +1 Intelligence, +1 Drone Control, and +1 Drone Combat."
-msgstr "L'équipement protecteur Industrious haut de gamme. De la place pour les outils, aussi. Confère +1 en Intelligence, +1 en Contrôle de drone et +1 en Combat de drone."
+msgstr "Équipement Industrious haut de gamme, avec place pour les outils. +1 en Intelligence, +1 en Contrôle de drone et +1 en Combat de drone."
 
 #: /data/items/berlin_idolcreator.item:UIRep:name
 msgid "Creator Idol"
@@ -139211,7 +139211,7 @@ msgstr "Le meilleur trait d'acide du conjurateur. Inflige des dégâts continus 
 
 #: /data/items/berlin_spell manaball 3.item:UIRep:description
 msgid "A magical explosion that pierces up to 3 Armor. Does ongoing 10 HP DMG for 2 RNDS. Ongoing DMG ignores armor."
-msgstr "Une explosion magique qui perce jusqu'à 3 points d'Armure. Inflige 10 PV de dégâts continus pendant 2 tours. Les dégâts continus ignorent l'armure."
+msgstr "Explosion magique : perce jusqu'à 3 points d'Armure. 10 PV de dégâts continus pendant 2 tours, qui ignorent l'armure."
 
 #: /data/items/berlin_spell manaball 3.item:UIRep:name 2.item:UIRep:name
 msgid "Mana Burn: HP -10 per RND"
@@ -139219,12 +139219,12 @@ msgstr "Brûlure de mana : PV -10 par tour"
 
 #: /data/items/berlin_spell manaball 2.item:UIRep:description
 msgid "A magical explosion that pierces up to 2 Armor. Does ongoing 10 HP DMG for 1 RND. Ongoing DMG ignores armor."
-msgstr "Une explosion magique qui perce jusqu'à 2 points d'Armure. Inflige 10 PV de dégâts continus pendant 1 tour. Les dégâts continus ignorent l'armure."
+msgstr "Explosion magique : perce jusqu'à 2 points d'Armure. 10 PV de dégâts continus pendant 1 tour, qui ignorent l'armure."
 
 #: /data/items/berlin_pi 1 ceska black scorpion
 #: (smartlink).item:UIRep:description
 msgid "A common machine pistol. Has limited stopping power but fires bursts from a large clip. Has a Smartlink for greater accuracy."
-msgstr "Un pistolet-mitrailleur courant. Faible pouvoir d'arrêt, mais il tire en rafales depuis un chargeur de grande capacité. Possède un Smartlink pour plus de précision."
+msgstr "Pistolet-mitrailleur courant : faible pouvoir d'arrêt, mais rafales depuis un grand chargeur. Smartlink pour plus de précision."
 
 #: /data/items/berlin_spell toxic bolt 1.item:UIRep:name
 msgid "Acid Bolt I"
@@ -139241,7 +139241,7 @@ msgstr "Pistolet : un pistolet-mitrailleur courant. Faible pouvoir d'arrêt, mai
 #: /data/items/berlin_pi 1 fichetti security 500
 #: (smartlink).item:UIRep:description
 msgid "A cheap, common pistol. Mass-produced to keep the cost low, this model includes a Smartlink, which reduces range penalties."
-msgstr "Un pistolet bon marché et courant. Produit en masse pour limiter les coûts, ce modèle inclut un Smartlink, qui réduit les malus de portée."
+msgstr "Pistolet bon marché produit en masse. Inclut un Smartlink, qui réduit les malus de portée."
 
 #: /data/abilities/brightlight.ab:UIRep:name /data/items/berlin_spell
 #: blindness.item:UIRep:name
@@ -139266,7 +139266,7 @@ msgstr "Le medkit premium qui soigne son porteur ou n'importe quel membre de l'�
 
 #: /data/items/berlin_sr 1 ruger 100-s.item:UIRep:description
 msgid "Rifle: A stock sniper rifle easily found on the black market."
-msgstr "Fusil : un fusil de sniper standard facile à trouver au marché noir."
+msgstr "Fusil : un fusil de précision standard facile à trouver au marché noir."
 
 #: /data/items/berlin_obvious cyberleg.item:UIRep:name
 msgid "Aztechnology Cyberleg (Basic)"
@@ -139314,7 +139314,7 @@ msgstr "Garde vos racines tribales tout en travaillant dans les ombres. Confère
 
 #: /data/items/berlin_pi 2 browning max-power.item:UIRep:description
 msgid "A powerful heavy pistol and primary rival to the Ares Predator. Slightly more cost-effective, but slightly less capable."
-msgstr "Un pistolet lourd puissant, le rival principal de l'Ares Predator. Légèrement plus rentable, mais légèrement moins performant."
+msgstr "Pistolet lourd puissant, rival de l'Ares Predator : plus rentable, moins performant."
 
 #: /data/items/berlin_player_outfit_combat25ranged.item:UIRep:name
 msgid "Secure Long Coat"
@@ -139387,7 +139387,7 @@ msgstr "Armure de garde d'invocateur"
 
 #: /data/items/berlin_player_outfit_magic2cha.item:UIRep:description
 msgid "Adds some physical protection but maximizes assistance to summoners in ritual summonings. Grants +1 Charisma and +1 Spirit Control."
-msgstr "Ajoute un peu de protection physique, mais maximise l'assistance aux invocateurs lors des invocations rituelles. Confère +1 en Charisme et +1 en Contrôle d'esprits."
+msgstr "Protection physique légère, optimisée pour les invocations rituelles. Confère +1 en Charisme et +1 en Contrôle d'esprits."
 
 #: /data/items/berlin_jazz.item:UIRep:description
 msgid "Combat stim that adds +2 Quickness and +1 AP for 5 RNDS."
@@ -139424,11 +139424,11 @@ msgstr "La tenue d'adepte ultime pour l'adepte ultime. Confère +1 en Volonté, 
 #: /data/items/berlin_pi 3 ruger super warhawk
 #: (smartlink).item:UIRep:description
 msgid "Pistol: A modern revolver. Sacrifices ammo capacity and combat options for massive stopping power. Has a Smartlink for accuracy."
-msgstr "Pistolet : un revolver moderne. Sacrifie la capacité de munitions et les options de combat pour un pouvoir d'arrêt massif. Possède un Smartlink pour la précision."
+msgstr "Pistolet : revolver moderne. Sacrifie munitions et options de combat pour un pouvoir d'arrêt massif. Smartlink intégré."
 
 #: /data/items/berlin_fist 1 spiked fist.item:UIRep:description
 msgid "Unarmed: Causes minor bleeding to target on impact, with DMG of your Strength + 1. May do AP DMG on critical hits."
-msgstr "Mains nues : cause des saignements légers à la cible à l'impact, avec des dégâts égaux à votre Force + 1. Peut infliger des dégâts PA sur les coups critiques."
+msgstr "Mains nues : saignements légers à l'impact. Dégâts : Force + 1. Peut infliger des dégâts PA sur les coups critiques."
 
 #: /data/items/berlin_nitro.item:UIRep:description
 msgid "Adds Strength and Willpower +2 but -2 Charisma and Intelligence for 5 RNDS."
@@ -139440,7 +139440,7 @@ msgstr "Nitro : Force +2, Volonté +2, Charisme -2, Intelligence -2"
 
 #: /data/items/berlin_sr 3 ranger arms sm-3 (smartlink).item:UIRep:description
 msgid "Rifle: Extremely powerful, with a variable-magnification scope. Includes an integral Smartlink system. Pierces up to 1 Armor."
-msgstr "Fusil : extrêmement puissant, avec une lunette à grossissement variable. Inclut un système Smartlink intégré. Perce jusqu'à 1 point d'Armure."
+msgstr "Extrêmement puissant, lunette à grossissement variable. Smartlink intégré. Perce jusqu'à 1 point d'Armure."
 
 #: /data/items/berlin_pi 2 pulsar.item:UIRep:description
 msgid "Taser: The Pulsar has a higher capacity and range than the standard taser."
@@ -139481,7 +139481,7 @@ msgstr "Augmente les PA de la cible alliée de 1 pendant 4 tours."
 
 #: /data/items/berlin_player_outfit_magic2wil.item:UIRep:description
 msgid "From knowledge comes magic, from magic comes power, and from power comes yet greater knowledge. Adds +1 Willpower and +1 Spellcasting."
-msgstr "Du savoir vient la magie, de la magie vient le pouvoir, et du pouvoir vient un savoir encore plus grand. Confère +1 en Volonté et +1 en Sorcellerie."
+msgstr "Du savoir vient la magie, du pouvoir, un savoir plus grand encore. +1 en Volonté et +1 en Sorcellerie."
 
 #: /data/items/berlin_spell haste 2.item:UIRep:description
 msgid "Increases the friendly target's AP by 1 for 3 RNDS."
@@ -139521,7 +139521,7 @@ msgstr "Brume : Précision -15 %"
 
 #: /data/items/berlin_sr 2 walther ma-2100 (smartlink).item:UIRep:description
 msgid "Rifle: The official sniper rifle of the CSA, effective at long range. Includes an integral Smartlink system. Pierces up to 1 Armor."
-msgstr "Fusil : le fusil de sniper officiel de la CSA, efficace à longue portée. Inclut un système Smartlink intégré. Perce jusqu'à 1 point d'Armure."
+msgstr "Fusil de précision officiel de la CSA, longue portée. Smartlink intégré. Perce jusqu'à 1 point d'Armure."
 
 #: /data/items/berlin_player_magecasual.item:UIRep:name
 msgid "Urban Mystic Outfit"
@@ -139765,7 +139765,7 @@ msgstr "Écho de la Matrice"
 
 #: /data/items/berlin_player_outfit_tech3deck.item:UIRep:description
 msgid "Keeps that pesky 'real' world at bay, while you get down to the good stuff. Grants +1 Intelligence, +1 Decking, and +1 ESP Control."
-msgstr "Tient à distance ce fichu monde « réel », le temps de passer aux choses sérieuses. Confère +1 en Intelligence, +1 en Decking et +1 en Contrôle d'ESP."
+msgstr "Tient le monde « réel » à distance, place aux choses sérieuses. +1 en Intelligence, +1 en Decking et +1 en Contrôle d'ESP."
 
 #: /data/items/berlin_mystic armor.item:UIRep:name
 msgid "Mystic Armor"
@@ -139879,7 +139879,7 @@ msgstr "Ceste"
 
 #: /data/items/berlin_fist 3 cestus.item:UIRep:description
 msgid "Unarmed: Causes heavy bleeding to target on impact, with DMG of your Strength + 3. May do AP DMG on critical hits."
-msgstr "Mains nues : cause des saignements importants à la cible à l'impact, avec des dégâts égaux à votre Force + 3. Peut infliger des dégâts PA sur les coups critiques."
+msgstr "Mains nues : saignements importants à l'impact. Dégâts : Force + 3. Peut infliger des dégâts PA sur les coups critiques."
 
 #: /data/items/berlin_esp explode 1.item:UIRep:description
 msgid "Explodes self. Does -75 IP DMG and on-going -25 IP DMG."
@@ -139934,7 +139934,7 @@ msgstr "Gilet pare-balles à plaques"
 
 #: /data/items/berlin_player_outfit_combat25melee.item:UIRep:description
 msgid "Protective Kevlar vest with armored plate inserts. Adds weight but keeps the arms free for combat. Grants +1 Close Combat and +5 HP."
-msgstr "Un gilet protecteur en Kevlar avec inserts de plaques blindées. Ajoute du poids mais garde les bras libres pour le combat. Confère +1 en Combat rapproché et +5 PV."
+msgstr "Gilet Kevlar à inserts de plaques blindées. Plus lourd, mais les bras restent libres. +1 en Combat rapproché et +5 PV."
 
 #: /data/items/berlin_player_adeptkunai.item:UIRep:name
 msgid "Kunai Ninja Suit"
@@ -139986,7 +139986,7 @@ msgstr "Poignard de poing"
 
 #: /data/items/berlin_fist 2 punching dagger.item:UIRep:description
 msgid "Unarmed: Causes moderate bleeding to target on impact, with DMG of your Strength + 2. May do AP DMG on critical hits."
-msgstr "Mains nues : cause des saignements modérés à la cible à l'impact, avec des dégâts égaux à votre Force + 2. Peut infliger des dégâts PA sur les coups critiques."
+msgstr "Mains nues : saignements modérés à l'impact. Dégâts : Force + 2. Peut infliger des dégâts PA sur les coups critiques."
 
 #: /data/items/berlin_ar 1 semopal vz88v.item:UIRep:description
 msgid "Rifle: A basic assault rifle that is surprisingly good."
@@ -140018,7 +140018,7 @@ msgstr "Poing de mana"
 
 #: /data/items/berlin_mana fist.item:UIRep:description
 msgid "A powerful magical 'punch' that pierces up to 4 Armor. Shares a cooldown with other Mana Fist spells."
-msgstr "Un « coup de poing » magique puissant qui perce jusqu'à 4 points d'Armure. Partage un temps de recharge avec les autres sorts de Poing de mana."
+msgstr "« Coup de poing » magique : perce jusqu'à 4 points d'Armure. Recharge partagée avec les autres Poing de mana."
 
 #: /data/items/berlin_magic resistance 3.item:UIRep:name
 msgid "Martial Defense II"
@@ -140084,7 +140084,7 @@ msgstr "Passif : l'adepte gagne un bonus de Couverture moyenne face aux sorts."
 
 #: /data/items/berlin_pi 2 remington roomsweeper.item:UIRep:description
 msgid "Pistol: A Remington favorite. Shotgun punch and spread in a heavy-pistol-sized package. Short range but wide spread."
-msgstr "Pistolet : un favori de Remington. Le punch et la dispersion d'un fusil à pompe dans un format pistolet lourd. Portée courte mais large dispersion."
+msgstr "Pistolet : le punch et la dispersion d'un fusil à pompe en format pistolet lourd. Portée courte, large dispersion."
 
 #: /data/items/berlin_synthetic cyberskull.item:UIRep:name
 msgid "Cyberskull (Synthetic)"
@@ -140140,7 +140140,7 @@ msgstr "Armure I"
 
 #: /data/items/berlin_spell armor 1.item:UIRep:description
 msgid "Target gains +2 Armor, up to the maximum Armor of 10. Lasts until combat ends. Shares a cooldown with other Armor spells."
-msgstr "La cible gagne +2 en Armure, dans la limite maximale de 10. Dure jusqu'à la fin du combat. Partage un temps de recharge avec les autres sorts d'Armure."
+msgstr "La cible gagne +2 en Armure (max. 10), jusqu'à la fin du combat. Recharge partagée avec les autres sorts d'Armure."
 
 #: /data/items/berlin_spell armor 1.item:UIRep:name 2.item:UIRep:name
 msgid "Protected: Armor +2"
@@ -140184,7 +140184,7 @@ msgstr "Armure III"
 
 #: /data/items/berlin_spell armor 3.item:UIRep:description
 msgid "Target gains +6 Armor, up to the maximum Armor of 10. Lasts until combat ends. Shares a cooldown with other Armor spells."
-msgstr "La cible gagne +6 en Armure, dans la limite maximale de 10. Dure jusqu'à la fin du combat. Partage un temps de recharge avec les autres sorts d'Armure."
+msgstr "La cible gagne +6 en Armure (max. 10), jusqu'à la fin du combat. Recharge partagée avec les autres sorts d'Armure."
 
 #: /data/items/berlin_spell armor 3.item:UIRep:name
 msgid "Protected: Armor +3"
@@ -140204,7 +140204,7 @@ msgstr "Armure II"
 
 #: /data/items/berlin_spell armor 2.item:UIRep:description
 msgid "Target gains +4 Armor, up to the maximum Armor of 10. Lasts until combat ends. Shares a cooldown with other Armor spells."
-msgstr "La cible gagne +4 en Armure, dans la limite maximale de 10. Dure jusqu'à la fin du combat. Partage un temps de recharge avec les autres sorts d'Armure."
+msgstr "La cible gagne +4 en Armure (max. 10), jusqu'à la fin du combat. Recharge partagée avec les autres sorts d'Armure."
 
 #: /data/items/berlin_datajack.item:UIRep:name
 msgid "Datajack"
@@ -140304,11 +140304,11 @@ msgstr "Robes de sorcier"
 
 #: /data/items/berlin_player_outfit_magic3spell.item:UIRep:description
 msgid "Enchanted to act as focus for the wearer's magical abilities. Grants +1 Willpower, +1 Charisma, and +1 Spellcasting."
-msgstr "Enchantées pour servir de focalisateur aux capacités magiques de celui qui les porte. Confèrent +1 en Volonté, +1 en Charisme et +1 en Sorcellerie."
+msgstr "Enchantées pour focaliser les capacités magiques du porteur. +1 en Volonté, +1 en Charisme et +1 en Sorcellerie."
 
 #: /data/items/berlin_player_outfit_tech2deck.item:UIRep:description
 msgid "Fuchi line favored by many deckers, with integrated connections for most common cyberdecks. Grants +1 Intelligence and +1 Decking."
-msgstr "La ligne Fuchi prisée par de nombreux deckers, avec des connecteurs intégrés pour la plupart des cyberdecks courants. Confère +1 en Intelligence et +1 en Decking."
+msgstr "Ligne Fuchi prisée des deckers, connecteurs intégrés pour les cyberdecks courants. +1 en Intelligence et +1 en Decking."
 
 #: /data/items/berlin_sh 2 mossberg cmdt (smartlink).item:UIRep:description
 msgid "Shotgun: The favorite shotgun of CorpSec worldwide, with an integral Smartlink system."
@@ -140436,7 +140436,7 @@ msgstr "Vêtements blindés SecureTech"
 
 #: /data/items/berlin_player_outfit_combat1tank.item:UIRep:description
 msgid "SecureTech's armored clothing line. Kevlar is woven into the fabric, providing protection from most small arms. Grants +5 HP."
-msgstr "La ligne de vêtements blindés de SecureTech. Le Kevlar est tissé dans l'étoffe, offrant une protection contre la plupart des armes de petit calibre. Confère +5 PV."
+msgstr "Vêtements blindés SecureTech. Kevlar tissé dans l'étoffe : protection contre la plupart des armes de petit calibre. +5 PV."
 
 # ─── PERSONNAGES / INSTANCES (ch_inst) — 3 entrées ───
 # Provenance (blocs d'opération d'origine) : BERLIN003 (3)
@@ -141387,10 +141387,10 @@ msgid "A low grade pistol carried mostly by guards. Includes Silencer."
 msgstr "Un pistolet de mauvaise qualité principalement utilisé par les gardes. Inclue un silencieux."
 
 msgid "A low-end all purpose shotgun."
-msgstr "Fusil de chasse polyvalent de bas de gamme."
+msgstr "Fusil à pompe polyvalent de bas de gamme."
 
 msgid "A makeshift, home-made shotgun."
-msgstr "Fusil de chasse improvisé, fait maison."
+msgstr "Fusil à pompe improvisé, fait maison."
 
 msgid "A medkit on wheels, it's a runner's best friend in the heat of a firefight."
 msgstr "Ce MédiKit sur roues est le meilleur ami du Runner dans le feu du combat"
@@ -141447,7 +141447,7 @@ msgid "A shot of water."
 msgstr "Un tir à base d'eau."
 
 msgid "A shotgun seemingly made for Shadowrunners."
-msgstr "Un fusil de chasse de toute évidence fait pour les Shadowrunners."
+msgstr "Un Fusil à pompe de toute évidence fait pour les Shadowrunners."
 
 msgid "A small sub-machine gun with big damage potential."
 msgstr "Une petite mitraillette qui peut faire de gros dégâts."
@@ -141471,7 +141471,7 @@ msgid "A strong body and mind command the powers of heaven. Not enough of one an
 msgstr "Pour commander les pouvoirs des cieux, il suffit d'avoir un corps et un esprit forts. Mais si vous n'avez pas les deux à la fois, vous êtes cuit."
 
 msgid "A top-line shotgun for those that like the big damage."
-msgstr "Un fusil de chasse haut de gamme pour ceux qui aiment faire de gros dégâts."
+msgstr "Un Fusil à pompe haut de gamme pour ceux qui aiment faire de gros dégâts."
 
 msgid "Act. Do not react. Bend like the willow. Block like water. Move with a purpose."
 msgstr "Agissez. Ne réagissez pas. Pliez comme le roseau. Résistez comme l'eau. Bougez dans un but précis."
@@ -142728,7 +142728,7 @@ msgid "The danger is not the strike. The strike is the end result. The will is w
 msgstr "Le danger ne vient pas des coups. Les coups ne sont que le résultat ultime. C'est bel et bien la volonté qui tue."
 
 msgid "The favorite shogun of CorpSec world-wide."
-msgstr "Le fusil de chasse préféré de la sécurité corporative dans le monde entier."
+msgstr "Le Fusil à pompe préféré de la sécurité corporative dans le monde entier."
 
 msgid "The first deck made for shadowrunners. Simple, street ready and nearly indestructable."
 msgstr "Le premier deck à avoir été conçu pour les shadowrunners. Simple, prêt à être utilisé dans la rue et quasiment indestructible."

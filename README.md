@@ -67,8 +67,10 @@ Ce travail est le fruit d'une collaboration entre un passionné de longue date e
 Bonnes runs dans les ombres.
 
 ## Changelog
+- **20/12/2026 — v159** : 15 dossiers de relecture (141 lignes) : « fusil de précision », « fusil à pompe », focus courts de l'écran de progression, Sorcellerie/Conjuration partout, porte « Les Ombres », ANTICRÉNELAGE, « crypté », descriptions de magasin raccourcies, échappements Unicode de l'interface décodés, canon des notifications (Bras g./d., Jambe g./d.), tutoiement de Blitz et contresens « rough country » corrigés ; DLL : correctifs de survol de la progression et des boutons (21 564 entrées).
 
-- **20/12/2026, v152-v153** : file d'attente traitée (174 ajouts, 29 corrections SR6/élision), PO+MO v153, 20 987 entrées.
+- **20/12/2026, v154-v158** : v154 correctifs de relecture ; v155 reorganisation typologique (aucune entree modifiee) ; v156 reponses Silke et coquilles (9 lignes) ; v157 fusion Seattle (551 cles) + ecrans de chargement du hub (7 cles), 21 557 entrees ; v158 popup de rechargement, descriptions des races, « Arroser et prier », bouton Continuer (21 564 entrees) et 2 correctifs DLL : boutons Confirmer/Annuler du rechargement, POST-TRAITEMENT et SANG ET VIOLENCE ACCRUS du PDA.
+- **20/12/2026, v152-v153** : file d'attente traitee (174 ajouts, 29 corrections SR6/elision), PO+MO v153, 20 987 entrees.
 - **19/12/2026, v133 à v151** : architecture v3 native sans BepInEx, pont DLL pour l'interface et le contenu, finales et épilogues traduits, relecture outillée, Berlin consolidé dans `DragonfallExtended.po` / `.mo` avec retrait de `berlin.po` / `.mo`, harmonisations SR6 et corrections d'affichage.
 - **18/12/2026 — v132** : sortie Blitz relue en jeu, 12 écrans de fin traduits, harmonisation hacker/contourner, hub complet (café, boutiques, portes), « Faire le ménage » couverte, correctifs de chargement.
 - **16/12/2026 — v131** : mission de confiance de Blitz (braquage : interacteurs, écran de fin, compteur HUD « Bits de contrôle ») ; harmonisation matrice au canon SR6 (CI Cerbère, CI Guetteur) ; relectures (vouvoiements Glory/Blitz, faux amis, marchand de talismans) ; écran de fin de Glory (3 variantes).

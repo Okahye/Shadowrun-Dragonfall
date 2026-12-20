@@ -379,7 +379,7 @@
   - _Justification_ : À ARBITRER : sujet de connaissance en dehors de l'étiquette. | Validé HawK-EyE. Sujet de connaissance -> 'Universitaire' ; l'étiquette reste 'Chercheur (Academic)'.
   - _Exemple_ : « {{CC}}Étiquette: Académique{{/CC}} Dr Vauclair, je pense que votre obsession des dragons a pris le dessus au point que vous n'êtes plus capable de mai »
 - **Astral Perception** → **perception astrale** (5 occurrences)
-  - _Justification_ : Libellé de test des blanches 'Perception Astrale' à harmoniser en minuscules dans le corps de texte ; SR6 FR : Perception astrale. Libellé combiné 'Sorcellerie/Conjuring' reste à harmoniser en phase 2.
+  - _Justification_ : Libellé de test des blanches 'Perception Astrale' à harmoniser en minuscules dans le corps de texte ; SR6 FR : Perception astrale. Libellé combiné harmonisé : 7 occurrences « Sorcellerie/Conjuration » dans le PO staging (dossier SORCELLERIE-CONJURATION-001, 20/12/2026).
   - _Exemple_ : « {{CC}}Spellcasting/Conjuring{{/CC}} {{GM}}Utiliser votre perception astrale pour lire l'aura d'Absinthe.{{/GM}} »
 - **Awakening** → **Éveil (l'Éveil)** (4 occurrences)
   - _Justification_ : Cohérent avec la règle Awakened -> Éveillés ; 'the Awakening' (2011) -> 'l'Éveil'.
@@ -1141,3 +1141,6 @@ Faux termes issus du découpage statistique (mots courants, fragments de phrase,
   bout. Le convo 52c5d802 audité intégralement : un seul tu résiduel
   viré (« Je vais vous croire sur parole, alors. »). Le personnage
   vouvoie déjà le héros, la symétrie est la règle.
+
+- **Shotgun → fusil à pompe** (20/12/2026) : ARBITRAGE FINAL HawK-EyE — « fusil à pompe » partout (labels, focus « Fusil à pompe I/II/III », descriptions, dialogues ; 37 occurrences harmonisées, l'ancienne variante « fusil de chasse » éradiquée : 0 restante). Arbitre aussi la revue type 15 (le canot HBS disait « Fusil de chasse »).
+- **Street (étiquette) → Gamin des Rues** (20/12/2026) : arbitré face au canot HBS « Rue » lors de la revue type 15 — on garde notre formulation.
