@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Dragonfall Extended\n"
 "POT-Creation-Date: 2026-11-30 00:30+0100\n"
-"PO-Revision-Date: 2026-12-19 09:43+0100\n"
+"PO-Revision-Date: 2026-12-20 13:30+0100\n"
 "Last-Translator: HawK-EyE\n"
 "Language-Team: fr\n"
 "Language: fr\n"
@@ -33594,7 +33594,7 @@ msgid ""
 "\n"
 "The last two discs in the bundle are stuck together, and when you try to pry them apart, the readable surface of the bottom disc peels away."
 msgstr ""
-"Le disque marqué \"LISEZ MOI\" semble presque récent. Les autres sont nettement plus anciens, et pas mal d'entre eux sont salement rayés.\n"
+"Le disque marqué \"LISEZ MOI\" semble assez récent. Les autres sont nettement plus anciens, et pas mal d'entre eux sont salement rayés.\n"
 "\n"
 "Les deux derniers disques du paquet sont collés ensemble et lorsque vous essayez de les séparer, la surface lisible en dessous du disque se décolle."
 
@@ -43657,7 +43657,7 @@ msgid ""
 "\n"
 "The last two discs in the bundle are stuck together, and when you try to pry them apart, the readable surface of the bottom disc peels away."
 msgstr ""
-"Le disque marqué \"LISEZ MOI\" semble presque récent. Les autres sont nettement plus anciens, et pas mal d'entre eux sont salement rayés.\n"
+"Le disque marqué \"LISEZ MOI\" semble assez récent. Les autres sont nettement plus anciens, et pas mal d'entre eux sont salement rayés.\n"
 "\n"
 "Les deux derniers disques du paquet sont collés ensemble et lorsque vous essayez de les séparer, la surface lisible en dessous du disque se décolle."
 
@@ -100217,7 +100217,7 @@ msgstr "Drone"
 
 #: /data/scenes/a1_hotel_s1.srt:CharacterInstance:char_name
 msgid "Steel Lynx Drone"
-msgstr "Drone Steel Lynx"
+msgstr "Drone de combat Steel Lynx"
 
 #: /data/scenes/a1_hotel_s1.srt:CharacterInstance:char_name
 msgid "Ork Civilian"
@@ -103935,6 +103935,14 @@ msgstr "Auto-réparation"
 #: /data/abilities/aimed shot (paininducer).ab:UIRep:description
 msgid "Single target. Increases accuracy by 10%."
 msgstr "Cible Unique. Augmente la précision de 10%.."
+#. TRADFR v3 20/12 : descriptions génériques de Tir visé (armes Seattle), clés absentes
+#. du PO, français officiel HBS Seattle (HawK-EyE).
+msgid "Single Target. One bullet. Increases accuracy by 15%."
+msgstr "Une seule cible. Une seule balle. Augmente la précision de 15 %."
+msgid "Single Target. One bullet. Increases accuracy by 20%."
+msgstr "Une seule cible. Une seule balle. Augmente la précision de 20 %."
+msgid "Single Target. One bullet. -10% to hit. Increases chance for critical DMG."
+msgstr "Une seule cible. Une seule balle. -10 % de chances de toucher la cible. Augmente les chances de dégât critique."
 
 #: /data/abilities/aimed shot (slapdash single).ab:UIRep:description
 msgid "Increases accuracy by 15%. Pierces up to 2 Armor."
@@ -133087,6 +133095,10 @@ msgid "Combat stim that increases Quickness +2 and AP +1 for 5 RNDS."
 msgstr "Stimulant de combat qui augmente la Rapidité de +2 et les PA de +1 pendant 5 tours."
 
 #. TRADFR-TABLE-MIGRATION v135
+#. TRADFR v3 20/12 : composite AbilityLabel "{0} HP TO CAST" (coût en PV pour relancer
+#. le sort avant la fin de la recharge), clé absente du PO (HawK-EyE, arbitrage HawK-EyE).
+msgid "{0} HP TO CAST"
+msgstr "{0} PV POUR RELANCER"
 msgid "-6 HP TO CAST"
 msgstr "-6 PV POUR LANCER"
 
@@ -133287,6 +133299,15 @@ msgid "Confirm All"
 msgstr " Confirmer"
 
 #. TRADFR-TABLE-MIGRATION v135
+#. TRADFR v3 20/12 : composites Gained at LV1-4, absents du PO (HawK-EyE).
+msgid "Gained at LV1"
+msgstr "Acquis au NV1"
+msgid "Gained at LV2"
+msgstr "Acquis au NV2"
+msgid "Gained at LV3"
+msgstr "Acquis au NV3"
+msgid "Gained at LV4"
+msgstr "Acquis au NV4"
 msgid "Gained at LV5"
 msgstr "Acquis au NV5"
 
@@ -135291,7 +135312,7 @@ msgstr "Parler"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Swap with another item (will be sent to stash):"
-msgstr "Échanger avec un autre objet (sera envoyé dans la réserve) :"
+msgstr "Échanger avec un autre objet (sera envoyé vers la réserve) :"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Item Added: "
@@ -135545,7 +135566,7 @@ msgstr "Actuellement équipé"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Send this item to your Stash."
-msgstr "Envoyer cet objet dans votre réserve."
+msgstr "Envoyer cet objet vers votre réserve."
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Leave this item alone."
@@ -136069,6 +136090,9 @@ msgstr "Rembobine ce fichier de sauvegarde vers un état antérieur. Choisissez 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Copy and Rewind"
 msgstr "Copier et rembobiner"
+#. TRADFR v3 20/12 : bouton de rembobinage « Rewind & Load », clé absente du PO (HawK-EyE).
+msgid "Rewind & Load"
+msgstr "Rembobiner et charger"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Copy"
@@ -136348,6 +136372,14 @@ msgstr "Déchiqueter l'armure : retire 3 points d'armure à la cible. Précision
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Spray and Pray: Hits adjacent targets, but accuracy is reduced"
 msgstr "Tir de suppression : touche les cibles adjacentes, mais la précision est réduite"
+#. TRADFR v3 20/12 : capacité d'arme Spray and Pray, nom harmonisé sur l'État déjà
+#.  canon (Tir de suppression), descriptions HBS Seattle (HawK-EyE, arbitrage HawK-EyE).
+msgid "Spray and Pray"
+msgstr "Tir de suppression"
+msgid "2 attacks with less chance for a critical. May hit adjacent characters. Uses 6 bullets."
+msgstr "2 attaques avec possibilités réduites de dégât critique. Susceptible de toucher des personnages adjacents. Utilise 6 balles."
+msgid "2 attacks with less chance for critical DMG. May hit adjacent characters. Uses 8 bullets."
+msgstr "2 attaques avec possibilités réduites de dégât critique. Susceptible de toucher des personnages adjacents. Utilise 8 balles."
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Spread Throw: Throw Blades in an arc to hit adjacent targets. Cooldown: 1"
@@ -141241,3 +141273,1685 @@ msgstr "Foudre 1"
 
 msgid "Lightning Bolt 3"
 msgstr "Foudre 3"
+
+
+# ═══ CHARGEMENTS DU HUB — dossier CHARGEMENT-HUB-ECRANS-001 (20/12, HawK-EyE) ═══
+
+msgid "Your team makes its way back to the nearest U-Bahn station. Twenty minutes later, you're on a return trip to the Kreuzbasar, leaving the filth of Drogenkippe far behind. But the image of Green Winters' twisted corpse continues to linger in your mind.\n\nYou lift one of the discs that you pulled from Winters' safe to the light. Reflections dance off of its surface.\n\nWith luck, you'll soon have the answers that you've been looking for.\n\n"
+msgstr "Votre équipe rejoint la station U-Bahn la plus proche. Vingt minutes plus tard, vous êtes en route pour le Kreuzbasar, laissant loin derrière vous la crasse de Drogenkippe. Mais l'image du cadavre tordu de Green Winters continue de hanter votre esprit.\n\nVous portez l'un des disques que vous avez subtilisés du coffre de Winters à la lumière. Des reflets dansent à sa surface.\n\nAvec un peu de chance, vous aurez bientôt les réponses que vous cherchez.\n\n"
+
+msgid "The U-Bahn trip back from the Adenauerplatz is a shaky one. Surprisingly, the train is packed - the only empty seats are at the very back of the car.\n\nA haggard-looking young mother marches down the aisle, dragging her three screaming children behind her. Two boys and a girl, each around six years old. As the woman nears you, her eyes fix on the frozen pouches of bio-engineered meat that you liberated from Sutterlin's executive freezer.\n\nShe opens her mouth to say something, but at that moment, the little girl jams a finger into her brother's nose. The boy howls, and the young mother's shoulders slump. Slowly, robotically, she turns back toward her destination and begins to trundle forward, dragging her squalling offspring forward with the solemnity of a funeral procession.\n\nEventually, the train hums to a stop. You debark gratefully, lugging a freezer's worth of bioware samples behind you.\n"
+msgstr "Le retour en U-Bahn depuis l'Adenauerplatz est cahoteux. Étonnamment, le train est bondé - les seules places libres sont tout au fond de la voiture.\n\nUne jeune mère épuisée débarque dans l'allée, traînant ses trois enfants hurlants derrière elle. Deux garçons et une fille, tous d'environ six ans. À votre approche, les yeux de la femme se posent sur les poches de viande bio-ingénierie congelée que vous avez libérées du congélateur privé de Sutterlin.\n\nElle ouvre la bouche pour dire quelque chose, mais à ce moment-là, la petite fille enfonce un doigt dans le nez de son frère. Le garçon hurle, et les épaules de la jeune mère s'affaissent. Lentement, robotiquement, elle se détourne et repart, traînant sa marmaille braillarde avec la solennité d'un cortège funèbre.\n\nFinalement, le train s'arrête en ronronnant. Vous descendez avec soulagement, traînant derrière vous un congélateur entier d'échantillons bioware.\n"
+
+msgid "The U-Bahn feels especially cramped on your ride back to the Kreuzbasar. In your mind’s eye, you can still see the carnage that you left behind at the AG Chemie building. Memories replay themselves over and over in your mind - fleeting visions of a hulking thing made of muscle and chrome.\n\nYou put them aside. Shelve them for later. The job is over; it’s time to collect your pay.\n"
+msgstr "Le U-Bahn semble particulièrement exigu pendant votre trajet de retour vers le Kreuzbasar. Dans votre esprit, vous revoyez encore le carnage que vous avez laissé derrière vous dans le bâtiment d'AG Chemie. Les souvenirs se rejouent encore et encore dans votre tête - visions fugaces d'une chose massive faite de muscles et de chrome.\n\nVous les mettez de côté. Les rangez pour plus tard. Le travail est terminé ; il est temps d'aller toucher votre paie.\n"
+
+msgid "The U-Bahn ride home is smooth and uneventful. The high-ups at OTK International must be scrambling to try and recover their losses. It’s only a matter of time before they make the call and Amsel’s compromised data is uploaded to Knight Errant’s commlinks.\n\nYou’re going to be rolling into Aztechnology with one hell of an advantage. Not bad for a night’s work...\n"
+msgstr "Le retour en U-Bahn se passe sans histoire. Les pontes d'OTK International doivent se démener pour limiter les dégâts. Ce n'est qu'une question de temps avant qu'ils passent l'appel et que les données compromises d'Amsel atterrissent sur les commlinks de Knight Errant.\n\nVous allez débarquer chez Aztechnology avec un sacré avantage. Pas mal pour une nuit de boulot...\n"
+
+msgid "Your trip back to the Kreuzbasar is an unsettling one. Every time you close your eyes, horrible visions flash through your mind. Bodies torn apart and by surgical machines. Mouths frozen open in neverending screams. Walls coated floor-to-ceiling in congealing blood. And through it all, the smiling face of Thorvald Enstad.\n\nYou blink. Banish the visions. They’re behind you now. You’re on your way home."
+msgstr "Votre retour au Kreuzbasar est troublant. Chaque fois que vous fermez les yeux, des visions horribles traversent votre esprit. Des corps déchiquetés par des machines chirurgicales. Des bouches figées dans des hurlements sans fin. Des murs recouverts de sang coagulant, du sol au plafond. Et par-dessus tout, le visage souriant de Thorvald Enstad.\n\nVous clignez des yeux. Chassez les visions. Elles sont derrière vous maintenant. Vous êtes en route vers la maison."
+
+msgid "Your return trip to the Kreuzbasar is a lonely one. \n\nYou spend the ride in quiet contemplation. The bugs that you were meant to plant in Aleshire's penthouse rattle in your pocket; a cheerful sound, and an intangible reminder of your decision to scrub the run.\n\nYour audition is over. The Lodge - whoever they are - are going to have to find themselves another shadowrunner.\n"
+msgstr "Votre retour au Kreuzbasar est bien solitaire. \n\nVous passez le trajet en contemplation silencieuse. Les mouchards que vous deviez planter dans le penthouse d'Aleshire s'entrechoquent dans votre poche ; un son presque réjouissant, et le rappel tenace de votre décision d'annuler le run.\n\nVotre audition est terminée. La Loge - qui qu'ils soient - devra se trouver un autre shadowrunner.\n"
+
+msgid "Your trip back to the Kreuzbasar is a restless one. Now that APEX has been dealt with, the window of opportunity that you’ve been waiting for has opened. The Harfeld Manor is vulnerable. \n\nThe video feed that the AI showed you circles over and over in your head. Vauclair, and Audran, and the strange woman in the containment device. The revelation that Vauclair runs the Harfeld estate. And his assertion that… *something*... was set to happen tonight.\n\nThe train glides to a stop. You push through the doors and onto the platform. There’s no time to waste.\n"
+msgstr "Votre retour au Kreuzbasar est agité. Maintenant qu'APEX a été neutralisé, la fenêtre d'opportunité que vous attendiez s'est ouverte. Le manoir d'Harfeld est vulnérable. \n\nLes images que l'IA vous a montrées tournent encore et encore dans votre tête. Vauclair, Audran, et la mystérieuse femme dans le caisson de confinement. La révélation que Vauclair dirige le domaine d'Harfeld. Et son assertion que… *quelque chose*... devait se produire ce soir.\n\nLe train s'immobilise en douceur. Vous forcez les portes et débouchez sur le quai. Pas une seconde à perdre.\n"
+
+
+# ═══ FUSION DONNÉES SEATTLE PARTAGÉES — dossier FUSION-SEATTLE-DONNEES-001 (20/12, HawK-EyE) ═══
+#. TRADFR v3 20/12 : fusion données Seattle partagées, 551 clés absentes du PO,
+#. français officiel HBS Seattle (seattle_mo.tsv) ; croisé demandé par HawK-EyE.
+
+msgid "A basic assault rifle that is surprisingly good."
+msgstr "Un fusil d'assaut rudimentaire étonnamment efficace."
+
+msgid "A breath of fire that does -8 HP DMG and does -4 HP DMG that last for 2 RNDS."
+msgstr "Un souffle de feu qui inflige des dégâts de -8 PV et de -4 PV pendant 2 tours."
+
+msgid "A calm approach and a swarm of drones should get the job done. For a price."
+msgstr "Une approche sereine et une nuée de drones devraient faire l'affaire. À un certain prix."
+
+msgid "A claw attack that does -10 HP of DMG and then -1 AP for 3 RNDS."
+msgstr "Attaque déchirante qui inflige un dégât de -10 PV puis -1 PA pendant 3 tours."
+
+msgid "A deck and confidence is all a good decker needs. And nuyen. Always need more of that."
+msgstr "Un bon Decker n'a besoin que d'un deck et de confiance en soi. Et de nuyens. Ça, on n'en a jamais assez."
+
+msgid "A decker doesn’t escape reality in the Matrix, a decker makes it. Quality is variable."
+msgstr "Un Decker n'échappe pas à la réalité dans la Matrice. C'est lui qui crée cette réalité. Sa qualité varie."
+
+msgid "A explosion of acid that also delivers ongoing -5 HP. Lasts 2 RNDS."
+msgstr "Une explosion d'acide qui entraîne une perte continue de -5 PV. Cet effet dure 2 tours."
+
+msgid "A fighter fights. A samurai does the job that needs doing and does it with honor."
+msgstr "Un combattant se contente de combattre. Un samouraï accomplit sa mission, et le fait avec honneur."
+
+msgid "A fist of Rock"
+msgstr "Un poing dur comme de la pierre"
+
+msgid "A good brawl is a lot like a mosh pit – only with less blood and death."
+msgstr "Une bonne bagarre, c'est comme un bon pogo, en moins gore."
+
+msgid "A good run needs novahot drones, wiz firepower, tactical smarts, and nuyen upfront."
+msgstr "Pour réussir une mission, on a besoin de drones novahot, d'armes puissantes et magiques, d'une stratégie à toute épreuve et d'un tas de nuyens."
+
+msgid "A heavy pistol created to perform perfectly under the most extreme situations."
+msgstr "Un pistolet lourd infaillible même dans les circonstances les plus extrêmes."
+
+msgid "A heavy pistol with silencer created to perform under the most extreme situations."
+msgstr "Un pistolet lourd avec silencieux, conçu pour être utilisé dans les circonstances les plus extrêmes."
+
+msgid "A heavy war sword that can cut a metahuman in half."
+msgstr "Glaive très lourd capable de couper un métahumain en deux."
+
+msgid "A hunk of metal that can be used to crush skulls. May do AP DMG on a critical hit."
+msgstr "Ce bout de métal peut être utilisé pour pulvériser des crânes. Peut provoquer des dégâts PA en cas de coup critique."
+
+msgid "A low grade pistol carried mostly by guards. Includes Silencer."
+msgstr "Un pistolet de mauvaise qualité principalement utilisé par les gardes. Inclue un silencieux."
+
+msgid "A low-end all purpose shotgun."
+msgstr "Fusil de chasse polyvalent de bas de gamme."
+
+msgid "A makeshift, home-made shotgun."
+msgstr "Fusil de chasse improvisé, fait maison."
+
+msgid "A medkit on wheels, it's a runner's best friend in the heat of a firefight."
+msgstr "Ce MédiKit sur roues est le meilleur ami du Runner dans le feu du combat"
+
+msgid "A MilSpec SMG that's easily found in streets."
+msgstr "Une mitraillette aux normes militaires, facile à trouver dans la rue."
+
+msgid "A MilSpec SMG that's easily found in streets. Includes silencer."
+msgstr "Une mitraillette aux normes militaires, facile à trouver dans la rue. Inclue un silencieux."
+
+msgid "A modern revolver that gives increased damage but less combat options."
+msgstr "Un revolver moderne, qui fait beauoup de dégâts mais offre moins d'options de combat."
+
+msgid "A mouth of teeth that rips your flesh and does a minimum of 11 HP and 1 AP damage."
+msgstr "Une bouche pleine de dents qui vous arrache la chair, provoquant des dégâts d'au moins 11 PV et 1 PA."
+
+msgid "A mouth of teeth that rips your flesh and does a minimum of 15 HP and 1 AP damage."
+msgstr "Une bouche pleine de dents qui vous arrache la chair, provoquant des dégâts d'au moins 15 PV et 1 PA."
+
+msgid "A mouth of teeth that rips your flesh and does a minumum of 7 HP damage."
+msgstr "Une bouche pleine de dents qui vous arrache la chair, provoquant des dégâts d'au moins 7 PV."
+
+msgid "A mouth of teeth that rips your flesh and does a minumum of 8 HP damage."
+msgstr "Une bouche pleine de dents qui vous arrache la chair, provoquant des dégâts d'au moins 8 PV."
+
+msgid "A powerful attack program directed at one target."
+msgstr "Programme offensif puissant visant une seule cible."
+
+msgid "A powerful club attack"
+msgstr "Une arme de corps-à-corps puissante et redoutée"
+
+msgid "A powerful heavy pistol."
+msgstr "Pistolet lourd ultrapuissant."
+
+msgid "A powerful heavy pistol. Includes silencer."
+msgstr "Pistolet lourd ultrapuissant. Inclue un silencieux."
+
+msgid "A powerful magical 'punch' that ignores armor."
+msgstr "Coup de poing magique qui ignore l'armure."
+
+msgid "A powerful spit of bug venom that does base 20 HP and also reduces the Body of a target by 2 for 3 rounds."
+msgstr "Un puissant jet de venin qui inflige des dégâts de base de 20 PV et qui en plus réduit la Constitution de 2 pendant 3 tours."
+
+msgid "A punch from the fist of a ghoul that does base damage."
+msgstr "Coup de poing de goule provoquant des dégâts basiques."
+
+msgid "A requirement for Riggers and Deckers and those that want to use a smartlink weapon."
+msgstr "Tous les Riggers et les Deckers en ont besoin. Il est aussi très prisé de ceux qui veulent utiliser une arme de type Smartlink."
+
+msgid "A shaman who doesn’t love conjuring isn't worth the spirits she can summon."
+msgstr "Une chaman qui n'aime pas la matérialisation n'est pas digne des esprits qu'elle peut invoquer."
+
+msgid "A shot of water."
+msgstr "Un tir à base d'eau."
+
+msgid "A shotgun seemingly made for Shadowrunners."
+msgstr "Un fusil de chasse de toute évidence fait pour les Shadowrunners."
+
+msgid "A small sub-machine gun with big damage potential."
+msgstr "Une petite mitraillette qui peut faire de gros dégâts."
+
+msgid "A small sub-machine gun with big damage potential. Includes silencer."
+msgstr "Une petite mitraillette qui peut faire de gros dégâts. Inclue un silencieux."
+
+msgid "A specialist's assault rifle used by corpsec units world wide."
+msgstr "Fusil d'assaut réservé aux spécialistes. Utilisé par les unités de sécurité corporative dans le monde entier."
+
+msgid "A specialist's assault rifle used by corpsec units. Slightly more accurate than its competitors."
+msgstr "Fusil d'assaut réservé aux spécialistes, utilisé par les unités de sécurité corporative. Légèrement plus précis que ses concurrents."
+
+msgid "A standard issue rifle."
+msgstr "Il s'agit d'un fusil de série."
+
+msgid "A stolen ID card"
+msgstr "Carte d'identification volée"
+
+msgid "A strong body and mind command the powers of heaven. Not enough of one and you burn."
+msgstr "Pour commander les pouvoirs des cieux, il suffit d'avoir un corps et un esprit forts. Mais si vous n'avez pas les deux à la fois, vous êtes cuit."
+
+msgid "A top-line shotgun for those that like the big damage."
+msgstr "Un fusil de chasse haut de gamme pour ceux qui aiment faire de gros dégâts."
+
+msgid "Act. Do not react. Bend like the willow. Block like water. Move with a purpose."
+msgstr "Agissez. Ne réagissez pas. Pliez comme le roseau. Résistez comme l'eau. Bougez dans un but précis."
+
+msgid "Activate counterstrike."
+msgstr "Activer contre-attaque."
+
+msgid "Activate Mystic Armor"
+msgstr "Activer Armure mystique"
+
+msgid "Activate Pain Resistance"
+msgstr "Activer la Résistance à la douleur"
+
+msgid "Activate Stride"
+msgstr "Enjambée"
+
+msgid "Activate Wired Reflexes"
+msgstr "Réflexes câblés"
+
+msgid "Adding mana cover"
+msgstr "Ajout de couverture mana"
+
+msgid "Adds Armor"
+msgstr "Confère de l'Armure"
+
+msgid "Adept ninja outfit that grants the wearer Dodge +1"
+msgstr "Tenue ninja des adeptes qui confère à celui qui la porte +1 en Esquive"
+
+msgid "Adept ninja outfit."
+msgstr "Tenue d'adepte ninja."
+
+msgid "Aimed Burst"
+msgstr "Rafale ciblée"
+
+msgid "Air Barrier 3"
+msgstr "Barrière d'air 3"
+
+msgid "AJ"
+msgstr "AJ"
+
+msgid "Alexander Falk"
+msgstr "Alexander Falk"
+
+msgid "Alexey"
+msgstr "Alexey"
+
+msgid "All it takes is a rigger with the right equipment and lots of Johnson’s cred."
+msgstr "Tout ce qu'il faut, c'est un Rigger muni du bon équipement et d'une forte crédibilité."
+
+msgid "Alpha level cyberlegs made by Universal Omnitech. Adds +8 HP, + 1 Quickness, & + 1 Dodge"
+msgstr "Jambes cybernétiques de niveau Alpha, conçues par Universal Omnitech. Confère +8 PV, + 1 en Rapidité & + 1 en Esquive"
+
+msgid "An area-effect matrix attack that deals -100 IP DMG to IC and deckers."
+msgstr "Cette attaque matricielle de zone inflige des dégâts de -100 PI aux CI et aux Deckers."
+
+msgid "An area-effect matrix attack that deals -50 IP DMG to IC and deckers, and roots them in place for 1 RND."
+msgstr "Attaque matricielle de zone qui inflige un dégât de -50 PI aux CI et aux Deckers, et les cloue sur place pendant 1 tour."
+
+msgid "An area-effect matrix attack that deals -50 IP DMG to IC and deckers."
+msgstr "Cette attaque matricielle de zone inflige des dégâts de -50 PI aux CI et aux Deckers."
+
+msgid "An area-effect matrix attack that deals -75 IP DMG to IC and deckers, and roots them in place for 1 RND."
+msgstr "Attaque matricielle de zone qui inflige des dégâts de -75 PI aux CI et aux Deckers, et qui les cloue sur place pendant 1 tour."
+
+msgid "An area-effect matrix attack that deals damage to IC and deckers, and roots them in place for 1 round."
+msgstr "Attaque matricielle de zone qui inflige des dégâts aux CI et aux Deckers, et les cloue sur place pendant 1 tour."
+
+msgid "An area-effect matrix attack that deals damage to IC and deckers."
+msgstr "Cette attaque matricielle de zone inflige des dégâts aux CI et aux Deckers."
+
+msgid "An arrow of fire that does 7-11 HP of damage."
+msgstr "Flèche enflammée provoquant des dégâts PV de 7-11"
+
+msgid "An assault shotgun that has a burst fire option."
+msgstr "Fusil d'assaut doté d'une option tir en rafales."
+
+msgid "An easy favorite of Runners, combines high stopping power with ammo capacity."
+msgstr "Arme préférée des Runners, le colt est très dissuasif et peut embarquer beaucoup de munitions."
+
+msgid "An effecive shock grenade. It does -2 AP to everyone caught in its blast."
+msgstr "Une grenade de choc très efficace. Elle inflige -2 PA à quiconque se fait prendre dans l'explosion."
+
+msgid "An effecive shock grenade. It does -2 AP to everyone hit by its blast."
+msgstr "Une grenade de choc très efficace. Elle inflige -2 PA à quiconque est touché par la déflagration."
+
+msgid "An old school revolver that gives increased damage but less combat options."
+msgstr "Un revolver à l'ancienne, qui fait beaucoup de dégâts mais offre moins d'options de combat."
+
+msgid "An unarmed melee attack that adds +1 to DMG."
+msgstr "Attaque rapprochée à mains nues qui ajoute +1 aux dégâts."
+
+msgid "An unarmed melee attack that can hit adjacent targets."
+msgstr "Attaque rapprochée à mains nues, susceptible de toucher les cibles adjacentes."
+
+msgid "An unarmed melee attack that does more AP damage than HP damage."
+msgstr "Une attaque corps-à-corps à mains nues, qui inflige plus de dégâts de PA que de PV."
+
+msgid "Andre Guillermo Aguirre's Outfit"
+msgstr "Tenue d'Andre Guillermo Aguirre"
+
+msgid "Arcane powers aren’t toys but they are fun to play with. Like a cat with a mouse."
+msgstr "Les pouvoirs d'arcanes ne sont pas des jouets mais donnent de quoi s'amuser. Comme un chat avec une souris."
+
+msgid "Ares High Explosive Grenade"
+msgstr "Grenade hautement explosive d'Ares"
+
+msgid "Ares made stealth suit that grants Dodge +1, Movement +1"
+msgstr "Costume furtif d'Ares qui confère +1 en Esquive et +1 en Mouvement"
+
+msgid "Ares made stealth suit."
+msgstr "Costume furtif conçu par Ares."
+
+msgid "Ares Predator (Silencer)"
+msgstr "Ares Predator (Silencieux)"
+
+msgid "Ares top of the line assault rifle."
+msgstr "Le meilleur fusil d'assaut d'Ares."
+
+msgid "Ares' basic dermal armor plating implants. Adds +2 Armor"
+msgstr "Il s'agit de l'armure dermique de base d'Ares, à base d'implants. Ajoute +2 en Armure"
+
+msgid "Ares' top of the line concussion grenade does -3 AP to everyone in the blast area."
+msgstr "La grenade à concussion d'Ares, unique en son genre, inflige -3 PA à quiconque se trouve dans la zone de déflagration."
+
+msgid "Ares' top of the line concussion grenade. It does -3 AP to everyone hit by its blast."
+msgstr "La meilleure grenade à concussion d'Ares. Elle inflige -3 PA à quiconque est touché par la déflagration."
+
+msgid "Ares' unique hi-tech dermal armor plating implants. Adds +2 Armor & +1 Body."
+msgstr "Armure dermique unique haute technoogie d'Ares, à base d'implants. Confère +2 en Armure & +1 en Constitution."
+
+msgid "Art"
+msgstr "Art"
+
+msgid "Aruba"
+msgstr "Aruba"
+
+msgid "Ashton Woods's Outfit"
+msgstr "Tenue d'Ashton Woods"
+
+msgid "Assault Rifle"
+msgstr "Fusil d'assaut"
+
+msgid "Aztechnology made clothing for street mages."
+msgstr "Vêtements confectionnés par Aztechnology pour les mages de rue."
+
+msgid "Aztechnology made clothing for street mages. Grants Willpower +1, Spellcasting +1"
+msgstr "Vêtements confectionnés par Aztechnology pour les mages de rue. Confère +1 en Volonté, +1 en Sorts"
+
+msgid "Ball Lightning Attack"
+msgstr "Attaque Globe de foudre"
+
+msgid "Ball of drone."
+msgstr "Sphère de drone."
+
+msgid "Basic clothing for a Shadowrunner."
+msgstr "Tenue de base des Shadowrunners."
+
+msgid "Basic clothing for the shadowrunning Adept."
+msgstr "Tenue de base des adeptes shadowrunners."
+
+msgid "Basic clothing for the shadowrunning Decker."
+msgstr "Tenue de base des Deckers shadowrunners."
+
+msgid "Basic clothing for the shadowrunning Mage."
+msgstr "Tenue de base des mages shadowrunners."
+
+msgid "Basic clothing for the shadowrunning Rigger."
+msgstr "Tenue de base des Riggers shadowrunners."
+
+msgid "Basic clothing for the shadowrunning Shaman."
+msgstr "Tenue de base des chamans shadowrunners."
+
+msgid "Basic clothing for the shadowrunning Street Samurai."
+msgstr "Tenue de base des samouraïs de rue shadowrunners."
+
+msgid "Basic hack attack, does 25 IP damage."
+msgstr "Piratage de base entraînant des dégâts de 25 PI."
+
+msgid "Basic hack attack, does 50 IP damage."
+msgstr "Piratage de base, entraînant des dégâts de 50 PI."
+
+msgid "Basic hack attack, does 75 IP damage."
+msgstr "Piratage de base qui inflige 75 PI de dégât."
+
+msgid "Basic yet powerful metal machine replacement for your leg. Adds +8 HP & + 1 Quickness"
+msgstr "Une pièce robotisée en métal en remplacement de votre jambe. Élémentaire mais puissante. Confère +8 PV & +1 en Rapidité"
+
+msgid "Basically, a sharp piece of metal with a handle. May do AP DMG on a critical hit."
+msgstr "Un simple bout de métal aiguisé avec un manche. Peut provoquer des dégâts PA en cas de coup critique."
+
+msgid "Bear Totem"
+msgstr "Totem de l'Ours"
+
+msgid "Beretta Model 70 (Silencer)"
+msgstr "Beretta Model 70 (Silencieux)"
+
+msgid "Best gearhead this side of the UCAS. Doesn’t just sit in the rig, flying drones. So ka?"
+msgstr "Le plus grand fou du volant de ce côté des UCAS. Il ne se contente pas de faire voler ses drones les bras croisés. Capiche ?"
+
+msgid "Better than just a pipe its a tool as well."
+msgstr "Plus qu'une simple barre. C'est aussi un outil."
+
+msgid "Blaster 1 (Matrix)"
+msgstr "Boutefeu 1 (Matrice)"
+
+msgid "Blunt Slash"
+msgstr "Balafre"
+
+msgid "Bodyguard? Hired muscle? Street soldier? Done it and lived to spend the nuyen."
+msgstr "Garde du corps ? Homme de main ? Soldat des rues ? J'ai fait tout ça et j'ai survécu pour le dire. Et pour dépenser mes nuyens."
+
+msgid "Broom"
+msgstr "Balai"
+
+msgid "Browning Max-Power (Silencer)"
+msgstr "Browning Max-Power (Silencieux)"
+
+msgid "Bryan Lite Lightner's Outfit"
+msgstr "Tenue électrique de Bryan"
+
+msgid "Burned Out Mage"
+msgstr "Mage cramé"
+
+msgid "cast damageless bomb"
+msgstr "Lance une bombe inoffensive"
+
+msgid "Cat Totem"
+msgstr "Totem du Chat"
+
+msgid "Cat: Dodge +1"
+msgstr "Chat : Esquive +1"
+
+msgid "Cause AP damage to targets."
+msgstr "Provoque des dégâts PA chez les cibles."
+
+msgid "Cavalier's mid-line frag grenade."
+msgstr "Grenade à fragmentation Cavalier de gamme moyenne."
+
+msgid "Ceska Black Scorpion (Silencer)"
+msgstr "Ceska Black Scorpion (Silencieux)"
+
+msgid "Charge Lvl 1"
+msgstr "Charge Niv. 1"
+
+msgid "Charge Lvl 2"
+msgstr "Charge Niv. 2"
+
+msgid "Charges IC up to Level 1"
+msgstr "Charge la CI jusqu'au niveau 1"
+
+msgid "Charges IC up to Level 2"
+msgstr "Charge la CI jusqu'au niveau 2"
+
+msgid "CHARGING... 100%"
+msgstr "CHARGEMENT EN COURS... 100 %"
+
+msgid "CHARGING... 50%"
+msgstr "CHARGEMENT EN COURS... 50 %"
+
+msgid "Chi Focus"
+msgstr "Concentration Chi"
+
+msgid "Chi Onslaught"
+msgstr "Massacre Chi"
+
+msgid "Class A Drone Mortar"
+msgstr "Mortier Drone de catégorie A"
+
+msgid "Class B Drone Mortar"
+msgstr "Mortier Drone de catégorie B"
+
+msgid "Class C Drone Mortar"
+msgstr "Tourelle Mortier de catégorie C"
+
+msgid "Class C Drone Turret"
+msgstr "Tourelle Drone de catégorie C"
+
+msgid "Class S Drone Mortar"
+msgstr "Mortier Drone de catégorie S"
+
+msgid "Class S Drone Turret"
+msgstr "Tourelle Drone de catégorie S"
+
+msgid "Cleave"
+msgstr "Fendeur"
+
+msgid "Clothes directly imported from the Salish-Shidhe Council."
+msgstr "Vêtements tout droit venus du Conseil du Salish-Shidhe."
+
+msgid "Clothes directly imported from the Salish-Shidhe Council. Grants Charisma +1"
+msgstr "Vêtements tout droit venus du Conseil du Salish-Shidhe. Confère +1 en Charisme"
+
+msgid "Clothing for that traditional mage look."
+msgstr "L'habit indissociable des mages."
+
+msgid "Clothing for that traditional mage look. Grants Willpower +1"
+msgstr "L'habit indissociable des mages. Confère +1 en Volonté"
+
+msgid "Colt Cobra TZ-110 (Silencer)"
+msgstr "Colt Cobra TZ-110 (Silencieux)"
+
+msgid "Colt Manhunter (Silencer)"
+msgstr "Colt Manhunter (Silencieux)"
+
+msgid "Combat Adept"
+msgstr "Adepte Combattant"
+
+msgid "Combat Rigger"
+msgstr "Rigger de Combat"
+
+msgid "Combat stim that increases Body +2, Strength +1 and Willpower +1 for 5 RNDS."
+msgstr "Stimulation pour le combat qui confère +2 en Constitution, +1 en Force et +1 en Volonté pendant 5 tours."
+
+msgid "Combat stim that increases Quickness +1 and AP +1 for 5 RNDS."
+msgstr "Stimulant de combat qui augmente la Rapidité de +1 et les PA de +1 pendant 5 tours."
+
+msgid "CombatStim"
+msgstr "Stimulant de combat"
+
+msgid "Combines the best parts from the best armor."
+msgstr "Offre les meilleures pièces de la meilleure armure qui soit."
+
+msgid "Combines the best parts from the best armor. Grants: Dodge +1, Move +2"
+msgstr "Offre les meilleures pièces de la meilleure armure qui soit. Confère : +1 en Esquive, +2 en Mouvement"
+
+msgid "Comfortable and pockets for all your tools."
+msgstr "Confortable et plein de poches où glisser vos outils."
+
+msgid "Comfortable and pockets for all your tools. Grants Intelligence +1, Drone Combat +1"
+msgstr "Confortable et plein de poches où glisser vos outils. Confère +1 en Intelligence, +1 en Combat de Drone"
+
+msgid "Conjure"
+msgstr "Matérialisation"
+
+msgid "Conjure a mystic barrier."
+msgstr "Fait apparaître une barrière mystique."
+
+msgid "Conjures 5 squares of firewall that cause -50 IP when moving through it."
+msgstr "Fait apparaître un mur de feu sur 5 cases qui inflige -50 PI à quiconque le franchit."
+
+msgid "Cool sword. May do AP DMG on a critical hit."
+msgstr "Belle épée. Peut provoquer des dégâts PA en cas de coup critique."
+
+msgid "Corporate Decker"
+msgstr "Decker corporatiste"
+
+msgid "Corporate Salaryman"
+msgstr "Salarié de corporation"
+
+msgid "Coyote grants all friends within a range of 3 with Quickness +1. Lasts 3 RNDS."
+msgstr "Le coyote confère +1 en Rapidité à tous ses alliés se trouvant dans un rayon de 3 cases. Cet effet dure 3 tours"
+
+msgid "Coyote Totem"
+msgstr "Totem du Coyote"
+
+msgid "Coyote: Quickness +1"
+msgstr "Coyote : Rapidité +1"
+
+msgid "Crafted to perfection by the artisans at HBS Interantional Style Shop. Grants +5 HP"
+msgstr "Confectionnée à la perfection par les artisans de HBS International. Confère +5 PV"
+
+msgid "Creates 4 squares of firewall that cause -25 IP when moving through it."
+msgstr "Dresse un mur de feu sur 4 cases qui inflige -25 PI à quiconque le franchit."
+
+msgid "Creates 5 squares of firewall that cause -25 IP when moving through it."
+msgstr "Dresse un mur de feu sur 5 cases qui inflige -25 PI à quiconque le franchit."
+
+msgid "Creates smoke that reduces to hit by 15%. Lasts for 3 RNDS."
+msgstr "Crée un écran de fumée qui réduit de 15 % les chances de toucher. Cet effet dure 3 tours."
+
+msgid "Crowbar"
+msgstr "Pied-de-biche"
+
+msgid "Cult Follower"
+msgstr "Disciple"
+
+msgid "Cyber Combat"
+msgstr "Combat cybernétique"
+
+msgid "Damage increased DMG by 4 HP."
+msgstr "Dégâts augmentés de 4 PV."
+
+msgid "Dark robes are fashionable in July."
+msgstr "Les robes noires sont à la mode en juillet."
+
+msgid "Dash Young's Outfit"
+msgstr "Tenue de Dash Young"
+
+msgid "David Fry II"
+msgstr "David Fry II"
+
+msgid "Decreases the target's Armor by 1. Lasts 2 rounds."
+msgstr "Réduit l'Armure de la cible de 1. Dure 2 tours."
+
+msgid "Decreases the target's Armor by 2. Lasts 4 rounds."
+msgstr "Réduit l'Armure de la cible de 2 points. Dure 4 tours."
+
+msgid "Decreases the target's Armor by 3. Lasts 4 rounds."
+msgstr "Réduit l'Armure de la cible de 3. Dure 4 tours."
+
+msgid "Direct erosion attack"
+msgstr "Attaque directe d'érosion"
+
+msgid "Direct, magical pain is the best way to stop the old 'Geek the Mage' strategy."
+msgstr "La douleur magique et directe est le meilleur moyen de contrecarrer la fameuse stratégie \"Geek the Mage\"."
+
+msgid "Disarms the enemy on a critical hit."
+msgstr "Désarme l'ennemi en cas de coup critique."
+
+msgid "Doberman Drone"
+msgstr "Drone Doberman"
+
+msgid "Doc Wagon Basic Trauma Kit"
+msgstr "Kit Trauma de base DocWagon"
+
+msgid "Doc Wagon Beacon"
+msgstr "Balise DocWagon"
+
+msgid "Doc Wagon Gold Trauma Kit"
+msgstr "Kit Trauma gold DocWagon"
+
+msgid "Doc Wagon Platinum Trauma Kit"
+msgstr "Kit Trauma platine DocWagon"
+
+msgid "Does -1 AP but reduces HP DMG by 6. Can hit adjacent targets at ranges of 6 or greater. Reduced accuracy."
+msgstr "Inflige -1 PA mais réduit les dégâts PV de 6 points. Peut toucher les cibles adjacentes dans un rayon de 6 cases ou plus. Précision réduite."
+
+msgid "Does -1 AP to single target."
+msgstr "Inflige -1 PA à une cible unique."
+
+msgid "Does -2 AP to single target."
+msgstr "Inflige -2 PA à une cible unique."
+
+msgid "Does an additional -1 AP. Ignores the weapon's HP damage. -10% to hit."
+msgstr "Inflige -1 PA supplémentaire. Ignore les dégâts PV de l'arme. -10 % de chances de toucher la cible."
+
+msgid "Does an additional -2 AP. Ignores the weapon's HP damage. -10% to hit."
+msgstr "Inflige -2 PA supplémentaires. Ignore les dégâts PV de l'arme. -10 % de chances de toucher."
+
+msgid "Doesn’t matter what you need – as long as it’s interesting. Interesting makes the run."
+msgstr "Peu importe ce que vous voulez, tant que c'est intéressant. C'est l'intérêt qui fait avancer la mission."
+
+msgid "Don’t coddle spirits. Summon them, bind them, command them. That’s the job."
+msgstr "Il ne faut pas choyer les esprits. Il faut les invoquer, les contraindre et les commander. C'est comme ça que ça marche."
+
+msgid "Don’t think a troll can be a wiz combat mage? Think again. Think hard. Think fast."
+msgstr "Vous ne pensez pas qu'un troll puisse être un bon mage de combat ? Réfléchissez. Réfléchissez bien. Et vite."
+
+msgid "Dr. Sara Castle"
+msgstr "Dr Sara Castle"
+
+msgid "Dragon Sword"
+msgstr "Épée de dragon"
+
+msgid "Dressed one step above a street ganger."
+msgstr "Il s'habille un niveau au-dessus du Ganger de rue."
+
+msgid "Dressed one step above a street ganger. Grants HP +3"
+msgstr "Il s'habille un niveau au-dessus du ganger de rue. Confère +3 PV"
+
+msgid "DroneControl Ball"
+msgstr "Sphère de Contrôle de drone"
+
+msgid "Drones are more than just machines. They’re family. So you gotta treat 'em like you care"
+msgstr "Les drones sont plus que de simple machines. Ils font partie de la famille. Alors traitez-les comme il se doit"
+
+msgid "Drones for all occasions and a rigger to match. No job too small. No paycheck's too big."
+msgstr "Un drone pour chaque occasion et le Rigger qui va avec. Peu importe l'envergure du travail. Tant qu'on est payé en conséquence."
+
+msgid "Drugs and bytes, nodes and IC. The lifeblood of a decker. Or some drek like that."
+msgstr "Des médocs et des octets, des nœuds informatiques et des CI. Voilà la raison de vivre d'un decker. Ou ce genre de conneries."
+
+msgid "Eagle Totem"
+msgstr "Totem de l'Aigle"
+
+msgid "Eagle: Accuracy +15%"
+msgstr "Aigle : Précision +10 %"
+
+msgid "Elves are known for their social charm not combat. This elf is the exception."
+msgstr "Les elfes sont réputés pour leur charme, pas pour leur combativité. Celui-ci est l'exception qui confirme la règle."
+
+msgid "Eric Mersmann"
+msgstr "Eric Mersmann"
+
+msgid "Erodes integrity points of IC,. Does -45 IP, with ongoing -25 IP for 2 RNDS."
+msgstr "Réduit les points d'intégrité de la CI. Inflige -45 PI et -25 PI pendant 2 tours."
+
+msgid "Erodes integrity points of IC. Does -60 IP, with ongoing -25 IP for 2 RNDS."
+msgstr "Réduit les points d'intégrité de la CI. Inflige -60 PI et -25 PI pendant 2 tours."
+
+msgid "Erodes integrity points of IC. Does -80 IP, with ongoing -25 IP for 2 RNDS."
+msgstr "Réduit les points d'intégrité de CI. Inflige -80 PI et -25 PI pendant 2 tours."
+
+msgid "Erosion 1 (Matrix)"
+msgstr "Érosion 1 (Matrice)"
+
+msgid "ESP Matrix Attack"
+msgstr "Attaque matricielle ESP"
+
+msgid "Fast. Good. Deadly. Choose one. Pay for the second. Beg for the third."
+msgstr "Rapide. Efficace. Mortel. Choisissez un des trois. Payez pour avoir le deuxième. Mendiez le troisième."
+
+msgid "Fichetti Security 500 (Silencer)"
+msgstr "Fichetti Security 500 (Silencieux)"
+
+msgid "Fichetti's basic non-lethal grenade. It does -1 AP to everyone hit by it's blast."
+msgstr "La grenade de base de Fichetti, non mortelle. Elle inflige -1 PA à quiconque est touché par la déflagration."
+
+msgid "Fichetti's basic non-lethal grenade. It does -1 AP to everyone hit by its blast."
+msgstr "La grenade de base de Fichetti, non mortelle. Elle inflige -1 PA à quiconque est touché par la déflagration."
+
+msgid "Fighting is a way of life. Close range. Short range. Long range. All of it counts."
+msgstr "Combattre, c'est une raison de vivre. À bout portant. À proximité. À distance. Tout compte."
+
+msgid "Fiona's Outfit"
+msgstr "Tenue de Fiona"
+
+msgid "Fire Arrow 1"
+msgstr "Flèche enflammée 1"
+
+msgid "Fire Arrow 2"
+msgstr "Flèche enflammée 2"
+
+msgid "Fire Arrow 3"
+msgstr "Flèche enflammée 3"
+
+msgid "Fire Barrier 3"
+msgstr "Barrière de feu 3"
+
+msgid "Fire controlled by the spirit and directed at one target also does -10 HP. Lasts 4 RNDS."
+msgstr "Feu contrôlé par l'esprit et visant une cible unique, infligeant -10 PV. Cet effet dure 4 tours."
+
+msgid "Fire: -4 HP"
+msgstr "Feu : -4 PV"
+
+msgid "Fire: -6 HP"
+msgstr "Feu : -6 PV"
+
+msgid "Fire: HP -6 per RND"
+msgstr "Feu : -6 PV par tour"
+
+msgid "Fires a mortar shell."
+msgstr "Tire un projectile de mortier."
+
+msgid "Flesh Rip"
+msgstr "Déchirure de chair"
+
+msgid "Fly it, drive it, steal it, kill it, use it. He’s got what you need for any 'run."
+msgstr "Volez-le, pilotez-le sur terre et dans les airs, tuez-le, utilisez-le... N'hésitez pas à vous en servir en toutes circonstances."
+
+msgid "For offense, hurt them where they’re vulnerable. For defense, get out of the way."
+msgstr "Pour l'attaque, frappez là où ils sont vulnérables. Pour la défense, prenez vos jambes à votre cou."
+
+msgid "For that professional rigger look."
+msgstr "Pour avoir l'air d'un Rigger professionnel."
+
+msgid "For that professional rigger look. Grants Intelligence +2, Drone Control +1"
+msgstr "Pour avoir l'air d'un Rigger professionnel. Confère +2 en Intelligence, +1 en Contrôle de drone"
+
+msgid "For those that dress for inside the matrix & out, grants Intelligence +1, ESP Control +1"
+msgstr "Pour ceux qui s'habillent dans la Matrice et en dehors, confère +1 en Intelligence, +1 en Contrôle ESP"
+
+msgid "For those that dress for inside the matrix & out."
+msgstr "Pour ceux qui s'habillent dans la Matrice et en dehors."
+
+msgid "Friends within a range of 5 squares gain Heavy cover."
+msgstr "Les alliés se trouvant dans un rayon de 5 cases gagnent une Grande couverture."
+
+msgid "Fuchi created the VirtualX for employees, now deckers love to use it against them."
+msgstr "Fuchi a mis au point le VirtualX pour ses employés. Maintenant, les Deckers adorent s'en servir contre eux."
+
+msgid "Fuchi's line of urbanware used by street deckers."
+msgstr "Ligne de vêtements citadins de Fuchi, appréciés des Deckers des rues."
+
+msgid "Fuchi's line of urbanware used by street deckers. Grants Intelligence +1, Decking +1."
+msgstr "Ligne de vêtements citadins de Fuchi, appréciés des deckers des rues. Confère +1 en Intelligence et +1 en Decking."
+
+msgid "Fully trained in all manner of weaponry and given a front line role in the Network"
+msgstr "Parfaitement formé aux arts du combat, il joue un rôle de premier plan sur le Réseau"
+
+msgid "Ganger Gear"
+msgstr "Équipement de Ganger"
+
+msgid "Ghould Fist"
+msgstr "Poing de goule"
+
+msgid "Good from afar as well as up close in drones. All about the firepower and damage."
+msgstr "Efficace de loin, mais aussi de près pour les drones. C'est une question de puissance de tir et de dégâts."
+
+msgid "Grey Mitigator's Outfit"
+msgstr "Tenue Grey Mitigator"
+
+msgid "Grey suit, grey tie, grey skin."
+msgstr "Costume gris, cravate grise, peau grise."
+
+msgid "Guns and machines are the lifeblood of a good op. The Network trusts me with both."
+msgstr "Les armes et les machines sont la raison d'être d'un bon agent. Le Réseau me fait confiance de ce côté-là."
+
+msgid "Happy to fight. Happy to hurt. Happy to take your money to get the job done. Just happy."
+msgstr "Je suis content de me battre. Content de faire mal. Content d'accepter votre argent pour faire ce boulot. Content, c'est tout."
+
+msgid "He likes his drones to get up-close and personal before he pulls the trigger."
+msgstr "Il aime rapprocher ses drones avant d'appuyer sur la gâchette."
+
+msgid "He sees the data people try to hide. Then he takes it. And it can be yours for a price."
+msgstr "Il voit les données que les gens essaient de cacher. Ensuite, il s'en empare. Et il vous les revend à un certain prix."
+
+msgid "He’s not afraid of getting cut to get the job done. Blood makes him happy. Even his own."
+msgstr "Il n'a pas peur de se faire mal pendant le travail. Le sang l'excite. Même si c'est le sien."
+
+msgid "Heals yourself or a friendly target for 45 IP."
+msgstr "Permet de vous soigner vous-même ou une cible alliée pour 45 PI."
+
+msgid "Heals yourself or a friendly target for 65 IP."
+msgstr "Permet de vous soigner vous-même ou une cible alliée de 65 PI."
+
+msgid "Heals yourself or a friendly target for 75 IP."
+msgstr "Permet de vous soigner vous-même ou une cible alliée de 75 PI. "
+
+msgid "Heart, energy, youth is all a troll needs to weave the mana. Not stuffy traditions."
+msgstr "Le cœur, l'énergie et la jeunesse : voilà ce qu'il faut à un troll pour se forger du mana. Et pas des traditions rigides."
+
+msgid "Heckler & Koch HK227 (Silencer)"
+msgstr "Heckler & Koch HK227 (Silencieux)"
+
+msgid "Held together by duct tape, this shotgun has seen many owners."
+msgstr "Il a été rafistolé avec du ruban adhésif. Autant dire qu'il en a vu d'autres."
+
+msgid "Hellstorm Barrier 3"
+msgstr "Barrière Hellstorm 3"
+
+msgid "Her drones are so novahot they prove there’s beauty in the power of a machine."
+msgstr "Ses drones, tellement novahot, prouvent bien qu'il y a une beauté dans la puissance de la machine."
+
+msgid "Her drones do the talking. And they'll tell you she's cool, professional and deadly."
+msgstr "Ses drones parlent pour elles. Ils vous diront qu'elle est cool, professionnelle... et meurtrière."
+
+msgid "High Grade Street Armor"
+msgstr "Armure de rue haute qualité"
+
+msgid "His weapons are always loaded for dragon. And he always has several backup plans."
+msgstr "Il est toujours armé jusqu'aux dents. Et il a toujours un plan B."
+
+msgid "Hits more than one target with a massive crushing swing."
+msgstr "Touche plus d'une cible avec un mouvement de balancelle aux effets dévastateurs."
+
+msgid "Hostile target will take 1 AP DMG for 2 rounds."
+msgstr "La cible ennemie encaissera un dégât de 1 PA pendant 2 tours."
+
+msgid "Hostile target will take 25 additional damage from incoming attacks for 3 rounds."
+msgstr "La cible ennemie subit 25 dégâts supplémentaires par attaque reçue pendant 3 tours."
+
+msgid "I am the sixth world dream. I combine both magic and machine!"
+msgstr "Je suis le rêve du Sixième Monde. Je suis à la fois magie et machine !"
+
+msgid "IC ChargeLaser 1 (Matrix)"
+msgstr "Charge Laser CI 1 (Matrice)"
+
+msgid "If he can’t find the data, he can fake it. If he can’t fake the data, it doesn't exist."
+msgstr "S'il ne peut pas trouver une donnée, il la falsifie. S'il ne peut pas la falsifier, c'est qu'elle n'existe pas."
+
+msgid "If power is what one can grasp, this decker’s got the whole digital world in her hands."
+msgstr "Si on mesure le pouvoir avec ce qu'on a à notre portée, cette Decker détient l'ensemble du monde numérique entre ses mains."
+
+msgid "If they stay away, I shoot. If they move in, I crush. Don't matter to me how they die."
+msgstr "S'ils se tiennent à l'écart, je tire. S'ils s'approchent, je les écrabouille. Je me fiche de la manière dont ils meurent."
+
+msgid "Ignored by the norms until it's too for them to stop me. I am a nightmare of death."
+msgstr "On m'a ignoré jusqu'à ce que j'aille trop loin pour qu'on m'arrête. Je suis un cauchemar de la mort."
+
+msgid "In tune with nature means a shaman knows what spirit will help the most and which won't."
+msgstr "Quand il est en harmonie avec la nature, le chaman sait quel esprit l'aidera le plus et lesquels il vaut mieux éviter."
+
+msgid "Incoming damage from attacks is reduced by 25 for 1 rounds."
+msgstr "Les dégâts des attaques reçues sont réduits de 25 points pour 1 tour."
+
+msgid "Increases accuracy by 15%. Can hit adjacent targets at ranges of 6 or greater."
+msgstr "Augmente la précision de 15 %. Peut toucher des cibles adjacentes dans un rayon de 6 cases ou plus."
+
+msgid "Increases your chance to hit vs enemy IC and deckers by 15% for 2 rounds."
+msgstr "Augmente de 10 % vos chances de toucher les CI et es Deckers ennemis pendant 2 tours."
+
+msgid "Increases your chance to hit vs enemy IC and deckers by 15% for 3 RNDS."
+msgstr "Augmente de 10 % vos chances de toucher les CI et les Deckers ennemis pendant 3 tours."
+
+msgid "Increases your chance to hit vs enemy IC and deckers by 20% for 3 RNDS."
+msgstr "Augmente de 20 % vos chances de toucher les CI et les Deckers ennemis pendant 3 tours."
+
+msgid "Increases your chance to hit vs enemy IC and deckers by 25% for 3 RNDS."
+msgstr "Augmente de 25 % vos chances de toucher les CI et les Deckers ennemis pendant 3 tours."
+
+msgid "Information in the Matrix is malleable, fluid, transitory. It can break or make you."
+msgstr "Les informations contenues dans la Matrice sont malléables, fluides, éphémères... Elles peuvent causer votre perte ou votre gloire."
+
+msgid "Information is truth. Data is truth. They are more true than your meat-world admits."
+msgstr "L'information, c'est la vérité. Les données sont la vérité. Elles sont bien plus vraies que ce que vous voulez admettre dans votre monde en chair et en os."
+
+msgid "Ingram Smartgun (Silencer)"
+msgstr "Ingram Smartgun (Silencieux)"
+
+msgid "Ingram Smartgun (Smartgun)"
+msgstr "Ingram Smartgun (Smartgun)"
+
+msgid "Initiate"
+msgstr "Démarrer"
+
+msgid "It’s not size of the drones. It's the will of the rigger."
+msgstr "Ce n'est pas la taille des drones, c'est la volonté du Rigger qui compte."
+
+msgid "It’s soothing to jack in and forget the pain of the physical world. At least for a while"
+msgstr "Il est apaisant de pénétrer dans le virtuel et d'oublier les douleurs du monde réel. Au moins pendant un temps"
+
+msgid "It’s the quiet troll with the talismans that you need to worry about."
+msgstr "C'est du troll paisible et de ses talismans que vous devez vous méfier."
+
+msgid "Jetstream: +3 Quickness"
+msgstr "Courant Jet : Rapidité +3"
+
+msgid "Joshua Morgan's Outfit"
+msgstr "Tenue de Joshua Morgan"
+
+msgid "Just toss it on and head on out. Perfect for working in the shop."
+msgstr "Prêt-à-porter. Idéal pour travailler dans le magasin."
+
+msgid "Just toss it on and head on out. Perfect for working in the shop. Grants Intelligence +1"
+msgstr "Utilisez-le et sortez de votre trou. Idéal pour travailler dans le magasin. Confère +1 en Intelligence"
+
+msgid "Justin Case"
+msgstr "Justin Case"
+
+msgid "Keeping tribal roots while working the shadows."
+msgstr "Permet de conserver les racines tribales pendant le travail dans les ombres."
+
+msgid "Keeping tribal roots while working the shadows. Grants Charisma and Spirit Summoning +1"
+msgstr "Permet de conserver les racines tribales pendant le travail dans les ombres. Confère + 1 en Charisme et en Invocation d'esprit"
+
+msgid "Killer 1 (Matrix)"
+msgstr "Killer 1 (Matrice)"
+
+msgid "Killing Hands (Active)"
+msgstr "Mains meurtrières (actif)"
+
+msgid "Killing Hands (Passive)"
+msgstr "Mains meurtrières (passif)"
+
+msgid "Killing Hands: DMG +10"
+msgstr "Mains meurtrières : Dégâts +10"
+
+msgid "Killjoy 1 (Matrix)"
+msgstr "Killjoy 1 (Matrice)"
+
+msgid "Kneecap"
+msgstr "Brise-rotule"
+
+msgid "Knock 'em out of the park with this old fashioned slugger."
+msgstr "Un remède ancien mais infaillible pour fracasser ses adversaires."
+
+msgid "Krell's Outfit"
+msgstr "Tenue de Krell"
+
+msgid "Launch Mortar"
+msgstr "Lance Mortier"
+
+msgid "Letting others know that your totem is power."
+msgstr "Elle prévient les autres que vous avez un totem puissant."
+
+msgid "Letting others know that your totem is power. Grants Spirit Summoning & Spirit Control +1"
+msgstr "Il prévient les autres que vous avez un totem puissant. Confère + 1 en Invocation d'Esprits et en Contrôle d'Esprits"
+
+msgid "Levi"
+msgstr "Levi"
+
+msgid "Lightning Barrier 3"
+msgstr "Barrière d'éclair 3"
+
+msgid "Lightning Bolt Attack"
+msgstr "Attaque d'Éclair"
+
+msgid "Lightning Bolt Power"
+msgstr "Pouvoir de l'éclair"
+
+msgid "Lone Star's favorite heavy pistol."
+msgstr "Le pistolet lourd officiel de Lone Star."
+
+msgid "Lone Star's favorite heavy pistol. Includes silencer."
+msgstr "Le pistolet lourd officiel de Lone Star. Inclue un silencieux."
+
+msgid "Lonestar Captain"
+msgstr "Capitaine de Lone Star"
+
+msgid "Lonestar Enforcer"
+msgstr "Agent de Lone Star"
+
+msgid "Lonestar Guard"
+msgstr "Garde de Lone Star"
+
+msgid "Lonestar Heavy Gunner"
+msgstr "Artilleur Lourd de Lone Star"
+
+msgid "Lonestar Mage"
+msgstr "Mage de Lone Star"
+
+msgid "Loves to squish things smaller than he is. Bonus fun is killing things larger, too."
+msgstr "Il adore écraser les plus petits que lui. Mais tuer les êtres plus grands, c'est tout aussi marrant."
+
+msgid "Made for corpsec but can be found on the street. Grants Spellcasting +1, Willpower +1"
+msgstr "Fait pour la sécurité corporatiste, on le trouve aussi dans la rue. Confère +1 en Sorts, +1 en Volonté"
+
+msgid "Made for the corpsec but can be found on the street."
+msgstr "Fait pour la sécurité corporatiste, on le trouve aussi dans la rue."
+
+msgid "Made for the UCAS military."
+msgstr "Conçu pour le personnel militaire des UCAS."
+
+msgid "Made for the UCAS military. Grants Intelligence +1, Drone Control +1"
+msgstr "Conçu pour le personnel militaire des UCAS. Confère +1 en Intelligence, +1 en Contrôle de Drone"
+
+msgid "Mageware for those that live on the streets."
+msgstr "Habit quotidien des mages de la rue."
+
+msgid "Mageware for those that live on the streets. Grants Willpower +1, HP +5"
+msgstr "Habit quotidien des mages de la rue. Confère +1 en Volonté, +5 PV"
+
+msgid "Magic is power and I need to have it all. The Nephilim Network was happy to oblige."
+msgstr "La magie, c'est le pouvoir. Et moi, je veux tout avoir. Le Réseau Nephilim n'a pas fait d'objection."
+
+msgid "Magic Resistance 1"
+msgstr "Résistance à la Magie 1"
+
+msgid "Magic Resistance 2"
+msgstr "Résistance à la magie 2"
+
+msgid "Magic Resistance 3"
+msgstr "Résistance à la Magie 3"
+
+msgid "Magical diversification and knowing your worth are keys to success in the shadows."
+msgstr "Pour réussir dans les ombres, il faut être conscient de ses moyens et diversifier ses pouvoirs magiques."
+
+msgid "Make 2 melee attacks on one target. Increases chance for a critical DMG."
+msgstr "Exécute 2 attaques rapprochées sur une seule cible. Augmente les chances de dégât critique."
+
+msgid "Make 3 melee attacks on one target with a -15% to hit. Increases chance for critical DMG"
+msgstr "Exécute 3 attaques rapprochées sur une seule cible avec -15 % de chances de la toucher. Augmente les chances de dégât critique"
+
+msgid "Malek Creid's Outfit"
+msgstr "Tenue de Malek Creid"
+
+msgid "Marta is a former ganger who found a second chance in a boxing gym. She is fast, tough, and has a short temper."
+msgstr "Marta est une ex-Ganger qui a trouvée une seconde vie dans une salle de boxe. Rapide et coriace, elle a mauvais caractère."
+
+msgid "Matthew"
+msgstr "Matthew"
+
+msgid "Movement +1. When triggered, you will dodge the first attack against you. Lasts 3 RNDS."
+msgstr "Mouvement +1. Quand déclenché, vous esquivez la première attaque qui vous est destinée. Cet effet dure 3 tours."
+
+msgid "My job is simple. Crush those I'm paid to crush. No questions asked."
+msgstr "Mon job est très simple. Je suis payé pour liquider les gens. Je ne pose pas de questions."
+
+msgid "My magic is a tool that supports those the Nephilim Network sends to the front lines."
+msgstr "Mes pouvoirs magiques servent à aider les membres du réseau Nephilim qui ont été envoyés au front. "
+
+msgid "My talent began to weaken. The Nephilim Network had the tools to forge a substitute."
+msgstr "Je commençais à perdre mes capacités. Le Réseau Nephilim avait ce qu'il fallait pour me créer un remplaçant. "
+
+msgid "Mystic Armor: Force 6"
+msgstr "Armure Mystique : Force 6"
+
+msgid "Never underestimate the ability of a little drone to make a big noise."
+msgstr "Petit drone peut faire grand bruit."
+
+msgid "New Scene"
+msgstr "Nouvelle scène"
+
+msgid "Nitro: Strength +2, + Willpower +2, Charisma -2, Intelligence -2"
+msgstr "Nitro : Force +2, Volonté +2, Charisme -2, Intelligence -2"
+
+msgid "No weapon. No problem."
+msgstr "Pas d'arme. Pas de problème."
+
+msgid "Nothing like a little drone to do some scouting and a big drone to do some killing."
+msgstr "Rien de tel qu'un petit drone pour explorer et un grand drone pour tuer."
+
+msgid "Novahot and talented. She'll keep you alive and crush your enemies for a fee."
+msgstr "Novahot et pleine de talent. Elle vous gardera en vie et écrasera vos ennemis, pour une certaine somme."
+
+msgid "Offers ground based firepower. 'It's like having another runner on the team'."
+msgstr "Confère de la puissance de tir au sol. « C'est comme si on avait un autre Runner dans l'équipe. »"
+
+msgid "Often the best way to fight is to use your opponent’s weakness against them."
+msgstr "Bien souvent, la meilleure façon de combattre consiste à retourner les faiblesses de votre adversaire contre lui."
+
+msgid "Okano Daemon Tama's Outfit"
+msgstr "Tenue d'Okano Daemon Tama"
+
+msgid "Once bought, stay bought - but no job’s worth a decker’s life. A creed to live by."
+msgstr "Une fois qu'on s'est fait acheter, on ne peut plus faire marche arrière. Mais aucun boulot ne vaut la vie d'un Decker. Question de principes."
+
+msgid "One shot. Can hit adjacent targets at ranges of 3 or greater. Spread increases at 6."
+msgstr "Un seul tir. Peut toucher des cibles adjacentes dans un rayon de 3 cases ou plus. Augmente la Vitesse à 6."
+
+msgid "One shot. Can hit adjacent targets at ranges of 6 or greater."
+msgstr "Un seul tir. Peut toucher des cibles adjacentes dans un rayon de 6 cases ou plus."
+
+msgid "Packed with phosphorus this grenade explodes causing an additonal -4 HP for 3 RNDS."
+msgstr "Gorgée de phosphore, cette grenade explose en provoquant -4 PV supplémentaires pour 3 tours."
+
+msgid "Packed with phosphorus this grenade explodes causing an additonal -6 HP for 2 RNDS."
+msgstr "Gorgée de phosphore, cette grenade explose en provoquant -6 PV supplémentaires pour 2 tours."
+
+msgid "Pain Resistance: Force 6"
+msgstr "Résistance à la douleur : Force 6"
+
+msgid "Passive: Decreases any DMG the adept takes by 2. Active: Decreases by a further by 3 for 3 RNDS."
+msgstr "Passif : réduit de 2 points les dégâts encaissés par l'adepte. Actif : réduit de 3 points les dégâts encaissé (bonus supplémentaire) pendant 3 tours."
+
+msgid "Passive: The adept gains a Heavy Cover bonus to magic spells."
+msgstr "Passif : l'adepte gagne un bonus de Couverture Lourde face aux sorts."
+
+msgid "Passive: The adept gains a Light Cover bonus to magic spells."
+msgstr "Passif : l'adepte gagne un bonus de Couverture Légère face aux sorts."
+
+msgid "Passive: The adept's movement is increased by 2. Active: Increased by a further 2 for 3 RNDS."
+msgstr "Passif : le mouvement de l'adepte augmente de 2. Actif : le mouvement de l'adepte augmente de 2 cases supplémentaires pendant 3 tours."
+
+msgid "Passive: Unarmed DMG increased by 4. Active: Unarmed DMG increased by a further 6 for 4 RNDS."
+msgstr "Passif : DÉGÂTS sans arme +4. Actif : DÉGÂTS sans arme +6 (bonus supplémentaire) pendant 4 tours."
+
+msgid "Pestilence: AP -1"
+msgstr "Fléau : -1 PA "
+
+msgid "Petrifying Gaze"
+msgstr "Regard pétrifiant"
+
+msgid "Petrifying Gaze: All AP Lost"
+msgstr "Regard pétrifiant : Perte de tous les PA"
+
+msgid "Poison Darts 1"
+msgstr "Fléchettes empoisonnées 1"
+
+msgid "Poison Darts 2"
+msgstr "Fléchettes empoisonnées 2"
+
+msgid "Poison Darts 3"
+msgstr "Fléchettes empoisonnées 3"
+
+msgid "Poisoned Ghould Fist"
+msgstr "Poing de goule empoisonné"
+
+msgid "Pommel Strike"
+msgstr "Pommeau"
+
+msgid "Power of the elements, control of the mind. The spirits come when commanded."
+msgstr "Pouvoir des éléments, contrôle de la conscience. Les esprits répondent à l'appel."
+
+msgid "PR IC ChargeLaser 1"
+msgstr "Charge Laser PR CI 1"
+
+msgid "PR IC ChargeLaser 2"
+msgstr "Charge Laser PR CI 2"
+
+msgid "PR IC ChargeLaser 3"
+msgstr "Charge Laser PR CI 3"
+
+msgid "Queen of fear and Empress of pain. She’ll make them wish they had better defenses."
+msgstr "Reine de la peur et Impératrice de la douleur. Elle leur fera regretter de ne pas être mieux équipés pour se défendre."
+
+msgid "Raccoon Totem"
+msgstr "Totem du Raton laveur"
+
+msgid "Raccoon: Movement +2"
+msgstr "Raton laveur : Mouvement +2"
+
+msgid "Ray Quandary's Outfit"
+msgstr "Tenue de Ray Quandary"
+
+msgid "Reality is faceted. The arcane is but one tool. It is powerful but not all knowing."
+msgstr "La réalité présente plusieurs facettes. Les arcanes ne sont qu'un instrument : puissant mais pas omniscient."
+
+msgid "Rebar"
+msgstr "Barre d'armature"
+
+msgid "Renraku made suit that's a street favorite."
+msgstr "Ce costume confectionné par Renraku fait fureur dans la rue."
+
+msgid "Renraku made suit that's a street favorite. Grants: Throwing Weapons +1, Movement +1."
+msgstr "Ce costume confectionné par Renraku fait fureur dans la rue. Confère : +1 en Armes de lancer, +1 en Mouvement."
+
+msgid "Renraku's state of the art alpha cybereye with magnification ehnancement. Adds 6% to hit"
+msgstr "Yeux cybernétiques Alpha haute technologie de Renraku, améliorant la capacité de zoomer. Confère 6% de chances de toucher la cible"
+
+msgid "Repair targets."
+msgstr "Réparer les cibles."
+
+msgid "Resourceful and optimistic...keeps a well-stocked arsenal of blades ready at all times"
+msgstr "Ingénieux et optimiste... Il a un bel arsenal de lames toujours à portée de main."
+
+msgid "Restores a teammate to life with 25% of their total health. Consumed when used."
+msgstr "Redonne vie à un coéquipier avec 25 % de sa santé totale. Il se consume entièrement lors de son utilisation."
+
+msgid "Robes that show the mystic arts mean real power. Grants Willpower +1, HP +10"
+msgstr "Ces robes montrent que les arts mystiques confèrent un pouvoir bien réel. Confère +1 en Volonté, +10 en PV"
+
+msgid "Robo-Doc Drone"
+msgstr "Drone RoboDoc"
+
+msgid "Roundhouse Kick"
+msgstr "Coup de pied circulaire"
+
+msgid "Ruger Thunderbolt (Silencer)"
+msgstr "Ruger Thunderbolt (Silencieux)"
+
+msgid "Rule 1: Get a weapon. Rule 2: Load it. Rule 3: Kill every last fraggin’ one of them."
+msgstr "Règle nº1 : Dénicher une arme. Règle nº2 : La charger. Règle nº3 : Les anéantir jusqu'au dernier."
+
+msgid "Running the shadows in fills the pocket. Weaving otherworldly forces fills the soul."
+msgstr "Courir les ombres, ça remplit la tirelire. Se mesurer à des forces surnaturelles, ça nourrit l'âme."
+
+msgid "Same as Buff"
+msgstr "Comme le Buff"
+
+msgid "Samurai"
+msgstr "Samouraï"
+
+msgid "Scientist / Medical"
+msgstr "Savant / Médecin"
+
+msgid "SCK Model 100 (Silencer)"
+msgstr "SCK Model 100 (Silencieux)"
+
+msgid "Scramble Lvl 1"
+msgstr "Ruée Niv. 1"
+
+msgid "Scrambled: AP -1"
+msgstr "Ruée : -1 PA "
+
+msgid "Scrubs and a lab coat. Must provide own clipboard."
+msgstr "Blouse blanche. Le bloc-notes n'est pas fourni."
+
+msgid "Seattle"
+msgstr "Seattle"
+
+msgid "Seattle Area Environments and Tilesets"
+msgstr "Tilesets et environnements de la zone de Seattle"
+
+msgid "Self AOE death"
+msgstr "Suicide AE"
+
+msgid "Sends the body into overdrive, causing it to be able to dodge one attack!"
+msgstr "Met le corps dans un état de saturation, le rendant capable d'esquiver une attaque !"
+
+msgid "Set 3 Hvy Cover barriers that last 3 RNDS. Anyone that enters takes -10 HP & -1 AP DMG"
+msgstr "Met en place 3 barrières protectrices lourdes qui durent 3 tours. Quiconque y pénètre encaisse des dégâts de -10 PV & -1 PA"
+
+msgid "Set 3 Med Cover barriers that last 3 RNDS. Anyone that enters takes -6 HP & -1 AP DMG"
+msgstr "Met en place 3 barrières protectrices moyennes qui durent 3 tours. Quiconque y pénètre encaisse des dégâts équivalant à -6 PV & -1 PA"
+
+msgid "Set 3 Med Cover barriers that last 3 RNDS. Anyone that enters takes -8 HP DMG"
+msgstr "Met en place 3 barrières protectrices moyennes qui durent 3 tours. Quiconque pénètre dans la zone encaisse un dégât de -8 PV."
+
+msgid "Set 4 Hvy Cover barriers that last 3 RNDS. Anyone that enters takes -10 HP & -1 AP DMG"
+msgstr "Met en place 4 barrières protectrices lourdes qui durent 3 tours. Quiconque y pénètre encaisse des dégâts équivalant à -10 PV & -1 PA"
+
+msgid "Set 4 Med Cover barriers that last 3 RNDS. Anyone that enters takes -6 HP & -1 AP DMG"
+msgstr "Met en place 4 barrières protectrices moyennes qui durent 3 tours. Quiconque y pénètre encaisse des dégâts de -6 PV & -1 PA"
+
+msgid "Set 4 Med Cover barriers that last 3 RNDS. Anyone that enters takes -9 HP DMG"
+msgstr "Met en place 4 barrières protectrices moyennes qui durent 3 tours. Quiconque pénètre dans la zone encaisse un dégât de -9 PV."
+
+msgid "Set 5 Hvy Cover barriers that last 3 RNDS. Anyone that enters takes -10 HP & -1 AP DMG"
+msgstr "Met en place 5 barrières protectrices lourdes qui durent 3 tours. Quiconque y pénètre encaisse des dégâts de -10 PV & -1 PA"
+
+msgid "Set 5 Med Cover barriers that last 3 RNDS. Anyone that enters takes -10 HP DMG"
+msgstr "Met en place 5 barrières protectrices moyennes qui durent 3 tours. Quiconque pénètre dans la zone encaisse un dégât de -10 PV."
+
+msgid "Set 5 Med Cover barriers that last 3 RNDS. Anyone that enters takes -6 HP & -1 AP DMG"
+msgstr "Met en place 5 barrières protectrices moyennes qui durent 3 tours. Quiconque y pénètre encaisse des dégâts équivalant à -6 PV & -1 PA"
+
+msgid "Sets a doc wagon beacon on a dead 'Runner"
+msgstr "Pose une balise DocWagon sur un Runner mort"
+
+msgid "She’s as sharp as her blades and twice as dangerous. 'One hit, one kill' is her religion"
+msgstr "Elle est aussi incisive que ses lames, et deux fois plus dangereuse. « Un coup net, une mort nette » : telle est sa devise."
+
+msgid "Shiawase's hi-tech alpha bone lacing uses a Kevlar coating. Adds +1 Body & +1 Strength"
+msgstr "L'ossature renforcée Alpha haute technologie de Shiawase présente un revêtement en Kevlar. Confère +1 en Constitution & +1 en Force"
+
+msgid "Silent and deadly. This elf’s reputation precedes him. Worth every nuyen spent."
+msgstr "Silencieux et meurtrier. Cet elfe fait honneur à sa réputation. Vous en aurez pour votre argent."
+
+msgid "Silver Technology's basic replacement limbs that adds +6 HP."
+msgstr "Bras de remplacement basique créé par Silver Technology. Confère +6 PV."
+
+msgid "Simple attack program to destroy ESPs."
+msgstr "Programme offensif simple visant à détruire les ESP."
+
+msgid "Simple attack program to destroy IC integrity."
+msgstr "Programme offensif simple visant à détruire l'intégrité de la CI."
+
+msgid "SIN-less rags"
+msgstr "Guenilles SIN-less"
+
+msgid "Single Target."
+msgstr "Cible unique."
+
+msgid "Single Target. Increases accuracy by 12%."
+msgstr "Cible unique. Augmente la précision de 12 %."
+
+msgid "Single Target. Increases chance of a critical hit."
+msgstr "Cible unique. Augmente les chances de coup critique."
+
+msgid "Size don't matter in the Matrix. Only skills ‘n’ brains."
+msgstr "Dans la Matrice, peu importe la taille de chacun. Seuls le cerveau et l'habileté comptent."
+
+msgid "Smoker Drone"
+msgstr "Drone Enfumeur"
+
+msgid "Snap Shot"
+msgstr "Flash"
+
+msgid "Some underpaid Badge dropped this card on their way to the john"
+msgstr "Un pauvre intérimaire mal payé a laissé tomber cette carte sur le chemin du travail."
+
+msgid "Soul Spikes"
+msgstr "Pointes d'âme"
+
+msgid "Spirit Lightning Bolt"
+msgstr "Éclair de l'esprit"
+
+msgid "Spirits are like us - you can manipulate them to do anything you want. It's awesome."
+msgstr "Les esprits sont comme nous. Vous pouvez les manipuler pour en faire ce que vous voulez. C'est incroyable."
+
+msgid "Spirits are rarely “good” or “bad.” They have a particular nature you must work with."
+msgstr "Les esprits sont rarement « bons » ou « mauvais ». Ils sont de nature particulière et vous devez faire avec."
+
+msgid "Spirits are the tools of the trade and any good craftsman takes good care of their tools"
+msgstr "Les esprits sont les outils du métier. Et tout artisan qui se respecte prend soin de ses outils"
+
+msgid "Spirits just don’t come to your bidding. They need to be coaxed and cajoled for a price."
+msgstr "Les esprits n'obéissent pas au moindre signe. Il faut d'abord les amadouer et les cajoler, à un certain prix."
+
+msgid "Spirits live. The trick is to convince them that they want what you offer."
+msgstr "Les esprits sont vivants. Le hic, c'est de les convaincre qu'ils veulent la même chose que vous."
+
+msgid "Stephen Watashima's Outfit"
+msgstr "Tenue de Stephen Watashima"
+
+msgid "Stone Body: Body +3"
+msgstr "Corps de Pierre : Constitution +3"
+
+msgid "Strato-9 Drone"
+msgstr "Drone Strato-9"
+
+msgid "Strength and Willpower +2 & Charisma and Intelligence -2 for 5 RNDS."
+msgstr "Force et Volonté +2 & Charisme et Intelligence -2 pendant 5 tours."
+
+msgid "Strength of mind is as important as strength of body. That's an adept’s first lesson."
+msgstr "La force mentale est tout aussi importante que la force physique. C'est la première chose qu'un adepte apprend."
+
+msgid "Stylish yet secure enough to wear on a run."
+msgstr "Chic, mais suffisamment sûr pour être porté en mission."
+
+msgid "Stylish yet secure enough to wear on a run. Grants Intelligence +1, ESP Control +1"
+msgstr "Chic, mais suffisamment sûr pour être porté en mission. Confère +1 en Intelligence, +1 en Contrôle ESP"
+
+msgid "Summoning is more than waving hands in the air. It is an act of will and negotiation."
+msgstr "L'invocation d'esprits ne consiste pas seulement à battre l'air avec les bras. C'est un acte de volonté et de négociation."
+
+msgid "Sundowner Drone"
+msgstr "Drone Eclipse"
+
+msgid "Support is healing, protection, group suppression. It’s tactics with a mystical bent."
+msgstr "L'assistance est synonyme de guérison, de protection et de suppression de groupe. C'est de la tactique avec une touche de mystère."
+
+msgid "Support Mage"
+msgstr "Mage de renfort"
+
+msgid "Sweep away your enemies with this multi-purpose implement."
+msgstr "Balayez vos ennemis avec cet instrument polyvalent."
+
+msgid "T.B. Gruberman"
+msgstr "T.B. Gruberman"
+
+msgid "Taken off a dead ganger, which seemed like a good idea at the time."
+msgstr "Il a été soutiré à un Ganger mort, ce qui semblait une bonne idée à ce moment-là."
+
+msgid "Taken off a dead ganger, which seemed like a good idea at the time. Quickness +1, HP +5"
+msgstr "Il a été soutiré à un Ganger mort, ce qui devait être une bonne idée à ce moment-là. +1 en Rapidité, + 5 PV"
+
+msgid "Target Head"
+msgstr "Cible phare"
+
+msgid "Target Weapon"
+msgstr "Arme de cible"
+
+msgid "Target's gets bonus movement"
+msgstr "La cible obtient un mouvement bonus"
+
+msgid "Tech Mage"
+msgstr "Technomancien"
+
+msgid "Techmaster"
+msgstr "Techmaster"
+
+msgid "Technoshaman"
+msgstr "Technochaman"
+
+msgid "The adept gains a 0 AP cost attack, that does an +6 HP DMG to the target."
+msgstr "L'adepte gagne une attaque qui coûte 0 PA et qui inflige des dégâts de 6 PV à la cible."
+
+msgid "The adept's hands become lethal weapons for 4 RNDS, increasing DMG by 10 HP."
+msgstr "Les mains de l'adepte deviennent des armes mortelles pendant 4 tours, augmentant les dégâts de 10 PV."
+
+msgid "The adept's turn ends and will counterattack with any weapon any time they are attacked."
+msgstr "Quand le tour de l'adepte se termine, il contre-attaquera avec n'importe quelle arme à chaque fois qu'on s'en prendra à lui."
+
+msgid "The advanced medkit that heals you or any team member. Consumed when used."
+msgstr "Un MédiKit avancé, pour vous soigner vous-même ou un membre de votre équipe. Il se consume entièrement lors de son utilisation."
+
+msgid "The Ares classic includes a smartlink, which reduces range penalties."
+msgstr "Ce grand classique d'Ares comprend un smartlink qui réduit les pénalités de distance."
+
+msgid "The Ares classic is considered a premier heavy pistol."
+msgstr "Ce grand classique d'Ares est considéré comme un pistolet lourd haut de gamme."
+
+msgid "The Ares classic is considered a premier heavy pistol. Includes Silencer."
+msgstr "Ce grand classique d'Ares est considéré comme un pistolet haut de gamme dans la catégorie lourde. Inclue un silencieux."
+
+msgid "The argument is big vs. little drones. It doesn't matter 'cuz I can kill you with both."
+msgstr "Il s'agit de départir les grands drones et les petits, c'est ça ? Moi je m'en fiche, je peux vous tuer avec les deux."
+
+msgid "The art is not the fight but the strikes and counter-strikers that make up the fight."
+msgstr "L'art ne réside pas dans le combat en lui-même, mais dans les frappes et les contre-attaques qui s'y succèdent."
+
+msgid "The art of killing is about fearlessness. It doesn't hurt to have more firepower as well"
+msgstr "Dans l'art de tuer, tout est question d'intrépidité. Ça aide aussi d'avoir de meilleures armes, évidemment"
+
+msgid "The basic melee weapon attack. Adds +1 HP to the weapon's DMG."
+msgstr "Arme de base pour les attaques de corps-à-corps. Confère +1 aux dégâts de l'arme."
+
+msgid "The best support drone in the biz. It will drop a grenade, med kit and even fight."
+msgstr "Le meilleur drone d'assistance du marché. Il balance des grenades, donne des MédiKits et peut même se battre."
+
+msgid "The blue pants never fit right; but the flashlight is pretty wiz."
+msgstr "Le pantalon bleu n'est pas très seyant, mais la lampe torche est super chouette."
+
+msgid "The coolest hat in the shadows that grants Intelligence +1"
+msgstr "Le chapeau le plus cool des ombres confère +1 en Intelligence"
+
+msgid "The coolest hat in the shadows."
+msgstr "Le chapeau le plus cool des ténèbres."
+
+msgid "The danger is not the strike. The strike is the end result. The will is what kills."
+msgstr "Le danger ne vient pas des coups. Les coups ne sont que le résultat ultime. C'est bel et bien la volonté qui tue."
+
+msgid "The favorite shogun of CorpSec world-wide."
+msgstr "Le fusil de chasse préféré de la sécurité corporative dans le monde entier."
+
+msgid "The first deck made for shadowrunners. Simple, street ready and nearly indestructable."
+msgstr "Le premier deck à avoir été conçu pour les shadowrunners. Simple, prêt à être utilisé dans la rue et quasiment indestructible."
+
+msgid "The gaze of the creature causes the target to lose all AP for 2 RNDS."
+msgstr "Quand le regard de la créature se pose sur la cible, celle-ci perd tous ses PA pendant 2 tours."
+
+msgid "The high end SMG that's serves both security and shadowrunners."
+msgstr "Mitraillette de pointe utilisée à la fois par les forces de sécurité et les shadowrunners."
+
+msgid "The high end SMG that's serves both security and shadowrunners. Includes silencer."
+msgstr "Mitraillette de pointe utilisée à la fois par les forces de sécurité et les shadowrunners. Inclue un silencieux."
+
+msgid "The life force of this world is alive. Only a mage can control those forces."
+msgstr "La force vitale de ce monde est puissante. Seul un mage peut contrôler cette force."
+
+msgid "The Matrix is beautiful and deadly. Power comes from making it do your bidding."
+msgstr "La Matrice est aussi belle que mortelle. Si vous parvenez à ce qu'elle fasse votre volonté, votre pouvoir est assuré."
+
+msgid "The Matrix is dumb. It does exactly what you tell it to. But it tells us its secrets."
+msgstr "La Matrice est stupide. Elle fait tout ce qu'on lui demande. Mais elle recèle bien des secrets."
+
+msgid "The Matrix is her playground. Her fun is your gain...for the right price."
+msgstr "La Matrice est son terrain de jeu. Quand elle s'amuse, votre succès est garanti... mais à quel prix ?"
+
+msgid "The meat is weak. The body is strong as long as the will is there to bolster it."
+msgstr "La chair est faible. Le corps reste fort tant qu'on a la volonté de le soutenir."
+
+msgid "The mind kills? Bulldrek. Blades or guns, are what kills"
+msgstr "Vous croyez que l'esprit tue ? Sans blague ! Ce qui tue, ce sont les vraies armes bien réelles"
+
+msgid "The most basic medkit that heals you or any team member. Consumed when used."
+msgstr "Le MédiKit de base, pour vous soigner vous-même ou un membre de votre équipe. Il se consume entièrement lors de son utilisation."
+
+msgid "The most common assault rifle in the world."
+msgstr "Le fusil d'assaut le plus répandu dans le monde."
+
+msgid "The most common gun in the shadows with silencer. Everyone owns at least one."
+msgstr "L'arme à feu la plus répandue dans les ombres avec silencieux. Tout le monde en a au moins une."
+
+msgid "The most common gun in the shadows. Everyone owns at least one."
+msgstr "L'arme à feu la plus répandue dans les ombres. Tout le monde en a au moins une."
+
+msgid "The most popular SMG in the world."
+msgstr "La mitraillette la plus répandue au monde."
+
+msgid "The most popular SMG in the world. Includes silencer."
+msgstr "La mitraillette la plus répandue au monde. Inclue un silencieux."
+
+msgid "The Network allows me to speak to spirits both in the natural and the electronic world."
+msgstr "Le Réseau me permet de parler aux esprits dans le monde naturel mais aussi dans l'univers électronique. "
+
+msgid "The Network has rewarded me with state-of-the-art replacements for my meat body."
+msgstr "Le Réseau m'a doté de pièces hi tech pour remplacer certaines parties de mon corps."
+
+msgid "The Network has trusted me as the avatar that will control the machines of this age."
+msgstr "Le Réseau m'a confié une mission : être l'avatar qui contrôle les machines de cette ère."
+
+msgid "The Network wanted a shaman that comes from the streets with a full command of  spirits"
+msgstr "Le Réseau cherchait un chaman de la rue, ayant une maîtrise totale des esprits"
+
+msgid "The Network wanted a shaman that comes from the streets with a full command of spirits."
+msgstr "Le Réseau cherchait un chaman de la rue, ayant une maîtrise totale des esprits."
+
+msgid "The power of Bear heals all friends with in 3 of the DMG from the most recent attack."
+msgstr "Après une attaque, le pouvoir de l'Ours guérit les dégâts subis par tous ses alliés se trouvant dans un rayon de 3 cases."
+
+msgid "The power of Cat aids all friends within a range of 3 with Dodge +1. Lasts 3 RNDS."
+msgstr "Le pouvoir du Chat aide tous ses alliés dans un rayon de 3 cases en leur donnant +1 en Esquive. Cet effet dure 3 tours."
+
+msgid "The power of Eagle boosts all friends within 3 with a +15% to hit. Lasts 2 RNDS."
+msgstr "La pouvoir de l'aigle confère + 15 % de chances de toucher une cible à tous ses alliés se trouvant à une portée de 3 cases. Cet effet dure 2 tours."
+
+msgid "The power of Raccoon aids friends within a range of 3 with +2 move. Lasts 2 RNDS."
+msgstr "Le pouvoir du Raton laveur aide les alliés se trouvant dans un rayon de 3 cases en leur donnant +2 en Mouvement. Cet effet dure 2 tours."
+
+msgid "The powers of the universe flow through the mage and she must use it as it commands."
+msgstr "Les pouvoirs de l'univers affluent à travers la mage qui est forcée de les utiliser."
+
+msgid "The premium medkit that heals you or any team member. Consumed when used."
+msgstr "Un MédiKit hors pair, pour vous soigner vous-même ou un membre de votre équipe. Il se consume entièrement lors de son utilisation."
+
+msgid "The professional street samurai's weapon of choice."
+msgstr "L'arme de choix des samouraïs de rue professionnels."
+
+msgid "The professional street samurai's weapon of choice. Includes silencer."
+msgstr "L'arme de choix des samouraïs de rue professionnels. Inclue un silencieux."
+
+msgid "The quintessential angry mage who wants to tear THEM down and stomp on what’s left."
+msgstr "L'archétype du sorcier colérique qui veut réduire ses ennemis en morceaux et piétiner ce qu'il reste."
+
+msgid "The SMG made famous by the Renraku Red Samurai."
+msgstr "Cette mitraillette est devenue célèbre grâce au samouraï rouge Renraku."
+
+msgid "The SMG made famous by the Renraku Red Samurai. Includes silencer."
+msgstr "Cette mitraillette est devenue célèbre grâce au samouraï rouge Renraku. Inclue un silencieux."
+
+msgid "The spirit world is vast and varied. Be specific in your needs to complete the task."
+msgstr "Le monde des esprits est vaste et complexe. Soyez précis dans la tâche à accomplir."
+
+msgid "The top of the line is Ares military spec high explosive grenade."
+msgstr "Cette grenade hautement explosive, répondant aux normes militaires, fait partie du haut de gamme d'Ares."
+
+msgid "The totem makes the shaman. The will makes the elf. The spirit bridges the two."
+msgstr "Le totem fait le chaman. La volonté fait l'elfe. L'esprit relie les deux."
+
+msgid "The tribal uniform of the urban Shaman."
+msgstr "L'uniforme tribal des chamans urbains."
+
+msgid "The tribal uniform of the urban Shaman. Grants Charisma +1, Spirit Control +1"
+msgstr "L'uniforme tribal des chamans urbains. Confère +1 en Charisme, +1 en Contrôle des Esprits"
+
+msgid "The ultimate adept outfit for the ultimate adept."
+msgstr "La tenue par excellence de l'adepte excellent."
+
+msgid "The ultimate adept outfit for the ultimate adept. Grants Move +1, Unarmed Combat +1"
+msgstr "La tenue par excellence de l'adepte excellent. Confère +1 en Mouvement, +1 en Combat à mains nues"
+
+msgid "The universe is alive. Animals, plants, even the earth itself are all potential allies."
+msgstr "L'univers est vivant. Les animaux, les plantes et même la terre sont des alliés en puissance."
+
+msgid "The vital lesson for an adept is the ability to focus their power no matter what they do"
+msgstr "Pour un adepte, il est capitale de savoir concentrer au maximum ses pouvoirs quoi qu'il fasse"
+
+msgid "There’s almost nothing better than breaking IC, cracking codes, and stealing paydata."
+msgstr "Il n'y a rien de plus excitant que de casser des CI, déchiffrer des codes et dérober des données de paiement."
+
+msgid "There’s more to this world than flesh & blood. There’s will, heart, & knowledge, too."
+msgstr "La chair et le sang ne font pas tout dans ce monde. Il y a aussi la volonté, le cœur et le savoir."
+
+msgid "This classic hoverdrone can support the team with both medkits and concussion grenades"
+msgstr "Ce drone planeur classique soutient l'équipe en lui fournissant des MédiKits et des grenades à concussion"
+
+msgid "To know one’s body is to know one’s strengths and weakness in order to act appropriately"
+msgstr "Connaître son corps, c'est connaître ses forces et ses faiblesses pour agir en conséquence"
+
+msgid "Toilets and boilers, that's what I handle. And that one boiling toilet."
+msgstr "Les toilettes et les chaudières, c'est mon rayon. Et ce WC-chaudière aussi."
+
+msgid "Tom"
+msgstr "Tom"
+
+msgid "Too much of anything is dangerous. The key to perfection is a balance of mind and body."
+msgstr "N'importe quel excès est dangereux. L'équilibre entre le corps et l'esprit est la clé de la perfection."
+
+msgid "Totem Buff"
+msgstr "Buff totémique"
+
+msgid "Trained to be inserted by the Network when the job calls for anything and everything"
+msgstr "Formé pour être envoyé par le Réseau sur des missions complexes, où toutes les méthodes sont bonnes"
+
+msgid "Training is the rehearsal. The fight is the performance. One needs the other to succeed."
+msgstr "L'entraînement est une répétition. Le combat, un spectacle. L'un ne va pas sans l'autre."
+
+msgid "Tsilon Siereht"
+msgstr "Tsilon Siereht"
+
+msgid "Tsilon's role in the Nephilim Network is to kill...both up-close and from a distance."
+msgstr "Le rôle de Tsilon sur le réseau Nephilim, c'est de tuer... que ce soit à bout portant ou à distance."
+
+msgid "Two attacks in one action that decreases the chance of critical DMG. Uses six bullets."
+msgstr "Deux attaques d'un seul coup qui réduisent les chances de dégât critique. Utilise six balles."
+
+msgid "Two attacks in one action. Increases chance for critical DMG. Uses five bullets."
+msgstr "Deux attaques d'un seul coup. Augmente les chances de dégât critique. Utilise cinq balles."
+
+msgid "Two attacks in one action. Low accuracy, low critical damage. Uses six bullets."
+msgstr "Deux attaques d'un seul coup. Précision faible, dégât critique réduit. Utilise six balles."
+
+msgid "Two attacks in one action. Low critical damage. Increases accuracy by 10%. Uses four bullets."
+msgstr "Deux attaques d'un seul coup. Dommage critique réduit. Augmente la précision de 10 %. Utilise quatre balles."
+
+msgid "Two attacks on a single target with one action. Increases chance for critical DMG."
+msgstr "Deux attaques sur une seule cible en un coup. Augmente les chances de dégât critique."
+
+msgid "UCAS milspec that's customized for the shadows."
+msgstr "Matériel militaire des UCAS retapé et adapté aux ombres."
+
+msgid "UCAS milspec that's customized for the shadows. Grants Strength +1, HP +5"
+msgstr "Matériel militaire des UCAS adapté aux ombres. Confère +1 en Force, +5 en PV"
+
+msgid "Using a Totem Power that Buffs your team."
+msgstr "La puissance d'un Totem s'abat sur votre équipe."
+
+msgid "Using Accident Power"
+msgstr "Accident"
+
+msgid "Using Acid Burst Power"
+msgstr "Utiliser le pouvoir Rafale d'acide"
+
+msgid "Using Bark Skin Power"
+msgstr "Utiliser Peau d'écorce"
+
+msgid "Using Disease Power"
+msgstr "Maladie"
+
+msgid "Using Guard Power"
+msgstr "Pouvoir du Gardien"
+
+msgid "Using Heat Wave Power"
+msgstr "Utiliser le pouvoir Vague de chaleur"
+
+msgid "Using Stone Body Power"
+msgstr "Corps de pierre"
+
+msgid "Using this fetish summons a Force 6 Toxic Elemental. The fetish is consumed when used."
+msgstr "Invoque un Élémentaire Toxique de Force 6. Le fétiche se consume entièrement lors de son utilisation."
+
+msgid "Utility Man"
+msgstr "Ouvrier d'entretien"
+
+msgid "Uzi III (Silencer)"
+msgstr "Uzi III (Silencieux)"
+
+msgid "Venom Spit"
+msgstr "Jet de venin"
+
+msgid "Want a spirit to do something for you? They like to get paid, too. Get our your wallet."
+msgstr "Vous voulez qu'un esprit fasse quelque chose pour vous ? Ils aiment l'argent eux aussi. Alors alignez le pognon."
+
+msgid "Want someone that can build you up while tearing your enemies down? No problem."
+msgstr "Vous cherchez quelqu'un capable de vous soutenir tout en anéantissant vos ennemis ? Aucun problème."
+
+msgid "Want to kill a whole lot of goons? He's your mage. Group death is a specialty."
+msgstr "Vous voulez liquider toute une bande de crétins ? Ce mage est l'homme qu'il vous faut. Les massacres groupés sont sa spécialité."
+
+msgid "Weaponmaster"
+msgstr "Maître d'armes"
+
+msgid "Weapons never suffer drain. And with elite training, they never go out of style."
+msgstr "Les armes ne s'épuisent jamais. Et avec un entraînement d'élite, elles ne sont jamais dépassées."
+
+msgid "Wear this when the most important thing is drones."
+msgstr "À porter quand les drones sont au cœur de l'action."
+
+msgid "What’s tougher? The troll or her drones?"
+msgstr "Qu'est-ce qui est le plus coriace ? La femme troll ou ses drones ?"
+
+msgid "When the most important thing is drones. Grants Drone Control +1, Drone Combat +1"
+msgstr "Quand les drones sont au cœur de l'action. Confère +1 en Contrôle de Drone, +1 de Combat de Drone"
+
+msgid "When the shaman wants what the spirits want, the road to success is laid."
+msgstr "Quand le chaman veut la même chose que les esprits, le succès est annoncé."
+
+msgid "Wide Load"
+msgstr "Grand large"
+
+msgid "Winterhawk"
+msgstr "Winterhawk"
+
+msgid "Wired Reflexes: Dodge Next Attack"
+msgstr "Réflexes câblés : Esquiver la prochaine attaque"
+
+msgid "Wolfhound Drone"
+msgstr "Drone Chien de chasse"
+
+msgid "Yamatetsu's alpha cyberlimbs are flesh friendly replacements:. Adds +1 Strength & +5 HP"
+msgstr "Les membres cybernétiques Alpha de Yamatetsu sont des greffes parfaitement adaptées au corps : Confère +1 en Force & +5 PV"
+
+msgid "Your soul is sucked from your body."
+msgstr "Votre âme est aspirée hors de votre corps."

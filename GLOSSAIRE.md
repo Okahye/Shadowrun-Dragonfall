@@ -189,6 +189,14 @@
   pas une mesure).
 - **Rythme complet, article compris** : « One blade. Single target. » → « Une lame. Une
   cible unique. » — ne pas écorner la phrase pour deux caractères (maxime §0).
+- **« {0} HP TO CAST » → « {0} PV POUR RELANCER »** (RÈGLE FIGÉE, 20/12/2026, signalement HawK-EyE,
+  arbitrage HawK-EyE après test en jeu, dossier SORT-COUT-PV-CAST-001) : composite AbilityLabel
+  (type 9), clé = GABARIT EXACT avec {0} (jamais la chaîne affichée, ni une clé avec \n qui ne
+  matche pas le code). Sens : coût en PV pour RELANCER le sort avant la fin de sa recharge
+  (mécanique de relance anticipée : 4 PV x tours de recharge restants + Force du sort,
+  Constants.MAGE_COOLDOWN_DAMAGE) ; n'apparaît qu'avec l'horloge de recharge, un lancement
+  normal ne coûte rien. {0} = valeur négative (« -20 PV POUR RELANCER »). Ne jamais traduire
+  par « tours »/« recharge » ici.
 
 ## 3. Glossaire EN → FR : règles figées
 
@@ -306,7 +314,23 @@
   - _Justification_ : Harmoniser avec 'Current Floor -> Étage actuel'. 'Floor 4, Room 405' -> 'Étage 4, chambre 405'.
   - _Exemple_ : « Résidant actuellement à l'étage 4, dans la chambre 405. »
 
-### Fiches de personnages et capacités
+- **Spray and Pray (capacité d'arme Seattle) → « Arroser et prier »** (RÈGLE FIGÉE, 20/12/2026, dossier CAPACITE-ARROSER-ET-PRIER-001) :
+  arbitrage final de HawK-EyE (remplace « Tir de suppression », v157) : le vrai tir de suppression est un
+  tir d'interdiction qui force l'ennemi à couvert, inexact pour une rafale au petit bonheur qui peut
+  toucher les personnages adjacents ; « Arroser et prier » rend le spray/pray de l'original, ton Shadowrun
+  assumé. La clé d'État associée suit : « Arroser et prier : touche les cibles adjacentes, mais la précision
+  est réduite ». Le « Vaporisateur » de la trad officielle HBS Seattle reste ÉCARTÉ (flacon parfum).
+  Les descriptions suivent le français officiel HBS Seattle.
+- **Steel Lynx (drone) → « Steel Lynx » conservé EN + classe « drone de combat »** (RÈGLE FIGÉE, 20/12/2026, dossier DRONE-STEEL-LYNX-001) :
+  canon SR6 VF : le nom propre reste en anglais même en prose (« Le Steel Lynx ressemble à un tank
+  de petite taille », « PACK Steel Lynx », Compagnon du 6e Monde) ; la trad HBS Seattle « Lynx
+  d'acier » est NON CANON, à ne jamais utiliser. La classe se dit « drone de combat » (« Steel
+  Lynx Combat Drone », « Drones de combat : Steel Lynx »). « Steel Lynx Drone » → « Drone de
+  combat Steel Lynx ». La description et le msgid « Steel Lynx » (nom d'objet) restent intacts.
+- **« Single Target. One bullet. … » → « Une seule cible. Une seule balle. … »** (CONVENTION FICHES D'ARME, 20/12/2026, dossier CAPACITE-TIR-VISE-DESCRIPTION-001) :
+  gabarit des descriptions de capacités d'armes à feu Seattle (Tir visé/Aimed Shot et variantes),
+  français officiel HBS Seattle repris tel quel (seattle_mo.tsv l.957-959) ; cf. règle existante
+  « Une lame. Une cible unique. » (§2.7) pour le même style de fiche.
 
 - **Augment** → **Améliorer ('Augment: Decking' -> 'Améliorer : Decking' ; 'Augment Cyberware: X' -> 'Améliorer le cyberware : X')** (6 occurrences)
   - _Justification_ : Libellé d'amélioration en jeu ; SR6 FR parle d''augmentations' (cyberware/bioware). Verbe d'interface : 'Améliorer'.
@@ -839,14 +863,9 @@ Faux termes issus du découpage statistique (mots courants, fragments de phrase,
 - **Academic → Académique** : le libellé HBS « Recherche » (celui de la traduction SRR officielle) est écarté.
   Notre PO dit « Étiquette : Académique » depuis la v124 (11 occurrences) ; l'UI s'aligne sur lui.
   Sources : SR6 LB emploi direct « académique » ; hiérarchie doctrine 6 (SR6 > SRR officiel).
-- **Street → GOSSE DES RUES** (arbitrage révisé 19/12/2026 nuit, HawK-EyE) :
-  « Gamin des Rues » (l'arbitrage du 13/12) ne fonctionne pas au féminin ;
-  « Gosse des rues » est unisexe (masculin et féminin). Le bloc officiel
-  « Gamin des Rues (R1/L4) » du SR6 reste cité comme précédent d'époque,
-  MAIS le projet dit « Gosse des rues » jusqu'à un éventuel contre-arbitrage
-  SR6 (à vérifier : le SR6 VF emploie-t-il une forme féminine quelque part ?).
-  Le reste de l'arbitrage du 13/12 tient : jamais « Rue » seul (trop plat),
-  jamais « Chummer des rues » (chummer = « pote », trop faible).
+- **Street → Gamin des Rues** : le libellé officiel SRR « Rue » (13 occurrences dans le PO de campagne)
+  est jugé trop plat. « Gamin des Rues » = bloc de PNJ officiel du livre de base SR6 VF (« Gamin des Rues (R1/L4) ») et idiom sémantique du Compagnon (« le gamin des rues qui déniche toujours des informations »). Premier essai « Chummer des rues » écarté (chummer = « pote », trop faible sémantiquement). L.argot canon chummer reste défini au glossaire du livre de base SR6 VF
+  (« chum, chummer — n. ami·e, au sens "pote", "gros", "srab" ») et employé tel quel dans le Compagnon.
   L'idiome de culture de rue = « des rues » (doc des rues, samouraï des rues — Streetpedia, Compagnon, 30 Nuits).
 - **Harmonisation PO** (porte de fin de session) : « Étiquette : Rue » → « Étiquette : Gamin des Rues »
   (12 lignes à passer dans le PO de campagne au prochain déploiement, crible d'usage).
@@ -1061,7 +1080,7 @@ Faux termes issus du découpage statistique (mots courants, fragments de phrase,
 
 - **« -24 HP TO CAST » → « -24 PV POUR LANCER »** (TABLE-FIX, 13/12) : la
   ligne de coût des sorts (composée, nombre dynamique). VÉRIFICATION
-  ANTI-RÉGRESSION DEMANDÉE PAR HawK-EyE : la table n'a JAMAIS eu de clé
+  ANTI-RÉGRESSION DEMANDÉE PAR HAWK-EYE : la table n'a JAMAIS eu de clé
   TO CAST (0 dans la table, 0 dans les littéraux d'époque — la chasse
   d'alors visait menus/story, pas ces tooltips) : PAS une régression,
   un jamais-traduit. Plage posée : -6 à -48 PV (pas de 6), la mécanique
@@ -1122,9 +1141,3 @@ Faux termes issus du découpage statistique (mots courants, fragments de phrase,
   bout. Le convo 52c5d802 audité intégralement : un seul tu résiduel
   viré (« Je vais vous croire sur parole, alors. »). Le personnage
   vouvoie déjà le héros, la symétrie est la règle.
-
-- **Berlin v151 — les 86 clés de berlin.po** (19/12/2026, arbitrage
-  CP-005 / `classification_v149.tsv`) : 83 noms propres conservés en
-  anglais ; 3 traductions SR6 VF — **Bliss → Bliss (Extase)** (drogue),
-  **Orthoskin → Orthoderme** (bioware), **Wolfhound → Chien de chasse**
-  (drone, héritage HBS Seattle).
