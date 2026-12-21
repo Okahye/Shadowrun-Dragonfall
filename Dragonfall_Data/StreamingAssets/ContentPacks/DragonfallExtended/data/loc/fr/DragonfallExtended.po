@@ -114977,7 +114977,7 @@ msgid "Who are the Schockwellenreiter?"
 msgstr "Qui sont les Schockwellenreiter ?"
 
 msgid "I think you have the wrong $(s.guy)."
-msgstr "Je crois que vous avez le mauvais numéro."
+msgstr "Je crois que vous vous trompez de personne."
 
 msgid ""
 "We have phone booths in strategic locations throughout the city. Within each one you may find a request posted for specific information. \n"
