@@ -67,7 +67,7 @@ Ce travail est le fruit d'une collaboration entre un passionné de longue date e
 Bonnes runs dans les ombres.
 
 ## Changelog
-- **21/12/2026 — 0.161-0.181** : grande relecture byte-exact : clés U+2019 (Perception astrale, synopsis Kreuzbasar, épilogues), audit complet des écrans de retour (25/25), harmonisations (smartlink, Policlub Humanis, schéma Panneau), variables de genre neutralisées, « Geistratte » (canon SOX), insécables R6 (517 chaînes), correctif Bandit souriant (13 clés), labels Vent A/B ; 21 582 entrées.
+- **21/12/2026 — 0.161-0.183** : grande relecture byte-exact : clés U+2019 (Perception astrale, synopsis Kreuzbasar, épilogues), audit complet des écrans de retour (25/25), harmonisations (smartlink, Policlub Humanis, schéma Panneau), variables de genre neutralisées, « Geistratte » (canon SOX), insécables R6 (517 chaînes), correctif Bandit souriant (13 clés), labels Vent A/B ; guérison des msgid en double (leçon 0.172/0.176) ; arbitrages cycle 2 relectures (Monika) ; correctif BBS Allegiance/épaves ; 21 582 entrées.
 
 - **20/12/2026 — v159** : 15 dossiers de relecture (141 lignes) : « fusil de précision », « fusil à pompe », focus courts de l'écran de progression, Sorcellerie/Conjuration partout, porte « Les Ombres », ANTICRÉNELAGE, « crypté », descriptions de magasin raccourcies, échappements Unicode de l'interface décodés, canon des notifications (Bras g./d., Jambe g./d.), tutoiement de Blitz et contresens « rough country » corrigés ; DLL : correctifs de survol de la progression et des boutons (21 564 entrées).
 

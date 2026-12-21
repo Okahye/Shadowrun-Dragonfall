@@ -57,7 +57,7 @@ msgstr ""
 "\n"
 "Pousse-toi.\n"
 "\n"
-"Oh, et $(l.name)... je dois te demander : est-ce que l'écran de ton trid clignote sur minuit à la maison ?"
+"Oh, et $(l.name)... je dois te demander : est-ce que l'écran de ton trid affiche encore minuit en clignotant à la maison ?"
 
 #: /data/convos/52055c5d303031a4020072b7.convo:ConversationNode:text
 msgid ""
@@ -67,7 +67,7 @@ msgid ""
 msgstr ""
 "{{GM}}Monika ne prend même pas la peine de se connecter au terminal, et son cyberdeck reste en bandoulière sur son épaule. Ses doigts volent sur le clavier virtuel du terminal, et un instant plus tard, un joyeux carillonnement retentit sur les haut-parleurs de sécurité.{{/GM}}\n"
 "\n"
-"Bingo, les portes sont ouvertes. Allons-y."
+"Bingo, c'est ouvert. On y va."
 
 # ──────────────────────────────────────────────
 # CONVO #? : 2000
@@ -50271,7 +50271,7 @@ msgid ""
 "\n"
 "- WraithLike44 <21:25:06/11-05-54>"
 msgstr ""
-">>>>>[Les specs de la bête ont l'air impressionnantes, mais je suis un homme Allegiance. Le confort fait vraiment une si grosse différence ? Mes decks sont de vieilles guenilles de toute façon.]<<<<<\n"
+">>>>>[Les specs de la bête ont l'air impressionnantes, mais fidèle à Allegiance, moi. Le confort fait vraiment une si grosse différence ? Mes decks sont des épaves de toute façon.]<<<<<\n"
 "\n"
 "- WraithLike44 <21:25:06/11-05-54>"
 
