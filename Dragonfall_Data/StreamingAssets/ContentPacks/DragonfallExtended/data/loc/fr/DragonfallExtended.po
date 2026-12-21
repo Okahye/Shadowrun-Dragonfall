@@ -1179,7 +1179,7 @@ msgstr ""
 "\n"
 "Dante. Le vieux chien de Monika.\n"
 "\n"
-"En plongeant dans ces immenses yeux bruns, vous y lisez de l'intelligence, et de la tristesse."
+"En plongeant dans ces immenses yeux bruns, vous y lisez de l'intelligence et de la tristesse."
 
 #: /data/convos/52154ced663661680f000225.convo:ConversationNode:text
 msgid ""
@@ -23741,7 +23741,7 @@ msgstr "Dis-moi, $(l.name) : lequel préfères-*tu* être ? "
 
 #: /data/convos/523cb4ff346238d026006513.convo:ConversationLink:responsetext
 msgid "The second one. I’m sorry, Eiger… you did the right thing."
-msgstr "La deuxième option. Je suis désolé, Eiger... tu as fait ce qu'il fallait."
+msgstr "La deuxième option. Pardon, Eiger... tu as fait ce qu'il fallait."
 
 #: /data/convos/523cb4ff346238d026006513.convo:ConversationLink:responsetext
 msgid "Honestly? It wouldn't matter to me either way."
@@ -32339,10 +32339,10 @@ msgid ""
 "\n"
 "$(l.name) * $(l.name) * $(l.name) * $(l.name) * $(l.name) "
 msgstr ""
-">>MCPOS Logiciel de Maintenance version v. 1.01\n"
+">>MCPOS Logiciel de Maintenance version 1.01\n"
 ">>Interface en ligne de commande\n"
 "\n"
-"--SOMME DE CONTRÔLE DE MÉMOIRE INTERNE INVALIDE --\n"
+"--SOMME DE CONTRÔLE DE MÉMOIRE INTERNE INVALIDE--\n"
 "\n"
 "$(l.name) * $(l.name) * $(l.name) * $(l.name) * $(l.name) "
 
@@ -32370,7 +32370,7 @@ msgstr "Pour quoi faire ? Quelque chose me dit qu'on va avoir de la compagnie r
 
 #: /data/convos/524b4ce43030312c040004e9.convo:ConversationLink:responsetext
 msgid "I don't know yet. Watch my back while I figure this out."
-msgstr "Je ne sais pas encore. Surveilles mes arrières pendant que je regarde ça."
+msgstr "Je ne sais pas encore. Surveille mes arrières pendant que je regarde ça."
 
 #: /data/convos/524b4ce43030312c040004e9.convo:ConversationLink:responsetext
 msgid "Stay frosty, Dietrich. Just give me a minute."
@@ -32392,7 +32392,7 @@ msgstr ""
 ">>>Un problème a été détecté dans un composant principal du MCPOS.\n"
 ">>>Restaurer les paramètres d'usine du MCPOS ? O/N\n"
 "\n"
-"ATTENTION : LE PROCESSUS DE RESTAURATION PRENDRA PLUSIEURS MINUTES POUR S'EXECUTER. LES PORTES ET LES PÉRIPHÉRIQUES CONNECTÉS SERONT DÉSARMÉS UNE FOIS LE PROCESSUS TERMINÉ.\n"
+"ATTENTION : LE PROCESSUS DE RESTAURATION PRENDRA PLUSIEURS MINUTES POUR S'EXÉCUTER. LES PORTES ET LES PÉRIPHÉRIQUES CONNECTÉS SERONT DÉSARMÉS UNE FOIS LE PROCESSUS TERMINÉ.\n"
 "\n"
 "$(l.name) * $(l.name) * $(l.name) * $(l.name) * $(l.name) "
 
@@ -32422,9 +32422,9 @@ msgid ""
 "\n"
 "A map of the holdfast grounds indicates that security forces are en route from multiple angles. The doors currently being rebooted by the system's restore process are flashing a dull red. "
 msgstr ""
-"Vous jetez un œil sur le second écran pour voir si le manoir est en alerte rouge. À la place d'un simple data center, il semblerait que vous soyez tomber sur un genre d'immense complexe souterrain.\n"
+"Vous jetez un œil sur le second écran : le complexe est en alerte maximale. À la place d'un simple coffre-fort, il semblerait que vous soyez tombé sur une sorte d'immense complexe souterrain.\n"
 "\n"
-"Un plan de l'ensemble du complexe indique que les forces de sécurité convergent dans votre direction. Les portes en train d'être redémarrées par le système apparaissent en rouge. "
+"Un plan de l'ensemble du complexe indique que les forces de sécurité convergent dans votre direction. Les portes en train d'être redémarrées par le système clignotent en rouge terne. "
 
 #: /data/convos/524b4ce43030312c040004e9.convo:ConversationNode:text
 msgid "If you're reading this display correctly, the only exit from this room is the holdfast's old servants' entrance, on the western side of the building."
@@ -32446,15 +32446,15 @@ msgstr "Eiger. Nouveau point d'extraction. "
 
 #: /data/convos/524b4ce43030312c040004e9.convo:ConversationLink:responsetext
 msgid "Monika's down, Eiger. The vault was a setup."
-msgstr "Monika est morte, Eiger. Le data-vault était un piège."
+msgstr "Monika est morte, Eiger. Le coffre-fort était un piège."
 
 #: /data/convos/524b4ce43030312c040004e9.convo:ConversationNode:text
 msgid "Hold up. Where’s Monika?"
-msgstr "Attends un peu. Ou est Monika ?"
+msgstr "Attends un peu. Où est Monika ?"
 
 #: /data/convos/524b4ce43030312c040004e9.convo:ConversationLink:responsetext
 msgid "I'm sorry, Eiger... Monika didn't make it. Now we have to get out of here. Look for an old servants' entrance to the west of the main grounds, we'll rendezvous with you there."
-msgstr "Je suis désolé, Eiger... Monika est tombée. Maintenant, nous devons sortir d'ici. Cherche l'ancienne entrée des domestiques dans l'aile ouest du bâtiment, on se retrouve la bas."
+msgstr "Pardon, Eiger... Monika est tombée. Maintenant, nous devons sortir d'ici. Cherche l'ancienne entrée des domestiques dans l'aile ouest du bâtiment, on se retrouve là-bas."
 
 #: /data/convos/524b4ce43030312c040004e9.convo:ConversationLink:responsetext
 msgid "Down. We'll be exiting via an old servants' entrance to the west of the main grounds. I need you to keep that exit clear."
@@ -32480,7 +32480,7 @@ msgid ""
 "\n"
 "What’s the play, $(l.name)?"
 msgstr ""
-"{{GM}}Glory se tourne vers vours, en un mouvement fluide et mécanisé. Sa voix est glaciale et monotone.{{/GM}}\n"
+"{{GM}}Glory se tourne vers vous, en un mouvement fluide et mécanisé. Sa voix est glaciale et monotone.{{/GM}}\n"
 "\n"
 "Et maintenant, $(l.name) ?"
 
@@ -32584,7 +32584,7 @@ msgstr "...Quoi ?"
 
 #: /data/convos/524b4ce43030312c040004e9.convo:ConversationLink:responsetext
 msgid "I'm sorry, Eiger... we couldn't save her. Now we have to get out of here. Look for an old servants' entrance to the west of the main grounds; we'll rendezvous with you there."
-msgstr "Je suis désolé, Eiger... nous n'avons rien pu faire. Maintenant, nous devons sortir d'ici. Cherche l'ancienne entrée des domestiques dans l'aile ouest du bâtiment, on se retrouve la bas."
+msgstr "Pardon, Eiger... nous n'avons rien pu faire. Maintenant, nous devons sortir d'ici. Cherche l'ancienne entrée des domestiques dans l'aile ouest du bâtiment, on se retrouve là-bas."
 
 #: /data/convos/524b4ce43030312c040004e9.convo:ConversationLink:responsetext
 msgid "No time to explain. We'll be exiting via an old servants' entrance to the west of the main grounds. I need you to keep that exit clear."
@@ -32702,9 +32702,9 @@ msgid ""
 "\n"
 "{{GM}}He grunts, briefly tapping the finger against his ear.{{/GM}}"
 msgstr ""
-"{{GM}}L'orc fait soudainement une pause, inclinant sa tête sur le coté et couvrant son oreille d'une main. Son Vindicator ralentit{{/GM}}\n"
+"{{GM}}L'ork fait soudainement une pause, inclinant sa tête sur le côté et couvrant son oreille d'une main. Son Vindicator ralentit.{{/GM}}\n"
 "\n"
-"Oui chef, Bien reçu.\n"
+"Oui, chef. Bien reçu.\n"
 "\n"
 "{{GM}}Il grogne en tapotant légèrement son doigt contre son oreille.{{/GM}}"
 
@@ -32714,7 +32714,7 @@ msgid ""
 "\n"
 "{{GM}}Without another word, he slings his weapon over an armored shoulder and turns to leave the room.{{/GM}}"
 msgstr ""
-"Escouade trois et cinq au rapport à l'entrée principale. Ne laissez *pas* les intrus s'échapper.\n"
+"Escouades trois et cinq, rendez-vous à l'entrée principale. Ne laissez *pas* les intrus s'échapper.\n"
 "\n"
 "{{GM}}Sans rien dire de plus, il pose son arme sur une de ses épaules blindées et se retourne pour quitter la pièce.{{/GM}}"
 
@@ -32724,7 +32724,7 @@ msgstr "J'ai cru qu'il ne partirait jamais."
 
 #: /data/convos/524da75c303031e410001654.convo:ConversationLink:responsetext
 msgid "Hey! We were just getting started here."
-msgstr "Hé ! On faisait que commencer."
+msgstr "Hé ! On ne faisait que commencer."
 
 #: /data/convos/524da75c303031e410001654.convo:ConversationLink:responsetext
 msgid "That's right, run away!"
@@ -32739,9 +32739,9 @@ msgid ""
 "\n"
 "I knew this was going to happen. I fucking knew it."
 msgstr ""
-"{{GM}}Eiger descend de son perchoir à votre approche. D'après le regard sur son visage, elle a clairement compris la situation.{{/GM}}\n"
+"{{GM}}Eiger se lève de son perchoir jonché de cadavres à votre approche. D'après le regard sur son visage, elle a clairement compris la situation.{{/GM}}\n"
 "\n"
-"Je savais que ça allait arriver. Putain je le savais."
+"Je savais que ça allait arriver. Putain, je le savais."
 
 #: /data/convos/524f13a03462384029001a91.convo:ConversationLink:responsetext
 msgid "The run was a trap."
@@ -32773,11 +32773,11 @@ msgid ""
 "\n"
 "Pile in, people. And $(l.name)... when we get back to the Kreuzbasar, we're gonna have a little talk."
 msgstr ""
-"On parlera de tout ça plus tard. Pour le moment, on doit se barre d'ici. Ce n'est qu'une question de temps avant qu'ils débarquent par ici.\n"
+"On parlera de tout ça plus tard. Pour le moment, on doit se barrer d'ici. Ce n'est qu'une question de temps avant qu'ils débarquent par cette sortie.\n"
 "\n"
 "{{GM}}Eiger claque la carrosserie du van.{{/GM}}\n"
 "\n"
-"On grimpe, les gars. Et $(l.name)... quand on sera de retour au Kreuzbasar, on aura une petite discussion tous les deux."
+"On grimpe, tout le monde. Et $(l.name)... quand on sera de retour au Kreuzbasar, on aura une petite discussion tous les deux."
 
 #: /data/convos/524f13a03462384029001a91.convo:ConversationNode:text
 msgid ""
@@ -32791,7 +32791,7 @@ msgstr ""
 "\n"
 "{{GM}}Eiger claque la carrosserie du van.{{/GM}}\n"
 "\n"
-"On grimpe, les gars. Et $(l.name)... quand on sera de retour au Kreuzbasar, on aura une petite discussion tous les deux."
+"On grimpe, tout le monde. Et $(l.name)... quand on sera de retour au Kreuzbasar, on aura une petite discussion tous les deux."
 
 #: /data/convos/524f13a03462384029001a91.convo:ConversationNode:text
 msgid "Yes, $(l.name). I have eyes. I can see that."
@@ -33209,7 +33209,7 @@ msgid ""
 "\n"
 "With a little force, you could probably open a hole big enough to drop down to the second floor from here."
 msgstr ""
-"Le plancher dans le coin de la pièce commence à céder. Un filet de lumière se répand à travers les fissures provenant de la pièce en dessous.\n"
+"Le plancher dans le coin de la pièce commence à céder. Un filet de lumière filtre entre les lattes du plancher depuis la pièce en dessous.\n"
 "\n"
 "En forçant un peu, vous pourriez probablement ouvrir un trou assez grand pour descendre au deuxième étage à partir d'ici."
 
@@ -33219,7 +33219,7 @@ msgstr "{{GM}}Défoncer le plancher et sauter.{{/GM}}"
 
 #: /data/convos/5256e0a9663661681100138d.convo:ConversationNode:text
 msgid "The hole that you made previously is still there. You can jump down to the second floor kitchen."
-msgstr "Le trou que vous aviez fait est toujours là. Vous pouvez sauter vers la cuisine du second étage."
+msgstr "Le trou que vous aviez fait est toujours là. Vous pouvez sauter vers la cuisine du deuxième étage."
 
 #: /data/convos/5256e0a9663661681100138d.convo:ConversationLink:responsetext
 msgid "{{GM}}Jump down the hole.{{/GM}}"
@@ -33252,7 +33252,7 @@ msgstr ""
 "\n"
 "{{GM}}En levant les yeux, vous remarquez une paire de caméras de sécurité. Ce sont de petites choses, leurs boîtiers sont colorés pour se fondre dans le papier peint terne... faciles à rater si vous ne saviez pas les chercher.{{/GM}}\n"
 "\n"
-"Salut. Je suis de l'autre côté."
+"Salut de la main. Je suis de l'autre côté."
 
 #: /data/convos/5256e175636134002a002945.convo:ConversationNode:text
 msgid ""
@@ -33266,7 +33266,7 @@ msgstr ""
 
 #: /data/convos/5256e175636134002a002945.convo:ConversationNode:text
 msgid "Well, I'd like to make you an offer. You help cover my escape, and I'll get you into a secure vault on the top floor. Belonged to the leader of the gang that used to run this place."
-msgstr "Eh bien, j'aimerais te faire une offre. Tu couvres mon évasion, et moi, je te fais entrer dans un coffre-fort sécurisé au dernier étage. Il appartenait au chef du gang qui tenait autrefois cet endroit."
+msgstr "Eh bien, j'aimerais te faire une offre. Tu couvres ma fuite, et moi, je te fais entrer dans un coffre-fort sécurisé au dernier étage. Il appartenait au chef du gang qui tenait autrefois cet endroit."
 
 #: /data/convos/5256e175636134002a002945.convo:ConversationNode:text
 msgid ""
@@ -33302,7 +33302,7 @@ msgstr ""
 
 #: /data/convos/5256e175636134002a002945.convo:ConversationLink:responsetext
 msgid "Afraid not."
-msgstr "Peut-être pas."
+msgstr "Pas vraiment."
 
 #: /data/convos/5256e175636134002a002945.convo:ConversationLink:responsetext
 msgid "{{GM}}Lie.{{/GM}} THE Blitz?"
@@ -33404,7 +33404,7 @@ msgid ""
 msgstr ""
 "Si tu as configuré la sécurité de la Matrice pour le coffre-fort à l'étage, c'est que tu devais être membre des Schwarze Herzen. Ce n'est pas le genre de mission pour laquelle un gang de rue engage un contractuel. \n"
 "\n"
-"Ils utiliseraient quelqu'un dont ils savaient qu'ils pouvaient faire confiance."
+"Ils feraient appel à quelqu'un en qui ils avaient confiance."
 
 #: /data/convos/5256e175636134002a002945.convo:ConversationNode:text
 msgid ""
@@ -33532,7 +33532,7 @@ msgid ""
 msgstr ""
 "Ouais, je vois le tableau... d'après ce que je vois sur mes écrans, tu as eu une journée bien remplie.\n"
 "\n"
-"Tu voudras quand même m'écouter jusqu'au bout. Croyez-moi là-dessus."
+"Tu voudras quand même m'écouter jusqu'au bout. Crois-moi là-dessus."
 
 # ──────────────────────────────────────────────
 # CONVO #? : 95000
@@ -34677,7 +34677,7 @@ msgstr ""
 
 #: /data/convos/525c39db6636611c07003b3b.convo:ConversationNode:text
 msgid "Yeah? Whaddya want?"
-msgstr "Ouais ? Qu'esses vous voulez ?"
+msgstr "Ouais ? Qu'esse vous voulez ?"
 
 #: /data/convos/525c39db6636611c07003b3b.convo:ConversationLink:responsetext
 msgid "Who do I talk to about getting a room in the hotel?"
@@ -35069,9 +35069,9 @@ msgid ""
 "\n"
 "{{GM}}Reluctantly, he shifts his attention away from the elvish dancer swaying in front of him.{{/GM}}"
 msgstr ""
-"{{GM}}Epinglé sur la veste de responsable trop-coûteuse-pour-le-quartier et trop-grande-pour-être-sa-veste un badge portant un nom : FRANK.{{/GM}}\n"
+"{{GM}}Sur le costume du responsable de salle, trop cher pour ce quartier et trop large pour être le sien, est épinglé un badge portant un nom : FRANK.{{/GM}}\n"
 "\n"
-"Ouais. Qu'esses tu veux ?\n"
+"Ouais. Qu'est-ce que tu veux ?\n"
 "\n"
 "{{GM}}A contrecœur, il détourne son attention de la danseuse elfique qui se déhanche devant lui.{{/GM}}"
 
@@ -35089,7 +35089,7 @@ msgstr "Je dois monter dans l'hôtel."
 
 #: /data/convos/525c4b3e6636611c07003bb3.convo:ConversationLink:responsetext
 msgid "{{GM}}Attack him.{{/GM}} Your elevator key. I'll take it from your corpse."
-msgstr "{{GM}}Attaquer le.{{/GM}} Ta clé d'ascenseur. Je vais la prendre sur ton corps."
+msgstr "{{GM}}Attaquer-le.{{/GM}} Ta clé d'ascenseur. Je la prendrai sur ton cadavre."
 
 #: /data/convos/525c4b3e6636611c07003bb3.convo:ConversationLink:responsetext
 msgid "Nothing, I'm leaving."
@@ -35103,7 +35103,7 @@ msgid ""
 msgstr ""
 "{{GM}}Son visage se tord de dégoût.{{/GM}}\n"
 "\n"
-"Yep. Un sale vieux connard avec un datajack qui respire la méchanceté. Porte des lunettes à bas prix et boit comme un trou. C'est lui ?"
+"Yep. Un sale vieux connard avec un datajack qui suinte un truc répugnant. Porte des lunettes à bas prix et boit comme un trou. C'est lui ?"
 
 #: /data/convos/525c4b3e6636611c07003bb3.convo:ConversationLink:responsetext
 msgid "I need to talk to him."
@@ -35115,7 +35115,7 @@ msgstr "J'ai entendu dire qu'il pourrait être à l'étage."
 
 #: /data/convos/525c4b3e6636611c07003bb3.convo:ConversationLink:responsetext
 msgid "Where can I find him?"
-msgstr "Ou je peux le trouver ?"
+msgstr "Où je peux le trouver ?"
 
 #: /data/convos/525c4b3e6636611c07003bb3.convo:ConversationNode:text
 msgid ""
@@ -35167,15 +35167,15 @@ msgid ""
 msgstr ""
 "L'hôtel est fermé.\n"
 "\n"
-"Nous le... euh... vermifugeons. Tu sais, pour les cafards."
+"Nous... euh... fumigeons, là-haut. Tu sais, pour les cafards."
 
 #: /data/convos/525c4b3e6636611c07003bb3.convo:ConversationLink:responsetext
 msgid "Fumigating? The guy working the door said that you were closed for renovations."
-msgstr "Vermifuger ? Le type à la porte m'a dit qu'il était fermé pour rénovations."
+msgstr "Fumiger ? Le type à la porte m'a dit que c'était fermé pour rénovations."
 
 #: /data/convos/525c4b3e6636611c07003bb3.convo:ConversationLink:responsetext
 msgid "We're in Drogenkippe. You think I care about a few bugs? I need a room."
-msgstr "Nous sommes dans le Drogenkippe. Qui se soucie de quelques cafards ? J'ai besoin d'une chambre."
+msgstr "Nous sommes dans le Drogenkippe. Tu crois que je me soucie de quelques cafards ? J'ai besoin d'une chambre."
 
 #: /data/convos/525c4b3e6636611c07003bb3.convo:ConversationLink:responsetext
 msgid "Can I speak to your manager?"
@@ -35183,7 +35183,7 @@ msgstr "Je peux parler à ton responsable ?"
 
 #: /data/convos/525c4b3e6636611c07003bb3.convo:ConversationLink:responsetext
 msgid "{{GM}}Attack him.{{/GM}} I think I'd rather just put a bullet in your head."
-msgstr "{{GM}}L'attaquer.{{/GM}} Je crois que je préfère tout simplement lui mettre une balle dans la tête."
+msgstr "{{GM}}L'attaquer.{{/GM}} Je crois que je préfère tout simplement te mettre une balle dans la tête."
 
 #: /data/convos/525c4b3e6636611c07003bb3.convo:ConversationNode:text
 msgid ""
@@ -35191,9 +35191,9 @@ msgid ""
 "\n"
 "Closed is closed, and that's what we are."
 msgstr ""
-"Vermifuger. Rénover. Qu'est-ce-que ça peut te faire ?\n"
+"Fumiger. Rénover. Qu'est-ce-que ça peut te faire ?\n"
 "\n"
-"Fermé c'est fermé, et c'est ce que nous sommes."
+"Fermé, c'est fermé, et c'est ce qu'on est."
 
 #: /data/convos/525c4b3e6636611c07003bb3.convo:ConversationNode:text
 msgid ""
@@ -35201,13 +35201,13 @@ msgid ""
 "\n"
 "Now take your business to the bar, or take it outside."
 msgstr ""
-"{{GM}}Il s'humidifie les lèvres et tourne son attention sur la danseuse. Elle maintient un regard lointain au dessus de sa tête.{{/GM}}\n"
+"{{GM}}Il s'humidifie les lèvres et tourne son attention sur la danseuse. Elle maintient un regard lointain au-dessus de sa tête.{{/GM}}\n"
 "\n"
-"Maintenant, va faire un tour au bar, ou casses toi d'ici."
+"Maintenant, va faire un tour au bar, ou casse-toi d'ici."
 
 #: /data/convos/525c4b3e6636611c07003bb3.convo:ConversationLink:responsetext
 msgid "{{CC}}Intelligence: 3{{/CC}} {{GM}}Lie.{{/GM}} Sara needs your elevator key."
-msgstr "{{CC}}Intelligence : 3{{/CC}} {{GM}}Mentir.{{/GM}} Sara a besoin de la clé de l'ascenseur."
+msgstr "{{CC}}Intelligence : 3{{/CC}} {{GM}}Mentir.{{/GM}} Sara a besoin de ta clé d'ascenseur."
 
 #: /data/convos/525c4b3e6636611c07003bb3.convo:ConversationLink:responsetext
 msgid "{{CC}}¥200{{/CC}} All right, look. I'll pay you 200 nuyen for access to the elevator. I have business upstairs."
@@ -35215,15 +35215,15 @@ msgstr "{{CC}}¥200{{/CC}} D'accord, écoute. Je te file 200 nuyen pour accéder
 
 #: /data/convos/525c4b3e6636611c07003bb3.convo:ConversationLink:responsetext
 msgid "{{CC}}Etiquette: Corporate{{/CC}} Frank. Look at us. We're here on business... *corporate* business."
-msgstr "{{CC}}Etiquette : Corporation{{/CC}} Frank. Regardes nous. Nous sommes ici pour affaires... affaires de *corpo*."
+msgstr "{{CC}}Etiquette : Corporation{{/CC}} Frank. Regarde-nous. Nous sommes ici pour affaires... affaires de *corpo*."
 
 #: /data/convos/525c4b3e6636611c07003bb3.convo:ConversationLink:responsetext
 msgid "{{CC}}Etiquette: Gang{{/CC}} I can see that you're running an operation here. I'll bet it's a pretty delicate one. It'd be a shame if something happened to it."
-msgstr "{{CC}}Etiquette : Gang{{/CC}} Je peux voir que vous préparez une petite opération ici. Et je pari qu'elle doit être particulièrement délicate. Ça serait une honte si quelque chose devait tout gâcher."
+msgstr "{{CC}}Etiquette : Gang{{/CC}} Je vois bien que vous menez une petite opération ici. Et je parie qu'elle doit être particulièrement délicate. Ça serait une honte si quelque chose devait tout gâcher."
 
 #: /data/convos/525c4b3e6636611c07003bb3.convo:ConversationLink:responsetext
 msgid "{{GM}}Attack him.{{/GM}} I think I'll just take the key instead."
-msgstr "{{GM}}Attaquer le.{{/GM}} Je pense que je vais simplement prendre la clé."
+msgstr "{{GM}}Attaquer-le.{{/GM}} Je pense que je vais simplement prendre la clé."
 
 #: /data/convos/525c4b3e6636611c07003bb3.convo:ConversationLink:responsetext
 msgid "All right, all right, I get the hint. We're leaving."
@@ -35241,7 +35241,7 @@ msgstr ""
 
 #: /data/convos/525c4b3e6636611c07003bb3.convo:ConversationLink:responsetext
 msgid "That's right. And if you helped her out, it sounded like she'd be \"grateful.\""
-msgstr "C'est ça. Et si tu peux l'aider, elle a laisser entendre qu'elle te serait très \"reconnaissante\"."
+msgstr "C'est ça. Et si tu peux l'aider, elle a laissé entendre qu'elle te serait très \"reconnaissante\"."
 
 #: /data/convos/525c4b3e6636611c07003bb3.convo:ConversationLink:responsetext
 msgid "Yeah, I know. I don't get it, either."
@@ -35259,7 +35259,7 @@ msgid ""
 "\n"
 "I can open the elevator back up, though. And you can let her know?"
 msgstr ""
-"Okay, Ouais, Okay.\n"
+"D'accord, ouais, d'accord.\n"
 "\n"
 "Je, euh... Je ne peux pas quitter la piste. En service, et tout et tout. Et je ne peux pas te remettre la clé.\n"
 "\n"
@@ -35281,7 +35281,7 @@ msgid ""
 "\n"
 "The elevator's open. When you see Sara, you tell her that I'm glad she's okay, right? And make sure she gets that it's ME helping her."
 msgstr ""
-"Okay. C'est parti.\n"
+"D'accord. C'est parti.\n"
 "\n"
 "{{GM}}Frank se frotte les mains, une lueur d'excitation à peine contenue dans le regard. Il attrape une petite télécommande dans sa poche et appuie sur un bouton.{{/GM}}\n"
 "\n"
@@ -35429,9 +35429,9 @@ msgid ""
 "\n"
 "Closed is closed, and that's what we are."
 msgstr ""
-"Il n'y a personne au dessus de moi, mon pote. Alors lâches l'affaire.\n"
+"Il n'y a personne au-dessus de moi, mon pote. Alors lâche l'affaire.\n"
 "\n"
-"Fermé c'est fermé, et c'est ce qu'on est."
+"Fermé, c'est fermé, et c'est ce qu'on est."
 
 #: /data/convos/525c4b3e6636611c07003bb3.convo:ConversationNode:text
 msgid "I told you before, pal. The hotel is *closed.*"
@@ -35452,11 +35452,11 @@ msgstr ""
 # ──────────────────────────────────────────────
 #: /data/convos/525c5f276636614821003c03.convo:ConversationNode:text
 msgid "It looks like the elevator's locked down, but the control system is tied to the building's LAN."
-msgstr "On dirait que l'ascenseur est verrouillé, mais le système de contrôle est relié au Réseau Local de l'immeuble."
+msgstr "On dirait que l'ascenseur est verrouillé, mais le système de contrôle est relié au réseau local de l'immeuble."
 
 #: /data/convos/525c5f276636614821003c03.convo:ConversationLink:responsetext
 msgid "{{CC}}Drone Control: 3{{/CC}}{{GM}}Rig into the building to call the elevator.{{/GM}}"
-msgstr "{{CC}}Contrôle de drone : 3{{/CC}} {{GM}}Piloter un drone dans l'immeuble pour appeler l'ascenseur.{{/GM}}"
+msgstr "{{CC}}Contrôle de drone : 3{{/CC}} {{GM}}Se brancher sur le réseau de l'immeuble pour appeler l'ascenseur.{{/GM}}"
 
 # ──────────────────────────────────────────────
 # CONVO #? : 109000
@@ -35471,12 +35471,12 @@ msgid ""
 "2) Search Current Guest Register by Room Number\n"
 "3) Admin Services"
 msgstr ""
-">>Enregistrement et services de sécurité. HRServ Hotel v. 1.1\n"
+">>HRServ : Enregistrement & Services de sécurité hôteliers v. 1.1\n"
 "\n"
 "Menu de navigation :\n"
 "\n"
-"1) Parcourir le registre des visiteurs par nom\n"
-"2) Parcourir le registre des visiteurs actuellement enregistrés par numéro de chambre\n"
+"1) Parcourir le registre des clients par nom\n"
+"2) Parcourir le registre des clients actuellement enregistrés par numéro de chambre\n"
 "3) Services administratifs"
 
 #: /data/convos/525c7c176636614821003cf6.convo:ConversationLink:responsetext
@@ -35497,7 +35497,7 @@ msgid ""
 "\n"
 "QUERY CUSTOMER"
 msgstr ""
-">>Enregistrement et services de sécurité. HRServ Hotel v. 1.1\n"
+">>HRServ : Enregistrement & Services de sécurité hôteliers v. 1.1\n"
 "\n"
 "RECHERCHE DE CLIENT"
 
@@ -35549,7 +35549,7 @@ msgid ""
 msgstr ""
 "Le gars dans la Master Suite à l'étage 4 m'a, de nouveau, demandé de changer son code de sécurité. Fils de pute paranoïaque.\n"
 "\n"
-"Enfin bref, Le mec a loué une de nos plus grandes chambres pour plusieurs mois, donc je suppose que je ne peux pas trop me plaindre. Le nouveau code est 1989."
+"Enfin bref, le mec a loué une de nos plus grandes chambres pour plusieurs mois, donc je suppose que je ne peux pas trop me plaindre. Le nouveau code est 1989."
 
 #: /data/convos/525c7c176636614821003cf6.convo:ConversationNode:text
 msgid "Currently staying on Floor 3, in Room 304."
@@ -35563,11 +35563,11 @@ msgid ""
 "\n"
 "Nadja Bauer: Recreational multi-drug user. Displays high tolerance for chems. Preferred customer."
 msgstr ""
-"Silke Schröder : Accro au cram, 2 ampoules/jour. Client régulier.\n"
+"Silke Schröder : Accro au cram, 2 ampoules/jour. Cliente privilégiée.\n"
 "\n"
-"Sara Neumann : Accro au bliss, 1 paquet/jour. Sa détermination montre des signes de faiblesse - maintenir la pression. Montre des signes de futur client régulier.\n"
+"Sara Neumann : Accro au bliss, 1 paquet/jour. Sa volonté montre des signes de faiblir — continuer de faire pression. Montre des signes de devenir une cliente privilégiée.\n"
 "\n"
-"Nadja Bauer : Consommatrice occasionnelle de drogues diverses. Affiche une haute tolérance pour les médocs. Client régulier."
+"Nadja Bauer : Consommatrice récréative de plusieurs drogues. Affiche une haute tolérance pour les médocs. Cliente privilégiée."
 
 #: /data/convos/525c7c176636614821003cf6.convo:ConversationNode:text
 msgid ""
@@ -35575,9 +35575,9 @@ msgid ""
 "\n"
 "ENTER ROOM NUMBER"
 msgstr ""
-">>Enregistrement et services de sécurité. HRServ Hotel v. 1.1\n"
+">>HRServ : Enregistrement & Services de sécurité hôteliers v. 1.1\n"
 "\n"
-"ENTRER UN NUMERO DE CHAMBRE"
+"ENTRER UN NUMÉRO DE CHAMBRE"
 
 #: /data/convos/525c7c176636614821003cf6.convo:ConversationLink:responsetext
 msgid "112"
@@ -35631,11 +35631,11 @@ msgid ""
 "\n"
 "Bauer: Recreational multi-drug user. Preferred customer."
 msgstr ""
-"Schröder : Accro au cram, 2 ampoules/jour. Client régulier.\n"
+"Schröder : Accro au cram, 2 ampoules/jour. Cliente privilégiée.\n"
 "\n"
-"Neumann : Accro au bliss, 1 paquet/jour. Sa détermination montre des signes de faiblesse - maintenir la pression. Montre les signes pour devenir un client régulier.\n"
+"Neumann : Accro au bliss, 1 paquet/jour. Sa volonté montre des signes de faiblir — continuer de faire pression. Montre les signes pour devenir un client régulier.\n"
 "\n"
-"Bauer : Consommatrice occasionnelle de drogues diverses. Affiche une haute tolérance pour les médocs. Client régulier."
+"Bauer : Consommatrice récréative de plusieurs drogues. Affiche une haute tolérance pour les médocs. Cliente privilégiée."
 
 #: /data/convos/525c7c176636614821003cf6.convo:ConversationNode:text
 msgid "Last Tenant: Hatchetman."
@@ -35679,8 +35679,8 @@ msgstr ""
 "Bienvenue, Administrateur !\n"
 "\n"
 "1) Voir les logs du journal des réservations\n"
-"1) Parcourir le registre des visiteurs par nom\n"
-"2) Parcourir le registre des visiteurs actuellement enregistrés par numéro de chambre\n"
+"1) Parcourir le registre des clients par nom\n"
+"2) Parcourir le registre des clients actuellement enregistrés par numéro de chambre\n"
 "4) Voir tous les commentaires du journal des réservations"
 
 #: /data/convos/525c7c176636614821003cf6.convo:ConversationLink:responsetext
@@ -35737,11 +35737,11 @@ msgid ""
 "\n"
 "Nadja Bauer: Recreational multi-drug user. Displays high tolerance for chems. Preferred customer."
 msgstr ""
-"Silke Schröder : Accro au cram, 2 ampoules/jour. Client régulier.\n"
+"Silke Schröder : Accro au cram, 2 ampoules/jour. Cliente privilégiée.\n"
 "\n"
-"Sara Neumann : Accro au bliss, 1 paquet/jour. Sa détermination montre des signes de faiblesse - maintenir la pression. Montre les signes pour devenir un client régulier.\n"
+"Sara Neumann : Accro au bliss, 1 paquet/jour. Sa volonté montre des signes de faiblir — continuer de faire pression. Montre les signes pour devenir un client régulier.\n"
 "\n"
-"Nadja Bauer : Consommatrice occasionnelle de drogues diverses. Affiche une haute tolérance pour les médocs. Client régulier."
+"Nadja Bauer : Consommatrice récréative de plusieurs drogues. Affiche une haute tolérance pour les médocs. Cliente privilégiée."
 
 #: /data/convos/525c7c176636614821003cf6.convo:ConversationNode:text
 msgid ""
@@ -35751,11 +35751,11 @@ msgid ""
 "\n"
 "Bauer: Recreational multi-drug user. Preferred customer."
 msgstr ""
-"Schröder : Accro au cram, 2 ampoules/jour. Client régulier.\n"
+"Schröder : Accro au cram, 2 ampoules/jour. Cliente privilégiée.\n"
 "\n"
-"Neumann : Accro au bliss, 1 paquet/jour. Sa détermination montre des signes de faiblesse - maintenir la pression. Montre les signes pour devenir un client régulier.\n"
+"Neumann : Accro au bliss, 1 paquet/jour. Sa volonté montre des signes de faiblir — continuer de faire pression. Montre les signes pour devenir un client régulier.\n"
 "\n"
-"Bauer : Consommatrice occasionnelle de drogues diverses. Affiche une haute tolérance pour les médocs. Client régulier."
+"Bauer : Consommatrice récréative de plusieurs drogues. Affiche une haute tolérance pour les médocs. Cliente privilégiée."
 
 #: /data/convos/525c7c176636614821003cf6.convo:ConversationNode:text
 msgid ""
@@ -60148,7 +60148,7 @@ msgstr "Bon, ça y est, Fräulein. J'arrête officiellement de vous servir. Ça 
 
 #: /data/convos/52ab4537643431431fd37135.convo:ConversationNode:text
 msgid "Can I at least buy something for my friend here? $(l.he)’s been talking with me a bit and hasn’t had anything."
-msgstr "Puis-je au moins acheter quelque chose pour mon ami ? $(l.he) parlait avec moi et n'a pas eu droit à que ce soit."
+msgstr "Puis-je au moins acheter quelque chose pour mon ami ? On a discuté un peu, et $(l.he) n'a rien eu."
 
 #: /data/convos/52ab4537643431431fd37135.convo:ConversationNode:text
 msgid "No, you're cut off. I don't want you even sipping out of it."
@@ -70200,7 +70200,7 @@ msgstr "Il ne fait qu'afficher ton nom, $(l.name). Peut-être que Monika a pirat
 
 #: /data/convos/52cef1a830303170110028a9.convo:ConversationNode:text
 msgid "Well, you'd better have a look."
-msgstr "Okay, tu ferais mieux de venir jeter un œil."
+msgstr "Bon, tu ferais mieux de jeter un œil."
 
 # ──────────────────────────────────────────────
 # CONVO #? : 297000
@@ -100392,7 +100392,7 @@ msgid ""
 msgstr ""
 "Pour l'instant, tout va bien. Si votre escarmouche avec la sécurité a déclenché les alarmes, pour le moment vous n'entendez rien. Monika dirige le reste de l'équipe vers le sous-sol du Manoir Harfeld.\n"
 "\n"
-"Votre récompense vous attend. Le data-vault se trouve juste là."
+"Votre récompense vous attend. Le coffre-fort se trouve juste là."
 
 #: /data/scenes/a1_intro_s2.srt:TsCall:Set Screen Label Progress Bar (int):text
 msgid "Survive for $(scene.RoundsLeft) turns"
@@ -133178,11 +133178,11 @@ msgid "Generator Overload in 10 turns"
 msgstr "Court-circuit du générateur dans 10 tours"
 
 #. TRADFR-TABLE-MIGRATION v135
-msgid "Memories of the explosion that toppled the Aztechnology facility keep you company on your ride back to the Kreuzbasar. You barely managed to outrun the blast. Now the facility lies buried under thousands of kilograms of twisted rebar and reinforced concrete, no doubt a considerable blow to Aztechnology's activities here in Berlin.\n\nMission successful. It's time to get paid."
+msgid "Memories of the explosion that toppled the Aztechnology facility keep you company on your ride back to the Kreuzbasar. You barely managed to outrun the blast. Now the facility lies buried under thousands of kilograms of twisted rebar and reinforced concrete, no doubt a considerable blow to Aztechnology’s activities here in Berlin.\n\nMission successful. It’s time to get paid."
 msgstr "Le souvenir de l'explosion qui a abattu l'installation Aztechnology vous tient compagnie pendant votre trajet de retour vers le Kreuzbasar. Vous avez tout juste réussi à échapper au souffle de la déflagration. L'installation repose désormais sous des milliers de kilogrammes d'armatures tordues et de béton armé, un coup dur pour les activités d'Aztechnology ici à Berlin, à n'en pas douter.\n\nMission réussie. C'est l'heure d'encaisser votre paie."
 
 #. TRADFR-TABLE-MIGRATION v135
-msgid "Mission successful. It's time to get paid."
+msgid "Mission successful. It’s time to get paid."
 msgstr "Mission réussie. C'est l'heure d'encaisser votre paie."
 
 #. TRADFR-TABLE-MIGRATION v135
@@ -133920,11 +133920,11 @@ msgid "The U-Bahn ride home is smooth and uneventful. The high-ups at OTK Intern
 msgstr "Le retour en U-Bahn se passe sans histoire. Les pontes d'OTK International doivent se démener pour limiter les dégâts. Ce n'est qu'une question de temps avant qu'ils passent l'appel et que les données compromises d'Amsel atterrissent sur les commlinks de Knight Errant.\n\nVous allez débarquer chez Aztechnology avec un sacré avantage. Pas mal pour une nuit de boulot..."
 
 #. TRADFR-TABLE-MIGRATION v135
-msgid "The U-Bahn ride home feels especially comforting today. The Berlin chapter of the Humanis Policlub has suffered a terrible blow, and you're the one who dealt it. Volker Stahl's plan to incite a wave of bloody violence across Berlin has been derailed.\n\nIt isn't often that a shadowrunner gets to prevent an atrocity on the job."
+msgid "The U-Bahn ride home feels especially comforting today. The Berlin chapter of the Humanis Policlub has suffered a terrible blow, and you’re the one who dealt it. Volker Stahl’s plan to incite a wave of bloody violence across Berlin has been derailed.\n\nIt isn’t often that a shadowrunner gets to prevent an atrocity on the job."
 msgstr "Le retour en U-Bahn est particulièrement réconfortant aujourd'hui. La section berlinoise du Policlub Humanis a subi un coup terrible, et c'est vous qui l'avez porté. Le plan de Volker Stahl pour déclencher une vague de violence sanglante à travers Berlin a été déjoué.\n\nIl n'est pas souvent donné à un shadowrunner d'empêcher une atrocité dans le cadre d'un boulot."
 
 #. TRADFR-TABLE-MIGRATION v135
-msgid "The rest of the trip home is uneventful, but one thing is clear: Someone is hunting you. This ambush was no chance gang warfare, but an organized attempt on your life. If Green Winters was right, then whoever killed him is now after you.\n\nThe PDA that you retrieved from your attackers may hold some answers. It's time to return to your safehouse and consult Paul Amsel."
+msgid "The rest of the trip home is uneventful, but one thing is clear: Someone is hunting you. This ambush was no chance gang warfare, but an organized attempt on your life. If Green Winters was right, then whoever killed him is now after you.\n\nThe PDA that you retrieved from your attackers may hold some answers. It’s time to return to your safehouse and consult Paul Amsel."
 msgstr "Le reste du trajet se déroule sans incident, mais une chose est claire : quelqu'un vous chasse. Cette embuscade n'était pas un banal affrontement de gangs, mais une tentative organisée de vous assassiner. Si Green Winters disait vrai, celui qui l'a tué est maintenant après vous.\n\nLe PDA récupéré sur vos agresseurs contient peut-être des réponses. Il est temps de rentrer à la planque et de consulter Paul Amsel."
 
 #. TRADFR-TABLE-MIGRATION v135
@@ -133936,7 +133936,7 @@ msgid "The fresh-air of the Kreuzbasar is a welcome relief after your time in th
 msgstr "L'air frais du Kreuzbasar est un soulagement bien mérité après votre périple dans les égouts. Une brise fraîche balaie la rue, portant avec elle les odeurs de la cuisine en préparation, de l'alcool bon marché qu'on sert et des feux qu'on allume contre le froid.\n\nMais la puanteur des égouts persiste dans vos narines, un arrière-goût olfactif désagréable. Au moins les pompes refonctionnent - des eaux usées qui déborderaient dans les rues sentiraient sûrement bien pire."
 
 #. TRADFR-TABLE-MIGRATION v135
-msgid "You emerge from the U-Bahn station and out onto the familiar streets of the Kreuzbasar. The  energy here is a stark contrast to the weary, slowly-drowning mood of Gesundbrunnen. The Kreuzberg is an island of hope, afloat still amidst the dangerous currents of the Flux State. But it wouldn't take much for it to capsize.\n\nIt's time to find Gunari and tell him the news."
+msgid "You emerge from the U-Bahn station and out onto the familiar streets of the Kreuzbasar. The  energy here is a stark contrast to the weary, slowly-drowning mood of Gesundbrunnen. The Kreuzberg is an island of hope, afloat still amidst the dangerous currents of the Flux State. But it wouldn’t take much for it to capsize.\n\nIt’s time to find Gunari and tell him the news."
 msgstr "Vous émergez de la station U-Bahn pour retrouver les rues familières du Kreuzbasar. L'énergie qui règne ici tranche avec l'humeur lasse et lentement engloutie de Gesundbrunnen. Le Kreuzberg est une île d'espoir, encore à flot au milieu des courants dangereux du Flux State. Mais il n'en faudrait pas beaucoup pour la faire chavirer.\n\nIl est temps de trouver Gunari et de lui annoncer la nouvelle."
 
 #. TRADFR-TABLE-MIGRATION v135
@@ -133948,7 +133948,7 @@ msgid "You step out of the van, climbing down into the tunnel leading back to yo
 msgstr "Vous sortez du van et descendez dans le tunnel qui ramène à votre planque. \n\nIl y a quelques heures à peine, vous avez sauvé Berlin du feu et des cendres, du sacrifice que préparait le Dr Adrian Vauclair. C'est étrange, maintenant, de rentrer en secret. En silence. Les autres habitants du Kreuzbasar vaquent à leurs occupations, ignorant ce qui a failli se produire ici ce soir.\n\nC'est fini. Votre équipe et votre kiez sont à nouveau en sécurité."
 
 #. TRADFR-TABLE-MIGRATION v135
-msgid "You emerge from the foulness of the sewers only to be met with the equally dark stench of cordite and death. Although you've saved the kiez, it is far from unharmed. Residents wander the streets dazed, holding their wounds, tending to others, observing the damage. The look in their eyes tells the story - their illusion of safety has been shattered.\n\nYou enter Paul Amsel's trade emporium already knowing what you'll find there. The knowledge doesn't make the discovery any easier. "
+msgid "You emerge from the foulness of the sewers only to be met with the equally dark stench of cordite and death. Although you’ve saved the kiez, it is far from unharmed. Residents wander the streets dazed, holding their wounds, tending to others, observing the damage. The look in their eyes tells the story - their illusion of safety has been shattered.\n\nYou enter Paul Amsel’s trade emporium already knowing what you’ll find there. The knowledge doesn’t make the discovery any easier. "
 msgstr "Vous émergez de la fétidité des égouts pour être accueilli par la non moins sombre puanteur de la cordite et de la mort. Vous avez sauvé le kiez, mais il est loin d'être épargné. Les habitants errent dans les rues, hébétés, serrant leurs blessures, soignant les autres, constatant les dégâts. Le regard qu'ils portent raconte tout - leur illusion de sécurité s'est brisée.\n\nVous entrez dans le comptoir commercial de Paul Amsel en sachant déjà ce que vous y trouverez. Le savoir n'adoucit pas la découverte. "
 
 #. TRADFR-TABLE-MIGRATION v135
@@ -143161,3 +143161,9 @@ msgstr "Vent A"
 
 msgid "AuxDoomB"
 msgstr "Vent B"
+
+msgid "Spend Karma ({0})"
+msgstr "Karma disponible ({0})"
+
+msgid "REQUIRED"
+msgstr "REQ : "
