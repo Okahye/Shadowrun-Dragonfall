@@ -31,7 +31,7 @@ msgstr ""
 
 #: /data/convos/52055c5d303031a4020072b7.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: 2{{/CC}} {{GM}}Override Matrix Operations door lock.{{/GM}}"
-msgstr "{{CC}}Decking : 2{{/CC}} {{GM}}Hacker la porte des Opérations matricielles.{{/GM}}"
+msgstr "{{CC}}Piratage : 2{{/CC}} {{GM}}Hacker la porte des Opérations matricielles.{{/GM}}"
 
 #: /data/convos/52055c5d303031a4020072b7.convo:ConversationLink:responsetext
 msgid "Hey, Monika, you think that you can crack this?"
@@ -554,7 +554,7 @@ msgstr "Nous n'avons pas de temps à perdre, Eiger. Nous avons du travail à fai
 
 #: /data/convos/521289d63030314008002d2b.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: 2{{/CC}} Why don't I take a crack at the door instead? Let me show you what I can do."
-msgstr "{{CC}}Decking : 2{{/CC}} Pourquoi je n'essaierais pas cette porte à ta place, Monika ? Laisse-moi voir ce que je peux faire."
+msgstr "{{CC}}Piratage : 2{{/CC}} Pourquoi je n'essaierais pas cette porte à ta place, Monika ? Laisse-moi voir ce que je peux faire."
 
 #: /data/convos/521289d63030314008002d2b.convo:ConversationNode:text
 msgid ""
@@ -3009,7 +3009,7 @@ msgstr ""
 
 #: /data/convos/52211c77303031b0150017e9.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: $(story.Global_Skillcheck_Easy){{/CC}} {{GM}}Override the controls for the loading dock door.{{/GM}}"
-msgstr "{{CC}}Decking : $(story.Global_Skillcheck_Easy){{/CC}} {{GM}}Forcer les contrôles de la porte du quai de chargement.{{/GM}}"
+msgstr "{{CC}}Piratage : $(story.Global_Skillcheck_Easy){{/CC}} {{GM}}Forcer les contrôles de la porte du quai de chargement.{{/GM}}"
 
 #: /data/convos/52211c77303031b0150017e9.convo:ConversationLink:responsetext
 msgid "{{GM}}Have your decker override the controls for the loading dock door.{{/GM}}"
@@ -7428,7 +7428,7 @@ msgstr ""
 
 #: /data/convos/52336c1638336110170073fa.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: 5{{/CC}} I'll give you a hand. If this is as serious as it sounds, you're going to need help."
-msgstr "{{CC}}Decking : 5{{/CC}} Je vais te donner un coup de main. Si c'est aussi grave que ça paraît, t'auras besoin d'aide."
+msgstr "{{CC}}Piratage : 5{{/CC}} Je vais te donner un coup de main. Si c'est aussi grave que ça paraît, t'auras besoin d'aide."
 
 #: /data/convos/52336c1638336110170073fa.convo:ConversationLink:responsetext
 msgid "I'm sure that it does, Blitz. I can't wait to see how this plays out."
@@ -8890,7 +8890,7 @@ msgstr ""
 
 #: /data/convos/52363a26303031c80300430b.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: $(story.Global_Skillcheck_Easy){{/CC}} {{GM}}Hack the terminal and scan its contents.{{/GM}}"
-msgstr "{{CC}}Decking : $(story.Global_Skillcheck_Easy){{/CC}} {{GM}}Pirater le terminal et analyser son contenu.{{/GM}}"
+msgstr "{{CC}}Piratage : $(story.Global_Skillcheck_Easy){{/CC}} {{GM}}Pirater le terminal et analyser son contenu.{{/GM}}"
 
 #: /data/convos/52363a26303031c80300430b.convo:ConversationLink:responsetext
 msgid "{{GM}}Have your decker hack the terminal and scan its contents.{{/GM}}"
@@ -10601,7 +10601,7 @@ msgstr "Enfin une bonne nouvelle. Que disent-ils ?"
 
 #: /data/convos/523b948f346238e41d007555.convo:ConversationLink:responsetext
 msgid "What's the takeaway?"
-msgstr "Quelle est la livraison ?"
+msgstr "Qu'est-ce qu'il faut en retenir ?"
 
 #: /data/convos/523b948f346238e41d007555.convo:ConversationNode:text
 msgid ""
@@ -10875,7 +10875,7 @@ msgid ""
 msgstr ""
 "Les blessures d'Audran étaient importantes. Il avait deux côtes cassées et un bassin brisé, et il avait subi des brûlures au troisième degré sur soixante pour cent de son corps.\n"
 "\n"
-"Et surtout, il souffrait d'intoxication aiguë par radiation. Son corps avait absorbé plus de 5,000 millisieverts de rayonnement ionisant... une dose mortelle sans traitement. "
+"Et surtout, il souffrait d'intoxication aiguë par radiation. Son corps avait absorbé plus de 5 000 millisieverts de rayonnement ionisant... une dose mortelle sans traitement. "
 
 #: /data/convos/523b948f346238e41d007555.convo:ConversationNode:text
 msgid ""
@@ -10933,7 +10933,7 @@ msgid ""
 msgstr ""
 "{{GM}}Il hocha la tête.{{/GM}}\n"
 "\n"
-"Bien. J'en attendais pas moins."
+"Bien. Je n'en attendais pas moins."
 
 #: /data/convos/523b948f346238e41d007555.convo:ConversationNode:text
 msgid ""
@@ -10945,7 +10945,7 @@ msgid ""
 msgstr ""
 "{{GM}}Amsel ajuste ses lunettes. Redresse sa posture.{{/GM}}\n"
 "\n"
-"Maintenant, $(l.name)... passons à d'autres sujets, qui n'en sont que moins détachés.\n"
+"Maintenant, $(l.name)... passons à d'autres sujets, connexes, eux aussi.\n"
 "\n"
 "Comme je le disais à votre arrivée, j'ai réussi à mettre au jour de nouvelles preuves en votre absence. Et par une coïncidence pour le moins pratique, ces preuves concernent notre ami balafré."
 
@@ -15132,7 +15132,7 @@ msgstr "Ouais, t'es un prince."
 
 #: /data/convos/523bfc69346238e41d008008.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: 1{{/CC}} I don't know. Seems like whoever installed them is just *asking* for trouble... "
-msgstr "{{CC}}Decking : 1{{/CC}} Je ne sais pas. On dirait que quiconque les a posées ne fait qu'*attirer* des ennuis... "
+msgstr "{{CC}}Piratage : 1{{/CC}} Je ne sais pas. On dirait que quiconque les a posées ne fait qu'*attirer* des ennuis... "
 
 #: /data/convos/523bfc69346238e41d008008.convo:ConversationNode:text
 msgid "I thank you for saying so. I trust there were no difficulties?"
@@ -15166,7 +15166,7 @@ msgstr "{{CC}}Charisme : 3{{/CC}} Peut-être bien. Et pour 150 nuyen, j'en sera
 
 #: /data/convos/523bfc69346238e41d008008.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: 3{{/CC}} For 300 nuyen, I can tell you how to disguise them better."
-msgstr "{{CC}}Decking : 3{{/CC}} Pour 300 nuyen, je peux vous dire comment mieux les camoufler."
+msgstr "{{CC}}Piratage : 3{{/CC}} Pour 300 nuyen, je peux vous dire comment mieux les camoufler."
 
 #: /data/convos/523bfc69346238e41d008008.convo:ConversationNode:text
 msgid ""
@@ -31319,7 +31319,7 @@ msgstr "{{GM}}Tentative de connexion.{{/GM}}"
 
 #: /data/convos/52434f81626164ac12002d7d.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Crack the password.{{/GM}}"
-msgstr "{{CC}}Decking : $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Cracker le mot de passe{{/GM}}"
+msgstr "{{CC}}Piratage : $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Cracker le mot de passe{{/GM}}"
 
 #: /data/convos/52434f81626164ac12002d7d.convo:ConversationLink:responsetext
 msgid "{{GM}}Shut the terminal down.{{/GM}}"
@@ -31485,7 +31485,7 @@ msgstr ""
 
 #: /data/convos/52449597346238a0240049c3.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: 2{{/CC}} Something in the vault security system cooked her brain. It was too quick to be Black IC."
-msgstr "{{CC}}Decking : 2{{/CC}} Quelque chose dans le système de sécurité lui a cramé le cerveau. C'était bien trop rapide pour être une CI noire."
+msgstr "{{CC}}Piratage : 2{{/CC}} Quelque chose dans le système de sécurité lui a cramé le cerveau. C'était bien trop rapide pour être une CI noire."
 
 #: /data/convos/52449597346238a0240049c3.convo:ConversationLink:responsetext
 msgid "Something in the vault security system got her while she was jacked in. It was over in an instant."
@@ -32358,7 +32358,7 @@ msgstr ""
 
 #: /data/convos/524b4ce43030312c040004e9.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: 1{{/CC}} I think Monika may have inserted a bug into the system before she died."
-msgstr "{{CC}}Decking : 1{{/CC}} Je crois que Monika a inséré un bug dans le système avant de mourir."
+msgstr "{{CC}}Piratage : 1{{/CC}} Je crois que Monika a inséré un bug dans le système avant de mourir."
 
 #: /data/convos/524b4ce43030312c040004e9.convo:ConversationLink:responsetext
 msgid "Monika was trying to tell me something about this terminal. It must be important."
@@ -32981,7 +32981,7 @@ msgstr ""
 
 #: /data/convos/52538089626164c8220015b4.convo:ConversationLink:responsetext
 msgid "{{CC}}Etiquette: Shadowrunner{{/CC}} {{GM}}Kill Enstad.{{/GM}} Betrayal? No. Enstad was never going to leave this building alive. Allow me to demonstrate."
-msgstr "{{CC}}Etiquette : shadowrunner{{/CC}} {{GM}}Tuer Enstad.{{/GM}} Trahison ? Non. Enstad n'a jamais été sur le point de quitter ce bâtiment vivant. Permettez-moi de vous le démontrer."
+msgstr "{{CC}}Étiquette : shadowrunner{{/CC}} {{GM}}Tuer Enstad.{{/GM}} Trahison ? Non. Enstad n'a jamais été sur le point de quitter ce bâtiment vivant. Permettez-moi de vous le démontrer."
 
 #: /data/convos/52538089626164c8220015b4.convo:ConversationLink:responsetext
 msgid "What happens now?"
@@ -33310,7 +33310,7 @@ msgstr "{{GM}}Mentir.{{/GM}} LE Blitz ?"
 
 #: /data/convos/5256e175636134002a002945.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: 3{{/CC}} The name rings a bell."
-msgstr "{{CC}}Decking : 3{{/CC}} Ce nom me dit quelque chose."
+msgstr "{{CC}}Piratage : 3{{/CC}} Ce nom me dit quelque chose."
 
 #: /data/convos/5256e175636134002a002945.convo:ConversationNode:text
 msgid "'Sokay, I run in pretty rarefied circles."
@@ -35215,11 +35215,11 @@ msgstr "{{CC}}¥200{{/CC}} D'accord, écoute. Je te file 200 nuyen pour accéder
 
 #: /data/convos/525c4b3e6636611c07003bb3.convo:ConversationLink:responsetext
 msgid "{{CC}}Etiquette: Corporate{{/CC}} Frank. Look at us. We're here on business... *corporate* business."
-msgstr "{{CC}}Etiquette : Corporation{{/CC}} Frank. Regarde-nous. Nous sommes ici pour affaires... affaires de *corpo*."
+msgstr "{{CC}}Étiquette : Corporation{{/CC}} Frank. Regarde-nous. Nous sommes ici pour affaires... affaires de *corpo*."
 
 #: /data/convos/525c4b3e6636611c07003bb3.convo:ConversationLink:responsetext
 msgid "{{CC}}Etiquette: Gang{{/CC}} I can see that you're running an operation here. I'll bet it's a pretty delicate one. It'd be a shame if something happened to it."
-msgstr "{{CC}}Etiquette : Gang{{/CC}} Je vois bien que vous menez une petite opération ici. Et je parie qu'elle doit être particulièrement délicate. Ça serait une honte si quelque chose devait tout gâcher."
+msgstr "{{CC}}Étiquette : Gang{{/CC}} Je vois bien que vous menez une petite opération ici. Et je parie qu'elle doit être particulièrement délicate. Ça serait une honte si quelque chose devait tout gâcher."
 
 #: /data/convos/525c4b3e6636611c07003bb3.convo:ConversationLink:responsetext
 msgid "{{GM}}Attack him.{{/GM}} I think I'll just take the key instead."
@@ -36623,7 +36623,7 @@ msgstr "naperville"
 
 #: /data/convos/525d7598663661ac04001e51.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: 2{{/CC}}{{GM}}Bypass the security protocol.{{/GM}}"
-msgstr "{{CC}}Decking : 2{{/CC}} {{GM}}Hacker le mot de passe.{{/GM}}"
+msgstr "{{CC}}Piratage : 2{{/CC}} {{GM}}Hacker le mot de passe.{{/GM}}"
 
 #: /data/convos/525d7598663661ac04001e51.convo:ConversationNode:text
 msgid "Safe Unlocked!"
@@ -36760,7 +36760,7 @@ msgstr ">>VERROUILLAGE DE SÉCURITÉ ENGAGÉS<<"
 
 #: /data/convos/525ebd93626164f418006ed4.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: 3{{/CC}} {{GM}}Bypass the lockdown.{{/GM}}"
-msgstr "{{CC}}Decking : 3{{/CC}} {{GM}}Hacker le verrouillage.{{/GM}}"
+msgstr "{{CC}}Piratage : 3{{/CC}} {{GM}}Hacker le verrouillage.{{/GM}}"
 
 # ──────────────────────────────────────────────
 # CONVO #? : 117000
@@ -36882,7 +36882,7 @@ msgstr "Ben, ouais. bien sûr. Mais je ne vois pas comment tu vas accomplir cela
 # ──────────────────────────────────────────────
 #: /data/convos/525ef29d626164f41800706e.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Hack the cameras.{{/GM}}"
-msgstr "{{CC}}Decking : $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Pirater les caméras.{{/GM}}"
+msgstr "{{CC}}Piratage : $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Pirater les caméras.{{/GM}}"
 
 # ──────────────────────────────────────────────
 # CONVO #? : 119000
@@ -43008,11 +43008,11 @@ msgstr ""
 
 #: /data/convos/5267edc86261649834000de0.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Bypass the authorization code.{{/GM}}"
-msgstr "{{CC}}Decking : $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Hacker le code d'autorisation.{{/GM}}"
+msgstr "{{CC}}Piratage : $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Hacker le code d'autorisation.{{/GM}}"
 
 #: /data/convos/5267edc86261649834000de0.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Have your decker bypass the authorization code.{{/GM}}"
-msgstr "{{CC}}Decking : $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Demandez à votre decker de hacker le code d'autorisation.{{/GM}}"
+msgstr "{{CC}}Piratage : $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Demandez à votre decker de hacker le code d'autorisation.{{/GM}}"
 
 #: /data/convos/5267edc86261649834000de0.convo:ConversationNode:text
 msgid ""
@@ -43100,11 +43100,11 @@ msgstr "Entrez le code d'autorisation :"
 
 #: /data/convos/5267edc86261649834000de0.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: $(story.Global_Skillcheck_Hard){{/CC}} {{GM}}Bypass the authorization code.{{/GM}}"
-msgstr "{{CC}}Decking : $(story.Global_Skillcheck_Hard){{/CC}} {{GM}}Hacker le code d'autorisation.{{/GM}}"
+msgstr "{{CC}}Piratage : $(story.Global_Skillcheck_Hard){{/CC}} {{GM}}Hacker le code d'autorisation.{{/GM}}"
 
 #: /data/convos/5267edc86261649834000de0.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: $(story.Global_Skillcheck_Hard){{/CC}} {{GM}}Have your decker bypass the authorization code.{{/GM}}"
-msgstr "{{CC}}Decking : $(story.Global_Skillcheck_Hard){{/CC}} {{GM}}Demander à votre decker de hacker le code d'autorisation.{{/GM}}"
+msgstr "{{CC}}Piratage : $(story.Global_Skillcheck_Hard){{/CC}} {{GM}}Demander à votre decker de hacker le code d'autorisation.{{/GM}}"
 
 #: /data/convos/5267edc86261649834000de0.convo:ConversationNode:text
 msgid ""
@@ -43178,7 +43178,7 @@ msgstr "L'AUTORISATION À ÉCHOUÉE."
 
 #: /data/convos/5267edc86261649834000de0.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Have your decker bypass the authorization code{{/GM}}"
-msgstr "{{CC}}Decking : $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Faites hacker le code d'autorisation par votre decker{{/GM}}"
+msgstr "{{CC}}Piratage : $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Faites hacker le code d'autorisation par votre decker{{/GM}}"
 
 #: /data/convos/5267edc86261649834000de0.convo:ConversationNode:text
 msgid ""
@@ -43275,7 +43275,7 @@ msgstr ""
 
 #: /data/convos/526839236261649834001bb1.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: $(story.Global_Skillcheck_Easy){{/CC}} {{GM}}Unlock the door.{{/GM}}"
-msgstr "{{CC}}Decking : $(story.Global_Skillcheck_Easy){{/CC}} {{GM}}Déverrouiller la porte.{{/GM}}"
+msgstr "{{CC}}Piratage : $(story.Global_Skillcheck_Easy){{/CC}} {{GM}}Déverrouiller la porte.{{/GM}}"
 
 # ──────────────────────────────────────────────
 # CONVO #? : 148000
@@ -43398,7 +43398,7 @@ msgstr ""
 
 #: /data/convos/526839f36636619c0a001769.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: 4{{/CC}} Speaking of trivia, Alice... I think that I might know who you really are."
-msgstr "{{CC}}Decking : 4{{/CC}} En parlant de culture générale, Alice... Je pense savoir qui vous êtes vraiment."
+msgstr "{{CC}}Piratage : 4{{/CC}} En parlant de culture générale, Alice... Je pense savoir qui vous êtes vraiment."
 
 #: /data/convos/526839f36636619c0a001769.convo:ConversationNode:text
 msgid ""
@@ -43576,7 +43576,7 @@ msgstr ""
 
 #: /data/convos/526839f36636619c0a001769.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: 4{{/CC}} Speaking of corpses, Alice... I think that I might know who you really are."
-msgstr "{{CC}}Decking : 4{{/CC}} En parlant de cadavres, Alice... Je pense savoir qui vous êtes vraiment."
+msgstr "{{CC}}Piratage : 4{{/CC}} En parlant de cadavres, Alice... Je pense savoir qui vous êtes vraiment."
 
 #: /data/convos/526839f36636619c0a001769.convo:ConversationLink:responsetext
 msgid "All right. I'm satisfied. Let's talk about the job."
@@ -43907,7 +43907,7 @@ msgstr "{{GM}}Saisir un mot de passe de connexion.{{/GM}}"
 
 #: /data/convos/52698d6b303031bc14000f4e.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: $(story.Global_Skillcheck_Medium){{/CC}} Hack the terminal."
-msgstr "{{CC}}Decking : $(story.Global_Skillcheck_Medium){{/CC}} Pirater le terminal."
+msgstr "{{CC}}Piratage : $(story.Global_Skillcheck_Medium){{/CC}} Pirater le terminal."
 
 #: /data/convos/52698d6b303031bc14000f4e.convo:ConversationLink:responsetext
 msgid "{{GM}}Get your decker to hack the terminal.{{/GM}}"
@@ -46039,7 +46039,7 @@ msgstr "VERROUILLAGE DE SÉCURITE ENGAGÉ. ENTREZ LA CLÉ D'AUTORISATION POUR PR
 
 #: /data/convos/5272e3766636611c16007ee6.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: $(story.Global_Skillcheck_Medium){{/CC}} Bypass the safety protocols."
-msgstr "{{CC}}Decking : $(story.Global_Skillcheck_Medium){{/CC}} Hacker les protocoles de sécurité."
+msgstr "{{CC}}Piratage : $(story.Global_Skillcheck_Medium){{/CC}} Hacker les protocoles de sécurité."
 
 #: /data/convos/5272e3766636611c16007ee6.convo:ConversationLink:responsetext
 msgid "{{GM}}Get your decker to bypass the safety protocols.{{/GM}}"
@@ -46797,11 +46797,11 @@ msgstr "Laisser le panneau tranquille."
 
 #: /data/convos/527ab4d8303031100800167f.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: 5{{/CC}} {{GM}}Get a team member to reset the override code.{{/GM}} "
-msgstr "{{CC}}Decking : 5{{/CC}} {{GM}}Demander à un membre de l'équipe qu'il réinitialise le code primaire{{/GM}} "
+msgstr "{{CC}}Piratage : 5{{/CC}} {{GM}}Demander à un membre de l'équipe qu'il réinitialise le code primaire{{/GM}} "
 
 #: /data/convos/527ab4d8303031100800167f.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: 5{{/CC}} {{GM}}Reset the override code.{{/GM}} "
-msgstr "{{CC}}Decking : 5{{/CC}} {{GM}}Réinitialiser le code primaire{{/GM}} "
+msgstr "{{CC}}Piratage : 5{{/CC}} {{GM}}Réinitialiser le code primaire{{/GM}} "
 
 #: /data/convos/527ab4d8303031100800167f.convo:ConversationNode:text
 msgid ""
@@ -53918,11 +53918,11 @@ msgstr "{{GM}}Ce terminal affiche un écran de connexion presque vide.{{/GM}}"
 
 #: /data/convos/5282f52b30303104140000a4.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: 5{{/CC}}{{GM}}Hack an account.{{/GM}} "
-msgstr "{{CC}}Decking : 5{{/CC}}{{GM}}Pirater un compte.{{/GM}} "
+msgstr "{{CC}}Piratage : 5{{/CC}}{{GM}}Pirater un compte.{{/GM}} "
 
 #: /data/convos/5282f52b30303104140000a4.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: 5{{/CC}}{{GM}}Have your decker hack an account.{{/GM}} "
-msgstr "{{CC}}Decking : 5{{/CC}} {{GM}}Demandez à votre decker de pirater un compte.{{/GM}} "
+msgstr "{{CC}}Piratage : 5{{/CC}} {{GM}}Demandez à votre decker de pirater un compte.{{/GM}} "
 
 #: /data/convos/5282f52b30303104140000a4.convo:ConversationLink:responsetext
 msgid "{{GM}}Leave the terminal alone. {{/GM}}"
@@ -56594,7 +56594,7 @@ msgstr "{{GM}}Réparer l'ascenseur.{{/GM}}"
 
 #: /data/convos/52857afa6261647c0b005041.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: 3{{/CC}} {{GM}}Examine the control panel.{{/GM}}"
-msgstr "{{CC}}Decking : 3{{/CC}} {{GM}}Examinez le panneau de commande{{/GM}}"
+msgstr "{{CC}}Piratage : 3{{/CC}} {{GM}}Examinez le panneau de commande{{/GM}}"
 
 #: /data/convos/52857afa6261647c0b005041.convo:ConversationLink:responsetext
 msgid "{{GM}}Ask your decker to examine the control panel.{{/GM}}"
@@ -56675,7 +56675,7 @@ msgstr "La porte est verrouillée. Il y a un panneau d'intercom à côté."
 
 #: /data/convos/52858d38626164981e004e4a.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: 6{{/CC}} {{GM}}Bypass the lock and open the door.{{/GM}}"
-msgstr "{{CC}}Decking : 6{{/CC}} {{GM}}Forcer la serrure et ouvrir la porte{{/GM}}."
+msgstr "{{CC}}Piratage : 6{{/CC}} {{GM}}Forcer la serrure et ouvrir la porte{{/GM}}."
 
 #: /data/convos/52858d38626164981e004e4a.convo:ConversationLink:responsetext
 msgid "{{GM}}Have your decker bypass the lock and open the door.{{/GM}}"
@@ -57163,7 +57163,7 @@ msgstr "{{CC}}Intelligence : 5{{/CC}} Une pièce plus courante pourrait peut-ê
 
 #: /data/convos/528944fe6261642c20006df5.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: 8{{/CC}} {{GM}}Attempt to bypass the parts and keep the terminal active.{{/GM}}"
-msgstr "{{CC}}Decking : 8{{/CC}} {{GM}}Tentez de hacker les pièces pour garder le terminal actif.{{/GM}}"
+msgstr "{{CC}}Piratage : 8{{/CC}} {{GM}}Tentez de hacker les pièces pour garder le terminal actif.{{/GM}}"
 
 #: /data/convos/528944fe6261642c20006df5.convo:ConversationLink:responsetext
 msgid "{{GM}}Have your teammate examine the terminal to see if the parts can be replaced.{{/GM}}"
@@ -58742,7 +58742,7 @@ msgstr "Ce coffre-fort est verrouillé."
 
 #: /data/convos/529f6b03626164e811004295.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: 7{{/CC}} {{GM}}Bypass the lock.{{/GM}}"
-msgstr "{{CC}}Decking : 7{{/CC}} {{GM}}Hackez le verrou.{{/GM}}"
+msgstr "{{CC}}Piratage : 7{{/CC}} {{GM}}Hackez le verrou.{{/GM}}"
 
 #: /data/convos/529f6b03626164e811004295.convo:ConversationLink:responsetext
 msgid "{{GM}}Ask your decker to bypass the lock.{{/GM}}"
@@ -61783,7 +61783,7 @@ msgstr ""
 
 #: /data/convos/52b0f33b636134f804001950.convo:ConversationLink:responsetext
 msgid "{{CC}}Etiquette: Corporate{{/CC}} Aztechnology, I’d assume."
-msgstr "{{CC}}Etiquette : Corpo{{/CC}} Aztechnology, je suppose."
+msgstr "{{CC}}Étiquette : Corpo{{/CC}} Aztechnology, je suppose."
 
 #: /data/convos/52b0f33b636134f804001950.convo:ConversationLink:responsetext
 msgid "I'm afraid that I haven't. Care to fill me in?"
@@ -71711,11 +71711,11 @@ msgstr ">>>INTERFACE DU TERMINAL DU BÂTIMENT v. 2.71<<<"
 
 #: /data/convos/52d43d763739376c14000ba9.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: $(story.Global_Skillcheck_Easy){{/CC}} {{GM}}Overload power to the turrets.{{/GM}}"
-msgstr "{{CC}}Decking : $(story.Global_Skillcheck_Easy){{/CC}} {{GM}}Surcharge de puissance des tourelles.{{/GM}}"
+msgstr "{{CC}}Piratage : $(story.Global_Skillcheck_Easy){{/CC}} {{GM}}Surcharge de puissance des tourelles.{{/GM}}"
 
 #: /data/convos/52d43d763739376c14000ba9.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Create a remote control link to the turrets.{{/GM}}"
-msgstr "{{CC}}Decking : $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Créez un lien de contrôle à distance vers les tourelles.{{/GM}}"
+msgstr "{{CC}}Piratage : $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Créez un lien de contrôle à distance vers les tourelles.{{/GM}}"
 
 # ──────────────────────────────────────────────
 # CONVO #? : 310000
@@ -74745,7 +74745,7 @@ msgstr "On dirait que ce terminal informatique dispose d'un accès de base aux s
 
 #: /data/convos/530159fa3234379025004d0c.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: 1{{/CC}} {{GM}}Jack in.{{/GM}}"
-msgstr "{{CC}}Decking : 1{{/CC}} {{GM}}Se connecter.{{/GM}}"
+msgstr "{{CC}}Piratage : 1{{/CC}} {{GM}}Se connecter.{{/GM}}"
 
 # ──────────────────────────────────────────────
 # CONVO #? : 344000
@@ -77382,7 +77382,7 @@ msgstr "La porte de l'entrepôt est une dalle de densiplast renforcé sans fenê
 
 #: /data/convos/5351946a3234372c2a007c39.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Bypass the code input mechanism.{{/GM}}"
-msgstr "{{CC}}Decking : $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Court-circuitez le mécanisme de saisie du code.{{/GM}}"
+msgstr "{{CC}}Piratage : $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Court-circuitez le mécanisme de saisie du code.{{/GM}}"
 
 #: /data/convos/5351946a3234372c2a007c39.convo:ConversationLink:responsetext
 msgid "{{GM}}Try inputting a code.{{/GM}}"
@@ -84152,7 +84152,7 @@ msgstr ""
 
 #: /data/convos/53582b0f373937e81a0049a1.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: $(story.Global_Skillcheck_Easy){{/CC}} {{GM}}Install the bypass optical cable.{{/GM}} Got it, Blitz. You should be good to patch in."
-msgstr "{{CC}}Decking : $(story.Global_Skillcheck_Easy){{/CC}} {{GM}}Installez le câble optique de dérivation.{{/GM}} C'est bon, Blitz. Tu devrais pouvoir te brancher."
+msgstr "{{CC}}Piratage : $(story.Global_Skillcheck_Easy){{/CC}} {{GM}}Installez le câble optique de dérivation.{{/GM}} C'est bon, Blitz. Tu devrais pouvoir te brancher."
 
 #: /data/convos/53582b0f373937e81a0049a1.convo:ConversationLink:responsetext
 msgid "Uhhh... Blitz? There's an awful lot of cables back here..."
@@ -84579,7 +84579,7 @@ msgstr "Cette console de commande de la porte a été verrouillée."
 
 #: /data/convos/53598ebd373937e81a004c3e.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: 3{{/CC}}{{GM}}Override the lock.{{/GM}}"
-msgstr "{{CC}}Decking : 3{{/CC}} {{GM}}Hacker la serrure.{{/GM}}"
+msgstr "{{CC}}Piratage : 3{{/CC}} {{GM}}Hacker la serrure.{{/GM}}"
 
 # ──────────────────────────────────────────────
 # CONVO #? : 384000
@@ -86783,7 +86783,7 @@ msgstr "Comme c'est rassurant."
 
 #: /data/convos/535df3fa346238fc100073dd.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: $(story.Global_Skillcheck_Easy){{/CC}} {{GM}}Bypass the door.{{/GM}} Don't worry about it, Blitz. I've got this."
-msgstr "{{CC}}Decking : $(story.Global_Skillcheck_Easy){{/CC}} {{GM}}Hacker la porte{{/GM}} T'inquiète, Blitz. Je m'en suis occupé."
+msgstr "{{CC}}Piratage : $(story.Global_Skillcheck_Easy){{/CC}} {{GM}}Hacker la porte{{/GM}} T'inquiète, Blitz. Je m'en suis occupé."
 
 #: /data/convos/535df3fa346238fc100073dd.convo:ConversationLink:responsetext
 msgid "All right, Blitz. Go ahead and do your thing... I believe in you."
@@ -87346,7 +87346,7 @@ msgstr "On dirait un terminal standard. Une invite de connexion luit à l'écran
 
 #: /data/convos/5361752a303031bc11001604.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Hack the terminal.{{/GM}}"
-msgstr "{{CC}}Decking : $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Pirater le terminal.{{/GM}}"
+msgstr "{{CC}}Piratage : $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Pirater le terminal.{{/GM}}"
 
 #: /data/convos/5361752a303031bc11001604.convo:ConversationNode:text
 msgid ""
@@ -87392,7 +87392,7 @@ msgstr "123456"
 
 #: /data/convos/5362c23a373937040e0066d9.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: $(story.Global_Skillcheck_Easy){{/CC}} {{GM}}Bypass the password.{{/GM}}"
-msgstr "{{CC}}Decking : $(story.Global_Skillcheck_Easy){{/CC}} {{GM}}Hacker le mot de passe.{{/GM}}"
+msgstr "{{CC}}Piratage : $(story.Global_Skillcheck_Easy){{/CC}} {{GM}}Hacker le mot de passe.{{/GM}}"
 
 #: /data/convos/5362c23a373937040e0066d9.convo:ConversationNode:text
 msgid "We're dealing with a winner here."
@@ -87479,7 +87479,7 @@ msgstr "8814"
 
 #: /data/convos/5362c867373937040e006702.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Bypass the keycode.{{/GM}}"
-msgstr "{{CC}}Decking : $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Hacker le mot de passe{{/GM}}"
+msgstr "{{CC}}Piratage : $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Hacker le mot de passe{{/GM}}"
 
 #: /data/convos/5362c867373937040e006702.convo:ConversationNode:text
 msgid "The door unlocks with a solid \"thunk.\""
@@ -87795,7 +87795,7 @@ msgstr ""
 
 #: /data/convos/53640b963739372823000c62.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Override the door lock.{{/GM}}"
-msgstr "{{CC}}Decking : $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Hacker la porte.{{/GM}}"
+msgstr "{{CC}}Piratage : $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Hacker la porte.{{/GM}}"
 
 # ──────────────────────────────────────────────
 # CONVO #? : 412000
@@ -92625,7 +92625,7 @@ msgstr "{{CC}}Étiquette : Gamin des Rues{{/CC}} Vous avez parlé \"d'améliora
 
 #: /data/convos/53bb14cf3030316c02003f30.convo:ConversationLink:responsetext
 msgid "{{CC}}Charisma: $(story.Global_Skillcheck_Easy){{/CC}} Not soykaf. I want the good stuff... the stuff that you don't advertise."
-msgstr "{{CC}}Charisma : $(story.Global_Skillcheck_Easy){{/CC}} Non pas du soykaf. Je veux quelque chose de mieux... des trucs dont vous ne faites pas la pub."
+msgstr "{{CC}}Charisme : $(story.Global_Skillcheck_Easy){{/CC}} Non pas du soykaf. Je veux quelque chose de mieux... des trucs dont vous ne faites pas la pub."
 
 #: /data/convos/53bb14cf3030316c02003f30.convo:ConversationLink:responsetext
 msgid "Nothing for me, thanks."
@@ -94277,7 +94277,7 @@ msgstr ""
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: $(story.Global_Skillcheck_Easy){{/CC}} Well, I guess that I could disengage the quarantine. That'd reestablish the building's Matrix link, and then I could download the show for you."
-msgstr "{{CC}}Decking : $(story.Global_Skillcheck_Easy){{/CC}} Eh bien, je suppose que je pourrais lever la quarantaine. Ça rétablirait la connexion du bâtiment à la Matrice, et je pourrais te le télécharger."
+msgstr "{{CC}}Piratage : $(story.Global_Skillcheck_Easy){{/CC}} Eh bien, je suppose que je pourrais lever la quarantaine. Ça rétablirait la connexion du bâtiment à la Matrice, et je pourrais te le télécharger."
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationLink:responsetext
 msgid "You could always leave the building with me when I'm through here. In the outside world, you'll have no trouble finding that last episode."
@@ -94367,7 +94367,7 @@ msgstr ""
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: $(story.Global_Skillcheck_Easy){{/CC}} The hell with it. I'll bring down the quarantine and download your show for you."
-msgstr "{{CC}}Decking : $(story.Global_Skillcheck_Easy){{/CC}} Et merde. Je vais lever la quarantaine et te le télécharger."
+msgstr "{{CC}}Piratage : $(story.Global_Skillcheck_Easy){{/CC}} Et merde. Je vais lever la quarantaine et te le télécharger."
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationLink:responsetext
 msgid "{{CC}}Charisma: $(story.Global_Skillcheck_Easy){{/CC}} Don't give in to despair, Philip Rex! For this is *your* quest - to find the legendary missing episode!"
@@ -95800,7 +95800,7 @@ msgstr ""
 
 #: /data/convos/53deac693030314805006c47.convo:ConversationLink:responsetext
 msgid "{{CC}}Cyberdeck and Decking: $(story.Global_Skillcheck_Medium){{/CC}} Tether your cyberdeck to the input port and deck into the system."
-msgstr "{{CC}}Cyberdeck et Decking : $(story.Global_Skillcheck_Medium){{/CC}} Reliez votre cyberdeck au port d'entrée et piratez le système."
+msgstr "{{CC}}Cyberdeck et Piratage : $(story.Global_Skillcheck_Medium){{/CC}} Reliez votre cyberdeck au port d'entrée et piratez le système."
 
 # ──────────────────────────────────────────────
 # CONVO #? : 471000
@@ -95898,7 +95898,7 @@ msgstr "Ce terminal est opérationnel, mais verrouillé."
 
 #: /data/convos/53deccdb303031f80e007099.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: $(story.Global_Skillcheck_Medium){{/CC}} Forge admin access."
-msgstr "{{CC}}Decking : $(story.Global_Skillcheck_Medium){{/CC}} Forgez un accès administrateur."
+msgstr "{{CC}}Piratage : $(story.Global_Skillcheck_Medium){{/CC}} Forgez un accès administrateur."
 
 #: /data/convos/53deccdb303031f80e007099.convo:ConversationNode:text
 msgid ""
@@ -98370,7 +98370,7 @@ msgstr "La porte est verrouillée par un maglock high-tech avec un système d'ac
 
 #: /data/convos/53ea4bae32343728430007ef.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Piggy-back on the network override to unlock the door.{{/GM}}"
-msgstr "{{CC}}Decking : $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Profiter du contournement réseau pour déverrouiller la porte.{{/GM}}"
+msgstr "{{CC}}Piratage : $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Profiter du contournement réseau pour déverrouiller la porte.{{/GM}}"
 
 #: /data/convos/53ea4bae32343728430007ef.convo:ConversationLink:responsetext
 msgid "{{GM}}Get your decker to hack the panel.{{/GM}}"
@@ -98456,7 +98456,7 @@ msgstr "{{GM}}Demander à Blitz de désactiver le protocole de quarantaine du b�
 
 #: /data/convos/53ebc364323437ac45005b67.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: $(story.Global_Skillcheck_Easy){{/CC}} {{GM}}Disengage the building's quarantine protocols.{{/GM}}"
-msgstr "{{CC}}Decking : $(story.Global_Skillcheck_Easy){{/CC}} {{GM}}Désactiver le protocole de quarantaine du bâtiment.{{/GM}}"
+msgstr "{{CC}}Piratage : $(story.Global_Skillcheck_Easy){{/CC}} {{GM}}Désactiver le protocole de quarantaine du bâtiment.{{/GM}}"
 
 #: /data/convos/53ebc364323437ac45005b67.convo:ConversationNode:text
 msgid "All right, chief. Watch me work."
@@ -106088,19 +106088,17 @@ msgstr "Acolyte"
 
 #: /data/chars/blitz_focus_2_a.cvf:CharacterVariant:name
 msgid "Decking Boost"
-msgstr "Boost de Decking"
+msgstr "Boost de Piratage"
 
 #: /data/chars/blitz_focus_2_a.cvf:CharacterVariant:short_desc
 msgid ""
 "Augment Skills:\n"
 "Decking"
-msgstr ""
-"Amélioration des compétences :\n"
-"Decking"
+msgstr "Amélioration des compétences :\nPiratage"
 
 #: /data/chars/blitz_focus_2_a.cvf:CharacterVariant:long_desc
 msgid "Blitz's Decking is increased by 1."
-msgstr "La compétence Decking de Blitz est augmentée de 1."
+msgstr "La compétence Piratage de Blitz est augmentée de 1."
 
 #: /data/chars/blitz_focus_2_b.cvf:CharacterVariant:name
 msgid "ESP Boost"
@@ -106268,7 +106266,7 @@ msgstr "Suppression de la douleur"
 
 #: /data/chars/blitz_focus_4_a.cvf:CharacterVariant:short_desc
 msgid "Augment: Decking"
-msgstr "Augmentation : Decking"
+msgstr "Augmentation : Piratage"
 
 #: /data/chars/blitz_focus_4_a.cvf:CharacterVariant:long_desc
 msgid "While Blitz is jacked in to the Matrix, attacks on his physical body are reduced by 3 DMG."
@@ -114258,7 +114256,7 @@ msgid "You return our supplies, we send you a shipment of extra rations in excha
 msgstr "Vous nous rendez nos fournitures, nous vous envoyons en échange une cargaison de rations supplémentaires. On se met d'accord sur une sorte de trêve. "
 
 msgid "{{CC}}Decking: $(story.Global_Skillcheck_Easy){{/CC}} In the Kreuzbasar, my friend Altuğ has a series of data taps established to... monitor nearby communications. You return our shipment, we let you listen in on those taps."
-msgstr "{{CC}}Decking : $(story.Global_Skillcheck_Easy){{/CC}} Au Kreuzbasar, mon ami Altuğ a mis en place une série de prises de données pour... surveiller les communications alentour. Vous nous rendez notre cargaison, on vous laisse écouter ces prises."
+msgstr "{{CC}}Piratage : $(story.Global_Skillcheck_Easy){{/CC}} Au Kreuzbasar, mon ami Altuğ a mis en place une série de prises de données pour... surveiller les communications alentour. Vous nous rendez notre cargaison, on vous laisse écouter ces prises."
 
 msgid ""
 "I see. That's... an interesting offer, friend.\n"
@@ -116990,7 +116988,7 @@ msgstr ""
 "Tu vas devoir déverrouiller quelques verrous. Les commandes sont dans les pièces au nord et au sud de ta position actuelle... mais pour que tu puisses atteindre ces verrous, je vais devoir te maintenir les portes ouvertes."
 
 msgid "{{CC}}Decking: $(story.Global_Skillcheck_Medium){{/CC}} The hell with that. I'll just force the doors on my end."
-msgstr "{{CC}}Decking : $(story.Global_Skillcheck_Medium){{/CC}} Au diable ça. Je forcerai les portes de mon côté."
+msgstr "{{CC}}Piratage : $(story.Global_Skillcheck_Medium){{/CC}} Au diable ça. Je forcerai les portes de mon côté."
 
 msgid "Hey, if you wanna do it that way, don't let me stop you. We could probably even do it together - you tackle one door, and I'll take the other."
 msgstr "Hé, si vous voulez faire comme ça, je ne vous en empêcherai pas. On pourrait même le faire ensemble - vous vous occupez d'une porte, je prendrai l'autre."
@@ -118019,7 +118017,7 @@ msgstr ""
 "Autorisation de niveau 5 requise."
 
 msgid "{{CC}}Decking: $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Forge a Level 5 Authorization.{{/GM}}"
-msgstr "{{CC}}Decking : $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Forgez une autorisation de niveau 5.{{/GM}}"
+msgstr "{{CC}}Piratage : $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Forgez une autorisation de niveau 5.{{/GM}}"
 
 msgid "{{GM}}Have your decker forge a Level 5 Authorization.{{/GM}}"
 msgstr "{{GM}}Demandez à votre decker de forger une autorisation de niveau 5.{{/GM}}"
@@ -121742,7 +121740,7 @@ msgstr ""
 "Sinon, j'appelle la Sécurité et je leur demande de vous *traîner* dehors."
 
 msgid "{{CC}}Decking: $(story.Global_Skillcheck_Easy){{/CC}} Actually, I think that I could help you... it looks like your problem is coming from somewhere upstream. See those connectors, there?"
-msgstr "{{CC}}Decking : $(story.Global_Skillcheck_Easy){{/CC}} En fait, je crois que je pourrais vous aider... votre problème semble venir d'un peu plus en amont. Vous voyez ces connecteurs, là ?"
+msgstr "{{CC}}Piratage : $(story.Global_Skillcheck_Easy){{/CC}} En fait, je crois que je pourrais vous aider... votre problème semble venir d'un peu plus en amont. Vous voyez ces connecteurs, là ?"
 
 msgid "{{GM}}Back away.{{/GM}} No need to get testy. I'm going."
 msgstr "{{GM}}Reculez.{{/GM}} Inutile de vous emporter. Je m'en vais."
@@ -122308,7 +122306,7 @@ msgid "{{CC}}Item: Jolt{{/CC}} About your board meeting... I've got something th
 msgstr "{{CC}}Item : Jolt{{/CC}} À propos de votre réunion du conseil... j'ai un petit quelque chose qui pourrait vous requinquer."
 
 msgid "{{CC}}Etiquette: Corporate{{/CC}} You think that just because we're in maintenance, we don't understand what you're going through? I have six 21-B's to file before the day is out, and if I don't, I can kiss my efficiency bonus goodbye."
-msgstr "{{CC}}Etiquette : Entreprise{{/CC}} Vous croyez que parce qu'on est à la maintenance, on ne comprend pas ce que vous vivez ? Il me reste six 21-B à remplir avant la fin de la journée, et sinon, je peux dire adieu à mon bonus d'efficacité."
+msgstr "{{CC}}Étiquette : Entreprise{{/CC}} Vous croyez que parce qu'on est à la maintenance, on ne comprend pas ce que vous vivez ? Il me reste six 21-B à remplir avant la fin de la journée, et sinon, je peux dire adieu à mon bonus d'efficacité."
 
 msgid "{{CC}}Charisma: $(story.Global_Skillcheck_Easy){{/CC}} Hey, man. Relax. I'm sure that it's all going to work itself out."
 msgstr "{{CC}}Charisme : $(story.Global_Skillcheck_Easy){{/CC}} Hé, mec. Détendez-vous. Je suis sûr que tout va s'arranger."
@@ -132404,7 +132402,7 @@ msgstr "Compétence clé : Combat rapproché ou à distance (ou les deux), arme
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Key Skill: Decking"
-msgstr "Compétence clé : Piratage matriciel"
+msgstr "Compétence clé : Piratage"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Key Skill: Drone Control"
@@ -135077,13 +135075,36 @@ msgstr "Bonus de combat de drone"
 msgid "General"
 msgstr "Général"
 
+#. TRADFR-AJOUT
+msgid "ST"
+msgstr "Fo"
+
+#. TRADFR-AJOUT
+msgid "QU"
+msgstr "Ra"
+
+#. TRADFR-AJOUT
+msgid "IN"
+msgstr "In"
+
+#. TRADFR-AJOUT
+msgid "WI"
+msgstr "Vo"
+
+#. TRADFR-AJOUT
+msgid "CH"
+msgstr "Ch"
+
+#. TRADFR-AJOUT
+msgid "BD"
+msgstr "Co"
 #. TRADFR-TABLE-MIGRATION v135
 msgid "ESP Control"
 msgstr "Contrôle ESP"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Decking"
-msgstr "Piratage matriciel"
+msgstr "Piratage"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Conjuring"
@@ -135111,7 +135132,7 @@ msgstr "Combat de drone"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Throwing Weapons"
-msgstr "Armes de lancer"
+msgstr "Armes de jet"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Melee Weapons"
@@ -135123,7 +135144,7 @@ msgstr "Combat rapproché"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Ranged Combat"
-msgstr "Combat à distance"
+msgstr "Armes à feu"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "BioTech"
@@ -137597,7 +137618,7 @@ msgstr "Combinaison de camouflage intégrale"
 
 #: /data/items/berlin_player_outfit_combat3dps.item:UIRep:description
 msgid "Excellent protection and mobility. A favorite of 'discreet' CorpSec units. Grants +1 Close Combat, +1 Ranged Combat, and +1 Dodge."
-msgstr "Excellente protection et mobilité, prisée des unités CorpSec « discrètes ». +1 en Combat rapproché, +1 en Combat à distance, +1 en Esquive."
+msgstr "Excellente protection et mobilité, prisée des unités CorpSec « discrètes ». +1 en Combat rapproché, +1 en Armes à feu, +1 en Esquive."
 
 #: /data/items/berlin_spell weaken armor 2.item:UIRep:name
 msgid "Strip Armor II"
@@ -138273,7 +138294,7 @@ msgstr "Le low-tech ouvre tant de possibilités. Peut infliger des dégâts PA s
 
 #: /data/items/berlin_synthacardium mk 2 (bioware).item:UIRep:description
 msgid "Boosts heart function. Adds +1 to Dodge and Throwing Weapons, and +1 to Movement."
-msgstr "Stimule la fonction cardiaque. Confère +1 en Esquive et en Armes de lancer, et +1 en Mouvement."
+msgstr "Stimule la fonction cardiaque. Confère +1 en Esquive et en Armes de jet, et +1 en Mouvement."
 
 #: /data/items/berlin_spell petrify.item:UIRep:description
 msgid "Target loses all AP for 2 rounds and cannot attack or move. Lasts 2 RNDS."
@@ -138399,7 +138420,7 @@ msgstr "Ce crâne cybernétique sacrifie l'apparence de l'utilisateur au profit 
 
 #: /data/items/berlin_player_deckerjacket.item:UIRep:description
 msgid "Stylish, yet secure enough to wear on a run. Grants +1 Decking and +1 ESP Control."
-msgstr "Stylé, mais assez sécurisé pour une run. Confère +1 en Decking et +1 en Contrôle d'ESP."
+msgstr "Stylé, mais assez sécurisé pour une run. Confère +1 en Piratage et +1 en Contrôle d'ESP."
 
 #: /data/items/berlin_spell heal 3.item:UIRep:name
 msgid "Heal III"
@@ -138628,7 +138649,7 @@ msgstr "Invoque un Élémentaire Toxique de Force 1. Le fétiche se consume enti
 
 #: /data/items/berlin_player_outfit_tech25skill.item:UIRep:description
 msgid "Good protection. Decking and drone integration. The outfit of choice for many tech-savvy runners. Grants +1 Decking and +1 Drone Combat."
-msgstr "Bonne protection, Decking et intégration de drones. La tenue des runners branchés. +1 en Decking et +1 en Combat de drone."
+msgstr "Bonne protection, Piratage et intégration de drones. La tenue des runners branchés. +1 en Piratage et +1 en Combat de drone."
 
 #: /data/items/berlin_dronesupportc_smoker.item:UIRep:description
 msgid "A support drone that is equipped to lay a smoke trail anywhere you need it most."
@@ -138880,7 +138901,7 @@ msgstr "Infection : PV -2 par tour"
 
 #: /data/items/berlin_player_deckerfab.item:UIRep:description
 msgid "Fuchi's line of urban wear used by street deckers. Grants +1 Intelligence and +1 Decking."
-msgstr "La ligne de vêtements urbains de Fuchi, portée par les deckers des rues. Confère +1 en Intelligence et +1 en Decking."
+msgstr "La ligne de vêtements urbains de Fuchi, portée par les deckers des rues. Confère +1 en Intelligence et +1 en Piratage."
 
 #: /data/items/berlin_gargoyle death cloud.item:UIRep:name
 msgid "Noxious Cloud"
@@ -139234,7 +139255,7 @@ msgstr "Long manteau renforcé"
 
 #: /data/items/berlin_player_outfit_combat25ranged.item:UIRep:description
 msgid "A heavy coat with protective lining. Good protection without restrictive armored plates. Grants +1 Ranged Combat and +5 HP."
-msgstr "Un manteau lourd à doublure protectrice. Bonne protection sans plaques blindées contraignantes. Confère +1 en Combat à distance et +5 PV."
+msgstr "Un manteau lourd à doublure protectrice. Bonne protection sans plaques blindées contraignantes. Confère +1 en Armes à feu et +5 PV."
 
 #: /data/items/berlin_quick strike.item:UIRep:name
 msgid "Quick Strike"
@@ -139580,7 +139601,7 @@ msgstr "Infection : PV -6 par tour"
 
 #: /data/items/berlin_synthacardium mk 1 (bioware).item:UIRep:description
 msgid "Boosts heart function. +1 to Dodge and Throwing Weapons."
-msgstr "Stimule la fonction cardiaque. +1 en Esquive et en Armes de lancer."
+msgstr "Stimule la fonction cardiaque. +1 en Esquive et en Armes de jet."
 
 #: /data/items/berlin_player_mageslick.item:UIRep:name
 msgid "Corp Mage"
@@ -139677,7 +139698,7 @@ msgstr "Écho de la Matrice"
 
 #: /data/items/berlin_player_outfit_tech3deck.item:UIRep:description
 msgid "Keeps that pesky 'real' world at bay, while you get down to the good stuff. Grants +1 Intelligence, +1 Decking, and +1 ESP Control."
-msgstr "Tient le monde « réel » à distance, place aux choses sérieuses. +1 en Intelligence, +1 en Decking et +1 en Contrôle d'ESP."
+msgstr "Tient le monde « réel » à distance, place aux choses sérieuses. +1 en Intelligence, +1 en Piratage et +1 en Contrôle d'ESP."
 
 #: /data/items/berlin_mystic armor.item:UIRep:name
 msgid "Mystic Armor"
@@ -139854,7 +139875,7 @@ msgstr "Costume ninja avec kunai"
 
 #: /data/items/berlin_player_adeptkunai.item:UIRep:description
 msgid "A Renraku-made suit that is a street favorite. Grants +1 Throwing Weapons and +1 Movement."
-msgstr "Une combinaison de Renraku qui fait fureur dans la rue. Confère +1 en Armes de lancer et +1 en Mouvement."
+msgstr "Une combinaison de Renraku qui fait fureur dans la rue. Confère +1 en Armes de jet et +1 en Mouvement."
 
 #: /data/items/berlin_esp kamikaze.item:UIRep:name
 msgid "Execute Exploder ESP"
@@ -140220,7 +140241,7 @@ msgstr "Enchantées pour focaliser les capacités magiques du porteur. +1 en Vol
 
 #: /data/items/berlin_player_outfit_tech2deck.item:UIRep:description
 msgid "Fuchi line favored by many deckers, with integrated connections for most common cyberdecks. Grants +1 Intelligence and +1 Decking."
-msgstr "Ligne Fuchi prisée des deckers, connecteurs intégrés pour les cyberdecks courants. +1 en Intelligence et +1 en Decking."
+msgstr "Ligne Fuchi prisée des deckers, connecteurs intégrés pour les cyberdecks courants. +1 en Intelligence et +1 en Piratage."
 
 #: /data/items/berlin_sh 2 mossberg cmdt (smartlink).item:UIRep:description
 msgid "Shotgun: The favorite shotgun of CorpSec worldwide, with an integral Smartlink system."
@@ -141959,7 +141980,7 @@ msgid "Fuchi's line of urbanware used by street deckers."
 msgstr "Ligne de vêtements citadins de Fuchi, appréciés des Deckers des rues."
 
 msgid "Fuchi's line of urbanware used by street deckers. Grants Intelligence +1, Decking +1."
-msgstr "Ligne de vêtements citadins de Fuchi, appréciés des deckers des rues. Confère +1 en Intelligence et +1 en Decking."
+msgstr "Ligne de vêtements citadins de Fuchi, appréciés des deckers des rues. Confère +1 en Intelligence et +1 en Piratage."
 
 msgid "Fully trained in all manner of weaponry and given a front line role in the Network"
 msgstr "Parfaitement formé aux arts du combat, il joue un rôle de premier plan sur le Réseau"
@@ -142370,7 +142391,7 @@ msgid "Renraku made suit that's a street favorite."
 msgstr "Ce costume confectionné par Renraku fait fureur dans la rue."
 
 msgid "Renraku made suit that's a street favorite. Grants: Throwing Weapons +1, Movement +1."
-msgstr "Ce costume confectionné par Renraku fait fureur dans la rue. Confère : +1 en Armes de lancer, +1 en Mouvement."
+msgstr "Ce costume confectionné par Renraku fait fureur dans la rue. Confère : +1 en Armes de jet, +1 en Mouvement."
 
 msgid "Renraku's state of the art alpha cybereye with magnification ehnancement. Adds 6% to hit"
 msgstr "Yeux cybernétiques Alpha haute technologie de Renraku, améliorant la capacité de zoomer. Confère 6% de chances de toucher la cible"
