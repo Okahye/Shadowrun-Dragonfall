@@ -96,9 +96,9 @@ msgid ""
 "\n"
 "{{GM}}Monika Schäfer. You ran with her back in the day. Watched her get her first datajack. Now she’s your team leader, and a drek-hot decker to boot.{{/GM}}"
 msgstr ""
-"Écoutez, les gars.\n"
+"Écoutez bien, tout le monde.\n"
 "\n"
-"{{GM}}Monika Schäfer. À une époque, vous faisiez pas mal de runs ensemble. Vous étiez là quand elle a installé son premier datajack. Aujourd'hui c'est votre chef d'équipe et une sacrée foutue decker.{{/GM}}"
+"{{GM}}Monika Schäfer. À une époque, vous faisiez pas mal de runs ensemble. Vous étiez là quand elle a installé son premier datajack. Aujourd'hui c'est votre chef d'équipe et une decker de ouf.{{/GM}}"
 
 #: /data/convos/520a77823030315011001698.convo:ConversationNode:text
 msgid ""
@@ -106,7 +106,7 @@ msgid ""
 "\n"
 "10 minutes, top-to-bottom."
 msgstr ""
-"Nous n'avons pas beaucoup de temps. On doit entrer dans la propriété, trouver l'accès au sous-sol, ouvrir le data-coffre, extraire les fichiers et se barrer fissa.\n"
+"Nous n'avons pas beaucoup de temps. On doit entrer dans la propriété, trouver l'accès au sous-sol, ouvrir le coffre-fort, extraire les fichiers et se barrer fissa.\n"
 "\n"
 "En 10 minutes, tout doit être plié."
 
@@ -118,7 +118,7 @@ msgid ""
 "\n"
 "He smiles at her, his facial tattoos writhing in the moonlight.{{/GM}}"
 msgstr ""
-"Tu essaies de rentrer à la maison plus tôt pour le “Wyrm Talk,” chérie ?\n"
+"Tu essaies de rentrer à la maison plus tôt pour le “Wyrm Talk”, chérie ?\n"
 "\n"
 "{{GM}}Dietrich. Chaman. Le vétéran de l'équipe.\n"
 "\n"
@@ -140,9 +140,9 @@ msgid ""
 "\n"
 "That trid-trash will rot your brain. "
 msgstr ""
-"Combien de fois je t'en ai déjà parlé ? Tu ne devrais pas écouter ces foutus dragons.\n"
+"Combien de fois je te l'ai dit ? Tu ne peux rien croire de ce qui sort de la gueule d'un dragon.\n"
 "\n"
-"Ces discours à la mords-moi-l'nœud finiront par te griller le cerveau. "
+"Ce trid-poubelle finira par te griller le cerveau. "
 
 #: /data/convos/520a77823030315011001698.convo:ConversationNode:text
 msgid ""
@@ -160,7 +160,7 @@ msgid ""
 "\n"
 "With a little luck, they'll never know we were here."
 msgstr ""
-"Et puis ce run, ça devrait être du gâteau, la sécurité est plutôt légère. Quelques armes automatiques, pas d'armures.\n"
+"Et puis ce run, ça devrait être du gâteau, la sécurité est censée être légère. Quelques armes automatiques, pas d'armures.\n"
 "\n"
 "Avec un peu de chance, ils ne sauront même pas qu'on est venu."
 
@@ -178,7 +178,7 @@ msgstr "Je couvrirai tes arrières, quand même. "
 
 #: /data/convos/520a77823030315011001698.convo:ConversationLink:responsetext
 msgid "Works for me. Let's get paid."
-msgstr "Ça roule. Allons chercher la paie."
+msgstr "Ça roule. Allons encaisser notre paie."
 
 #: /data/convos/520a77823030315011001698.convo:ConversationNode:text
 msgid ""
@@ -208,7 +208,7 @@ msgid ""
 msgstr ""
 "Voilà des mots bien sages pour une nouvelle recrue. Je suis d'accord avec $(l.name).\n"
 "\n"
-"{{GM}}Glory. Une samouraï des rues armée de griffes cybernétiques. Sa voix est froide et neutre et son expression placide.{{/GM}}"
+"{{GM}}Glory. Une samouraï des rues armée de griffes cybernétiques. Sa voix est froide et neutre, son expression placide.{{/GM}}"
 
 #: /data/convos/520a77823030315011001698.convo:ConversationNode:text
 msgid ""
@@ -216,7 +216,7 @@ msgid ""
 "\n"
 "I can patch you up if I have to... but I'd rather not have to. "
 msgstr ""
-"C'est peut-être de simples gardes du corps, mais leurs balles font tout aussi mal.\n"
+"C'est peut-être de simples gardes du corps, mais leurs balles, elles, l'ignorent.\n"
 "\n"
 "Je peux vous rafistoler s'il le faut... mais je préfère ne pas avoir à le faire. "
 
@@ -250,7 +250,7 @@ msgstr ""
 
 #: /data/convos/520a77823030315011001698.convo:ConversationNode:text
 msgid "Excellent. Thank you, Eiger."
-msgstr "Génial. Merci, Eiger."
+msgstr "Parfait. Merci, Eiger."
 
 #: /data/convos/520a77823030315011001698.convo:ConversationNode:text
 msgid "Just doing my job. Eiger out."
@@ -272,7 +272,7 @@ msgstr ""
 
 #: /data/convos/520a77823030315011001698.convo:ConversationNode:text
 msgid "You said “quick” twice."
-msgstr "Tu as dit *rapidement* deux fois."
+msgstr "Tu as dit \"rapidement\" deux fois."
 
 #: /data/convos/520a77823030315011001698.convo:ConversationNode:text
 msgid ""
@@ -326,9 +326,9 @@ msgid ""
 "\n"
 "Running with Monika is like taking a masterclass in IC-breaking.{{/GM}}"
 msgstr ""
-"Écoutez, les gars.\n"
+"Écoutez bien, tout le monde.\n"
 "\n"
-"{{GM}}Monika Schäfer. À l'époque vous runniez avec elle. Aujourd'hui c'est votre chef d'équipe. Vos talents de decker sont plutôt aiguisés, mais les siens sont incomparables.\n"
+"{{GM}}Monika Schäfer. À l'époque, vous faisiez des runs avec elle. Aujourd'hui c'est votre chef d'équipe. Vos talents de decker sont plutôt aiguisés, mais les siens sont novahot.\n"
 "\n"
 "Runner avec Monika revient à prendre une leçon en destruction de CI.{{/GM}}"
 
@@ -460,9 +460,9 @@ msgid ""
 "\n"
 "Still, our instructions were clear. The data we're looking for should be just on the other side of this door."
 msgstr ""
-"Les plans n'avaient pas de date. Notre client avait peut-être des vieux renseignements.\n"
+"Les plans n'avaient pas de date. Notre client avait peut-être de vieux renseignements.\n"
 "\n"
-"Pour autant, nos instructions sont claires. Les données que nous recherchons se trouvent de l'autre côté de cette porte."
+"Pour autant, nos instructions étaient claires. Les données que nous recherchons se trouvent de l'autre côté de cette porte."
 
 #: /data/convos/521289d63030314008002d2b.convo:ConversationNode:text
 msgid ""
@@ -472,7 +472,7 @@ msgid ""
 "\n"
 "Be right back."
 msgstr ""
-"{{GM}}Monika se passe une main dans les cheveux, révélant ainsi la gaine en plastique noir de son dataport.{{/GM}}\n"
+"{{GM}}Monika se passe une main dans les cheveux, révélant ainsi la gaine en plastique noir de son datajack.{{/GM}}\n"
 "\n"
 "Une petite virée dans la Matrice, un petit tour de passe-passe digital, et ce truc sera grand ouvert.\n"
 "\n"
@@ -490,7 +490,7 @@ msgstr ""
 
 #: /data/convos/521289d63030314008002d2b.convo:ConversationNode:text
 msgid "Hold on, Monika… who's in charge while you're jacked in?"
-msgstr "Un seconde, Monika... qui commande pendant que tu es connectée ?"
+msgstr "Une seconde, Monika... qui commande pendant que tu es connectée ?"
 
 #: /data/convos/521289d63030314008002d2b.convo:ConversationNode:text
 msgid ""
@@ -498,7 +498,7 @@ msgid ""
 "\n"
 "Glory looks cold and distant. Just as she always does."
 msgstr ""
-"Monika lève les yeux au ciel. Dietrich fixe son regard intensément sur la porte de la chambre forte.\n"
+"Monika lève les yeux au ciel. Dietrich fixe son regard intensément sur la porte du coffre-fort.\n"
 "\n"
 "Glory semble froide et détachée. Comme d'habitude."
 
@@ -510,11 +510,11 @@ msgid ""
 msgstr ""
 "On en a déjà parlé, Eiger.\n"
 "\n"
-"Tu ne fais plus partie du KSK. Et ces débilités de \"chaine de commandement\" n'ont pas lieu d'être dans les Ombres."
+"Tu ne fais plus partie du KSK. Et ces débilités de \"chaîne de commandement\" ne passent pas dans les Ombres."
 
 #: /data/convos/521289d63030314008002d2b.convo:ConversationNode:text
 msgid "We don’t *need* rules and regulations to guide us. The same principles that apply to the Flux State..."
-msgstr "On a pas *besoin* de règles et de réglementations pour nous guider. Et ce même principe s'applique aussi dans le Flux State."
+msgstr "On n'a pas \"besoin\" de règles et de réglementations pour nous guider. Et ce même principe s'applique aussi dans le Flux State."
 
 #: /data/convos/521289d63030314008002d2b.convo:ConversationNode:text
 msgid ""
@@ -522,7 +522,7 @@ msgid ""
 "\n"
 "Your politics have nothing to do with this."
 msgstr ""
-"S'il te plaît. Epargne-moi la leçon.\n"
+"S'il te plaît. Épargne-moi la leçon.\n"
 "\n"
 "Tes principes politiques n'ont rien à voir avec ça."
 
@@ -538,7 +538,7 @@ msgid ""
 msgstr ""
 "{{GM}}Elle soupire.{{/GM}} \n"
 "\n"
-"Écoute. C'est une simple question. Mon expérience me dit qu'on a besoin de connaitre la réponse."
+"Écoute. C'est une simple question. Mon expérience me dit qu'on a besoin de connaître la réponse."
 
 #: /data/convos/521289d63030314008002d2b.convo:ConversationLink:responsetext
 msgid "Eiger's right, Monika. We should have a second in command... just in case."
@@ -554,7 +554,7 @@ msgstr "Nous n'avons pas de temps à perdre, Eiger. Nous avons du travail à fai
 
 #: /data/convos/521289d63030314008002d2b.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: 2{{/CC}} Why don't I take a crack at the door instead? Let me show you what I can do."
-msgstr "{{CC}}Decking : 2{{/CC}} Pourquoi je n'essayerai pas de cracker cette porte à ta place Monika ? Laisse moi voir ce que je peux faire."
+msgstr "{{CC}}Decking : 2{{/CC}} Pourquoi je n'essaierais pas cette porte à ta place, Monika ? Laisse-moi voir ce que je peux faire."
 
 #: /data/convos/521289d63030314008002d2b.convo:ConversationNode:text
 msgid ""
@@ -574,7 +574,7 @@ msgid ""
 msgstr ""
 "Très bien. On fera ça à ta façon, Eiger.\n"
 "\n"
-"Pendant que je suis connecté, $(l.name) est aux commandes."
+"Pendant que je suis connectée, $(l.name) est aux commandes."
 
 #: /data/convos/521289d63030314008002d2b.convo:ConversationNode:text
 msgid ""
@@ -604,7 +604,7 @@ msgid ""
 msgstr ""
 "Très bien. On fera ça à ta façon, Eiger.\n"
 "\n"
-"Pendant que je suis connecté, $(l.name) est aux commandes. "
+"Pendant que je suis connectée, $(l.name) est aux commandes. "
 
 #: /data/convos/521289d63030314008002d2b.convo:ConversationNode:text
 msgid ""
@@ -622,7 +622,7 @@ msgid ""
 "\n"
 "No offense, $(l.name), but this is my team. And at least for now, I handle the grid work. "
 msgstr ""
-"{{GM}}Monika sourit, mais secoue la tête en signe de protestation.{{/GM}}\n"
+"{{GM}}Monika sourit, mais secoue la tête en signe de refus.{{/GM}}\n"
 "\n"
 "Ne le prends pas mal, $(l.name), mais c'est mon équipe. Et pour le moment, c'est moi qui gère les virées dans la Matrice. "
 
@@ -658,7 +658,7 @@ msgstr ""
 "\n"
 "$(l.name) ? Je t'ai bien entendu ?\n"
 "\n"
-"Tu va mettre un *bleu* aux commandes ? "
+"Tu vas mettre un \"bleu\" aux commandes ? "
 
 #: /data/convos/521289d63030314008002d2b.convo:ConversationLink:responsetext
 msgid "I'm no rookie, Eiger, and you know it."
@@ -666,7 +666,7 @@ msgstr "Je ne suis pas un bleu, Eiger, et tu le sais très bien."
 
 #: /data/convos/521289d63030314008002d2b.convo:ConversationLink:responsetext
 msgid "I thought you were a pro, Eiger. Questioning orders in front of the team isn’t exactly a pro move, is it?"
-msgstr "Je pensais que t'étais une pro, Eiger. Discuter les ordres devant le reste de l'équipe ce n'est une attitude très professionnelle, tu ne crois pas ?"
+msgstr "Je pensais que t'étais une pro, Eiger. Discuter les ordres devant le reste de l'équipe ce n'est pas une attitude très professionnelle, tu ne crois pas ?"
 
 #: /data/convos/521289d63030314008002d2b.convo:ConversationLink:responsetext
 msgid "Listen, Eiger. You asked for a decision, and you got one."
@@ -14810,7 +14810,7 @@ msgid ""
 "\n"
 "If we are to keep our home, we must be vigilant. And we need people like Monika… people like you, to keep it safe."
 msgstr ""
-"N'empêche, c'est salutaire pour nous, je crois... une leçon de choses. Cela nous rappelle que même si nous avons bâti notre petit îlot de stabilité au Kreuzbasar, nous sommes toujours dans l'État libre, toujours à Berlin, et le loup rôde sans cesse à nos portes.\n"
+"N'empêche, c'est salutaire pour nous, je crois... une leçon de choses. Cela nous rappelle que même si nous avons bâti notre petit îlot de stabilité au Kreuzbasar, nous sommes toujours dans le Flux State, toujours à Berlin, et le loup rôde sans cesse à nos portes.\n"
 "\n"
 "Si nous voulons garder notre foyer, il faut rester vigilants. Et il nous faut des gens comme Monika... des gens comme vous, pour le protéger."
 
@@ -16506,7 +16506,7 @@ msgstr "APEX est le système de sécurité de la Matrice qui a tué Monika et a 
 
 #: /data/convos/523c8e7f346238e41d008a2d.convo:ConversationLink:responsetext
 msgid "APEX is a sentient AI that assimilated Monika’s personality. Because of that, it cares deeply about the F-State and intends to use the dragon to help stabilize it."
-msgstr "APEX est une IA consciente qui a assimilé la personnalité de Monika. Pour cette raison, elle se soucie profondément de l'État libre et compte utiliser le dragon pour aider à le stabiliser."
+msgstr "APEX est une IA consciente qui a assimilé la personnalité de Monika. Pour cette raison, elle se soucie profondément de le Flux State et compte utiliser le dragon pour aider à le stabiliser."
 
 #: /data/convos/523c8e7f346238e41d008a2d.convo:ConversationNode:text
 msgid "The political agenda of a sentient computer is trivial."
@@ -16546,7 +16546,7 @@ msgstr ""
 
 #: /data/convos/523c8e7f346238e41d008a2d.convo:ConversationNode:text
 msgid "The F-State and its future are trivial matters. "
-msgstr "L'État libre et son avenir sont des futilités. "
+msgstr "L'Flux State et son avenir sont des futilités. "
 
 #: /data/convos/523c8e7f346238e41d008a2d.convo:ConversationNode:text
 msgid ""
@@ -18703,7 +18703,7 @@ msgstr ""
 "\n"
 "Il existe un homme du nom d'Aleshire. Il est manager senior chez Hermes Eurocom, et une figure respectée de sa communauté.\n"
 "\n"
-"Mon organisation le soupçonne par ailleurs de collaborer avec des extrémistes procorporatistes. Ces gens travaillent activement à saper l'État libre et à préparer la voie à un Berlin sous coupe corporatiste."
+"Mon organisation le soupçonne par ailleurs de collaborer avec des extrémistes procorporatistes. Ces gens travaillent activement à saper le Flux State et à préparer la voie à un Berlin sous coupe corporatiste."
 
 #: /data/convos/523c8edc346238e41d008a48.convo:ConversationNode:text
 msgid ""
@@ -48223,7 +48223,7 @@ msgid ""
 msgstr ""
 "Salut, « muscle. » Je ne suis pas sûr que Tuck m'ait donné la bonne adresse, mais je me suis dit que ça valait le coup d'essayer.\n"
 "\n"
-"Je ne sais pas si tu l'as appris, mais notre policlub préféré a été frappé de toutes parts par l'État libre aujourd'hui. C'était glorieux."
+"Je ne sais pas si tu l'as appris, mais notre policlub préféré a été frappé de toutes parts par le Flux State aujourd'hui. C'était glorieux."
 
 #: /data/convos/527abf9e636134b83400302e.convo:ConversationNode:text
 msgid ""
@@ -50705,7 +50705,7 @@ msgid ""
 "\n"
 "- NeoRevolutionaryAlpha <20:32:02/11-13-54>"
 msgstr ""
-">>>>>[Tant qu'UNE seule corporation est active N'IMPORTE OÙ dans l'État libre, nous sommes tous en danger. IL FAUT AGIR !]<<<<<\n"
+">>>>>[Tant qu'UNE seule corporation est active N'IMPORTE OÙ dans le Flux State, nous sommes tous en danger. IL FAUT AGIR !]<<<<<\n"
 "\n"
 "- NeoRevolutionaryAlpha <20:32:02/11-13-54>"
 
@@ -50725,7 +50725,7 @@ msgid ""
 "\n"
 "- NeoRevolutionaryAlpha <20:49:21/11-13-54>"
 msgstr ""
-">>>>>[Quelle naïveté de penser qu'ils resteront là pour toujours. Tu ne vois pas qu'ils nous prennent la liberté qui nous est si chère à tous ? Des plans se trament à travers l'État libre... avec la communauté des ombres à nos côtés, nous vaincrons !]<<<<<\n"
+">>>>>[Quelle naïveté de penser qu'ils resteront là pour toujours. Tu ne vois pas qu'ils nous prennent la liberté qui nous est si chère à tous ? Des plans se trament à travers le Flux State... avec la communauté des ombres à nos côtés, nous vaincrons !]<<<<<\n"
 "\n"
 "- NeoRevolutionaryAlpha <20:49:21/11-13-54>"
 
@@ -50735,7 +50735,7 @@ msgid ""
 "\n"
 "- Tolstoi <20:59:16/11-13-54>"
 msgstr ""
-">>>>>[L'État libre a sa propre manière de gérer ceux qui sortent des clous. Garde ta politique pour toi... ici, on a des factures à payer.]<<<<<\n"
+">>>>>[L'Flux State a sa propre manière de gérer ceux qui sortent des clous. Garde ta politique pour toi... ici, on a des factures à payer.]<<<<<\n"
 "\n"
 "- Tolstoi <20:59:16/11-13-54>"
 
@@ -64879,7 +64879,7 @@ msgstr "Plus que la plupart de ceux que j'ai croisés. Assez, c'est certain, pou
 
 #: /data/convos/52c0797f616136f411002a9f.convo:ConversationNode:text
 msgid "Exhausted by the prospect of change. Damned F-State."
-msgstr "Épuisé par la seule perspective du changement. Foutu État libre."
+msgstr "Épuisé par la seule perspective du changement. Foutu Flux State."
 
 #: /data/convos/52c0797f616136f411002a9f.convo:ConversationNode:text
 msgid "Let me guess. You want to know how I lost the legs?"
@@ -64973,7 +64973,7 @@ msgstr "Essaie plus dur. Le temps joue contre toi."
 
 #: /data/convos/52c0797f616136f411002a9f.convo:ConversationNode:text
 msgid "Nothing stays secret for long in the F-State. The Flux demands transparency. The truth will always get out. And the truth about Monika's death is now on the breeze, flowing through the streets of Berlin."
-msgstr "Rien ne reste secret longtemps dans l'État libre. Le Flux exige la transparence. La vérité finit toujours par sortir. Et la vérité sur la mort de Monika est maintenant dans l'air, portée à travers les rues de Berlin."
+msgstr "Rien ne reste secret longtemps dans le Flux State. Le Flux exige la transparence. La vérité finit toujours par sortir. Et la vérité sur la mort de Monika est maintenant dans l'air, portée à travers les rues de Berlin."
 
 #: /data/convos/52c0797f616136f411002a9f.convo:ConversationNode:text
 msgid "Next come visitors of uncertain intent. Some may just be bottom feeders, sniffing after the leavings of the dead. Others will be hunters, looking to exploit a leaderless tribe."
@@ -65595,7 +65595,7 @@ msgstr ""
 
 #: /data/convos/52c0797f616136f411002a9f.convo:ConversationLink:responsetext
 msgid "Not sure. I'll have to see what the F-State throws my way."
-msgstr "Je ne sais pas. Je verrai bien ce que l'État libre me réserve."
+msgstr "Je ne sais pas. Je verrai bien ce que le Flux State me réserve."
 
 #: /data/convos/52c0797f616136f411002a9f.convo:ConversationLink:responsetext
 msgid "There's a war to be fought somewhere, right?"
@@ -71684,11 +71684,11 @@ msgstr ""
 
 #: /data/convos/52d41d4d3030312414000d16.convo:ConversationLink:responsetext
 msgid "I'm the $(s.race) that's gonna bring this place down. That's all you need to know."
-msgstr "Je suis l'$(s.race) qui va raser cet endroit. C'est tout ce que vous devez savoir."
+msgstr "Je suis un $(s.race) qui va raser cet endroit. C'est tout ce que vous devez savoir."
 
 #: /data/convos/52d41d4d3030312414000d16.convo:ConversationLink:responsetext
 msgid "I'm the $(s.man) that's gonna bring this place down. That's all you need to know."
-msgstr "Je suis l'$(s.man) qui va raser cet endroit. C'est tout ce que vous devez savoir."
+msgstr "C'est moi qui vais raser cet endroit. C'est tout ce que vous devez savoir."
 
 #: /data/convos/52d41d4d3030312414000d16.convo:ConversationLink:responsetext
 msgid "You don't scare me, blood mage."
@@ -71696,7 +71696,7 @@ msgstr "Vous ne me faites pas peur, mage de sang."
 
 #: /data/convos/52d41d4d3030312414000d16.convo:ConversationNode:text
 msgid "The blood mage is caught off guard, but only for a moment. He adjusts with inhuman speed, sending his ritualistic blade clattering to the ground and dropping into a defensive stance."
-msgstr "Le mage de sang est pris au dépourvu, mais seulement pour un moment. Il se reprend avec une vitesse surhumaine, envoyant sa lame rituelle crépitante au sol et retombant en position défensive."
+msgstr "Le mage de sang est pris au dépourvu, mais seulement pour un moment. Il se reprend avec une vitesse surhumaine, envoyant sa lame rituelle valser au sol et retombant en position défensive."
 
 #: /data/convos/52d41d4d3030312414000d16.convo:ConversationLink:responsetext
 msgid "{{CC}}Willpower: $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Struggle through the pain and attack.{{/GM}}"
@@ -76226,7 +76226,7 @@ msgstr ""
 
 #: /data/convos/534ea4d33234372c130020f0.convo:ConversationLink:responsetext
 msgid "You obviously didn't know her. Monika lived and died for the F-State. She didn't \"rule\" *anything.*"
-msgstr "Évidemment, tu ne la connaissais pas. Monika a vécu et est morte pour l'État libre. Elle ne « régnait » sur *rien.*"
+msgstr "Évidemment, tu ne la connaissais pas. Monika a vécu et est morte pour le Flux State. Elle ne « régnait » sur *rien.*"
 
 #: /data/convos/534ea4d33234372c130020f0.convo:ConversationNode:text
 msgid ""
@@ -107169,7 +107169,7 @@ msgid ""
 "The Great Dragon Dunkelzahn is elected President of the United Canadian and American States in 2057. He is promptly assassinated as he leaves an inauguration party at the Watergate Hotel while in human form. Popular opinion is that another great dragon is responsible, as \"only a dragon can kill a dragon\"... but those in the shadows hint that an act of powerful blood magic is the cause.\n"
 "Rumors of an exchange between a \"godlike\" artificial intelligence and the feathered serpent Mujaji, ruler of Azania, first begin to surface in 2061. A decker named Tolstoi claims that this is a new stage in ongoing negotiations between the AI and dragonkind, but this claim cannot be confirmed.\n"
 "The name of Dr. Adrian Vauclair has since been lost to the shadows...\n"
-msgstr "Le Berlin NewsFax ne consacre qu'un seul reportage à une fusillade survenue dans une forteresse abandonnée de la campagne, à l'est de Berlin. En quelques heures, le reportage disparaît sans laisser de trace, tout comme plusieurs deckers de renom qui avaient tenté de creuser l'affaire.\n\nLa règle anarchiste de l'État-flux perdure jusqu'en 2055, lorsque des forces corporatistes conjointes, avec l'appui du gouvernement allemand, envahissent la ville. Tout le monde sait que le Grand Dragon Lofwyr en est l'orchestrateur ; on prétend que le Wyrm doré a été surpris par la vitesse et la férocité avec lesquelles le F-État s'est dressé pour repousser l'assaut. En 2060, des rumeurs font état d'une rencontre entre Lofwyr et un représentant inconnu de l'État-flux. Les hostilités cessent brutalement : une trêve est signée la même année, et Berlin est à nouveau divisée par un mur.\n\nLe Grand Dragon Dunkelzahn est élu président des États-Unis canado-américains en 2057. Il est assassiné sans plus attendre alors qu'il quitte en forme humaine une fête d'investiture à l'hôtel Watergate. L'opinion publique accuse un autre grand dragon, car « seul un dragon peut tuer un dragon »... mais dans l'ombre, on murmure qu'un acte de puissante magie du sang en est la cause.\n\nDes rumeurs d'échange entre une intelligence artificielle « divine » et le serpent à plumes Mujaji, souverain de l'Azanie, commencent à filtrer en 2061. Un decker nommé Tolstoi prétend qu'il s'agit d'une nouvelle étape dans des négociations en cours entre l'IA et l'espèce des dragons, mais l'affirmation ne peut être confirmée.\n\nLe nom du Dr Adrian Vauclair, depuis, s'est perdu dans les ombres...\n"
+msgstr "Le Berlin NewsFax ne consacre qu'un seul reportage à une fusillade survenue dans une forteresse abandonnée de la campagne, à l'est de Berlin. En quelques heures, le reportage disparaît sans laisser de trace, tout comme plusieurs deckers de renom qui avaient tenté de creuser l'affaire.\n\nLa règle anarchiste de le Flux State perdure jusqu'en 2055, lorsque des forces corporatistes conjointes, avec l'appui du gouvernement allemand, envahissent la ville. Tout le monde sait que le Grand Dragon Lofwyr en est l'orchestrateur ; on prétend que le Wyrm doré a été surpris par la vitesse et la férocité avec lesquelles le F-État s'est dressé pour repousser l'assaut. En 2060, des rumeurs font état d'une rencontre entre Lofwyr et un représentant inconnu de le Flux State. Les hostilités cessent brutalement : une trêve est signée la même année, et Berlin est à nouveau divisée par un mur.\n\nLe Grand Dragon Dunkelzahn est élu président des États-Unis canado-américains en 2057. Il est assassiné sans plus attendre alors qu'il quitte en forme humaine une fête d'investiture à l'hôtel Watergate. L'opinion publique accuse un autre grand dragon, car « seul un dragon peut tuer un dragon »... mais dans l'ombre, on murmure qu'un acte de puissante magie du sang en est la cause.\n\nDes rumeurs d'échange entre une intelligence artificielle « divine » et le serpent à plumes Mujaji, souverain de l'Azanie, commencent à filtrer en 2061. Un decker nommé Tolstoi prétend qu'il s'agit d'une nouvelle étape dans des négociations en cours entre l'IA et l'espèce des dragons, mais l'affirmation ne peut être confirmée.\n\nLe nom du Dr Adrian Vauclair, depuis, s'est perdu dans les ombres...\n"
 
 #: /data/misc/epilogue_thehorrors.bytes
 msgid ""
@@ -107188,7 +107188,7 @@ msgid ""
 "s widely known that the Great Dragon Lofywr is responsible for orchestrating this action. After weeks of fighting, the surviving anarchists are forced to retreat to the eastern part of the city. A truce is signed in 2060 and Berlin is again divided by a wall.\n"
 "The Great Dragon Dunkelzahn is elected President of the United Canadian and American States in 2057. He is promptly assassinated as he leaves an inauguration party at the Watergate Hotel while in human form. Popular opinion is that another great dragon is responsible, as \"only a dragon can kill a dragon\"... but those in the shadows hint that an act of powerful blood magic is the cause.\n"
 "Memories of Feuerschwinge and of the Dragonfall fade further into obscurity, replaced by the media's fascination with the dating habits of the latest simsense stars.\n"
-msgstr "Le Berlin NewsFax ne consacre qu'un seul reportage à une explosion de grande ampleur dans la campagne à l'est de Berlin. Un château abandonné aurait été englouti par une boule de feu colossale qui a secoué la région et laissé un cratère de vingt mètres de profondeur. On évoque une fuite de gaz naturel, et le site est rapidement bouclé par des forces corporatistes non identifiées. L'information est éclipsée lorsque Saeder-Krupp annonce l'acquisition d'Arianespace, le dernier avatar du programme spatial européen.\n\nLa règle anarchiste de l'État-flux perdure jusqu'en 2055, lorsque des forces corporatistes conjointes, avec l'appui du gouvernement allemand, envahissent la ville. Tout le monde sait que le Grand Dragon Lofwyr en est l'orchestrateur. Après des semaines de combats, les anarchistes survivants doivent se replier vers l'est de la ville. Une trêve est signée en 2060 et Berlin est à nouveau divisée par un mur.\n\nLe Grand Dragon Dunkelzahn est élu président des États-Unis canado-américains en 2057. Il est assassiné sans plus attendre alors qu'il quitte en forme humaine une fête d'investiture à l'hôtel Watergate. L'opinion publique accuse un autre grand dragon, car « seul un dragon peut tuer un dragon »... mais dans l'ombre, on murmure qu'un acte de puissante magie du sang en est la cause.\n\nLes souvenirs de Feuerschwinge et du Dragonfall s'enfoncent toujours plus dans l'oubli, remplacés par la fascination des médias pour les habitudes sentimentales des dernières stars du simsense.\n"
+msgstr "Le Berlin NewsFax ne consacre qu'un seul reportage à une explosion de grande ampleur dans la campagne à l'est de Berlin. Un château abandonné aurait été englouti par une boule de feu colossale qui a secoué la région et laissé un cratère de vingt mètres de profondeur. On évoque une fuite de gaz naturel, et le site est rapidement bouclé par des forces corporatistes non identifiées. L'information est éclipsée lorsque Saeder-Krupp annonce l'acquisition d'Arianespace, le dernier avatar du programme spatial européen.\n\nLa règle anarchiste de le Flux State perdure jusqu'en 2055, lorsque des forces corporatistes conjointes, avec l'appui du gouvernement allemand, envahissent la ville. Tout le monde sait que le Grand Dragon Lofwyr en est l'orchestrateur. Après des semaines de combats, les anarchistes survivants doivent se replier vers l'est de la ville. Une trêve est signée en 2060 et Berlin est à nouveau divisée par un mur.\n\nLe Grand Dragon Dunkelzahn est élu président des États-Unis canado-américains en 2057. Il est assassiné sans plus attendre alors qu'il quitte en forme humaine une fête d'investiture à l'hôtel Watergate. L'opinion publique accuse un autre grand dragon, car « seul un dragon peut tuer un dragon »... mais dans l'ombre, on murmure qu'un acte de puissante magie du sang en est la cause.\n\nLes souvenirs de Feuerschwinge et du Dragonfall s'enfoncent toujours plus dans l'oubli, remplacés par la fascination des médias pour les habitudes sentimentales des dernières stars du simsense.\n"
 
 #: /data/misc/epilogue_labdestroyed_fwingreleased.bytes
 msgid ""
@@ -107198,7 +107198,7 @@ msgid ""
 "The Great Dragon Dunkelzahn is elected President of the United Canadian and American States in 2057. He is promptly assassinated as he leaves an inauguration party at the Watergate Hotel while in human form. Popular opinion is that another great dragon is responsible, as \"only a dragon can kill a dragon\"... but those in the shadows hint that an act of powerful blood magic is the cause.\n"
 "Grainy photographs of a large winged creature crossing a full moon above the Harz Mountains circulate in Germany for several years. Conspiracy theorists take this as evidence that a new Great Dragon has emerged... but when no further sightings are reported, interest wanes.\n"
 "The name of Dr. Adrian Vauclair has since been lost to the shadows...\n"
-msgstr "Le Berlin NewsFax ne consacre qu'un seul reportage à une explosion de grande ampleur dans la campagne à l'est de Berlin. Un château abandonné aurait été englouti par une boule de feu colossale qui a secoué la région et laissé un cratère de vingt mètres de profondeur. On évoque une fuite de gaz naturel, et le site est rapidement bouclé par des forces corporatistes non identifiées. L'information est éclipsée lorsque Saeder-Krupp annonce l'acquisition d'Arianespace, le dernier avatar du programme spatial européen.\n\nLa règle anarchiste de l'État-flux perdure jusqu'en 2055, lorsque des forces corporatistes conjointes, avec l'appui du gouvernement allemand, envahissent la ville. Tout le monde sait que le Grand Dragon Lofwyr en est l'orchestrateur. Après des semaines de combats, les anarchistes survivants doivent se replier vers l'est de la ville. Une trêve est signée en 2060 et Berlin est à nouveau divisée par un mur.\n\nLe Grand Dragon Dunkelzahn est élu président des États-Unis canado-américains en 2057. Il est assassiné sans plus attendre alors qu'il quitte en forme humaine une fête d'investiture à l'hôtel Watergate. L'opinion publique accuse un autre grand dragon, car « seul un dragon peut tuer un dragon »... mais dans l'ombre, on murmure qu'un acte de puissante magie du sang en est la cause.\n\nPendant plusieurs années, des photographies granuleuses d'une grande créature ailée croisant la pleine lune au-dessus du massif du Harz circulent en Allemagne. Les adeptes de la conspiration y voient la preuve de l'émergence d'un nouveau Grand Dragon... mais comme plus aucune apparition n'est signalée, l'intérêt retombe.\n\nLe nom du Dr Adrian Vauclair, depuis, s'est perdu dans les ombres...\n"
+msgstr "Le Berlin NewsFax ne consacre qu'un seul reportage à une explosion de grande ampleur dans la campagne à l'est de Berlin. Un château abandonné aurait été englouti par une boule de feu colossale qui a secoué la région et laissé un cratère de vingt mètres de profondeur. On évoque une fuite de gaz naturel, et le site est rapidement bouclé par des forces corporatistes non identifiées. L'information est éclipsée lorsque Saeder-Krupp annonce l'acquisition d'Arianespace, le dernier avatar du programme spatial européen.\n\nLa règle anarchiste de le Flux State perdure jusqu'en 2055, lorsque des forces corporatistes conjointes, avec l'appui du gouvernement allemand, envahissent la ville. Tout le monde sait que le Grand Dragon Lofwyr en est l'orchestrateur. Après des semaines de combats, les anarchistes survivants doivent se replier vers l'est de la ville. Une trêve est signée en 2060 et Berlin est à nouveau divisée par un mur.\n\nLe Grand Dragon Dunkelzahn est élu président des États-Unis canado-américains en 2057. Il est assassiné sans plus attendre alors qu'il quitte en forme humaine une fête d'investiture à l'hôtel Watergate. L'opinion publique accuse un autre grand dragon, car « seul un dragon peut tuer un dragon »... mais dans l'ombre, on murmure qu'un acte de puissante magie du sang en est la cause.\n\nPendant plusieurs années, des photographies granuleuses d'une grande créature ailée croisant la pleine lune au-dessus du massif du Harz circulent en Allemagne. Les adeptes de la conspiration y voient la preuve de l'émergence d'un nouveau Grand Dragon... mais comme plus aucune apparition n'est signalée, l'intérêt retombe.\n\nLe nom du Dr Adrian Vauclair, depuis, s'est perdu dans les ombres...\n"
 
 #: /data/misc/epilogue_labintact_fwingkilled.bytes (et jumeau
 #: epilogue_labintact_fwingleftbehind.bytes, texte identique)
@@ -107209,7 +107209,7 @@ msgid ""
 "The Great Dragon Dunkelzahn is elected President of the United Canadian and American States in 2057. He is promptly assassinated as he leaves an inauguration party at the Watergate Hotel while in human form. Popular opinion is that another great dragon is responsible, as \"only a dragon can kill a dragon\"... but those in the shadows hint that an act of powerful blood magic is the cause.\n"
 "Memories of Feuerschwinge and of the Dragonfall fade further into obscurity, replaced by the media's fascination with the dating habits of the latest simsense stars.\n"
 "The name of Dr. Adrian Vauclair has since been lost to the shadows...\n"
-msgstr "Le Berlin NewsFax ne consacre qu'un seul reportage à une fusillade survenue dans une forteresse abandonnée de la campagne, à l'est de Berlin. L'identité des combattants reste inconnue, quoique plusieurs factions politiques rivales soient suspectées, et le site est rapidement bouclé par des forces corporatistes non identifiées. L'information est éclipsée lorsque Saeder-Krupp annonce l'acquisition d'Arianespace, le dernier avatar du programme spatial européen.\n\nLa règle anarchiste de l'État-flux perdure jusqu'en 2055, lorsque des forces corporatistes conjointes, avec l'appui du gouvernement allemand, envahissent la ville. Tout le monde sait que le Grand Dragon Lofwyr en est l'orchestrateur. Après des semaines de combats, les anarchistes survivants doivent se replier vers l'est de la ville. Une trêve est signée en 2060 et Berlin est à nouveau divisée par un mur.\n\nLe Grand Dragon Dunkelzahn est élu président des États-Unis canado-américains en 2057. Il est assassiné sans plus attendre alors qu'il quitte en forme humaine une fête d'investiture à l'hôtel Watergate. L'opinion publique accuse un autre grand dragon, car « seul un dragon peut tuer un dragon »... mais dans l'ombre, on murmure qu'un acte de puissante magie du sang en est la cause.\n\nLes souvenirs de Feuerschwinge et du Dragonfall s'enfoncent toujours plus dans l'oubli, remplacés par la fascination des médias pour les habitudes sentimentales des dernières stars du simsense.\n\nLe nom du Dr Adrian Vauclair, depuis, s'est perdu dans les ombres...\n"
+msgstr "Le Berlin NewsFax ne consacre qu'un seul reportage à une fusillade survenue dans une forteresse abandonnée de la campagne, à l'est de Berlin. L'identité des combattants reste inconnue, quoique plusieurs factions politiques rivales soient suspectées, et le site est rapidement bouclé par des forces corporatistes non identifiées. L'information est éclipsée lorsque Saeder-Krupp annonce l'acquisition d'Arianespace, le dernier avatar du programme spatial européen.\n\nLa règle anarchiste de le Flux State perdure jusqu'en 2055, lorsque des forces corporatistes conjointes, avec l'appui du gouvernement allemand, envahissent la ville. Tout le monde sait que le Grand Dragon Lofwyr en est l'orchestrateur. Après des semaines de combats, les anarchistes survivants doivent se replier vers l'est de la ville. Une trêve est signée en 2060 et Berlin est à nouveau divisée par un mur.\n\nLe Grand Dragon Dunkelzahn est élu président des États-Unis canado-américains en 2057. Il est assassiné sans plus attendre alors qu'il quitte en forme humaine une fête d'investiture à l'hôtel Watergate. L'opinion publique accuse un autre grand dragon, car « seul un dragon peut tuer un dragon »... mais dans l'ombre, on murmure qu'un acte de puissante magie du sang en est la cause.\n\nLes souvenirs de Feuerschwinge et du Dragonfall s'enfoncent toujours plus dans l'oubli, remplacés par la fascination des médias pour les habitudes sentimentales des dernières stars du simsense.\n\nLe nom du Dr Adrian Vauclair, depuis, s'est perdu dans les ombres...\n"
 
 #: /data/misc/epilogue_labintact_fwingreleased.bytes
 msgid ""
@@ -107218,7 +107218,7 @@ msgid ""
 "The Great Dragon Dunkelzahn is elected President of the United Canadian and American States in 2057. He is promptly assassinated as he leaves an inauguration party at the Watergate Hotel while in human form. Popular opinion is that another great dragon is responsible, as \"only a dragon can kill a dragon\"... but those in the shadows hint that an act of powerful blood magic is the cause.\n"
 "Grainy photographs of a large winged creature crossing a full moon above the Harz Mountains circulate in Germany for several years. Conspiracy theorists take this as evidence that a new Great Dragon has emerged... but when no further sightings are reported, interest wanes.\n"
 "The name of Dr. Adrian Vauclair has since been lost to the shadows...\n"
-msgstr "Le Berlin NewsFax ne consacre qu'un seul reportage à une fusillade survenue dans une forteresse abandonnée de la campagne, à l'est de Berlin. L'identité des combattants reste inconnue, quoique plusieurs factions politiques rivales soient suspectées, et le site est rapidement bouclé par des forces corporatistes non identifiées. L'information est éclipsée lorsque Saeder-Krupp annonce l'acquisition d'Arianespace, le dernier avatar du programme spatial européen.\n\nLa règle anarchiste de l'État-flux perdure jusqu'en 2055, lorsque des forces corporatistes conjointes, avec l'appui du gouvernement allemand, envahissent la ville. Tout le monde sait que le Grand Dragon Lofwyr en est l'orchestrateur. Après des semaines de combats, les anarchistes survivants doivent se replier vers l'est de la ville. Une trêve est signée en 2060 et Berlin est à nouveau divisée par un mur.\n\nLe Grand Dragon Dunkelzahn est élu président des États-Unis canado-américains en 2057. Il est assassiné sans plus attendre alors qu'il quitte en forme humaine une fête d'investiture à l'hôtel Watergate. L'opinion publique accuse un autre grand dragon, car « seul un dragon peut tuer un dragon »... mais dans l'ombre, on murmure qu'un acte de puissante magie du sang en est la cause.\n\nPendant plusieurs années, des photographies granuleuses d'une grande créature ailée croisant la pleine lune au-dessus du massif du Harz circulent en Allemagne. Les adeptes de la conspiration y voient la preuve de l'émergence d'un nouveau Grand Dragon... mais comme plus aucune apparition n'est signalée, l'intérêt retombe.\n\nLe nom du Dr Adrian Vauclair, depuis, s'est perdu dans les ombres...\n"
+msgstr "Le Berlin NewsFax ne consacre qu'un seul reportage à une fusillade survenue dans une forteresse abandonnée de la campagne, à l'est de Berlin. L'identité des combattants reste inconnue, quoique plusieurs factions politiques rivales soient suspectées, et le site est rapidement bouclé par des forces corporatistes non identifiées. L'information est éclipsée lorsque Saeder-Krupp annonce l'acquisition d'Arianespace, le dernier avatar du programme spatial européen.\n\nLa règle anarchiste de le Flux State perdure jusqu'en 2055, lorsque des forces corporatistes conjointes, avec l'appui du gouvernement allemand, envahissent la ville. Tout le monde sait que le Grand Dragon Lofwyr en est l'orchestrateur. Après des semaines de combats, les anarchistes survivants doivent se replier vers l'est de la ville. Une trêve est signée en 2060 et Berlin est à nouveau divisée par un mur.\n\nLe Grand Dragon Dunkelzahn est élu président des États-Unis canado-américains en 2057. Il est assassiné sans plus attendre alors qu'il quitte en forme humaine une fête d'investiture à l'hôtel Watergate. L'opinion publique accuse un autre grand dragon, car « seul un dragon peut tuer un dragon »... mais dans l'ombre, on murmure qu'un acte de puissante magie du sang en est la cause.\n\nPendant plusieurs années, des photographies granuleuses d'une grande créature ailée croisant la pleine lune au-dessus du massif du Harz circulent en Allemagne. Les adeptes de la conspiration y voient la preuve de l'émergence d'un nouveau Grand Dragon... mais comme plus aucune apparition n'est signalée, l'intérêt retombe.\n\nLe nom du Dr Adrian Vauclair, depuis, s'est perdu dans les ombres...\n"
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Security Grate 1"
 msgstr "Grille de sécurité 1"
@@ -113635,7 +113635,7 @@ msgstr ""
 "LES NATIONS ELFIQUES COUPENT LE CONTACT AVEC LE MONDE EXTÉRIEUR\n"
 "2055-08-15\n"
 "\n"
-"Tôt ce matin, les nations elfiques de Tir Tairngire et de Tír na nÓg sont « passées dans le noir », scellant leurs frontières et coupant toute communication avec leurs voisins. À la suite de ce développement, l'État libre de Californie et l'UCAS ont commencé à renforcer leurs propres frontières avec le Tir Tairngire."
+"Tôt ce matin, les nations elfiques de Tir Tairngire et de Tír na nÓg sont « passées dans le noir », scellant leurs frontières et coupant toute communication avec leurs voisins. À la suite de ce développement, le Flux State de Californie et l'UCAS ont commencé à renforcer leurs propres frontières avec le Tir Tairngire."
 
 msgid ""
 "\"It looks to me like they're hunkering down,\" military analyst Sara Álvarez told us, \"preparing themselves for a defensive war. This is unusual for a couple of reasons.\n"
@@ -115011,7 +115011,7 @@ msgid ""
 "\n"
 "Corporations keep any information they can under lock and key - silencing dissent, silencing indiscretions, silencing the truth. "
 msgstr ""
-"Le Schockwellenreiter se bat pour la liberté de l'information à Berlin. L'État libre gère beaucoup de choses, mais l'information reste sous contrôle.\n"
+"Le Schockwellenreiter se bat pour la liberté de l'information à Berlin. L'Flux State gère beaucoup de choses, mais l'information reste sous contrôle.\n"
 "\n"
 "Les corporations gardent sous clé toute information qu'elles peuvent - réduisant au silence la dissidence, les indiscrétions, la vérité. "
 
@@ -115020,7 +115020,7 @@ msgid ""
 "\n"
 "We are simply a collective of like-minded individuals working toward this cause."
 msgstr ""
-"Notre but est de libérer cette information afin que quiconque le souhaite puisse y accéder, et afin que l'État libre puisse se réguler en fonction de la vérité.\n"
+"Notre but est de libérer cette information afin que quiconque le souhaite puisse y accéder, et afin que le Flux State puisse se réguler en fonction de la vérité.\n"
 "\n"
 "Nous sommes simplement un collectif d'individus partageant les mêmes idées, œuvrant pour cette cause."
 
@@ -116800,7 +116800,7 @@ msgstr ""
 "PAR CONSÉQUENT, LA VIE DRACONIQUE DOIT ÊTRE RÉGULÉE."
 
 msgid "What about you, APEX? What would the F-State say about you?"
-msgstr "Et toi, APEX ? Que dirait l'État libre de toi ?"
+msgstr "Et toi, APEX ? Que dirait le Flux State de toi ?"
 
 msgid "So just to be clear, here... you're planning on perfecting Vauclair's weapon? What does that mean, exactly?"
 msgstr "Alors, juste pour être clair... tu prévois de perfectionner l'arme de Vauclair ? Qu'est-ce que ça signifie, exactement ?"
@@ -116830,7 +116830,7 @@ msgstr ""
 "IL PROSPÉRERA SOUS MON CONTRÔLE."
 
 msgid "What? You want to *control* the F-State? That goes against everything that Monika stood for!"
-msgstr "Quoi ? Tu veux *contrôler* l'État libre ? C'est le contraire de tout ce que Monika défendait !"
+msgstr "Quoi ? Tu veux *contrôler* le Flux State ? C'est le contraire de tout ce que Monika défendait !"
 
 msgid "No way. Find another pawn to help you. I'm out."
 msgstr "Hors de question. Trouve un autre pion pour t'aider. Je me retire."
@@ -119161,7 +119161,7 @@ msgstr ""
 "\n"
 "{{GM}}Il lève les yeux au plafond, marmonnant pour lui-même.{{/GM}}\n"
 "\n"
-"Je suis désolé, Hermie. Je sais comme tu aimais ton État libre, mais cela n'a plus d'importance maintenant. \n"
+"Je suis désolé, Hermie. Je sais comme tu aimais ton Flux State, mais cela n'a plus d'importance maintenant. \n"
 "\n"
 "Il faut que ce soit Berlin."
 
@@ -119196,7 +119196,7 @@ msgid ""
 msgstr ""
 "Feuerschwinge crachera son feu infecté sur Berlin. Des milliers de personnes mourront... et par cette destruction, le virus prendra son envol. \n"
 "\n"
-"Une masse critique de la population métahumaine de Berlin sera exposée, mais personne ne songera même *pas* à mettre la ville en quarantaine avant qu'il ne soit trop tard. L'État libre n'a aucune autorité centralisée.\n"
+"Une masse critique de la population métahumaine de Berlin sera exposée, mais personne ne songera même *pas* à mettre la ville en quarantaine avant qu'il ne soit trop tard. L'Flux State n'a aucune autorité centralisée.\n"
 "\n"
 "Les corporations évacueront les leurs. Des milliers de personnes fuiront la ville. Infectés."
 
@@ -121558,7 +121558,7 @@ msgid ""
 msgstr ""
 "{{GM}}Il secoue la tête, amusé.{{/GM}}\n"
 "\n"
-"C'est ça, l'État libre : plein de bizarreries et d'imprévus."
+"C'est ça, le Flux State : plein de bizarreries et d'imprévus."
 
 msgid ""
 "{{GM}}His face falls.{{/GM}}\n"
@@ -121611,7 +121611,7 @@ msgid ""
 "\n"
 "{{GM}}The man squints at you. He looks thoughtful.{{/GM}}"
 msgstr ""
-"Non... je ne crois pas, l'ami. Mais je vous saisurai gré du geste.\n"
+"Non... je ne crois pas, l'ami. Mais j'apprécie le geste.\n"
 "\n"
 "{{GM}}L'homme vous observe, les yeux plissés. Il semble réfléchir.{{/GM}}"
 
@@ -126293,7 +126293,7 @@ msgid "And she doesn’t care if she brings down an entire kiez to get to us. "
 msgstr "Et ça lui est égal de faire tomber un kiez entier pour nous atteindre. "
 
 msgid "This is about more than just us. Everyone’s in danger. The whole damn F-State."
-msgstr "C'est plus grave que nous. Tout le monde est en danger. Tout le foutu État libre."
+msgstr "C'est plus grave que nous. Tout le monde est en danger. Tout le foutu Flux State."
 
 msgid ""
 "No shit. \n"
@@ -130588,7 +130588,7 @@ msgid "We had grown friendly with many of them. It was sad to see them go, espec
 msgstr "Nous nous étions liés avec beaucoup d'entre eux. Ça nous a fait de la peine de les voir partir, surtout quand si peu sont revenus."
 
 msgid "But the bigger problem was their absence here in the city. It was anarchy, but without the F-State to keep parties in check."
-msgstr "Mais le plus gros problème, c'était leur absence ici, en ville. C'était l'anarchie, sans l'État libre pour tenir les parties en respect."
+msgstr "Mais le plus gros problème, c'était leur absence ici, en ville. C'était l'anarchie, sans le Flux State pour tenir les parties en respect."
 
 msgid "We kept our heads down, worked our jobs, and waited for the day order would be restored."
 msgstr "Nous avons gardé la tête basse, travaillé, et attendu le jour où l'ordre serait rétabli."
@@ -130630,7 +130630,7 @@ msgid "So vigilant. You and Monika were cut from the same cloth."
 msgstr "Tellement vigilant. Vous et Monika étiez taillés dans le même tissu."
 
 msgid "We do appreciate your efforts around here. You seem to be adapting to the F-State rather well."
-msgstr "Nous apprécions vos efforts par ici. Vous semblez vous adapter plutôt bien à l'État libre."
+msgstr "Nous apprécions vos efforts par ici. Vous semblez vous adapter plutôt bien à le Flux State."
 
 msgid "And how's the Flux treating the Kreuzbasar as of late?"
 msgstr "Et comment le Flux traite-t-il le Kreuzbasar ces derniers temps ?"
@@ -130816,19 +130816,19 @@ msgid "Only it hasn't crumbled yet. Believers like Monika made it work. (h)"
 msgstr "Seulement, il ne s'est pas encore effondré. Des gens de foi comme Monika l'ont fait tenir. (h)"
 
 msgid "The corporations seemed to welcome the F-State. No regulations. No rules but the Final Law. (h)"
-msgstr "Les corporations semblaient bien accueillir l'État libre. Aucune réglementation. Aucune règle sinon la Loi finale. (h)"
+msgstr "Les corporations semblaient bien accueillir le Flux State. Aucune réglementation. Aucune règle sinon la Loi finale. (h)"
 
 msgid "All except for Saeder-Krupp. The Flux opened the door for outsiders to take a piece of Lofwyr's pie. (h)"
 msgstr "Toutes, sauf Saeder-Krupp. Le Flux a ouvert la porte aux étrangers pour prendre leur part du gâteau de Lofwyr. (h)"
 
 msgid "Many of those left in Berlin were the disenfranchised. The old ways of running things did little for them, so most embraced the F-State. (h)"
-msgstr "Beaucoup de ceux qui étaient restés à Berlin étaient des déshérités. Les vieilles méthodes ne leur avaient guère servi, alors la plupart ont fait bon accueil à l'État libre. (h)"
+msgstr "Beaucoup de ceux qui étaient restés à Berlin étaient des déshérités. Les vieilles méthodes ne leur avaient guère servi, alors la plupart ont fait bon accueil à le Flux State. (h)"
 
 msgid "It worked out well for some, less so for others. (h)"
 msgstr "Cela a bien marché pour certains, moins pour d'autres. (h)"
 
 msgid "It took us quite some time to find a place within the F-State. Our first kiez changed so radically that we were compelled to leave. (h)"
-msgstr "Il nous a fallu un bon moment pour trouver notre place au sein de l'État libre. Notre premier kiez a tellement changé que nous avons été contraints de partir. (h)"
+msgstr "Il nous a fallu un bon moment pour trouver notre place au sein de le Flux State. Notre premier kiez a tellement changé que nous avons été contraints de partir. (h)"
 
 msgid "Others we tried were worse. One even kicked us out because of our age. (w)"
 msgstr "Les autres que nous avons essayés étaient pires. L'un nous a même mis à la porte à cause de notre âge. (w)"
@@ -130966,7 +130966,7 @@ msgid "We've heard Gunari grumbling, more than usual. We've seen worry creasing 
 msgstr "Nous avons entendu Gunari grommeler, plus que d'habitude. Nous avons vu l'inquiétude rider le visage d'habitude si joyeux de Maliit. Et il y a déjà eu de la violence dans la zone d'... intérêt de Zaak."
 
 msgid "Some would say this is the way of the F-State. It is the ultimate free market. But there are those who would do great harm in the pursuit of profit."
-msgstr "Certains diraient que c'est la manière de l'État libre. C'est le marché libre absolu. Mais il y en a qui feraient grand mal dans la course au profit."
+msgstr "Certains diraient que c'est la manière de le Flux State. C'est le marché libre absolu. Mais il y en a qui feraient grand mal dans la course au profit."
 
 msgid "Gunari, Maliit, and Zaak can take care of themselves."
 msgstr "Gunari, Maliit et Zaak savent se défendre tout seuls."
@@ -130996,7 +130996,7 @@ msgid "Something big is happening, but nobody seems to understand what it all me
 msgstr "Quelque chose de gros se trame, mais personne ne semble comprendre ce que tout cela signifie."
 
 msgid "And if the F-State doesn't know how to react, everybody gets paranoid that they may be next."
-msgstr "Et si l'État libre ne sait pas comment réagir, tout le monde devient parano à l'idée d'être le prochain."
+msgstr "Et si le Flux State ne sait pas comment réagir, tout le monde devient parano à l'idée d'être le prochain."
 
 msgid "Corporations, political groups, gangs. Everyone is on edge."
 msgstr "Corporations, groupes politiques, gangs. Tout le monde est à cran."
@@ -142949,7 +142949,7 @@ msgid ""
 "\n"
 "\n"
 "The name of Dr. Adrian Vauclair has since been lost to the shadows..."
-msgstr "Le Berlin NewsFax ne consacre qu'un seul reportage à une explosion de grande ampleur dans la campagne à l'est de Berlin. Un château abandonné aurait été englouti par une boule de feu colossale qui a secoué la région et laissé un cratère de vingt mètres de profondeur. On évoque une fuite de gaz naturel, et le site est rapidement bouclé par des forces corporatistes non identifiées. L'information est éclipsée lorsque Saeder-Krupp annonce l'acquisition d'Arianespace, le dernier avatar du programme spatial européen.\n\n\nLa règle anarchiste de l'État-flux perdure jusqu'en 2055, lorsque des forces corporatistes conjointes, avec l'appui du gouvernement allemand, envahissent la ville. Tout le monde sait que le Grand Dragon Lofwyr en est l'orchestrateur. Après des semaines de combats, les anarchistes survivants doivent se replier vers l'est de la ville. Une trêve est signée en 2060 et Berlin est à nouveau divisée par un mur.\n\n\nLe Grand Dragon Dunkelzahn est élu président des États-Unis canado-américains en 2057. Il est assassiné sans plus attendre alors qu'il quitte en forme humaine une fête d'investiture à l'hôtel Watergate. L'opinion publique accuse un autre grand dragon, car « seul un dragon peut tuer un dragon »... mais dans l'ombre, on murmure qu'un acte de puissante magie du sang en est la cause.\n\n\nLes souvenirs de Feuerschwinge et du Dragonfall s'enfoncent toujours plus dans l'oubli, remplacés par la fascination des médias pour les habitudes sentimentales des dernières stars du simsense."
+msgstr "Le Berlin NewsFax ne consacre qu'un seul reportage à une explosion de grande ampleur dans la campagne à l'est de Berlin. Un château abandonné aurait été englouti par une boule de feu colossale qui a secoué la région et laissé un cratère de vingt mètres de profondeur. On évoque une fuite de gaz naturel, et le site est rapidement bouclé par des forces corporatistes non identifiées. L'information est éclipsée lorsque Saeder-Krupp annonce l'acquisition d'Arianespace, le dernier avatar du programme spatial européen.\n\n\nLa règle anarchiste de le Flux State perdure jusqu'en 2055, lorsque des forces corporatistes conjointes, avec l'appui du gouvernement allemand, envahissent la ville. Tout le monde sait que le Grand Dragon Lofwyr en est l'orchestrateur. Après des semaines de combats, les anarchistes survivants doivent se replier vers l'est de la ville. Une trêve est signée en 2060 et Berlin est à nouveau divisée par un mur.\n\n\nLe Grand Dragon Dunkelzahn est élu président des États-Unis canado-américains en 2057. Il est assassiné sans plus attendre alors qu'il quitte en forme humaine une fête d'investiture à l'hôtel Watergate. L'opinion publique accuse un autre grand dragon, car « seul un dragon peut tuer un dragon »... mais dans l'ombre, on murmure qu'un acte de puissante magie du sang en est la cause.\n\n\nLes souvenirs de Feuerschwinge et du Dragonfall s'enfoncent toujours plus dans l'oubli, remplacés par la fascination des médias pour les habitudes sentimentales des dernières stars du simsense."
 
 #: /data/misc/epilogue_labdestroyed_fwingkilled.bytes — v167 : clé byte-exact du binaire (utf8-replace)
 #. CORRECTION-V167-CLÉ-BINAIRE-ÉPILOGUE
@@ -142967,7 +142967,7 @@ msgid ""
 "\n"
 "\n"
 "The name of Dr. Adrian Vauclair has since been lost to the shadows..."
-msgstr "Le Berlin NewsFax ne consacre qu'un seul reportage à une explosion de grande ampleur dans la campagne à l'est de Berlin. Un château abandonné aurait été englouti par une boule de feu colossale qui a secoué la région et laissé un cratère de vingt mètres de profondeur. On évoque une fuite de gaz naturel, et le site est rapidement bouclé par des forces corporatistes non identifiées. L'information est éclipsée lorsque Saeder-Krupp annonce l'acquisition d'Arianespace, le dernier avatar du programme spatial européen.\n\n\nLa règle anarchiste de l'État-flux perdure jusqu'en 2055, lorsque des forces corporatistes conjointes, avec l'appui du gouvernement allemand, envahissent la ville. Tout le monde sait que le Grand Dragon Lofwyr en est l'orchestrateur. Après des semaines de combats, les anarchistes survivants doivent se replier vers l'est de la ville. Une trêve est signée en 2060 et Berlin est à nouveau divisée par un mur.\n\n\nLe Grand Dragon Dunkelzahn est élu président des États-Unis canado-américains en 2057. Il est assassiné sans plus attendre alors qu'il quitte en forme humaine une fête d'investiture à l'hôtel Watergate. L'opinion publique accuse un autre grand dragon, car « seul un dragon peut tuer un dragon »... mais dans l'ombre, on murmure qu'un acte de puissante magie du sang en est la cause.\n\n\nLes souvenirs de Feuerschwinge et du Dragonfall s'enfoncent toujours plus dans l'oubli, remplacés par la fascination des médias pour les habitudes sentimentales des dernières stars du simsense."
+msgstr "Le Berlin NewsFax ne consacre qu'un seul reportage à une explosion de grande ampleur dans la campagne à l'est de Berlin. Un château abandonné aurait été englouti par une boule de feu colossale qui a secoué la région et laissé un cratère de vingt mètres de profondeur. On évoque une fuite de gaz naturel, et le site est rapidement bouclé par des forces corporatistes non identifiées. L'information est éclipsée lorsque Saeder-Krupp annonce l'acquisition d'Arianespace, le dernier avatar du programme spatial européen.\n\n\nLa règle anarchiste de le Flux State perdure jusqu'en 2055, lorsque des forces corporatistes conjointes, avec l'appui du gouvernement allemand, envahissent la ville. Tout le monde sait que le Grand Dragon Lofwyr en est l'orchestrateur. Après des semaines de combats, les anarchistes survivants doivent se replier vers l'est de la ville. Une trêve est signée en 2060 et Berlin est à nouveau divisée par un mur.\n\n\nLe Grand Dragon Dunkelzahn est élu président des États-Unis canado-américains en 2057. Il est assassiné sans plus attendre alors qu'il quitte en forme humaine une fête d'investiture à l'hôtel Watergate. L'opinion publique accuse un autre grand dragon, car « seul un dragon peut tuer un dragon »... mais dans l'ombre, on murmure qu'un acte de puissante magie du sang en est la cause.\n\n\nLes souvenirs de Feuerschwinge et du Dragonfall s'enfoncent toujours plus dans l'oubli, remplacés par la fascination des médias pour les habitudes sentimentales des dernières stars du simsense."
 
 #: /data/misc/epilogue_labdestroyed_fwingreleased.bytes — v167 : clé byte-exact du binaire (cp1252)
 #. CORRECTION-V167-CLÉ-BINAIRE-ÉPILOGUE
@@ -142985,7 +142985,7 @@ msgid ""
 "\n"
 "\n"
 "The name of Dr. Adrian Vauclair has since been lost to the shadows..."
-msgstr "Le Berlin NewsFax ne consacre qu'un seul reportage à une explosion de grande ampleur dans la campagne à l'est de Berlin. Un château abandonné aurait été englouti par une boule de feu colossale qui a secoué la région et laissé un cratère de vingt mètres de profondeur. On évoque une fuite de gaz naturel, et le site est rapidement bouclé par des forces corporatistes non identifiées. L'information est éclipsée lorsque Saeder-Krupp annonce l'acquisition d'Arianespace, le dernier avatar du programme spatial européen.\n\n\nLa règle anarchiste de l'État-flux perdure jusqu'en 2055, lorsque des forces corporatistes conjointes, avec l'appui du gouvernement allemand, envahissent la ville. Tout le monde sait que le Grand Dragon Lofwyr en est l'orchestrateur. Après des semaines de combats, les anarchistes survivants doivent se replier vers l'est de la ville. Une trêve est signée en 2060 et Berlin est à nouveau divisée par un mur.\n\n\nLe Grand Dragon Dunkelzahn est élu président des États-Unis canado-américains en 2057. Il est assassiné sans plus attendre alors qu'il quitte en forme humaine une fête d'investiture à l'hôtel Watergate. L'opinion publique accuse un autre grand dragon, car « seul un dragon peut tuer un dragon »... mais dans l'ombre, on murmure qu'un acte de puissante magie du sang en est la cause.\n\n\nPendant plusieurs années, des photographies granuleuses d'une grande créature ailée croisant la pleine lune au-dessus du massif du Harz circulent en Allemagne. Les adeptes de la conspiration y voient la preuve de l'émergence d'un nouveau Grand Dragon... mais comme plus aucune apparition n'est signalée, l'intérêt retombe.\n\n\nLe nom du Dr Adrian Vauclair, depuis, s'est perdu dans les ombres..."
+msgstr "Le Berlin NewsFax ne consacre qu'un seul reportage à une explosion de grande ampleur dans la campagne à l'est de Berlin. Un château abandonné aurait été englouti par une boule de feu colossale qui a secoué la région et laissé un cratère de vingt mètres de profondeur. On évoque une fuite de gaz naturel, et le site est rapidement bouclé par des forces corporatistes non identifiées. L'information est éclipsée lorsque Saeder-Krupp annonce l'acquisition d'Arianespace, le dernier avatar du programme spatial européen.\n\n\nLa règle anarchiste de le Flux State perdure jusqu'en 2055, lorsque des forces corporatistes conjointes, avec l'appui du gouvernement allemand, envahissent la ville. Tout le monde sait que le Grand Dragon Lofwyr en est l'orchestrateur. Après des semaines de combats, les anarchistes survivants doivent se replier vers l'est de la ville. Une trêve est signée en 2060 et Berlin est à nouveau divisée par un mur.\n\n\nLe Grand Dragon Dunkelzahn est élu président des États-Unis canado-américains en 2057. Il est assassiné sans plus attendre alors qu'il quitte en forme humaine une fête d'investiture à l'hôtel Watergate. L'opinion publique accuse un autre grand dragon, car « seul un dragon peut tuer un dragon »... mais dans l'ombre, on murmure qu'un acte de puissante magie du sang en est la cause.\n\n\nPendant plusieurs années, des photographies granuleuses d'une grande créature ailée croisant la pleine lune au-dessus du massif du Harz circulent en Allemagne. Les adeptes de la conspiration y voient la preuve de l'émergence d'un nouveau Grand Dragon... mais comme plus aucune apparition n'est signalée, l'intérêt retombe.\n\n\nLe nom du Dr Adrian Vauclair, depuis, s'est perdu dans les ombres..."
 
 #: /data/misc/epilogue_labdestroyed_fwingreleased.bytes — v167 : clé byte-exact du binaire (utf8-replace)
 #. CORRECTION-V167-CLÉ-BINAIRE-ÉPILOGUE
@@ -143003,7 +143003,7 @@ msgid ""
 "\n"
 "\n"
 "The name of Dr. Adrian Vauclair has since been lost to the shadows..."
-msgstr "Le Berlin NewsFax ne consacre qu'un seul reportage à une explosion de grande ampleur dans la campagne à l'est de Berlin. Un château abandonné aurait été englouti par une boule de feu colossale qui a secoué la région et laissé un cratère de vingt mètres de profondeur. On évoque une fuite de gaz naturel, et le site est rapidement bouclé par des forces corporatistes non identifiées. L'information est éclipsée lorsque Saeder-Krupp annonce l'acquisition d'Arianespace, le dernier avatar du programme spatial européen.\n\n\nLa règle anarchiste de l'État-flux perdure jusqu'en 2055, lorsque des forces corporatistes conjointes, avec l'appui du gouvernement allemand, envahissent la ville. Tout le monde sait que le Grand Dragon Lofwyr en est l'orchestrateur. Après des semaines de combats, les anarchistes survivants doivent se replier vers l'est de la ville. Une trêve est signée en 2060 et Berlin est à nouveau divisée par un mur.\n\n\nLe Grand Dragon Dunkelzahn est élu président des États-Unis canado-américains en 2057. Il est assassiné sans plus attendre alors qu'il quitte en forme humaine une fête d'investiture à l'hôtel Watergate. L'opinion publique accuse un autre grand dragon, car « seul un dragon peut tuer un dragon »... mais dans l'ombre, on murmure qu'un acte de puissante magie du sang en est la cause.\n\n\nPendant plusieurs années, des photographies granuleuses d'une grande créature ailée croisant la pleine lune au-dessus du massif du Harz circulent en Allemagne. Les adeptes de la conspiration y voient la preuve de l'émergence d'un nouveau Grand Dragon... mais comme plus aucune apparition n'est signalée, l'intérêt retombe.\n\n\nLe nom du Dr Adrian Vauclair, depuis, s'est perdu dans les ombres..."
+msgstr "Le Berlin NewsFax ne consacre qu'un seul reportage à une explosion de grande ampleur dans la campagne à l'est de Berlin. Un château abandonné aurait été englouti par une boule de feu colossale qui a secoué la région et laissé un cratère de vingt mètres de profondeur. On évoque une fuite de gaz naturel, et le site est rapidement bouclé par des forces corporatistes non identifiées. L'information est éclipsée lorsque Saeder-Krupp annonce l'acquisition d'Arianespace, le dernier avatar du programme spatial européen.\n\n\nLa règle anarchiste de le Flux State perdure jusqu'en 2055, lorsque des forces corporatistes conjointes, avec l'appui du gouvernement allemand, envahissent la ville. Tout le monde sait que le Grand Dragon Lofwyr en est l'orchestrateur. Après des semaines de combats, les anarchistes survivants doivent se replier vers l'est de la ville. Une trêve est signée en 2060 et Berlin est à nouveau divisée par un mur.\n\n\nLe Grand Dragon Dunkelzahn est élu président des États-Unis canado-américains en 2057. Il est assassiné sans plus attendre alors qu'il quitte en forme humaine une fête d'investiture à l'hôtel Watergate. L'opinion publique accuse un autre grand dragon, car « seul un dragon peut tuer un dragon »... mais dans l'ombre, on murmure qu'un acte de puissante magie du sang en est la cause.\n\n\nPendant plusieurs années, des photographies granuleuses d'une grande créature ailée croisant la pleine lune au-dessus du massif du Harz circulent en Allemagne. Les adeptes de la conspiration y voient la preuve de l'émergence d'un nouveau Grand Dragon... mais comme plus aucune apparition n'est signalée, l'intérêt retombe.\n\n\nLe nom du Dr Adrian Vauclair, depuis, s'est perdu dans les ombres..."
 
 #: /data/misc/epilogue_labintact_fwingapex.bytes — v167 : clé byte-exact du binaire (exact)
 #. CORRECTION-V167-CLÉ-BINAIRE-ÉPILOGUE
@@ -143021,7 +143021,7 @@ msgid ""
 "\n"
 "\n"
 "The name of Dr. Adrian Vauclair has since been lost to the shadows..."
-msgstr "Le Berlin NewsFax ne consacre qu'un seul reportage à une fusillade survenue dans une forteresse abandonnée de la campagne, à l'est de Berlin. En quelques heures, le reportage disparaît sans laisser de trace, tout comme plusieurs deckers de renom qui avaient tenté de creuser l'affaire. \n\n\nLa règle anarchiste de l'État-flux perdure jusqu'en 2055, lorsque des forces corporatistes conjointes, avec l'appui du gouvernement allemand, envahissent la ville. Tout le monde sait que le Grand Dragon Lofwyr en est l'orchestrateur ; on prétend que le Wyrm doré a été surpris par la vitesse et la férocité avec lesquelles le F-État s'est dressé pour repousser l'assaut. En 2060, des rumeurs font état d'une rencontre entre Lofwyr et un représentant inconnu de l'État-flux. Les hostilités cessent brutalement : une trêve est signée la même année, et Berlin est à nouveau divisée par un mur. \n\n\nLe Grand Dragon Dunkelzahn est élu président des États-Unis canado-américains en 2057. Il est assassiné sans plus attendre alors qu'il quitte en forme humaine une fête d'investiture à l'hôtel Watergate. L'opinion publique accuse un autre grand dragon, car « seul un dragon peut tuer un dragon »... mais dans l'ombre, on murmure qu'un acte de puissante magie du sang en est la cause. \n\n\nDes rumeurs d'échange entre une intelligence artificielle « divine » et le serpent à plumes Mujaji, souverain de l'Azanie, commencent à filtrer en 2061. Un decker nommé Tolstoi prétend qu'il s'agit d'une nouvelle étape dans des négociations en cours entre l'IA et l'espèce des dragons, mais l'affirmation ne peut être confirmée. \n\n\nLe nom du Dr Adrian Vauclair, depuis, s'est perdu dans les ombres..."
+msgstr "Le Berlin NewsFax ne consacre qu'un seul reportage à une fusillade survenue dans une forteresse abandonnée de la campagne, à l'est de Berlin. En quelques heures, le reportage disparaît sans laisser de trace, tout comme plusieurs deckers de renom qui avaient tenté de creuser l'affaire. \n\n\nLa règle anarchiste de le Flux State perdure jusqu'en 2055, lorsque des forces corporatistes conjointes, avec l'appui du gouvernement allemand, envahissent la ville. Tout le monde sait que le Grand Dragon Lofwyr en est l'orchestrateur ; on prétend que le Wyrm doré a été surpris par la vitesse et la férocité avec lesquelles le F-État s'est dressé pour repousser l'assaut. En 2060, des rumeurs font état d'une rencontre entre Lofwyr et un représentant inconnu de le Flux State. Les hostilités cessent brutalement : une trêve est signée la même année, et Berlin est à nouveau divisée par un mur. \n\n\nLe Grand Dragon Dunkelzahn est élu président des États-Unis canado-américains en 2057. Il est assassiné sans plus attendre alors qu'il quitte en forme humaine une fête d'investiture à l'hôtel Watergate. L'opinion publique accuse un autre grand dragon, car « seul un dragon peut tuer un dragon »... mais dans l'ombre, on murmure qu'un acte de puissante magie du sang en est la cause. \n\n\nDes rumeurs d'échange entre une intelligence artificielle « divine » et le serpent à plumes Mujaji, souverain de l'Azanie, commencent à filtrer en 2061. Un decker nommé Tolstoi prétend qu'il s'agit d'une nouvelle étape dans des négociations en cours entre l'IA et l'espèce des dragons, mais l'affirmation ne peut être confirmée. \n\n\nLe nom du Dr Adrian Vauclair, depuis, s'est perdu dans les ombres..."
 
 #: /data/misc/epilogue_labintact_fwingkilled.bytes — v167 : clé byte-exact du binaire (exact)
 #. CORRECTION-V167-CLÉ-BINAIRE-ÉPILOGUE
@@ -143039,7 +143039,7 @@ msgid ""
 "\n"
 "\n"
 "The name of Dr. Adrian Vauclair has since been lost to the shadows..."
-msgstr "Le Berlin NewsFax ne consacre qu'un seul reportage à une fusillade survenue dans une forteresse abandonnée de la campagne, à l'est de Berlin. L'identité des combattants reste inconnue, quoique plusieurs factions politiques rivales soient suspectées, et le site est rapidement bouclé par des forces corporatistes non identifiées. L'information est éclipsée lorsque Saeder-Krupp annonce l'acquisition d'Arianespace, le dernier avatar du programme spatial européen.\n\n\nLa règle anarchiste de l'État-flux perdure jusqu'en 2055, lorsque des forces corporatistes conjointes, avec l'appui du gouvernement allemand, envahissent la ville. Tout le monde sait que le Grand Dragon Lofwyr en est l'orchestrateur. Après des semaines de combats, les anarchistes survivants doivent se replier vers l'est de la ville. Une trêve est signée en 2060 et Berlin est à nouveau divisée par un mur.\n\n\nLe Grand Dragon Dunkelzahn est élu président des États-Unis canado-américains en 2057. Il est assassiné sans plus attendre alors qu'il quitte en forme humaine une fête d'investiture à l'hôtel Watergate. L'opinion publique accuse un autre grand dragon, car « seul un dragon peut tuer un dragon »... mais dans l'ombre, on murmure qu'un acte de puissante magie du sang en est la cause.\n\n\nLes souvenirs de Feuerschwinge et du Dragonfall s'enfoncent toujours plus dans l'oubli, remplacés par la fascination des médias pour les habitudes sentimentales des dernières stars du simsense.\n\n\nLe nom du Dr Adrian Vauclair, depuis, s'est perdu dans les ombres..."
+msgstr "Le Berlin NewsFax ne consacre qu'un seul reportage à une fusillade survenue dans une forteresse abandonnée de la campagne, à l'est de Berlin. L'identité des combattants reste inconnue, quoique plusieurs factions politiques rivales soient suspectées, et le site est rapidement bouclé par des forces corporatistes non identifiées. L'information est éclipsée lorsque Saeder-Krupp annonce l'acquisition d'Arianespace, le dernier avatar du programme spatial européen.\n\n\nLa règle anarchiste de le Flux State perdure jusqu'en 2055, lorsque des forces corporatistes conjointes, avec l'appui du gouvernement allemand, envahissent la ville. Tout le monde sait que le Grand Dragon Lofwyr en est l'orchestrateur. Après des semaines de combats, les anarchistes survivants doivent se replier vers l'est de la ville. Une trêve est signée en 2060 et Berlin est à nouveau divisée par un mur.\n\n\nLe Grand Dragon Dunkelzahn est élu président des États-Unis canado-américains en 2057. Il est assassiné sans plus attendre alors qu'il quitte en forme humaine une fête d'investiture à l'hôtel Watergate. L'opinion publique accuse un autre grand dragon, car « seul un dragon peut tuer un dragon »... mais dans l'ombre, on murmure qu'un acte de puissante magie du sang en est la cause.\n\n\nLes souvenirs de Feuerschwinge et du Dragonfall s'enfoncent toujours plus dans l'oubli, remplacés par la fascination des médias pour les habitudes sentimentales des dernières stars du simsense.\n\n\nLe nom du Dr Adrian Vauclair, depuis, s'est perdu dans les ombres..."
 
 #: /data/misc/epilogue_labintact_fwingreleased.bytes — v167 : clé byte-exact du binaire (exact)
 #. CORRECTION-V167-CLÉ-BINAIRE-ÉPILOGUE
@@ -143055,7 +143055,7 @@ msgid ""
 "Grainy photographs of a large winged creature crossing a full moon above the Harz Mountains circulate in Germany for several years. Conspiracy theorists take this as evidence that a new Great Dragon has emerged... but when no further sightings are reported, interest wanes.\n"
 "\n"
 "The name of Dr. Adrian Vauclair has since been lost to the shadows..."
-msgstr "Le Berlin NewsFax ne consacre qu'un seul reportage à une fusillade survenue dans une forteresse abandonnée de la campagne, à l'est de Berlin. L'identité des combattants reste inconnue, quoique plusieurs factions politiques rivales soient suspectées, et le site est rapidement bouclé par des forces corporatistes non identifiées. L'information est éclipsée lorsque Saeder-Krupp annonce l'acquisition d'Arianespace, le dernier avatar du programme spatial européen.\n\nLa règle anarchiste de l'État-flux perdure jusqu'en 2055, lorsque des forces corporatistes conjointes, avec l'appui du gouvernement allemand, envahissent la ville. Tout le monde sait que le Grand Dragon Lofwyr en est l'orchestrateur. Après des semaines de combats, les anarchistes survivants doivent se replier vers l'est de la ville. Une trêve est signée en 2060 et Berlin est à nouveau divisée par un mur.\n\nLe Grand Dragon Dunkelzahn est élu président des États-Unis canado-américains en 2057. Il est assassiné sans plus attendre alors qu'il quitte en forme humaine une fête d'investiture à l'hôtel Watergate. L'opinion publique accuse un autre grand dragon, car « seul un dragon peut tuer un dragon »... mais dans l'ombre, on murmure qu'un acte de puissante magie du sang en est la cause.\n\nPendant plusieurs années, des photographies granuleuses d'une grande créature ailée croisant la pleine lune au-dessus du massif du Harz circulent en Allemagne. Les adeptes de la conspiration y voient la preuve de l'émergence d'un nouveau Grand Dragon... mais comme plus aucune apparition n'est signalée, l'intérêt retombe.\n\nLe nom du Dr Adrian Vauclair, depuis, s'est perdu dans les ombres..."
+msgstr "Le Berlin NewsFax ne consacre qu'un seul reportage à une fusillade survenue dans une forteresse abandonnée de la campagne, à l'est de Berlin. L'identité des combattants reste inconnue, quoique plusieurs factions politiques rivales soient suspectées, et le site est rapidement bouclé par des forces corporatistes non identifiées. L'information est éclipsée lorsque Saeder-Krupp annonce l'acquisition d'Arianespace, le dernier avatar du programme spatial européen.\n\nLa règle anarchiste de le Flux State perdure jusqu'en 2055, lorsque des forces corporatistes conjointes, avec l'appui du gouvernement allemand, envahissent la ville. Tout le monde sait que le Grand Dragon Lofwyr en est l'orchestrateur. Après des semaines de combats, les anarchistes survivants doivent se replier vers l'est de la ville. Une trêve est signée en 2060 et Berlin est à nouveau divisée par un mur.\n\nLe Grand Dragon Dunkelzahn est élu président des États-Unis canado-américains en 2057. Il est assassiné sans plus attendre alors qu'il quitte en forme humaine une fête d'investiture à l'hôtel Watergate. L'opinion publique accuse un autre grand dragon, car « seul un dragon peut tuer un dragon »... mais dans l'ombre, on murmure qu'un acte de puissante magie du sang en est la cause.\n\nPendant plusieurs années, des photographies granuleuses d'une grande créature ailée croisant la pleine lune au-dessus du massif du Harz circulent en Allemagne. Les adeptes de la conspiration y voient la preuve de l'émergence d'un nouveau Grand Dragon... mais comme plus aucune apparition n'est signalée, l'intérêt retombe.\n\nLe nom du Dr Adrian Vauclair, depuis, s'est perdu dans les ombres..."
 
 #: /data/misc/epilogue_thehorrors.bytes — v167 : clé byte-exact du binaire (exact)
 #. CORRECTION-V167-CLÉ-BINAIRE-ÉPILOGUE

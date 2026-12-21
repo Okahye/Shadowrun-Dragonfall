@@ -1191,3 +1191,9 @@ Faux termes issus du découpage statistique (mots courants, fragments de phrase,
 
 ## Ghost Rats (canon SOX VF)
 - **Ghost Rat / Geisterratten** → **Geistratte** (une Geistratte, le collectif : les Geistratten). Convention du lore officiel : les francophones gardent le nom allemand (cf. « SOX — Ombres radioactives d'Europe », Black Book ; Shadowhelix).
+
+- « Flux State (le) — CANON SR6 VF : le terme reste EN ANGLAIS, majuscules
+  à Flux et State, comme decker/IC/commlink. Source : 30 Nuits p. 2 :
+  "l'ancien Flux State de Berlin". Aucune occurrence d'"État-flux" dans
+  le corpus (vérifié 21/12/2026). Les épilogues "État-flux" basculent vers
+  "Flux State" à la prochaine passe. » (arbitrage corpus, 21/12/2026)
