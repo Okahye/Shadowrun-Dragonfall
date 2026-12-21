@@ -829,7 +829,7 @@ msgid ""
 "\n"
 "The tip of her tongue."
 msgstr ""
-"Sans aucun avertissement, Monika est projetée en arrière et sa tête heurte le sol, mettant un terme à ses horribles cris. Des spasmes musculaires se propagent sur son visage, et sa mâchoire se referme d'un coup sec, projetant un brouillard de sang entre ses dents serrées. Vous remarquez un petit bout de chair rosâtre sur le sol.\n"
+"Sans aucun avertissement, Sans aucun avertissement, le dos de Monika se cambre violemment et sa tête bascule en arrière, réduisant au silence ses cris terribles. Des spasmes musculaires se propagent sur son visage, et sa mâchoire se referme d'un coup sec, projetant un brouillard de sang entre ses dents serrées. Vous remarquez un petit bout de chair rosâtre sur le sol.\n"
 "\n"
 "Le bout de sa langue."
 
@@ -843,9 +843,9 @@ msgid ""
 msgstr ""
 "La pièce s'agite en un éclair.\n"
 "\n"
-"Glory bondit sur Monika, la main tendue pour arracher le cordon de son datajack. Dietrich s'élance et attrape la decker de l'équipe dans ses bras, maitrisant les convulsions qui déchirent son corps.\n"
+"Glory bondit sur Monika, la main tendue pour arracher le cordon de son datajack. Dietrich s'élance et attrape la decker de l'équipe dans ses bras, maîtrisant les convulsions qui déchirent son corps.\n"
 "\n"
-"Avec les cris de panique de Monika qui résonnent dans votre tête, vous percevez à peine le claquement de la porte qui se referme brusquement derrière vous."
+"Avec les cris inhumains de Monika qui résonnent dans votre tête, vous percevez à peine le claquement de la porte qui se referme brusquement derrière vous."
 
 #: /data/convos/52129dc23030310815002cdb.convo:ConversationLink:responsetext
 msgid "{{GM}}Help Glory pull the plug on Monika's datajack.{{/GM}}"
@@ -861,11 +861,11 @@ msgstr "{{GM}}Aider Dietrich à maintenir Monika au sol.{{/GM}}"
 
 #: /data/convos/52129dc23030310815002cdb.convo:ConversationNode:text
 msgid "While Glory holds Monika's head steady, you snatch the cord that connects Monika's datajack to her cyberdeck. Without a moment's hesitation, you give a solid yank and the cord comes free. A wisp of oily blue smoke traces its way from her datajack to the ceiling."
-msgstr "Pendant que Glory maintiens la tête de Monika, vous tentez d'arracher le cordon connecté au datajack de Monika. Sans hésitation, vous tirez dessus d'un coup sec et le cordon se détache du port. Un filet de fumée bleuté s'échappe du datajack vers le plafond."
+msgstr "Pendant que Glory maintient la tête de Monika, vous saisissez le cordon connecté au datajack de Monika. Sans hésitation, vous tirez dessus d'un coup sec et le cordon se détache du port. Un filet de fumée bleuté s'échappe du datajack vers le plafond."
 
 #: /data/convos/52129dc23030310815002cdb.convo:ConversationNode:text
 msgid "The commingled scents of charred meat and ozone fill the air. You've seen the effects of biofeedback before, but nothing like this."
-msgstr "Une odeur combinée de chair calcinée et d'ozone emplie l'air. Vous aviez déjà vu les effets d'un biofeedback avant, mais rien d'aussi impressionnant."
+msgstr "Une odeur combinée de chair calcinée et d'ozone empli l'air. Vous aviez déjà vu les effets d'un biofeedback avant, mais rien d'aussi impressionnant."
 
 #: /data/convos/52129dc23030310815002cdb.convo:ConversationNode:text
 msgid ""
@@ -875,7 +875,7 @@ msgid ""
 msgstr ""
 "Tout à coup, les yeux de Monika s'agitent et s'ouvrent. Des spasmes musculaires continuent de tordre son visage et du sang s'écoule de ses lèvres.\n"
 "\n"
-"Vous voyez les muscles de sa mâchoire se tendent et une concentration au fond de ses yeux, comme si elle essayait de parler."
+"Vous voyez les muscles de sa mâchoire se tendre et une concentration au fond de ses yeux, comme si elle se battait pour parler."
 
 #: /data/convos/52129dc23030310815002cdb.convo:ConversationLink:responsetext
 msgid "Talk to me, Monika. What are you trying to say?"
@@ -897,7 +897,7 @@ msgid ""
 msgstr ""
 "Lentement, douloureusement, Monika parvient à ouvrir la mâchoire. Le sang coule de sa bouche et jaillit, recouvrant sa poitrine.\n"
 "\n"
-"Elle expulse un son grave, guttural qui pourrait être un mot. Elle ferme les yeux et force sa bouche à faire la forme dont elle a besoin. "
+"Elle expulse un son grave, guttural qui pourrait être un mot. Elle ferme les yeux et force sa bouche à faire les formes dont elle a besoin. "
 
 #: /data/convos/52129dc23030310815002cdb.convo:ConversationNode:text
 msgid ""
@@ -907,7 +907,7 @@ msgid ""
 msgstr ""
 "P-peeee...peurrr...\n"
 "\n"
-"{{GM}}Dans un grand effort, Monika ouvre les yeux à nouveau et observe les vôtres. Vous saisissez distinctement de la douleur et de la peur dans son regard... et aussi autre chose. Peut-être de l'espoir ?{{/GM}}"
+"{{GM}}Dans un grand effort, Monika ouvre les yeux à nouveau et croise les vôtres. Vous voyez la douleur et la peur dans son regard... et autre chose encore. Peut-être de l'espoir ?{{/GM}}"
 
 #: /data/convos/52129dc23030310815002cdb.convo:ConversationNode:text
 msgid "Feuerschwiinnnggeeee."
@@ -921,9 +921,9 @@ msgid ""
 "\n"
 "Slowly, she attempts to speak again, but the only sound that emerges is a long, strangled croak. "
 msgstr ""
-"Un brusque spasme secoue encore la tête de Monika. Elle grogne. Puis son menton tombe sur sa poitrine et sa tête roule sur le coté.\n"
+"Un brusque spasme secoue encore la tête de Monika. Elle grogne. Puis son menton tombe sur sa poitrine et sa tête roule sur le côté.\n"
 "\n"
-"Ses yeux fixent un objet dans la pièce à coté : un ordinateur. La faible lueur d'un curseur clignote encore à l'écran.\n"
+"Ses yeux fixent un objet dans la pièce à côté : un terminal informatique. La faible lueur d'un curseur clignote encore à l'écran.\n"
 "\n"
 "Lentement, elle essaie de parler de nouveau mais le seul son qui sort de sa bouche est un long grognement étouffé. "
 
@@ -935,7 +935,7 @@ msgid ""
 msgstr ""
 "Un air de résignation semble s'emparer du visage de Monika, elle cesse de se battre.\n"
 "\n"
-"Sa mâchoire noyée de sang claque une dernière fois, et puis elle meurt."
+"Sa mâchoire glissante de sang se relâche, et elle meurt."
 
 #: /data/convos/52129dc23030310815002cdb.convo:ConversationNode:text
 msgid ""
@@ -945,15 +945,15 @@ msgid ""
 "\n"
 "She's had a stroke. A bad one. She'll be dead before we're even back to the van."
 msgstr ""
-"Economise ton souffle.\n"
+"Économise ton souffle.\n"
 "\n"
 "{{GM}}La voix de Glory est tendue.{{/GM}}\n"
 "\n"
-"Elle a subit un accident vasculaire cérébral. Un sale truc. Elle sera morte avant que nous soyons retourné au van."
+"Elle a subi un accident vasculaire cérébral. Un sale truc. Elle sera morte avant que nous soyons retournés au van."
 
 #: /data/convos/52129dc23030310815002cdb.convo:ConversationLink:responsetext
 msgid "Damn it! What the hell happened to her in there?"
-msgstr "Bordel ! Mais qu'est-ce-qui s'est passé ?"
+msgstr "Bordel ! Mais qu'est-ce qui s'est passé ?"
 
 #: /data/convos/52129dc23030310815002cdb.convo:ConversationLink:responsetext
 msgid "Isn't there anything we can do to help her?"
@@ -971,7 +971,7 @@ msgstr ""
 "\n"
 "{{GM}}Dietrich se penche, son nez frôlant celui de Monika. Sa voix est douce. Presque un murmure.{{/GM}}\n"
 "\n"
-"Liebchen. C'est Dietrich. Dis moi ce qui t'a fait ça."
+"Liebchen. C'est Dietrich. Dis-moi ce qui t'a fait ça."
 
 #: /data/convos/52129dc23030310815002cdb.convo:ConversationNode:text
 msgid ""
@@ -989,13 +989,13 @@ msgid ""
 "\n"
 "Memory loss and mental impairment are common. More rarely, brain bleeds have been known to occur."
 msgstr ""
-"Vous êtes familier des dégâts causés au cerveau par une contre-mesure d'intrusion mortelle. Une CI noire.\n"
+"Vous connaissez la littérature sur les dégâts cérébraux causés par des contre-mesures d'intrusion de haut niveau. De la CI noire.\n"
 "\n"
-"La perte de mémoire et de déficience mentale sont fréquentes. Plus rarement, des hémorragies cérébrales ont été recensées."
+"La perte de mémoire et les déficiences mentales sont fréquentes. Plus rarement, des hémorragies cérébrales ont été recensées."
 
 #: /data/convos/52129dc23030310815002cdb.convo:ConversationNode:text
 msgid "From her symptoms, it appears that Monika has suffered a cerebral hemorrhage on a massive scale. It's a miracle that she's even alive, and your stomach sinks with the realization that there's nothing you can do to help her."
-msgstr "D'après ses symptômes, il semblerait que Monika souffre d'une hémorragie cérébrale massive. C'est un miracle qu'elle soit toujours en vie, et vos entrailles se tordent alors que vous réalisé qu'il n'y a rien plus rien à faire pour elle."
+msgstr "D'après ses symptômes, il semblerait que Monika souffre d'une hémorragie cérébrale massive. C'est un miracle qu'elle soit toujours en vie, et vos entrailles se tordent alors que vous réalisez qu'il n'y a plus rien à faire pour elle."
 
 #: /data/convos/52129dc23030310815002cdb.convo:ConversationLink:responsetext
 msgid "There's nothing we can do."
@@ -1003,11 +1003,11 @@ msgstr "Il n'y a rien que nous puissions faire."
 
 #: /data/convos/52129dc23030310815002cdb.convo:ConversationLink:responsetext
 msgid "You can do it, Monika. Say what you need to say."
-msgstr "Tu peux le faire, Monika. Dit nous ce que tu dois nous dire."
+msgstr "Tu peux le faire, Monika. Dis-nous ce que tu dois nous dire."
 
 #: /data/convos/52129dc23030310815002cdb.convo:ConversationNode:text
 msgid "Glory nods grimly. Evidently, she has come to the same conclusion."
-msgstr "Glory hoche la tête gravement. Évidemment, elle est arrivé à la même conclusion."
+msgstr "Glory hoche la tête gravement. Évidemment, elle est arrivée à la même conclusion."
 
 #: /data/convos/52129dc23030310815002cdb.convo:ConversationNode:text
 msgid ""
@@ -1015,13 +1015,13 @@ msgid ""
 "\n"
 "While you beat on the deck in vain, Glory manages to yank the cord out of Monika's head. A wisp of oily blue smoke traces its way from her datajack to the ceiling."
 msgstr ""
-"Ce cyberdeck a été construit pour résister à une explosion. Malgré vos efforts, vous ne parvenez pas à défoncer son boîtier, afin d'endommager ses circuits internes.\n"
+"Ce cyberdeck a été construit pour résister à une explosion. Malgré vos efforts, vous ne parvenez pas à défoncer son boîtier, sans même parler d'endommager ses circuits internes.\n"
 "\n"
 "Pendant que vous vous acharnez en vain sur le deck, Glory parvient à arracher le cordon de la tête de Monika. Un filet de fumée bleutée sort de son datajack vers le plafond."
 
 #: /data/convos/52129dc23030310815002cdb.convo:ConversationNode:text
 msgid "As Dietrich holds Monika's thrashing body, you grab her head in both hands and hold it steady. Glory wraps a cybernetically enhanced hand around the cord leading to Monika's datajack and pries it free."
-msgstr "Pendant que Dietrich maintient le corps de Monika, vous saisissez sa tête avec les deux mains et vous la retenez fermement. Glory enveloppe de ses doigts cybernétisés le cordon attaché au datajack de Monika et tire dessus de toute ses forces."
+msgstr "Pendant que Dietrich maintient le corps de Monika, vous saisissez sa tête avec les deux mains et vous la retenez fermement. Glory enveloppe de ses doigts cybernétisés le cordon attaché au datajack de Monika et tire dessus de toutes ses forces."
 
 # ──────────────────────────────────────────────
 # CONVO #? : 6000
@@ -1038,7 +1038,7 @@ msgstr ""
 "\n"
 "{{GM}}L'étranger sourit et lève son verre en guise de salut.{{/GM}}\n"
 "\n"
-"Je suis content que vous aillez pu venir."
+"Ça me fait plaisir que vous ayez pu venir."
 
 #: /data/convos/52152ed0663661680f0001ec.convo:ConversationNode:text
 msgid ""
@@ -1046,7 +1046,7 @@ msgid ""
 "\n"
 "The pay is good, and if you perform to my employers' satisfaction, there will be more work in the future."
 msgstr ""
-"J'ai un job à vous proposer - un petit run que je voudrais que vous exécutiez.\n"
+"J'ai un job à vous proposer — un petit run que je voudrais que vous exécutiez.\n"
 "\n"
 "La paie est bonne, et si vous contentez mes employeurs, il y aura d'autres contrats pour vous à l'avenir."
 
@@ -1070,7 +1070,7 @@ msgid ""
 msgstr ""
 "Oh, c'est une promenade de santé. Vous pouvez me croire. Mais je crains de ne pouvoir vous en dire plus jusqu'à ce que vous acceptiez.\n"
 "\n"
-"Pas mes règles, mon ami, Mes employeurs."
+"Pas mes règles, mon ami. Celles de mes employeurs."
 
 #: /data/convos/52152ed0663661680f0001ec.convo:ConversationLink:responsetext
 msgid "Sure, I've got some free time."
@@ -1090,9 +1090,9 @@ msgid ""
 msgstr ""
 "Très bien.\n"
 "\n"
-"Mes employeurs ont besoin qu'on leur livre quelque chose. Prenez ce PDA, déposez le dans la poubelle près de la statue la plus au nord du Kreuzbasar.\n"
+"Mes employeurs ont besoin qu'on leur livre quelque chose. Prenez ce PDA, déposez-le dans la poubelle près de la statue la plus au nord du Kreuzbasar.\n"
 "\n"
-"C'est tout ce qu'il y a à faire. Simple, comme je l'avais dit. Vous trouverez une note avec les instructions de paiement sous cette poubelle."
+"C'est tout ce qu'il y a à faire. Simple, comme je l'ai dit. Vous trouverez une note avec les instructions de paiement sous cette poubelle."
 
 #: /data/convos/52152ed0663661680f0001ec.convo:ConversationNode:text
 msgid "I'm afraid that I can't tell you."
@@ -1100,7 +1100,7 @@ msgstr "Je crains de ne pouvoir vous le dire."
 
 #: /data/convos/52152ed0663661680f0001ec.convo:ConversationLink:responsetext
 msgid "Then I'm afraid that I can't accept their offer."
-msgstr "Alors, je suis désolé mais je ne peux accepter leur offre."
+msgstr "Alors, désolé, mais je ne peux pas accepter leur offre."
 
 #: /data/convos/52152ed0663661680f0001ec.convo:ConversationNode:text
 msgid ""
@@ -1128,7 +1128,7 @@ msgid ""
 "\n"
 "Good day, $(l.name)."
 msgstr ""
-"Ah. Dommage. Mais c'est votre choix.\n"
+"Ah. Dommage. Mais tant pis pour vous.\n"
 "\n"
 "Bonne journée, $(l.name)."
 
@@ -1160,7 +1160,7 @@ msgid ""
 "\n"
 "Until then, leave me alone to enjoy my drink."
 msgstr ""
-"L'accord est conclu. Lorsque nos employeurs souhaiteront vous contacter de nouveau, ils nous le feront savoir.\n"
+"L'accord est conclu. Lorsque nos employeurs souhaiteront vous contacter de nouveau, ils le feront.\n"
 "\n"
 "En attendant, laissez-moi profiter de mon verre en paix."
 
