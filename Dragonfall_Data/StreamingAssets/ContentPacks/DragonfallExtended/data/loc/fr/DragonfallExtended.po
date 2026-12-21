@@ -143166,4 +143166,4 @@ msgid "Spend Karma ({0})"
 msgstr "Karma disponible ({0})"
 
 msgid "REQUIRED"
-msgstr "REQ : "
+msgstr "REQ"
