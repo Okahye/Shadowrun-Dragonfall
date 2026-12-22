@@ -101620,7 +101620,7 @@ msgstr "Tailor"
 
 #: /data/scenes/a2_lodge_s1.srt:CharacterInstance:char_name
 msgid "Stressed Suit"
-msgstr "Costume sous pression"
+msgstr "Cadre stressé"
 
 #: /data/scenes/a2_lodge_s1.srt:CharacterInstance:char_name
 msgid "Food Stall Worker"
