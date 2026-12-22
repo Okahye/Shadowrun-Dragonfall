@@ -68,8 +68,8 @@ Bonnes runs dans les ombres.
 
 ## Changelog
 
-- **22/12/2026 — 0.191** : lot v188 (160 correctifs OGC des relectures convos 35-43 + Beckenbauer) + 18 clés neuves d'interacteurs (caméras de sécurité du run pharma, tourelle du decker, consoles, cellule du rigger, ventilation du manoir) ; 21 614 entrées. Le PO périmé de loc/fr remplacé au passage ; type 12 (noms de props) validé en jeu par le run pharma.
 - **22/12/2026 — 0.192** : 49 clés interacteurs neuves, chantier interacteurs des 21 cartes achevé (plaques de groupes Gardes/Zonards/Civils/Shadowrunners, matrices de bureau/cellules/porte/sécurité, lecteurs d'autorisation harmonisés, PNJ du manoir et du Drogenkippe, noms de props, nœuds d'histoire type 24) ; typologie raffinée 15-25 gravée au workflow ; 21 663 entrées.
+- **22/12/2026 — 0.191** : lot v188 (160 correctifs OGC des relectures convos 35-43 + Beckenbauer) + 18 clés neuves d'interacteurs (caméras de sécurité du run pharma, tourelle du decker, consoles, cellule du rigger, ventilation du manoir) ; 21 614 entrées. Le PO périmé de loc/fr remplacé au passage ; type 12 (noms de props) validé en jeu par le run pharma.
 - **21/12/2026 — 0.190** : badges d'attributs de l'écran de Karma traduits en jeu (Fo/Ra/In/Vo/Ch/Co) par un patch DLL en surimpression (overlay) sur les icônes, avec les clés internes stats-XX-icon au catalogue ; 21 596 entrées.
 - **21/12/2026 — 0.189** : passe SR6 des compétences (Ranged Combat → « Armes à feu », Decking → « Piratage », Thrown Weapons → « Armes de jet », + 69 cascades dont les 52 étiquettes de test « Decking ») ; début de la relecture du hub (4 corrections, convo de Paul Amsel) ; 21 590 entrées.
 - **21/12/2026 — 0.188** : label des exigences (« REQ » seul, le jeu ajoute ses propres deux points) ; 21 584 entrées. — **0.187** : écrans de retour réparés (5 écrans, 12 apostrophes typographiques, tous validés en jeu), « Karma disponible (N) » au PDA, vague de relecture du Drogenkippe (71 corrections).
