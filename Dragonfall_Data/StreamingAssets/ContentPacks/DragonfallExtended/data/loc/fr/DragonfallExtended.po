@@ -52513,7 +52513,7 @@ msgstr ""
 
 #: /data/convos/5282c72d643431973972f5f7.convo:ConversationLink:responsetext
 msgid "Well, who you are, for one thing."
-msgstr "Eh bien, qui t'es, pour commencer."
+msgstr "Ah, toi. Je cherchais le café."
 
 #: /data/convos/5282c72d643431973972f5f7.convo:ConversationLink:responsetext
 msgid "None of your business, kid."
@@ -101566,7 +101566,7 @@ msgid ""
 "\n"
 "\"The moment you step off this train,\" the note said, \"your trial run begins. You are to rendezvous with the rest of your team, reconnoiter the building, and plant the specified devices in Aleshire's suite. Beyond that, your approach will be left to you.\n"
 "\n"
-"\"Do not disappoint us. You are being watched.\\"
+"\"Do not disappoint us. You are being watched.\""
 msgstr ""
 "Pendant que l'U-Bahn vrombit vers le Frankfurter Tor, vous tirez distraitement sur le tissu de votre uniforme d'entretien. Vous l'avez trouvé dans un sac de sport sur votre siège en montant, avec une note de Duerr vous demandant de le revêtir avant d'arriver.\n"
 "\n"
@@ -106094,7 +106094,7 @@ msgstr "Boost de Piratage"
 msgid ""
 "Augment Skills:\n"
 "Decking"
-msgstr "Amélioration des compétences :\nPiratage"
+msgstr "Amélioration :\npiratage"
 
 #: /data/chars/blitz_focus_2_a.cvf:CharacterVariant:long_desc
 msgid "Blitz's Decking is increased by 1."
@@ -106109,8 +106109,8 @@ msgid ""
 "Augment Skills:\n"
 "ESP Control"
 msgstr ""
-"Amélioration des compétences :\n"
-"Control ESP"
+"Amélioration :\n"
+"contrôle ESP"
 
 #: /data/chars/blitz_focus_2_b.cvf:CharacterVariant:long_desc
 msgid "Blitz's ESP Control is increased by 1."
@@ -143480,3 +143480,147 @@ msgstr "Karma disponible ({0})"
 
 msgid "REQUIRED"
 msgstr "REQ"
+
+#. TRADFR-AJOUT
+msgid "Entering Maintenance"
+msgstr "Entrée en maintenance"
+
+#. TRADFR-AJOUT
+msgid "Leaving Maintenance"
+msgstr "Sortie de maintenance"
+
+#. TRADFR-AJOUT
+msgid "Player Dies"
+msgstr "Vous êtes mort"
+
+#. TRADFR-AJOUT
+msgid "Start Conversation"
+msgstr "Commencer la conversation"
+
+#. TRADFR-AJOUT
+msgid "Explore"
+msgstr "Explorer"
+
+#. TRADFR-AJOUT
+msgid "Peasants"
+msgstr "Paysans"
+
+#. TRADFR-AJOUT
+msgid "Azzie Terminal Interact"
+msgstr "Interagir avec le terminal Azzie"
+
+#. TRADFR-AJOUT
+msgid "Base Civilian"
+msgstr "Civil de base"
+
+#. TRADFR-AJOUT
+msgid "Building Power Down"
+msgstr "Désactiver l'alimentation du bâtiment"
+
+#. TRADFR-AJOUT
+msgid "Building Power Up"
+msgstr "Rétablir l'alimentation du bâtiment"
+
+#. TRADFR-AJOUT
+msgid "Cafe Hatch To Under Ground"
+msgstr "Descendre par l'écoutille du café"
+
+#. TRADFR-AJOUT
+msgid "Do Lodge Call"
+msgstr "Appeler la Lodge"
+
+#. TRADFR-AJOUT
+msgid "Drone Tagger"
+msgstr "Marqueur de drones"
+
+#. TRADFR-AJOUT
+msgid "Elf Female Knight Errant Shaman"
+msgstr "Chaman elfique Knight Errant"
+
+#. TRADFR-AJOUT
+msgid "Entrance Guard"
+msgstr "Garde d'entrée"
+
+#. TRADFR-AJOUT
+msgid "First Scientist"
+msgstr "Premier scientifique"
+
+#. TRADFR-AJOUT
+msgid "Friendly Drones"
+msgstr "Drones amicaux"
+
+#. TRADFR-AJOUT
+msgid "Garage Elevator"
+msgstr "Ascenseur du garage"
+
+#. TRADFR-AJOUT
+msgid "Gas Release"
+msgstr "Libérer le gaz"
+
+#. TRADFR-AJOUT
+msgid "Hostile Rigger"
+msgstr "Rigger hostile"
+
+#. TRADFR-AJOUT
+msgid "Human Male Knight Errant Captain"
+msgstr "Capitaine Knight Errant (homme)"
+
+#. TRADFR-AJOUT
+msgid "Human Male Knight Errant Mage"
+msgstr "Mage Knight Errant (homme)"
+
+#. TRADFR-AJOUT
+msgid "Inventory Terminal Interact"
+msgstr "Interagir avec le terminal d'inventaire"
+
+#. TRADFR-AJOUT
+msgid "Janitor Closet"
+msgstr "Placard du concierge"
+
+#. TRADFR-AJOUT
+msgid "Ladder To Cafe Hatch"
+msgstr "Échelle vers l'écoutille du café"
+
+#. TRADFR-AJOUT
+msgid "Locked Cafe Hatch"
+msgstr "Écoutille du café verrouillée"
+
+#. TRADFR-AJOUT
+msgid "Locker Interact"
+msgstr "Interagir avec le casier"
+
+#. TRADFR-AJOUT
+msgid "Power Junction Interact"
+msgstr "Interagir avec le junction de puissance"
+
+#. TRADFR-AJOUT
+msgid "Runner Died"
+msgstr "Le runner est mort"
+
+#. TRADFR-AJOUT
+msgid "Security Console"
+msgstr "Console de sécurité"
+
+#. TRADFR-AJOUT
+msgid "Security Drones Go Hostile"
+msgstr "Les drones de sécurité deviennent hostiles"
+
+#. TRADFR-AJOUT
+msgid "Spirit Hearth Summon"
+msgstr "Invoquer l'esprit du foyer"
+
+#. TRADFR-AJOUT
+msgid "Start Drone Convo"
+msgstr "Démarrer la conversation des drones"
+
+#. TRADFR-AJOUT
+msgid "Start Hatch Folks Convo"
+msgstr "Démarrer la conversation des occupants"
+
+#. TRADFR-AJOUT
+msgid "Supervisor Desk"
+msgstr "Bureau du superviseur"
+
+#. TRADFR-AJOUT
+msgid "Turrets"
+msgstr "Tourelles"
