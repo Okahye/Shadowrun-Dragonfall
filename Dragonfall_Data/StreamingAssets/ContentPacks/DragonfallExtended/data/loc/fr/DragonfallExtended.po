@@ -10423,13 +10423,13 @@ msgid ""
 "\n"
 "{{GM}}Amsel disconnects the useless PDA and drops it to the ground. It clatters to a rest on the metal floor.{{/GM}}"
 msgstr ""
-"Il devait exécuter une sorte de logiciel anti-intrusion. À l'instant même où j'y ai eu accès, il s'est réduit à l'état de brique.\n"
+"Il devait faire tourner un logiciel anti-intrusion. Dès que j’y ai eu accès, il est devenu inutilisable.\n"
 "\n"
 "{{GM}}Amsel débranche le PDA inutile et le laisse tomber. Il s'immobilise avec un cliquetis sur le sol métallique.{{/GM}}"
 
 #: /data/convos/523b948f346238e41d007555.convo:ConversationLink:responsetext
 msgid "What did you manage to pull off of it?"
-msgstr "Qu'avez-vous réussi à retirer de celui-ci ?"
+msgstr "Qu’avez-vous réussi à en tirer ?"
 
 #: /data/convos/523b948f346238e41d007555.convo:ConversationLink:responsetext
 msgid "One whole file? Nice job, Paul."
@@ -60551,7 +60551,7 @@ msgstr ""
 "\n"
 "{{GM}}Elle hoche la tête à vous.{{/GM}}\n"
 "\n"
-"Nous tous savaient ce que nous étions ici pour faire. Bon sur vous pour intensifier et de le faire."
+"Nous savions tous pourquoi nous étions ici. Bien joué pour avoir pris l'initiative et l'avoir fait."
 
 #: /data/convos/52ab5f04626164481d00509c.convo:ConversationNode:text
 msgid ""
@@ -106409,9 +106409,7 @@ msgstr "Affinité avec la terre"
 msgid ""
 "Gain Item:\n"
 "Bound Earth Elemental"
-msgstr ""
-"Gain Objet :\n"
-"Liaison Elémentaire de terre"
+msgstr "Gain Objet : Fétiche de Terre"
 
 #: /data/chars/dietrich_focus_2_a.cvf:CharacterVariant:long_desc
 msgid "Dietrich now carries a Earth Elemental fetish on each mission."
@@ -106431,7 +106429,7 @@ msgstr ""
 
 #: /data/chars/eiger_focus_3_b.cvf:CharacterVariant:long_desc
 msgid "Eiger gains a shotgun ability that sets targets on fire, and strips 1 Armor. Ongoing DMG: 4 Cost: 1 AP. Cooldown: 3."
-msgstr "Eiger gagne une capacité avec les fusils à pompe qui enflamme les cibles et retire 1 point d'Armure. DGT avec le temps : 4 Coût : 1 PA. Délai : 3."
+msgstr "Eiger gagne une capacité avec les fusils à pompe qui enflamme les cibles, retire 1 point d’armure et inflige 4 dégâts continus. Coût : 1 PA. Recharge : 3."
 
 #: /data/chars/dietrich_focus_2_b.cvf:CharacterVariant:name
 msgid "Fire Attunement"
@@ -106441,9 +106439,7 @@ msgstr "Affinité avec le feu"
 msgid ""
 "Gain Item:\n"
 "Bound Fire Elemental"
-msgstr ""
-"Gain Objet :\n"
-"Liaison Elémentaire de Feu"
+msgstr "Gain Objet : Fétiche de Feu"
 
 #: /data/chars/dietrich_focus_2_b.cvf:CharacterVariant:long_desc
 msgid "Dietrich now carries a Fire Elemental fetish on each mission."
@@ -131684,7 +131680,7 @@ msgstr "Piratage de la caméra"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Security Reinforcement Door"
-msgstr "Porte de sécurité renforcée"
+msgstr "Porte des renforts"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Phone Booth"
@@ -137302,7 +137298,7 @@ msgstr "Munition souffle du dragon"
 
 #: /data/abilities/shoot (shotgun inferno).ab:UIRep:description
 msgid "-5% accuracy. Target is ignited and takes 4 ongoing DMG for 2 RNDs. Strips 1 Armor from the target. Cannot hit adjacent targets."
-msgstr "-5 % de précision. La cible s'enflamme et subit 4 dégâts continus pendant 2 tours. Retire 1 Armure à la cible. Ne peut pas toucher les cibles adjacentes."
+msgstr "-5 % de précision. La cible s'enflamme et subit 4 dégâts continus pendant 2 tours. Retire 1 point d’armure à la cible. Ne peut pas toucher les cibles adjacentes."
 
 #: /data/abilities/designate target.ab:UIRep:name
 msgid "Designate Target"
@@ -143342,7 +143338,7 @@ msgstr "Corbeau"
 
 #. TRADFR-AJOUT
 msgid "Reinforcement Door Node"
-msgstr "Nœud de porte de renfort"
+msgstr "Nœud de la porte des renforts"
 
 #. TRADFR-AJOUT
 msgid "Repaired Jack Point"
