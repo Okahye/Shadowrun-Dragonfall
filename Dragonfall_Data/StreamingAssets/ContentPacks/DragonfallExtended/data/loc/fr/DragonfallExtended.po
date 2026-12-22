@@ -16095,7 +16095,7 @@ msgid ""
 msgstr ""
 "{{GM}}Goldschmidt vous adresse un profond signe de tête, les bajoues gigotantes.{{/GM}}\n"
 "\n"
-"A la prochaine fois, mon ami !"
+"À la prochaine fois, mon ami !"
 
 # ──────────────────────────────────────────────
 # CONVO #? : 55000
@@ -38885,7 +38885,7 @@ msgstr ""
 
 #: /data/convos/5266eef4663661b825002e69.convo:ConversationNode:text
 msgid "And how are you planning to do that? Winters spent twenty years searching for him, and it got him nowhere."
-msgstr "Et comment allons nous nous y prendre ? Winters a passé vingt ans à le charcher, et il ne l'a trouvé nulle part."
+msgstr "Et comment allons-nous nous y prendre ? Winters a passé vingt ans à le chercher, et il ne l'a trouvé nulle part."
 
 #: /data/convos/5266eef4663661b825002e69.convo:ConversationNode:text
 msgid "Wait a second. We don't know for certain..."
@@ -39865,7 +39865,7 @@ msgstr ""
 "\n"
 "{{GM}}Il fait une pause pour prendre une longue rasade de sa bouteille.{{/GM}}\n"
 "\n"
-"C'est bon de l'entendre... même s'il persistait à m'appeler « Hermie. »"
+"C'est bon de l'entendre... même s'il persistait à m'appeler « Hermie »"
 
 #: /data/convos/5266f911663661b825003110.convo:ConversationNode:text
 msgid ""
@@ -39933,7 +39933,7 @@ msgstr ""
 "\n"
 "{{GM}}Il se penche vers la caméra et donne un clin d'œil conspirateur.{{/GM}}\n"
 "\n"
-"... Soi-disant, ils « ont disparus sans laisser de trace. »"
+"... Soi-disant, ils « ont disparu sans laisser de trace. »"
 
 #: /data/convos/5266f911663661b825003110.convo:ConversationNode:text
 msgid ""
@@ -40083,7 +40083,7 @@ msgstr "Trois, peut-être quatre heures ? J'sais pas. Nous sommes restés à l'
 
 #: /data/convos/5266f911663661b825003110.convo:ConversationNode:text
 msgid "And what happened after that?"
-msgstr "Et qu'est ce qui est arrivé après ça ?"
+msgstr "Et qu'est-ce qui est arrivé après ça ?"
 
 #: /data/convos/5266f911663661b825003110.convo:ConversationNode:text
 msgid ""
@@ -40353,7 +40353,7 @@ msgid ""
 "\n"
 "...a set of map coordinates."
 msgstr ""
-"J'ai retracé tous les noeuds de la Matrice où Hellébore a cherché juste avant qu'elle ne se fasse cramer. Quelque soit celui qui a purgé la Matrice à ce sujet, il ne s'y attendait sûrement pas ! Et j'ai vu qu'elle était réapparue...\n"
+"J'ai retracé tous les noeuds de la Matrice où Hellébore a cherché juste avant qu'elle ne se fasse cramer. Celui qui a purgé la Matrice n'y avait pas pensé ! Et j'ai vu qu'elle était réapparue...\n"
 "\n"
 "{{GM}}Winters frappe quelques touches sur son clavier, et une image s'étend pour remplir l'écran de son moniteur. Une photo satellite d'un paysage rural, annotée avec des données GPS.{{/GM}}\n"
 "\n"
@@ -58935,7 +58935,7 @@ msgstr "On s'en est occupé. Vous pouvez partir... après m'avoir donné mon arg
 
 #: /data/convos/529f95756636615817005f37.convo:ConversationNode:text
 msgid "What about Viktor?"
-msgstr "Qu'en est-il de Vikto ?"
+msgstr "Qu'en est-il de Viktor ?"
 
 #: /data/convos/529f95756636615817005f37.convo:ConversationLink:responsetext
 msgid "Your friend isn't coming. I'm sorry."
@@ -100325,11 +100325,11 @@ msgstr "Prends tes affaires et allons-y."
 
 #: /data/scenes/a1_intro_s1.srt:CharacterInstance:char_name
 msgid "Security Grenadier"
-msgstr "Garde Grenadier"
+msgstr "Grenadier de la sécurité"
 
 #: /data/scenes/a1_intro_s1.srt:CharacterInstance:char_name
 msgid "Security Mage"
-msgstr "Mage Gardien"
+msgstr "Mage de la sécurité"
 
 #: /data/scenes/a1_intro_s1.srt:CharacterInstance:char_name
 msgid "Security Node"
@@ -103875,7 +103875,7 @@ msgstr "Prendre l'U-Bahn jusqu'à Adenauerplatz"
 # ═══════════════════════════════════════════════════════════════
 #: /data/abilities/activate adrenal pump (bio).ab:UIRep:description
 msgid "Contracts the adrenal glands. The user gains +1 AP  and takes +2 DMG from all sources for 3 RNDS."
-msgstr "Contracte les glandes surrénales. L'utilisateur gagne +1 PA et subit DÉG+2 pour chaque blessure pendant 3 tours."
+msgstr "Contracte les glandes surrénales. L'utilisateur gagne +1 PA et subit +2 dégâts pour chaque blessure pendant 3 tours."
 
 #: /data/abilities/activate adrenal pump (bio).ab:UIRep:name
 msgid "Activate Adrenal Contractor"
@@ -103887,7 +103887,7 @@ msgstr "Activer la pompe à adrénaline"
 
 #: /data/abilities/activate adrenal pump (glory).ab:UIRep:description
 msgid "Contracts the adrenal glands, pumping the body full of adrenaline and noradrenaline. The user gains +1 AP for 3 RNDS."
-msgstr "Contracte les glandes surrénales, inondant du corps plein d'adrénaline et de la noradrénaline. L'utilisateur gagne +1 PA pour 3 RNDS."
+msgstr "Contracte les glandes surrénales, inondant du corps plein d'adrénaline et de la noradrénaline. L'utilisateur gagne +1 PA pendant 3 tours."
 
 #: /data/abilities/activate adrenal revive (glory).ab:UIRep:description
 msgid "Glory can use her adrenal pump on a downed ally to revive them."
@@ -103959,7 +103959,7 @@ msgstr "Un bloqueur de Cyberware"
 
 #: /data/abilities/dante bite (rip armor).ab:UIRep:description
 msgid "A bite attack that strips 2 Armor from the target, and +1 AP DMG. Accuracy -5%."
-msgstr "Une attaque par morsure qui retire 2 Armure de la cible, et +1 PA DÉG. Précision -5%."
+msgstr "Une attaque par morsure qui retire 2 Armure de la cible, et +1 dégât PA. Précision -5%."
 
 #: /data/abilities/dante bite (rip armor).ab:UIRep:name
 msgid "Rip Armor"
@@ -103971,7 +103971,7 @@ msgstr "Augmente la précision de 20%. Perce jusqu'à 3 points d'Armure."
 
 #: /data/abilities/deadeye shot (slapdash single).ab:UIRep:name
 msgid "Deadeye Shot"
-msgstr "Tir Mortel dans l'oeil"
+msgstr "Tir Mortel dans l'œil"
 
 #: /data/abilities/double attack (hand razors).ab:UIRep:description
 msgid "A slash followed up by a kick. Pierces up to 1 Armor. May do AP DMG."
@@ -103979,7 +103979,7 @@ msgstr "Une entaille suivie d'un coup de pied. Perce jusqu'à 1 Armure. Peut fai
 
 #: /data/abilities/double attack (hand razors).ab:UIRep:name
 msgid "Compound Attack"
-msgstr "Attaque Composite"
+msgstr "Attaque composite"
 
 #: /data/abilities/double tap (slapdash single).ab:UIRep:description
 msgid "Two attacks on a single target with one action. Critical hit chance increased."
@@ -103991,7 +103991,7 @@ msgstr "Tir en double"
 
 #: /data/abilities/eviscerate (hand razors).ab:UIRep:description
 msgid "Twist the razor a bit for more internal damage. -2 DMG, +5 stacking bleed DMG. Strips 2 Armor from target."
-msgstr "Tournez la lame pour augmenter un peu les dégâts internes. DÉG-2, +5 PV de saignement. Supprime 2 points d'Armure de la cible."
+msgstr "Tournez la lame pour augmenter un peu les dégâts internes. -2 dégâts, +5 PV de saignement. Supprime 2 points d'Armure de la cible."
 
 #: /data/abilities/eviscerate (hand razors).ab:UIRep:name
 msgid "Eviscerate"
@@ -104007,7 +104007,7 @@ msgstr "Un combo de deux coups avec les rasoirs. Chaque coup retire 2 points d'a
 
 #: /data/abilities/fray armor (hand razors).ab:UIRep:name
 msgid "Fray Armor"
-msgstr "Arracher l'armure"
+msgstr "Déchirer l'armure"
 
 #: /data/abilities/headshot (single sniper eiger).ab:UIRep:description
 msgid "Single Target. -10% to hit. Increases chance for critical DMG. Pierces up to 4 Armor."
@@ -104023,7 +104023,7 @@ msgstr "Guérit la dernière blessure subie par la cible."
 
 #: /data/abilities/heal wound spell (glory).ab:UIRep:name
 msgid "Hearthfire"
-msgstr "Hearthfire"
+msgstr "Feu de foyer"
 
 #: /data/abilities/nervebolt (flush target).ab:UIRep:description
 msgid "Does minor damage, but unbalances the target making them easier to hit. The target is also flushed from cover."
@@ -104091,11 +104091,11 @@ msgstr "Une balle. Cible unique. Marque l'ennemi pour 1 tour, les rendant plus f
 
 #: /data/abilities/shoot (tracer rounds).ab:UIRep:name
 msgid "Tracer Shot"
-msgstr "Tracer Shot"
+msgstr "Tir traceur"
 
 #: /data/abilities/shoot (tracer rounds).ab:UIRep:name
 msgid "Tracer Rounds"
-msgstr "Tracer Rounds"
+msgstr "Munitions traceuses"
 
 #: /data/abilities/slash (bodyguard).ab:UIRep:description
 msgid "The basic melee weapon attack. Add +1 HP to the weapon's DMG."
@@ -104127,7 +104127,7 @@ msgstr "Cibles du CombatStim."
 
 #: /data/abilities/usedogstim.ab:UIRep:name
 msgid "DogStim"
-msgstr "DogStim"
+msgstr "Stim-Chien"
 
 #: /data/abilities/usedogtreat.ab:UIRep:description
 msgid "Heal targets."
@@ -104911,7 +104911,7 @@ msgstr "Puce optique"
 
 #: /data/items/adrenal pump (bio).item:UIRep:description
 msgid "When triggered, gain +1 AP but take an additional 2 DMG from attacks. Lasts 3 RNDS."
-msgstr "Une fois déclenché, vous gagnez +1 PA mais subissez +2 DÉG par attaque. Dure 3 tours."
+msgstr "Une fois déclenché, vous gagnez +1 PA mais subissez +2 dégâts par attaque. Dure 3 tours."
 
 #: /data/items/adrenal pump (bio).item:UIRep:name
 msgid "Adrenal Contractor"
@@ -104919,7 +104919,7 @@ msgstr "Glande surrénale"
 
 #: /data/items/adrenal pump (bio).item:UIRep:name
 msgid "Adrenal Pump: AP +1, incoming DMG +2"
-msgstr "Pompe à adrénaline : PA+1, DÉG+2 par blessure reçue"
+msgstr "Pompe à adrénaline : +1 PA, +2 dégâts par blessure reçue"
 
 #: /data/items/adrenal pump (glory) (extended).item:UIRep:description
 msgid "When triggered, gain +1 AP. Lasts 4 RNDS."
@@ -105027,7 +105027,7 @@ msgstr "Tueur de dragons : dégâts subis -5"
 
 #: /data/items/berlin_idoldragonslayer (explode).item:UIRep:description
 msgid "The Dragonslayer harms all foes within 3 tiles for 16 DMG. On subsequent RNDs, targets take 5 HP DMG and 1 AP DMG. Lasts 3 RNDS."
-msgstr "Le Tueur de dragons inflige 16 DÉG aux ennemis dans un rayon de 3 cases. Tours suivants : 5 dégâts PV et 1 dégât PA. Dure 3 tours."
+msgstr "Le Tueur de dragons inflige 16 dégâts aux ennemis dans un rayon de 3 cases. Tours suivants : 5 dégâts PV et 1 dégât PA. Dure 3 tours."
 
 #: /data/items/berlin_idoldragonslayer (explode).item:UIRep:name
 msgid "Lightning: HP -5, AP -1 per RND"
@@ -105075,7 +105075,7 @@ msgstr "Sphère étourdissante 1"
 
 #: /data/items/berlin_spell dark flame (seeker) 1.item:UIRep:name
 msgid "Dark Flame (Seeker)"
-msgstr "Flame Sombre (Seeker)"
+msgstr "Flamme noire (Seeker)"
 
 #: /data/items/berlin_spell dark flame.item:UIRep:description
 msgid "A line of fire controlled by the caster and directed at one target."
@@ -105099,7 +105099,7 @@ msgstr "Éclair noir 2"
 
 #: /data/items/berlin_spell harrow deflect.item:UIRep:description
 msgid "Reduces incoming DMG by 15. Lasts 1 RNDS."
-msgstr "Réduction des DÉG subis de 15. Derniers RNDS."
+msgstr "Réduit les dégâts subis de 15. Dure 1 tour."
 
 #: /data/items/berlin_spell harrow deflect.item:UIRep:name
 msgid "Harrow's Shield"
@@ -105107,7 +105107,7 @@ msgstr "Bouclier de Harrow"
 
 #: /data/items/berlin_spell harrow deflect.item:UIRep:name
 msgid "Deflect: Incoming DMG -15"
-msgstr "Parade : dégâts subis -15"
+msgstr "Déviation : dégâts subis -15"
 
 #: /data/items/berlin_spell harrow heal wound.item:UIRep:description
 msgid "Heals all of the damage from the most recent attack. Can be cast outside of combat."
@@ -105115,7 +105115,7 @@ msgstr "Soigne tous les dégâts de la dernière attaque subie. Peut être lanc�
 
 #: /data/items/berlin_spell harrow heal wound.item:UIRep:name
 msgid "Harrow Heal Wound"
-msgstr "Harrow guérit une blessure"
+msgstr "Harrow soigne une blessure"
 
 #: /data/items/berlin_spell mana charge 1 dietrich.item:UIRep:description
 msgid "Concentrates mana from the surrounding area to provide an effect similar to a small leyline. Lasts for 2 RNDS."
@@ -105143,7 +105143,7 @@ msgstr "Charge de mana 2"
 
 #: /data/items/berlin_spell nerve bolt 2.item:UIRep:description
 msgid "Does minor damage, but unbalances the target making them easier to hit."
-msgstr "Ça à provoqué des dégâts mineurs, mais les cibles sont déséquilibrées, ce qui les rend plus faciles à atteindre."
+msgstr "Inflige des dégâts mineurs, mais déséquilibre les cibles, ce qui les rend plus faciles à toucher."
 
 #: /data/items/berlin_spell nerve bolt 2.item:UIRep:name
 msgid "Nerve Bolt"
@@ -105155,11 +105155,11 @@ msgstr "Déséquilibré par Décharge nerveuse"
 
 #: /data/items/berlin_spell spirit copy flamethrower.item:UIRep:name
 msgid "Flamethrower 1"
-msgstr "Napalm 1"
+msgstr "Lance-flammes 1"
 
 #: /data/items/berlin_spell spirit copy powerbolt 1.item:UIRep:name
 msgid "Powerbolt 1"
-msgstr "Éclair de puissance 1"
+msgstr "Éclair de force 1"
 
 #: /data/items/berlin_sr 2 walther ma-2100 (eiger).item:UIRep:description
 msgid "Rifle: The official sniper rifle of the CSA, effective at long range. Pierces up to 1 Armor."
@@ -105427,7 +105427,7 @@ msgstr "Une explosion de flammes qui inflige aussi -8 PV par tour pendant 2 tour
 
 #: /data/items/dante fireball.item:UIRep:name
 msgid "Fireball"
-msgstr "Sphère de feu"
+msgstr "Boule de feu"
 
 #: /data/items/dante fireball.item:UIRep:name
 msgid "On Fire: HP -8 per RND"
@@ -105491,7 +105491,7 @@ msgstr "Gâterie énergétique : Mouvement +1, Volonté +1, + Force +2"
 
 #: /data/items/dante_treat_resist.item:UIRep:description
 msgid "A doggy sedative. Incoming DMG is reduced by 2, and Quickness -1 for 5 RNDS."
-msgstr "Un sédatif pour chien. DÉG subis réduits de 2 et Rapidité -1 pour 5 RNDS."
+msgstr "Un sédatif pour chien. Dégâts subis réduits de 2 et Rapidité -1 pendant 5 tours."
 
 #: /data/items/dante_treat_resist.item:UIRep:name
 msgid "Bedtime Treat"
@@ -105499,7 +105499,7 @@ msgstr "Friandise du soir"
 
 #: /data/items/dante_treat_resist.item:UIRep:name
 msgid "Bedtime Treat: Incoming DMG -2, Quickness -1"
-msgstr "Friandise du soir : DÉG subis -2, Rapidité -1"
+msgstr "Friandise du soir : dégâts subis -2, Rapidité -1"
 
 #: /data/items/dietrich_clothes.item:UIRep:description
 msgid "Just what I wear when I'm not on tour."
@@ -105535,7 +105535,7 @@ msgstr "Ouais, c'est un vrai cuir. M'a coûté une fortune."
 
 #: /data/items/eiger_jacket.item:UIRep:name
 msgid "Eiger's Leather Jacket"
-msgstr "Veste en Cuir d'Eiger"
+msgstr "Veste en cuir d'Eiger"
 
 #: /data/items/fist 1 spiked fist (pummelo).item:UIRep:description
 msgid "Causes minor bleeding to target upon impact. Damage is equal to your Strength. May do AP DMG on a critical hit."
@@ -105559,7 +105559,7 @@ msgstr "Saignement : PV -2 par tour"
 
 #: /data/items/fist 3 spiked fist (pummelo).item:UIRep:description
 msgid "Causes heavy bleeding to target upon impact. Damage is your Strength + 2. May do AP DMG on a critical hit."
-msgstr "Provoque des saignements abondants sur la cible lors de l'impact. Les dégâts sont Force + 2. Peut faire des DÉG AP sur un coup critique."
+msgstr "Provoque des saignements abondants sur la cible lors de l'impact. Les dégâts sont Force + 2. Peut faire des dégâts PA sur un coup critique."
 
 #: /data/items/fist 3 spiked fist (pummelo).item:UIRep:name
 msgid "Bleeding: HP -3 per RND"
@@ -105772,7 +105772,7 @@ msgstr "Enfield AS-7"
 
 #: /data/items/spell ball lightning 1 (dietrich) (stripping).item:UIRep:name
 msgid "Electro Core I"
-msgstr "Noyau Electrique I"
+msgstr "Noyau Électrique I"
 
 #: /data/items/spell ball lightning 1 (dietrich).item:UIRep:description
 msgid "Lightning AOE attack which does 12 HP DMG and 1 AP DMG."
@@ -105780,7 +105780,7 @@ msgstr "Attaque de foudre en zone : 12 dégâts PV et 1 dégât PA."
 
 #: /data/items/spell ball lightning 2 (dietrich) (aoe).item:UIRep:description
 msgid "Lightning AOE attack which does 17 HP DMG and 1 AP DMG."
-msgstr "Une attaque d'éclairs de zone qui inflige 17 HP DMG et 1 AP DMG."
+msgstr "Une attaque d'éclairs de zone qui inflige 17 dégâts PV et 1 dégât PA."
 
 #: /data/items/spell ball lightning 2 (dietrich) (cheap).item:UIRep:description
 msgid "Lightning AOE attack which does 14 HP DMG and 1 AP DMG."
@@ -105788,7 +105788,7 @@ msgstr "Attaque de foudre en zone : 14 dégâts PV et 1 dégât PA."
 
 #: /data/items/spell ball lightning 3 (dietrich).item:UIRep:description
 msgid "Lightning AOE attack which does 16 HP DMG and 1 AP DMG."
-msgstr "Attaque de foudre de zone qui inflige 16 DÉG et PA-1."
+msgstr "Attaque de foudre de zone qui inflige 16 dégâts PV et 1 dégât PA."
 
 #: /data/items/sr 3 eiger's rifle.item:UIRep:description
 msgid "Customized, powerful, and with a variable-magnification scope. Pierces up to 2 Armor."
@@ -105914,7 +105914,7 @@ msgstr "Rasoirs I"
 
 #: /data/chars/glory_focus_1_a.cvf:CharacterVariant:short_desc
 msgid "Gain Ability: Compound Attack."
-msgstr "Gain de Capacité : Attaque Composite."
+msgstr "Gain de Capacité : Attaque composite."
 
 #: /data/chars/glory_focus_1_a.cvf:CharacterVariant:long_desc
 msgid "Glory gains a melee attack, a razor slash followed up by a kick. Pierces up to 1 Armor. May do AP DMG. Cost: 1 AP. Cooldown: 2."
@@ -105930,27 +105930,27 @@ msgstr "Gain de Capacité : Tir Puissant"
 
 #: /data/chars/glory_focus_1_b.cvf:CharacterVariant:long_desc
 msgid "Glory gains a pistol ability, FirePower Round. Does an additional 2 DMG and pierces up to 2 Armor. Cost: 1 AP. Cooldown: 2."
-msgstr "Glory gagne une capacité de pistolet, Tir Puissant. Inflige DÉG+2 et perfore jusqu'à 2 points d'Armure. Coût : 1 PA. Recharge : 2."
+msgstr "Glory gagne une capacité de pistolet, Tir Puissant. Inflige +2 dégâts et perfore jusqu'à 2 points d'Armure. Coût : 1 PA. Recharge : 2."
 
 #: /data/items/spell ball lightning 2 (dietrich) (stripping)
 #: (cheap).item:UIRep:name
 msgid "Electro Core II"
-msgstr "Noyau Electrique II"
+msgstr "Noyau Électrique II"
 
 #: /data/items/spell ball lightning 2 (dietrich) (stripping)
 #: (cheap).item:UIRep:description
 msgid "Lightning AOE attack which does 14 HP DMG and 1 AP DMG. Strips 1 Armor from affected targets."
-msgstr "Attaque de foudre de zone qui fait 14 DÉG et PA-1. Retire 1 point d'Armure aux cibles affectées."
+msgstr "Attaque de foudre de zone qui inflige 14 dégâts PV et 1 dégât PA. Retire 1 point d'Armure aux cibles affectées."
 
 #: /data/items/spell ball lightning 3 (dietrich) (stripping)
 #: (cheap).item:UIRep:name
 msgid "Electro Core III"
-msgstr "Noyau Electrique III"
+msgstr "Noyau Électrique III"
 
 #: /data/items/spell ball lightning 3 (dietrich) (stripping)
 #: (cheap).item:UIRep:description
 msgid "Lightning AOE attack which does 16 HP DMG and 1 AP DMG. Strips 1 Armor from affected targets."
-msgstr "Attaque de foudre de zone qui inflige 16 DÉG et PA-1. Retire 1 point d'Armure aux cibles affectées."
+msgstr "Attaque de foudre de zone qui inflige 16 dégâts PV et 1 dégât PA. Retire 1 point d'Armure aux cibles affectées."
 
 #: /data/maps/a3_rabbithole_s1.srm:InteractionBehaviorRoot:InteractionBehaviorInspect:inspecttext
 msgid "The door is locked."
@@ -106158,7 +106158,7 @@ msgstr ""
 
 #: /data/chars/eiger_focus_4_a.cvf:CharacterVariant:long_desc
 msgid "Eiger gains a customized Ranger Arms SM-3. DMG: 20, CAP: 6, Armor Piercing: 2."
-msgstr "Eiger gagne un fusil de ranger SM-3 customisé. DMG : 20, CAP : 6, Perce-armure : 2."
+msgstr "Eiger gagne un fusil de ranger SM-3 customisé. Dégâts : 20, Mun. : 6, Perce-armure : 2."
 
 #: /data/chars/berlinrunner_lv4_pummelo.ch_inst:CharacterInstance:char_name
 msgid "Pummelo"
@@ -106270,7 +106270,7 @@ msgstr "Augmentation : Piratage"
 
 #: /data/chars/blitz_focus_4_a.cvf:CharacterVariant:long_desc
 msgid "While Blitz is jacked in to the Matrix, attacks on his physical body are reduced by 3 DMG."
-msgstr "Pendant que Blitz est branché dans la Matrice, les attaques sur son corps physique sont réduits de 3 DMG."
+msgstr "Pendant que Blitz est branché dans la Matrice, les attaques sur son corps physique sont réduits de 3 dégâts."
 
 #: /data/chars/blitz_focus_4_b.cvf:CharacterVariant:name
 msgid "Novahot Targeting"
@@ -106700,7 +106700,7 @@ msgstr "Équipement gagné : grenade assourdissante."
 
 #: /data/chars/eiger_focus_2_b.cvf:CharacterVariant:long_desc
 msgid "Eiger now carries a Knight Errant Flashbang grenade on each mission, which does 2 AP DMG and makes affected targets easier to hit."
-msgstr "Eiger porte désormais une grenade assourdissante Knight Errant à chaque mission, qui fait 2 PA DÉG et rend les cibles affectées plus faciles à toucher."
+msgstr "Eiger porte désormais une grenade assourdissante Knight Errant à chaque mission, qui fait 2 dégâts PA et rend les cibles affectées plus faciles à toucher."
 
 #: /data/chars/eiger_focus_2_a.cvf:CharacterVariant:name
 msgid "Frag Grenade Boost"
@@ -106817,7 +106817,7 @@ msgstr "Gagnez un Ruger Super Warhawk."
 
 #: /data/chars/glory_focus_5_b.cvf:CharacterVariant:long_desc
 msgid "Glory carries a custom Ruger Super Warhawk revolver, with hand-machined armor piercing ammo. 14 DMG, 6 CAP, 4 Armor Pierce."
-msgstr "Glory emporte un revolver Ruger Super Warhawk personnalisé, avec des munitions perce-armure usinées à la main. 14 DÉG, 6 CAP, perforation d'armure 4."
+msgstr "Glory emporte un revolver Ruger Super Warhawk personnalisé, avec des munitions perce-armure usinées à la main. 14 dégâts, 6 mun., perforation d'armure 4."
 
 #: /data/maps/bonus_trust_blitz_s1.srm:InteractionBehaviorRoot:InteractionBehaviorInspect:inspecttext
 msgid "Main system hardware firewall."
@@ -106837,7 +106837,7 @@ msgstr "Remplace l'idole du Tueur de dragons."
 
 #: /data/chars/dietrich_focus_5_a.cvf:CharacterVariant:long_desc
 msgid "The Dragonslayer now harms all foes within 3 tiles of Dietrich for 16 DMG. On subsequent RNDs, targets take 5 HP DMG and 1 AP DMG. Cost: 1 AP. Duration: 3."
-msgstr "Le Tueur de dragons inflige désormais 16 DÉG à tous les ennemis dans un rayon de 3 cases autour de Dietrich. Les tours suivants, les cibles subissent 5 dégâts PV et 1 dégât PA. Coût : 1 PA. Durée : 3."
+msgstr "Le Tueur de dragons inflige désormais 16 dégâts à tous les ennemis dans un rayon de 3 cases autour de Dietrich. Les tours suivants, les cibles subissent 5 dégâts PV et 1 dégât PA. Coût : 1 PA. Durée : 3."
 
 #: /data/chars/dietrich_focus_5_b.cvf:CharacterVariant:name
 msgid "Dragonslayer's Shield"
@@ -132026,7 +132026,7 @@ msgstr "Une attaque matricielle de zone qui inflige -75 PI aux CI et aux deckers
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Heal Wound III"
-msgstr "Guérison III"
+msgstr "Soins III"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Game Difficulty: Normal"
@@ -133278,7 +133278,7 @@ msgstr "Chaman anarchiste"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Eiger gagne un fusil de ranger SM-3 customisé. DMG : 20, CAP : 6, Armor Piercing : 2."
-msgstr "Eiger gagne un fusil de ranger SM-3 customisé. DMG : 20, CAP : 6, Perce-blindage : 2."
+msgstr "Eiger gagne un fusil de ranger SM-3 customisé. Dégâts : 20, Mun. : 6, Perce-armure : 2."
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Spécialiste Sniper II"
@@ -133535,7 +133535,7 @@ msgstr "Feu d'esprit"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Inferno"
-msgstr "Explosion infernale"
+msgstr "Inferno"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Living Area Door"
@@ -135074,56 +135074,6 @@ msgstr "Bonus de combat de drone"
 #. TRADFR-TABLE-MIGRATION v135
 msgid "General"
 msgstr "Général"
-
-#. TRADFR-AJOUT
-msgid "stats_BD-icon"
-msgstr "Co"
-
-#. TRADFR-AJOUT
-msgid "stats_QU-icon"
-msgstr "Ra"
-
-#. TRADFR-AJOUT
-msgid "stats_ST-icon"
-msgstr "Fo"
-
-#. TRADFR-AJOUT
-msgid "stats_IN-icon"
-msgstr "In"
-
-#. TRADFR-AJOUT
-msgid "stats_WI-icon"
-msgstr "Vo"
-
-#. TRADFR-AJOUT
-msgid "stats_CH-icon"
-msgstr "Ch"
-#. TRADFR-AJOUT
-msgid "ST"
-msgstr "Fo"
-
-#. TRADFR-AJOUT
-msgid "QU"
-msgstr "Ra"
-
-#. TRADFR-AJOUT
-msgid "IN"
-msgstr "In"
-
-#. TRADFR-AJOUT
-msgid "WI"
-msgstr "Vo"
-
-#. TRADFR-AJOUT
-msgid "CH"
-msgstr "Ch"
-
-#. TRADFR-AJOUT
-msgid "BD"
-msgstr "Co"
-#. TRADFR-TABLE-MIGRATION v135
-msgid "ESP Control"
-msgstr "Contrôle ESP"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Decking"
@@ -136842,7 +136792,7 @@ msgstr "Combat au tour par tour"
 # 28 libellés d'abilities absents du canon, présents dans les dumps MO de
 # l'ère (seattle_mo.tsv, berlin_mo.tsv). Règle : les SORTILÈGES du grimoire
 # SR6 VF priment sur le français de Seattle (hiérarchie v73 niveau 1) :
-# Cast Manabolt → Éclair mana, Cast Fireball → Sphère de feu,
+# Cast Manabolt → Éclair mana, Cast Fireball → Boule de feu,
 # Cast Flamethrower → Napalm, Cast Acid Stream → Flot acide,
 # Cast Manaball → Sphère mana, Cast Stunball → Sphère étourdissante.
 # Lightning Bolt → Éclair de foudre (cohérence avec Lightning Bolt I-III du
@@ -136860,7 +136810,7 @@ msgstr "Combat au tour par tour"
 # depuis berlin.po avec les NOMS DU GRIMOIRE SR6 VF (hiérarchie v73 niveau 1) :
 # Éclair mana (Manabolt), Éclair de force (Powerbolt), Éclair étourdissant
 # (Stunbolt), Sphère mana (Manaball), Sphère étourdissante (Stunball),
-# Sphère de feu (Fireball), Napalm (Flamethrower), Flot acide (Acid Stream),
+# Boule de feu (Fireball), Napalm (Flamethrower), Flot acide (Acid Stream),
 # Trait de feu (Firebolt). Haste/Célérité et Heal Wound/Guérison = absents du
 # Grimoire, choix de l'ère conservés. Lightning Bolt = Éclair de foudre (ère,
 # à contre-vérifier SR6). Descriptions héritées de berlin.po.
@@ -136875,25 +136825,25 @@ msgid "Confusion"
 msgstr "Confusion"
 
 msgid "Fireball I"
-msgstr "Sphère de feu I"
+msgstr "Boule de feu I"
 
 msgid "Fireball II"
-msgstr "Sphère de feu II"
+msgstr "Boule de feu II"
 
 msgid "Fireball III"
-msgstr "Sphère de feu III"
+msgstr "Boule de feu III"
 
 msgid "Flamethrower I"
-msgstr "Napalm I"
+msgstr "Lance-flammes I"
 
 msgid "Flamethrower II"
-msgstr "Napalm II"
+msgstr "Lance-flammes II"
 
 msgid "Flamethrower III"
-msgstr "Napalm III"
+msgstr "Lance-flammes III"
 
 msgid "Flamethrower IV"
-msgstr "Napalm IV"
+msgstr "Lance-flammes IV"
 
 msgid "Haste I"
 msgstr "Célérité I"
@@ -136914,10 +136864,10 @@ msgid "Haste: AP +2"
 msgstr "Célérité : PA +2"
 
 msgid "Heal Wound I"
-msgstr "Guérison I"
+msgstr "Soins I"
 
 msgid "Heal Wound II"
-msgstr "Guérison II"
+msgstr "Soins II"
 
 msgid "Lightning Bolt 2"
 msgstr "Foudre 2"
@@ -136989,10 +136939,10 @@ msgid "Cast Electro Current"
 msgstr "Courant électrique"
 
 msgid "Cast Fireball"
-msgstr "Sphère de feu"
+msgstr "Boule de feu"
 
 msgid "Cast Flamethrower"
-msgstr "Napalm"
+msgstr "Lance-flammes"
 
 msgid "Cast Glue"
 msgstr "Colle"
@@ -137263,7 +137213,7 @@ msgstr "Flamme."
 
 #: /data/abilities/brightlight.ab:UIRep:name
 msgid "BrightLight Flash"
-msgstr "Flash BrightLight"
+msgstr "Flash aveuglant"
 
 #: /data/abilities/brightlight.ab:UIRep:description
 msgid "Temporarily overload a target's optic nerves."
@@ -137283,7 +137233,7 @@ msgstr "Activer les vérins hydrauliques"
 
 #: /data/abilities/activate hydraulic jack.ab:UIRep:description
 msgid "Rapidly spring forward. +3 Move for 2 RNDS."
-msgstr "Bondissez en avant rapidement. +3 Mouvement pendant 2 tours."
+msgstr "Bondit en avant rapidement. +3 Mouvement pendant 2 tours."
 
 #: /data/abilities/aimed shot (taser).ab:UIRep:description
 msgid "Increases accuracy by 10%."
@@ -137460,7 +137410,7 @@ msgid "Sniffer Lvl 3"
 msgstr "Sniffer niv. 3"
 
 msgid "Increases your chance to hit against enemy IC and deckers by 25% for 3 RNDS."
-msgstr "Augmente vos chances de toucher les IC et deckers ennemis de 25 % pendant 3 tours."
+msgstr "Augmente vos chances de toucher les CI et deckers ennemis de 25 % pendant 3 tours."
 
 msgid "Sniffer: Accuracy +25%"
 msgstr "Sniffer : Précision +25 %"
@@ -137469,7 +137419,7 @@ msgid "Sniffer Lvl 2"
 msgstr "Sniffer niv. 2"
 
 msgid "Increases your chance to hit against enemy IC and deckers by 20% for 3 RNDS."
-msgstr "Augmente vos chances de toucher les IC et deckers ennemis de 20 % pendant 3 tours."
+msgstr "Augmente vos chances de toucher les CI et deckers ennemis de 20 % pendant 3 tours."
 
 msgid "Sniffer: Accuracy +20%"
 msgstr "Sniffer : Précision +20 %"
@@ -137478,13 +137428,13 @@ msgid "Blaster Lvl 1"
 msgstr "Blaster niv. 1"
 
 msgid "An area-effect Matrix attack that deals -50 IP DMG to IC and deckers."
-msgstr "Une attaque de Matrice à zone d'effet qui inflige -50 PI de dégâts aux IC et aux deckers."
+msgstr "Une attaque de Matrice à zone d'effet qui inflige -50 PI de dégâts aux CI et aux deckers."
 
 msgid "Sniffer Lvl 1"
 msgstr "Sniffer niv. 1"
 
 msgid "Increases your chance to hit against enemy IC and deckers by 15% for 3 RNDS."
-msgstr "Augmente vos chances de toucher les IC et deckers ennemis de 15 % pendant 3 tours."
+msgstr "Augmente vos chances de toucher les CI et deckers ennemis de 15 % pendant 3 tours."
 
 msgid "Sniffer: Accuracy +15%"
 msgstr "Sniffer : Précision +15 %"
@@ -137493,13 +137443,13 @@ msgid "Blaster Lvl 3"
 msgstr "Blaster niv. 3"
 
 msgid "An area-effect Matrix attack that deals -100 IP DMG to IC and deckers."
-msgstr "Une attaque de Matrice à zone d'effet qui inflige -100 PI de dégâts aux IC et aux deckers."
+msgstr "Une attaque de Matrice à zone d'effet qui inflige -100 PI de dégâts aux CI et aux deckers."
 
 msgid "Blaster Lvl 2"
 msgstr "Blaster niv. 2"
 
 msgid "An area-effect Matrix attack that deals -75 IP DMG to IC and deckers."
-msgstr "Une attaque de Matrice à zone d'effet qui inflige -75 PI de dégâts aux IC et aux deckers."
+msgstr "Une attaque de Matrice à zone d'effet qui inflige -75 PI de dégâts aux CI et aux deckers."
 
 msgid "Killjoy Lvl 1"
 msgstr "Killjoy niv. 1"
@@ -137544,7 +137494,7 @@ msgid "Erosion Lvl 3"
 msgstr "Érosion niv. 3"
 
 msgid "Erodes integrity points of IC. Does -100 IP, with ongoing -25 IP for 2 RNDS."
-msgstr "Érode les points d'intégrité des IC. Inflige -100 PI et -25 PI continus pendant 2 tours."
+msgstr "Érode les points d'intégrité des CI. Inflige -100 PI et -25 PI continus pendant 2 tours."
 
 msgid "Erosion Lvl 2"
 msgstr "Érosion niv. 2"
@@ -137556,7 +137506,7 @@ msgid "Erosion Lvl 1"
 msgstr "Érosion niv. 1"
 
 msgid "Erodes integrity points of IC. Does -50 IP, with ongoing -25 IP for 2 RNDS."
-msgstr "Érode les points d'intégrité des IC. Inflige -50 PI et -25 PI continus pendant 2 tours."
+msgstr "Érode les points d'intégrité des CI. Inflige -50 PI et -25 PI continus pendant 2 tours."
 
 msgid "Degrade Lvl 3"
 msgstr "Dégradation niv. 3"
@@ -137670,7 +137620,7 @@ msgstr "Cram : PA +3, Mouvement +2"
 
 #: /data/items/berlin_esp shield.item:UIRep:name
 msgid "Execute Shield ESP"
-msgstr "ESP Bouclier"
+msgstr "Exécuter l'ESP Bouclier"
 
 #: /data/items/berlin_esp shield.item:UIRep:description
 msgid "Creates a Shield Expert System Program."
@@ -137739,7 +137689,7 @@ msgstr "Vérins hydrauliques Mk 1"
 
 #: /data/items/berlin_hydraulic jack mk 1.item:UIRep:description
 msgid "Increases run speed for short bursts, allowing the user to spring forward rapidly (+3 Movement)."
-msgstr "Augmente la vitesse de course par courtes impulsions, permettant à l'utilisateur de bondir en avant rapidement (+3 Mouvement)."
+msgstr "Permet de bondir en avant par courtes impulsions (+3 Mouvement)."
 
 #: /data/items/berlin_hydraulic jack mk 1.item:UIRep:name
 msgid "Hydraulic Jack: Movement +3"
@@ -137789,7 +137739,7 @@ msgstr "Vérins hydrauliques Mk 2"
 
 #: /data/items/berlin_hydraulic jack mk 2.item:UIRep:description
 msgid "Increases run speed for short bursts, allowing the user to spring forward rapidly (+4 Movement)."
-msgstr "Augmente la vitesse de course par courtes impulsions, permettant à l'utilisateur de bondir en avant rapidement (+4 Mouvement)."
+msgstr "Permet de bondir en avant par courtes impulsions (+4 Mouvement)."
 
 #: /data/items/berlin_hydraulic jack mk 2.item:UIRep:name
 msgid "Hydraulic Jack: Movement +4"
@@ -137898,7 +137848,7 @@ msgstr "Flou : Chances d'être touché -40 %, Mouvement +2"
 
 #: /data/items/berlin_healthpack_med.item:UIRep:name
 msgid "Advanced Medkit"
-msgstr "Medkit avancé"
+msgstr "Trousse médicale avancée"
 
 #: /data/items/berlin_healthpack_med.item:UIRep:description
 msgid "The advanced medkit that heals you or any team member. Consumed when used. Can be used outside of combat."
@@ -138169,7 +138119,7 @@ msgstr "Visée : Précision +18%"
 
 #: /data/items/berlin_spell ball lightning 1.item:UIRep:name
 msgid "Ball Lightning I"
-msgstr "Foudre en boule I"
+msgstr "Sphère de foudre I"
 
 #: /data/items/berlin_spell ball lightning 1.item:UIRep:description
 msgid "Lightning explosion that also does -1 AP. Ongoing -5 HP and -1 AP for 1 RND."
@@ -138177,7 +138127,7 @@ msgstr "Explosion de foudre qui inflige aussi -1 PA. -5 PV et -1 PA continus pen
 
 #: /data/items/berlin_spell ball lightning 2.item:UIRep:name
 msgid "Ball Lightning II"
-msgstr "Foudre en boule II"
+msgstr "Sphère de foudre II"
 
 #: /data/items/berlin_spell ball lightning 2.item:UIRep:description
 msgid "Lightning explosion that also does -1 AP. Ongoing -5 HP and -1 AP for 2 RNDS."
@@ -138201,7 +138151,7 @@ msgstr "Visée I"
 
 #: /data/items/berlin_spell aim 1.item:UIRep:description
 msgid "Increases the target's to hit chance by 12%, does not stack, nor affect AOE abilities. Lasts 2 RNDS."
-msgstr "Augmente les chances de toucher de la cible de 12 %, ne se cumule pas et n'affecte pas les abilités de zone. Dure 2 RNDS."
+msgstr "Augmente les chances de toucher de la cible de 12 %, ne se cumule pas et n'affecte pas les capacités de zone. Dure 2 tours."
 
 #: /data/items/berlin_spell aim 1.item:UIRep:name
 msgid "Aim: Accuracy +12%"
@@ -138427,7 +138377,7 @@ msgstr "Brouillage de mana : Coût en PA des sorts +1"
 
 #: /data/items/berlin_spell heal 5.item:UIRep:name
 msgid "Heal V"
-msgstr "Guérison V"
+msgstr "Soins V"
 
 #: /data/items/berlin_spell heal 5.item:UIRep:description
 msgid "Heals yourself or a friendly target for 100 HP."
@@ -138447,7 +138397,7 @@ msgstr "Stylé, mais assez sécurisé pour une run. Confère +1 en Piratage et +
 
 #: /data/items/berlin_spell heal 3.item:UIRep:name
 msgid "Heal III"
-msgstr "Guérison III"
+msgstr "Soins III"
 
 #: /data/items/berlin_spell heal 3.item:UIRep:description
 msgid "Heals yourself or a friendly target for 50 HP."
@@ -138467,7 +138417,7 @@ msgstr "Ombre : Ne peut pas être pris pour cible"
 
 #: /data/items/berlin_spell heal 4.item:UIRep:name
 msgid "Heal IV"
-msgstr "Guérison IV"
+msgstr "Soins IV"
 
 #: /data/items/berlin_spell heal 4.item:UIRep:description
 msgid "Heals yourself or a friendly target for 75 HP."
@@ -138475,7 +138425,7 @@ msgstr "Rend 75 PV à vous-même ou à une cible alliée."
 
 #: /data/items/berlin_spell heal 1.item:UIRep:name
 msgid "Heal I"
-msgstr "Guérison I"
+msgstr "Soins I"
 
 #: /data/items/berlin_spell heal 1.item:UIRep:description
 msgid "Heals yourself or a friendly target for 10 HP."
@@ -138495,7 +138445,7 @@ msgstr "Feu : PV -6"
 
 #: /data/items/berlin_spell heal 2.item:UIRep:name
 msgid "Heal II"
-msgstr "Guérison II"
+msgstr "Soins II"
 
 #: /data/items/berlin_spell heal 2.item:UIRep:description
 msgid "Heals yourself or a friendly target for 25 HP."
@@ -138564,7 +138514,7 @@ msgstr "Lance-grenades : un lance-grenades à tube classique."
 
 #: /data/items/berlin_healthpack.item:UIRep:name
 msgid "Basic Medkit"
-msgstr "Medkit de base"
+msgstr "Trousse médicale de base"
 
 #: /data/items/berlin_healthpack.item:UIRep:description
 msgid "The most basic medkit that heals you or any team member. Consumed when used. Can be used outside of combat."
@@ -138766,7 +138716,7 @@ msgstr "Mêlée : une épée plus précise, avec un fil monofilament le long de
 
 #: /data/items/berlin_esp assassinate 2.item:UIRep:description
 msgid "A powerful attack program directed at one target for 150 IP DMG."
-msgstr "Un programme d'attaque puissant dirigé contre une cible unique pour 150 PI de dégâts."
+msgstr "Un programme d'attaque puissant dirigé contre une cible unique infligeant 150 PI."
 
 #: /data/items/berlin_esp assassinate 1.item:UIRep:description
 msgid "A powerful attack program directed at one target for 100 IP DMG."
@@ -139067,7 +139017,7 @@ msgstr "Exécuter l'ESP Attaquant"
 
 #: /data/items/berlin_esp attacker.item:UIRep:description
 msgid "Creates an Attacker Expert System Program."
-msgstr "Crée un programme de système expert d'attaque."
+msgstr "Crée un programme de système expert (ESP) Attaquant."
 
 #: /data/items/berlin_bound nature spirit 3.item:UIRep:name
 msgid "Force 3 Nature Elemental Fetish"
@@ -139214,7 +139164,7 @@ msgstr "Le membre de remplacement basique de Silver Technology, qui confère +6 
 
 #: /data/items/berlin_healthpack_hi.item:UIRep:name
 msgid "Premium Medkit"
-msgstr "Medkit premium"
+msgstr "Trousse médicale premium"
 
 #: /data/items/berlin_healthpack_hi.item:UIRep:description
 msgid "The premium medkit that heals you or any team member. Consumed when used. Can be used outside of combat."
@@ -139250,7 +139200,7 @@ msgstr "Exécuter l'ESP Assassin"
 
 #: /data/items/berlin_esp assassin.item:UIRep:description
 msgid "Creates an Assassin Expert System Program."
-msgstr "Crée un programme système expert Assassin."
+msgstr "Crée un programme de système expert (ESP) Assassin."
 
 #: /data/items/berlin_sword 2 axe.item:UIRep:name
 msgid "Axe"
@@ -139599,7 +139549,7 @@ msgstr "Bombe à goudron niv. 1"
 
 #: /data/items/berlin_esp tar bomb 1.item:UIRep:description
 msgid "An area-effect matrix attack that deals -25 IP DMG to IC and deckers, and roots them in place for 1 RND."
-msgstr "Une attaque de Matrice à zone d'effet qui inflige -25 PI de dégâts aux IC et aux deckers, et les immobilise pendant 1 tour."
+msgstr "Une attaque de Matrice à zone d'effet qui inflige -25 PI de dégâts aux CI et aux deckers, et les immobilise pendant 1 tour."
 
 #: /data/items/berlin_esp tar bomb 1.item:UIRep:name 3.item:UIRep:name
 #: 2.item:UIRep:name
@@ -139657,7 +139607,7 @@ msgstr "Bombe à goudron niv. 3"
 
 #: /data/items/berlin_esp tar bomb 3.item:UIRep:description
 msgid "An area-effect Matrix attack that deals -75 IP DMG to IC and deckers, and roots them in place for 1 RND."
-msgstr "Une attaque de Matrice à zone d'effet qui inflige -75 PI de dégâts aux IC et aux deckers, et les immobilise pendant 1 tour."
+msgstr "Une attaque de Matrice à zone d'effet qui inflige -75 PI de dégâts aux CI et aux deckers, et les immobilise pendant 1 tour."
 
 #: /data/items/berlin_obvious cyberarm 2.item:UIRep:name
 msgid "Yamatetsu Cyberarm (Alphaware)"
@@ -139685,7 +139635,7 @@ msgstr "Bombe à goudron niv. 2"
 
 #: /data/items/berlin_esp tar bomb 2.item:UIRep:description
 msgid "An area-effect Matrix attack that deals -50 IP DMG to IC and deckers, and roots them in place for 1 RND."
-msgstr "Une attaque de Matrice à zone d'effet qui inflige -50 PI de dégâts aux IC et aux deckers, et les immobilise pendant 1 tour."
+msgstr "Une attaque de Matrice à zone d'effet qui inflige -50 PI de dégâts aux CI et aux deckers, et les immobilise pendant 1 tour."
 
 #: /data/items/berlin_hellstorm barrier 4.item:UIRep:name
 msgid "Hellstorm Barrier 2"
@@ -139902,7 +139852,7 @@ msgstr "Une combinaison de Renraku qui fait fureur dans la rue. Confère +1 en A
 
 #: /data/items/berlin_esp kamikaze.item:UIRep:name
 msgid "Execute Exploder ESP"
-msgstr "ESP Exploseur"
+msgstr "Exécuter l'ESP Exploseur"
 
 #: /data/items/berlin_esp kamikaze.item:UIRep:description
 msgid "Creates an Exploder Expert System Program."
@@ -140164,7 +140114,7 @@ msgstr "La cible gagne +4 en Armure (max. 10), jusqu'à la fin du combat. Rechar
 
 #: /data/items/berlin_datajack.item:UIRep:name
 msgid "Datajack"
-msgstr "Prise de données"
+msgstr "Datajack"
 
 #: /data/items/berlin_datajack.item:UIRep:description
 msgid "A requirement for riggers, deckers, and those that want to use a Smartlink weapon."
@@ -140807,16 +140757,16 @@ msgid "Ball Lightning 2"
 msgstr "Sphère de foudre 2"
 
 msgid "Fireball 1"
-msgstr "Sphère de feu 1"
+msgstr "Boule de feu 1"
 
 msgid "Fireball 2"
-msgstr "Sphère de feu 2"
+msgstr "Boule de feu 2"
 
 msgid "Flamethrower 2"
-msgstr "Napalm 2"
+msgstr "Lance-flammes 2"
 
 msgid "Flamethrower 3"
-msgstr "Napalm 3"
+msgstr "Lance-flammes 3"
 
 msgid "Heal 1"
 msgstr "Soins 1"
@@ -140955,7 +140905,7 @@ msgid "Can't Move or use AP"
 msgstr "Ne peut pas bouger ni se servir de ses PA"
 
 msgid "Exploding fireball."
-msgstr "Sphère de feu explosive."
+msgstr "Boule de feu explosive."
 
 msgid "Spirit's power that's disarms enemies"
 msgstr "Pouvoir spirituel capable de désarmer l'ennemi"
@@ -141238,7 +141188,7 @@ msgid "Heatwave: Accuracy -10%"
 msgstr "Vague de chaleur : Précision -10 %"
 
 msgid "Inferno: HP -10 per RND"
-msgstr "Explosion infernale : -10 PV par tour"
+msgstr "Inferno : -10 PV par tour"
 
 msgid "Mind Wiped: Can't Find Target"
 msgstr "Lavage de cerveau : Ne peut pas trouver la cible"
@@ -143198,19 +143148,233 @@ msgstr ""
 "\n"
 "Le feu est rapide, mais vous l'êtes davantage. Tandis que Marta aide les derniers gamins à monter dans le van, vous enclenchez et écrasez l'accélérateur. La ruine en flammes de la Feuerstelle s'éloigne, une tache incandescente dans le rétroviseur. La paix et la sécurité du Kreuzbasar sont devant vous"
 
-#: /data/props — 0.179 : labels interacteurs carte finale via ContentStrings.T (InteractableObject.cs l.147)
-#. CORRECTION-0179-AUXDOOM-LOC — remplace le patch de carte 0.168 (architecture PO)
-msgid "AuxDoomA"
-msgstr "Vent A"
+#. TRADFR-AJOUTS — cles neuves regroupees dans leur famille
+#. d interacteurs, classees alphabetiquement.
+#. (Reorganisation ACTION 6 : ordre seul, contenu identique,
+#. meme numero de canon.)
 
-msgid "AuxDoomB"
-msgstr "Vent B"
+#. TRADFR-AJOUT
+msgid "Active Terminal"
+msgstr "Terminal actif"
 
-msgid "Spend Karma ({0})"
-msgstr "Karma disponible ({0})"
+#. TRADFR-AJOUT
+msgid "Annika's Desk"
+msgstr "Bureau d'Annika"
 
-msgid "REQUIRED"
-msgstr "REQ"
+#. TRADFR-AJOUT
+msgid "Auto Doc Control"
+msgstr "Commandes de l'auto-doc"
+
+#. TRADFR-AJOUT
+msgid "BD"
+msgstr "Co"
+#. TRADFR-TABLE-MIGRATION v135
+msgid "ESP Control"
+msgstr "Contrôle ESP"
+
+#. TRADFR-AJOUT
+msgid "Blast Doors"
+msgstr "Portes blindées"
+
+#. TRADFR-AJOUT
+msgid "Blown Panel"
+msgstr "Panneau grillé"
+
+#. TRADFR-AJOUT
+msgid "CH"
+msgstr "Ch"
+
+#. TRADFR-AJOUT
+msgid "Cells Matrix"
+msgstr "Matrice des cellules"
+
+#. TRADFR-AJOUT
+msgid "Civilian"
+msgstr "Civil"
+
+#. TRADFR-AJOUT
+msgid "Civilians"
+msgstr "Civils"
+
+#. TRADFR-AJOUT
+msgid "Commander Jacks In"
+msgstr "Le commandant se branche"
+
+#. TRADFR-AJOUT
+msgid "Commlink"
+msgstr "Commlink"
+
+#. TRADFR-AJOUT
+msgid "Consciousness"
+msgstr "Conscience"
+
+#. TRADFR-AJOUT
+msgid "Crows"
+msgstr "Corneilles"
+
+#. TRADFR-AJOUT
+msgid "Decker Turret Control"
+msgstr "Contrôle decker de tourelle"
+
+#. TRADFR-AJOUT
+msgid "Desk Matrix"
+msgstr "Matrice de bureau"
+
+#. TRADFR-AJOUT
+msgid "Door Matrix"
+msgstr "Matrice de porte"
+
+#. TRADFR-AJOUT
+msgid "Early Exit"
+msgstr "Sortie rapide"
+
+#. TRADFR-AJOUT
+msgid "Elevator Terminal"
+msgstr "Terminal d'ascenseur"
+
+#. TRADFR-AJOUT
+msgid "Entrance Door"
+msgstr "Porte d'entrée"
+
+#. TRADFR-AJOUT
+msgid "Everywhere"
+msgstr "Partout"
+
+#. TRADFR-AJOUT
+msgid "Executive Clearance Panel"
+msgstr "Lecteur d'autorisation de direction"
+
+#. TRADFR-AJOUT
+msgid "Exterior"
+msgstr "Extérieur"
+
+#. TRADFR-AJOUT
+msgid "Fire Escape"
+msgstr "Escalier de secours"
+
+#. TRADFR-AJOUT
+msgid "Fist"
+msgstr "Poing"
+
+#. TRADFR-AJOUT
+msgid "Gangers"
+msgstr "Zonards"
+
+#. TRADFR-AJOUT
+msgid "Generator"
+msgstr "Générateur"
+
+#. TRADFR-AJOUT
+msgid "Guards"
+msgstr "Gardes"
+
+#. TRADFR-AJOUT
+msgid "Haven"
+msgstr "Kreuzbasar"
+
+#. TRADFR-AJOUT
+msgid "Health Pack"
+msgstr "Trousse de premiers soins"
+
+#. TRADFR-AJOUT
+msgid "IN"
+msgstr "In"
+
+#. TRADFR-AJOUT
+msgid "Jack Out The Commander"
+msgstr "Débrancher le commandant"
+
+#. TRADFR-AJOUT
+msgid "Kennel Controls"
+msgstr "Commandes de la niche"
+
+#. TRADFR-AJOUT
+msgid "Lab Security Control"
+msgstr "Contrôle de sécurité du labo"
+
+#. TRADFR-AJOUT
+msgid "Ladder Climb"
+msgstr "Grimper"
+
+#. TRADFR-AJOUT
+msgid "Lodge Rep"
+msgstr "Représentant de la loge"
+
+#. TRADFR-AJOUT
+msgid "Lone Star"
+msgstr "Lone Star"
+
+#. TRADFR-AJOUT
+msgid "Looted Entire Vault"
+msgstr "Coffre entièrement pillé"
+
+#. TRADFR-AJOUT
+msgid "Main Floor"
+msgstr "Rez-de-chaussée"
+
+#. TRADFR-AJOUT
+msgid "Maintenance"
+msgstr "Entretien"
+
+#. TRADFR-AJOUT
+msgid "Paydata Node"
+msgstr "Nœud de données de paiement"
+
+#. TRADFR-AJOUT
+msgid "Penthouse Door Console"
+msgstr "Console de porte du penthouse"
+
+#. TRADFR-AJOUT
+msgid "Place Camera"
+msgstr "Placer la caméra"
+
+#. TRADFR-AJOUT
+msgid "Program"
+msgstr "Programme"
+
+#. TRADFR-AJOUT
+msgid "QU"
+msgstr "Ra"
+
+#. TRADFR-AJOUT
+msgid "Raven"
+msgstr "Corbeau"
+
+#. TRADFR-AJOUT
+msgid "Reinforcement Door Node"
+msgstr "Nœud de porte de renfort"
+
+#. TRADFR-AJOUT
+msgid "Repaired Jack Point"
+msgstr "Point de jonction réparé"
+
+#. TRADFR-AJOUT
+msgid "Residences"
+msgstr "Résidences"
+
+#. TRADFR-AJOUT
+msgid "Rigger Cell Control"
+msgstr "Commandes de la cellule du rigger"
+
+#. TRADFR-AJOUT
+msgid "Rigger Hold"
+msgstr "Cellule du rigger"
+
+#. TRADFR-AJOUT
+msgid "Scientific Terminal"
+msgstr "Terminal scientifique"
+
+#. TRADFR-AJOUT
+msgid "Security Camera Control"
+msgstr "Commandes des caméras de sécurité"
+
+#. TRADFR-AJOUT
+msgid "Security Door Network"
+msgstr "Réseau de portes de sécurité"
+
+#. TRADFR-AJOUT
+msgid "Security Matrix"
+msgstr "Matrice de sécurité"
 
 #. TRADFR-AJOUT
 msgid "SecurityCam1"
@@ -143233,249 +143397,90 @@ msgid "SecurityCam5"
 msgstr "Caméra de sécurité 5"
 
 #. TRADFR-AJOUT
-msgid "Auto Doc Control"
-msgstr "Commandes de l'auto-doc"
-
-#. TRADFR-AJOUT
-msgid "Decker Turret Control"
-msgstr "Contrôle decker de tourelle"
-
-#. TRADFR-AJOUT
-msgid "Paydata Node"
-msgstr "Nœud de données de paiement"
-
-#. TRADFR-AJOUT
-msgid "Reinforcement Door Node"
-msgstr "Nœud de porte de renfort"
-
-#. TRADFR-AJOUT
-msgid "Rigger Cell Control"
-msgstr "Commandes de la cellule du rigger"
-
-#. TRADFR-AJOUT
-msgid "Rigger Hold"
-msgstr "Cellule du rigger"
-
-#. TRADFR-AJOUT
-msgid "Security Camera Control"
-msgstr "Commandes des caméras de sécurité"
-
-#. TRADFR-AJOUT
-msgid "Security Door Network"
-msgstr "Réseau de portes de sécurité"
-
-#. TRADFR-AJOUT
 msgid "Server Room Vent"
 msgstr "Ventilation de la salle des serveurs"
-
-#. TRADFR-AJOUT
-msgid "Unlock Computer"
-msgstr "Déverrouiller l'ordinateur"
-
-#. TRADFR-AJOUT
-msgid "Trip Wire"
-msgstr "Fil de détente"
-
-#. TRADFR-AJOUT
-msgid "Raven"
-msgstr "Corbeau"
-
-#. TRADFR-AJOUT
-msgid "Civilian"
-msgstr "Civil"
-
-#. TRADFR-AJOUT
-msgid "Gangers"
-msgstr "Zonards"
-
-#. TRADFR-AJOUT
-msgid "Guards"
-msgstr "Gardes"
-
-#. TRADFR-AJOUT
-msgid "Lone Star"
-msgstr "Lone Star"
 
 #. TRADFR-AJOUT
 msgid "Shadowrunners"
 msgstr "Shadowrunners"
 
 #. TRADFR-AJOUT
-msgid "Waiting Guard"
-msgstr "Garde en attente"
-
-#. TRADFR-AJOUT
-msgid "Elevator Terminal"
-msgstr "Terminal d'ascenseur"
-
-#. TRADFR-AJOUT
-msgid "Entrance Door"
-msgstr "Porte d'entrée"
-
-#. TRADFR-AJOUT
-msgid "Commander Jacks In"
-msgstr "Le commandant se branche"
-
-#. TRADFR-AJOUT
-msgid "Jack Out The Commander"
-msgstr "Débrancher le commandant"
-
-#. TRADFR-AJOUT
-msgid "Consciousness"
-msgstr "Conscience"
-
-#. TRADFR-AJOUT
-msgid "Crows"
-msgstr "Corneilles"
-
-#. TRADFR-AJOUT
-msgid "Civilians"
-msgstr "Civils"
-
-#. TRADFR-AJOUT
-msgid "Thugs"
-msgstr "Voyous"
-
-#. TRADFR-AJOUT
 msgid "Spirit Water"
 msgstr "Esprit d'eau"
-
-#. TRADFR-AJOUT
-msgid "Vid Phone"
-msgstr "Visiophone"
-
-#. TRADFR-AJOUT
-msgid "Everywhere"
-msgstr "Partout"
-
-#. TRADFR-AJOUT
-msgid "Haven"
-msgstr "Kreuzbasar"
-
-#. TRADFR-AJOUT
-msgid "Looted Entire Vault"
-msgstr "Coffre entièrement pillé"
 
 #. TRADFR-AJOUT
 msgid "Statue"
 msgstr "Statue"
 
 #. TRADFR-AJOUT
-msgid "Early Exit"
-msgstr "Sortie rapide"
+msgid "Thugs"
+msgstr "Voyous"
 
 #. TRADFR-AJOUT
-msgid "Ladder Climb"
-msgstr "Grimper"
+msgid "Trip Wire"
+msgstr "Fil de détente"
 
 #. TRADFR-AJOUT
-msgid "Fist"
-msgstr "Poing"
+msgid "Unlock Computer"
+msgstr "Déverrouiller l'ordinateur"
 
 #. TRADFR-AJOUT
-msgid "Maintenance"
-msgstr "Entretien"
-
-#. TRADFR-AJOUT
-msgid "Lodge Rep"
-msgstr "Représentant de la loge"
-
-#. TRADFR-AJOUT
-msgid "Desk Matrix"
-msgstr "Matrice de bureau"
-
-#. TRADFR-AJOUT
-msgid "Commlink"
-msgstr "Commlink"
-
-#. TRADFR-AJOUT
-msgid "Executive Clearance Panel"
-msgstr "Lecteur d'autorisation de direction"
-
-#. TRADFR-AJOUT
-msgid "Scientific Terminal"
-msgstr "Terminal scientifique"
-
-#. TRADFR-AJOUT
-msgid "Cells Matrix"
-msgstr "Matrice des cellules"
-
-#. TRADFR-AJOUT
-msgid "Door Matrix"
-msgstr "Matrice de porte"
-
-#. TRADFR-AJOUT
-msgid "Security Matrix"
-msgstr "Matrice de sécurité"
-
-#. TRADFR-AJOUT
-msgid "Health Pack"
-msgstr "Trousse de premiers soins"
-
-#. TRADFR-AJOUT
-msgid "Exterior"
-msgstr "Extérieur"
-
-#. TRADFR-AJOUT
-msgid "Fire Escape"
-msgstr "Escalier de secours"
-
-#. TRADFR-AJOUT
-msgid "Main Floor"
-msgstr "Rez-de-chaussée"
-
-#. TRADFR-AJOUT
-msgid "Penthouse Door Console"
-msgstr "Console de porte du penthouse"
-
-#. TRADFR-AJOUT
-msgid "Place Camera"
-msgstr "Placer la caméra"
-
-#. TRADFR-AJOUT
-msgid "Residences"
-msgstr "Résidences"
+msgid "Use Terminal"
+msgstr "Utiliser le terminal"
 
 #. TRADFR-AJOUT
 msgid "Utility Grid Hub"
 msgstr "Concentrateur du réseau"
 
 #. TRADFR-AJOUT
-msgid "Program"
-msgstr "Programme"
+msgid "Vid Phone"
+msgstr "Visiophone"
 
 #. TRADFR-AJOUT
-msgid "Annika's Desk"
-msgstr "Bureau d'Annika"
+msgid "WI"
+msgstr "Vo"
 
 #. TRADFR-AJOUT
-msgid "Blown Panel"
-msgstr "Panneau grillé"
+msgid "Waiting Guard"
+msgstr "Garde en attente"
 
 #. TRADFR-AJOUT
-msgid "Kennel Controls"
-msgstr "Commandes de la niche"
+msgid "stats_BD-icon"
+msgstr "Co"
 
 #. TRADFR-AJOUT
-msgid "Lab Security Control"
-msgstr "Contrôle de sécurité du labo"
+msgid "stats_CH-icon"
+msgstr "Ch"
+#. TRADFR-AJOUT
+msgid "ST"
+msgstr "Fo"
 
 #. TRADFR-AJOUT
-msgid "Repaired Jack Point"
-msgstr "Point de jonction réparé"
+msgid "stats_IN-icon"
+msgstr "In"
 
 #. TRADFR-AJOUT
-msgid "Blast Doors"
-msgstr "Portes blindées"
+msgid "stats_QU-icon"
+msgstr "Ra"
 
 #. TRADFR-AJOUT
-msgid "Generator"
-msgstr "Générateur"
+msgid "stats_ST-icon"
+msgstr "Fo"
 
 #. TRADFR-AJOUT
-msgid "Active Terminal"
-msgstr "Terminal actif"
+msgid "stats_WI-icon"
+msgstr "Vo"
 
-#. TRADFR-AJOUT
-msgid "Use Terminal"
-msgstr "Utiliser le terminal"
+#: /data/props — 0.179 : labels interacteurs carte finale via ContentStrings.T (InteractableObject.cs l.147)
+#. CORRECTION-0179-AUXDOOM-LOC — remplace le patch de carte 0.168 (architecture PO)
+msgid "AuxDoomA"
+msgstr "Vent A"
+
+msgid "AuxDoomB"
+msgstr "Vent B"
+
+msgid "Spend Karma ({0})"
+msgstr "Karma disponible ({0})"
+
+msgid "REQUIRED"
+msgstr "REQ"

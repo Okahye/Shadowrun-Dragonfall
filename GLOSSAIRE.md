@@ -244,6 +244,39 @@
   - _Conservés_ : les emplois ADJECTIFS « niveau exécutif », « carte d'accès exécutive » (idiomatiques), et tous les « cadre » non-entreprises : cadre de porte, encadrement, cadre photo, « dans le cadre de », hors-cadre (vidéo).
   - Aucune carte (srm) concernée : les libellés concernés passent par le PO (déploiement porte E).
 
+### RÈGLES FIGÉES v193 — Sorts et abilities (chantier 22/12/2026, source = le corpus SR6 du Drive)
+
+**Source** : le Grimoire des Sorts VF (OCR du G Drive) — LA référence des noms de sorts. Consigne gravée au workflow : toute demande SR6 = aller chercher dans ce corpus, jamais de mémoire.
+
+**Noms de sorts (preuves Grimoire + arbitrage HawK-EyE 22/12)** :
+- **Ball Lightning** → **Sphère de foudre** (Grimoire : « Foudre n'affecte qu'une seule cible tandis que Sphère de foudre est un sort à effet de zone »). Arbitrage : « sphère pour la foudre, boule pour le feu — l'haptique ».
+- **Fireball** → **Boule de feu** (Grimoire ; l'expression consacrée française).
+- **Lightning Bolt** → **Foudre** (déjà correct au canon, confirmé Grimoire).
+- **Powerbolt** → **Éclair de force** (Grimoire : « Éclair de force inflige à une cible des dommages physiques ; Sphère de force fait la même chose, mais dans une zone » = Powerball). Remplace « Éclair de puissance » (notion de buff trompeuse).
+- **Heal / Heal Wound** → **Soins** (Grimoire ; remplace « Guérison », les deux familles Heal I-V et Heal Wound I-IV).
+- **Flamethrower** → **Lance-flammes** (Grimoire ; remplace « Napalm », qui reste le nom des munitions/armes incendiaires).
+- **Stunball** → **Sphère étourdissante** (déjà correct au canon, confirmé Grimoire ; « Éclair étourdissant » = Stunbolt).
+- **Acid Bolt** → **Trait d'acide** (liberté Dragonfall, pattern « Trait de feu » du Grimoire ; « Flot acide » = Acid Stream).
+- **Firebolt** → **Trait de feu** (référence Grimoire, non présent dans le jeu).
+- **Nerve Bolt / Hearthfire / DogStim** (créations Dragonfall) : **Décharge nerveuse**, **Feu de foyer**, **Stim-Chien** (construit, arbitrage HawK-EyE — « canin » trop câlin pour une drogue de combat).
+- **Tracer Shot / Tracer Rounds** → **Tir traceur / Munitions traceuses** (l'action de tir vs l'équipement, distinction vérifiée dans les fichiers du drone).
+
+**Notations des descriptions d'abilities (règle maison, alignée SR6 VF)** :
+- Dégâts : **« X dégâts PV et Y dégât PA »** (jamais « HP DMG », « DÉG », « PA-1 », « DÉG+2 »).
+- Durées : **« Dure N tours » / « pendant N tours »** (jamais « RNDS », « Derniers RNDS »).
+- Lignes de stats d'armes : **« Dégâts : X, Mun. : Y, Perce-armure : Z »** (aligné sur l'étiquette UI « DÉGÂTS » ; jamais « DMG : », « CAP », ni « Perce-blindage »).
+- **Deflect** → **Déviation** (pas « Parade ») ; **Medkit** → **Trousse médicale** ; **Attaque composite** (minuscule) ; **capacités** (jamais « abilités »).
+
+### RÈGLES FIGÉES v193 — La Matrice (passe intégrale 22/12/2026, source = corpus SR6 du Drive)
+
+**Crible** : Hack'n'Slash VF + Livre de base VF (OCR du G Drive).
+
+- **IC → CI** (contre-mesures d'intrusion) : Livre de base « des contre-mesures d'intrusion (CI ou…) ». Les noms d'IC ennemis étaient déjà en CI (« Charge Laser CI 1 », « Brouilleur de CI ») ; les descriptions ont été alignées.
+- **ESP** = programme de système expert. Template unique : « Exécuter l'ESP X » (le verbe ne s'omet jamais) et « Crée un programme de système expert (ESP) X. »
+- **deck / cyberdeck / Piratage / Matrice** : confirmés SR6 (Hack'n'Slash).
+- **Datajack → « Datajack »** (entrée du glossaire RÉVISÉE le 22/12 : vérification faite, le terme SR6 VF « datajack » — jargon conservé, comme commlink — est meilleur que l'ancien « Prise de données ». L'ordre des priorités est inchangé et à ne jamais renverser : LE GLOSSAIRE PRIME (c'est lui qu'on construit), puis le SR6 comme source d'inspiration ; au fil de la traduction, les entrées du glossaire se révisent soit parce que le terme SR6 est meilleur, soit par arbitrage quand on décide qu'un terme SR6 ne convient pas).
+- **PI** (points d'intégrité) : notation maison « inflige X PI » partout (le template « pour X PI de dégâts » est proscrit).
+
 ### Registre des personnages (tutoiement/vouvoiement, 10/12, v133)
 
 - **Philip Rex** (le « Chevalier-Roi » du labo, convos 53cd96c1 et 53ebc364) : **tutoiement** intégral, ton sarcastique assumé (décision HawK-EyE 10/12). Exception conservée : « Votre Majesté » comme titre royal (l'adresse protocolaire reste en vous). Dans le convo du lodge, la narration reste au vous (décision HawK-EyE), seuls les dialogues sont en tutoiement, y compris l'actrice elfe qui tutoie « Titonius ».
