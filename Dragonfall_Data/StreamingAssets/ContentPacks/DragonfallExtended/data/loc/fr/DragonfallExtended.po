@@ -1342,7 +1342,7 @@ msgid ""
 msgstr ""
 "{{GM}}Elle soupire.{{/GM}}\n"
 "\n"
-"On aurait pu, c'est sur. Avant que Danni ne dépense notre dernière poignée de nuyens dans ces badges falsifiés."
+"On aurait pu, c'est sur. Avant que Danni ne dépense notre dernière poignée de nuyen dans ces badges falsifiés."
 
 #: /data/convos/521bde1f3030316814004b4f.convo:ConversationNode:text
 msgid ""
@@ -3273,16 +3273,16 @@ msgstr "Vous êtes sur le point de vous rendre à l'arrêt Adenauerplatz. Contin
 
 #: /data/convos/522a2500663661840f00009b.convo:ConversationLink:responsetext
 msgid "{{GM}}Travel to the Gesundbrunnen U-Bahn station to locate Gunari's missing shipments.{{/GM}}"
-msgstr "{{GM}}Vous rendre à la station de U-Bahn de Gesundbrunnen pour localiser les envois disparus de Gunari.{{/GM}}"
+msgstr "{{GM}}Vous rendre à la station du U-Bahn de Gesundbrunnen pour localiser les envois disparus de Gunari.{{/GM}}"
 
 #: /data/convos/522a2500663661840f00009b.convo:TsCall:Open Hiring Screen and
 #: Open Scene:confirmationText
 msgid "You are about to travel to the Gesundbrunnen U-Bahn station. Continue?"
-msgstr "Vous êtes sur le point de vous rendre à la station de U-Bahn de Gesundbrunnen. Continuer ?"
+msgstr "Vous êtes sur le point de vous rendre à la station du U-Bahn de Gesundbrunnen. Continuer ?"
 
 #: /data/convos/522a2500663661840f00009b.convo:ConversationLink:responsetext
 msgid "{{GM}}Travel to the \"Rabbit Hole\" at the Altstadt Spandau U-Bahn station to retrieve Alice's data.{{/GM}}"
-msgstr "{{GM}}Vous rendre au « Terrier du Lapin » à la station de U-Bahn d'Altstadt Spandau pour récupérer les données d'Alice.{{/GM}}"
+msgstr "{{GM}}Vous rendre au « Terrier du Lapin » à la station du U-Bahn d'Altstadt Spandau pour récupérer les données d'Alice.{{/GM}}"
 
 #: /data/convos/522a2500663661840f00009b.convo:TsCall:Open Hiring Screen and
 #: Open Scene:confirmationText
@@ -4662,9 +4662,9 @@ msgid ""
 "\n"
 "We've got bigger things to worry about than hunting around for a linguist."
 msgstr ""
-"Non, chef… désolé. Je suis nouveau ici, tu te souviens ?\n"
+"Non, chef... désolé. Je suis nouveau ici, tu te souviens ?\n"
 "\n"
-"Mon conseil est de le traiter comme n'importe quelle autre donnée de valeur. Il suffit de le balancer sur Shadowland et de faire une vente rapide… En tout cas c'est ce que je ferais.\n"
+"Mon conseil est de le traiter comme n'importe quelle autre donnée de valeur. Il suffit de le balancer sur Shadowland et de faire une vente rapide... En tout cas c'est ce que je ferais.\n"
 "\n"
 "Nous avons mieux à faire que de chercher un traducteur."
 
@@ -5300,7 +5300,7 @@ msgstr "Par les temps qui courent, tu t'inquiètes pour l'argent ? Qu'est-ce qu
 
 #: /data/convos/52336c1638336110170073fa.convo:ConversationLink:responsetext
 msgid "Why the hell are you strapped for cash? With the amount of work we've been doing, you should be rolling in nuyen."
-msgstr "Pourquoi diable es-tu à sec ? Avec la quantité de travail qu'on a fait, tu devrais rouler sur les nuyens."
+msgstr "Pourquoi diable es-tu à sec ? Avec la quantité de travail qu'on a fait, tu devrais rouler sur les nuyen."
 
 #: /data/convos/52336c1638336110170073fa.convo:ConversationLink:responsetext
 msgid "When I have a run for you, I'll tell you. Until then, don't bug me about it."
@@ -5326,7 +5326,7 @@ msgstr "Je prenais juste des nouvelles. Hormis les problèmes d'argent, ça va 
 
 #: /data/convos/52336c1638336110170073fa.convo:ConversationLink:responsetext
 msgid "Why are you so strapped for cash? With all the work we've been doing, you should be rolling in nuyen."
-msgstr "Pourquoi t'es à sec ? Avec la quantité de travail qu'on a fait, tu devrais rouler sur les nuyens."
+msgstr "Pourquoi t'es à sec ? Avec la quantité de travail qu'on a fait, tu devrais rouler sur les nuyen."
 
 #: /data/convos/52336c1638336110170073fa.convo:ConversationLink:responsetext
 msgid "I should go. We can talk later."
@@ -8342,7 +8342,7 @@ msgstr "Vas-y et casse-toi si tu veux. Mais c'est de *ta* faute, pas de la mienn
 
 #: /data/convos/52336c1638336110170073fa.convo:ConversationNode:text
 msgid "What the hell is *wrong* with you, chief? I thought that we were friends!"
-msgstr "Putain, qu'est ce qui *cloche* avec toi, chef ? Je pensais qu'on était amis !"
+msgstr "Putain, qu'est-ce qui *cloche* avec toi, chef ? Je pensais qu'on était amis !"
 
 #: /data/convos/52336c1638336110170073fa.convo:ConversationNode:text
 msgid "I dunno. I guess... I guess that I'm just on-edge right now."
@@ -9837,7 +9837,7 @@ msgid ""
 "\n"
 "Rumor has it, a new gang called the \"Rabengeister\" is holed up there. I suspect that the two things are related."
 msgstr ""
-"J’ai fait placer un traceur sur la dernière cargaison que j’ai envoyée - des conteneurs remplis d’armes et de fournitures médicales. Bien sûr, il a été capturé, et je l’ai suivi jusqu’à Gesundbrunnen. Si tu n’y es jamais allé... c’est un kiez construit à partir d’une vieille station de U-Bahn et de vieux bunkers.\n"
+"J’ai fait placer un traceur sur la dernière cargaison que j’ai envoyée - des conteneurs remplis d’armes et de fournitures médicales. Bien sûr, il a été capturé, et je l’ai suivi jusqu’à Gesundbrunnen. Si tu n’y es jamais allé... c’est un kiez construit à partir d’une vieille station du U-Bahn et de vieux bunkers.\n"
 "\n"
 "La rumeur dit qu’un nouveau gang appelé les \"Rabengeister\" est caché là-haut. Je soupçonne que les deux choses sont liées."
 
@@ -10201,7 +10201,7 @@ msgid ""
 msgstr ""
 "$(l.name). Bienvenue.\n"
 "\n"
-"J'ai des nouvelles pour toi."
+"J'ai des nouvelles pour vous."
 
 #: /data/convos/523b948f346238e41d007555.convo:ConversationNode:text
 msgid ""
@@ -13703,7 +13703,7 @@ msgid ""
 "\n"
 "I trust that this will be sufficient?"
 msgstr ""
-"J'ai contacté des organisations sœurs à travers Berlin et entrepris une collecte. Ensemble, nous avons recueilli 22 000 nuyens comme paiement.\n"
+"J'ai contacté des organisations sœurs à travers Berlin et entrepris une collecte. Ensemble, nous avons recueilli 22 000 nuyen comme paiement.\n"
 "\n"
 "Je pense que ce sera suffisant ?"
 
@@ -13731,7 +13731,7 @@ msgstr ""
 "\n"
 "Vous vous trompez au sujet de mon organisation. Je ne garde rien pour moi... rien.\n"
 "\n"
-"Mais Je vais voir ce que je peux faire. Je pourrais peut-être solliciter quelques faveurs et réunir encore 500 nuyens."
+"Mais Je vais voir ce que je peux faire. Je pourrais peut-être solliciter quelques faveurs et réunir encore 500 nuyen."
 
 #: /data/convos/523bfbe4346238e41d007f96.convo:ConversationLink:responsetext
 msgid "You do that. In the meantime, I'm in."
@@ -13887,7 +13887,7 @@ msgid ""
 msgstr ""
 "Une dernière chose, $(l.name)... si nous atteignons cet objectif, je voudrais baptiser ce bâtiment de votre nom. Vous êtes, après tout, notre plus grand bienfaiteur.\n"
 "\n"
-"Avec 500 nuyens, nous pourrions conclure l'achat. Tout ce que vous pourriez encore nous donner sera très apprécié."
+"Avec 500 nuyen, nous pourrions conclure l'achat. Tout ce que vous pourriez encore nous donner sera très apprécié."
 
 #: /data/convos/523bfbe4346238e41d007f96.convo:ConversationNode:text
 msgid ""
@@ -13897,7 +13897,7 @@ msgid ""
 msgstr ""
 "Oui, bien sûr. Votre dernier don nous a déjà rapproché de la fin du chemin pour louer le bâtiment.\n"
 "\n"
-"Avec votre dernier don, nous avons $(story.Haven_Global_SamuelDonations) Nuyens mis de côté en vue de notre objectif des 500 nuyens. Quelque contribution supplémentaire que ce soit de votre part serait le bienvenu."
+"Avec votre dernier don, nous avons $(story.Haven_Global_SamuelDonations) Nuyens mis de côté en vue de notre objectif des 500 nuyen. Quelque contribution supplémentaire que ce soit de votre part serait le bienvenu."
 
 #: /data/convos/523bfbe4346238e41d007f96.convo:ConversationNode:text
 msgid ""
@@ -13911,7 +13911,7 @@ msgstr ""
 
 #: /data/convos/523bfbe4346238e41d007f96.convo:ConversationNode:text
 msgid "With 400 nuyen, we could make the purchase. Whatever you could spare would be most appreciated."
-msgstr "Avec 400 nuyens, nous pourrions conclure l'achat. Tout ce que vous pourrez nous donner sera le bienvenu."
+msgstr "Avec 400 nuyen, nous pourrions conclure l'achat. Tout ce que vous pourrez nous donner sera le bienvenu."
 
 #: /data/convos/523bfbe4346238e41d007f96.convo:ConversationNode:text
 msgid ""
@@ -13921,7 +13921,7 @@ msgid ""
 msgstr ""
 "Oui bien sûr. Votre don nous a épargné une partie du chemin vers l'achat des réseaux de Trodes.\n"
 "\n"
-"Avec votre dernier don, nous avons $(story.Haven_Global_SamuelDonations) Nuyens épargnés pour notre objectif de 400 nuyens. Quelle que soit la contribution que vous pouvez encore faire, ce serait très appréciable."
+"Avec votre dernier don, nous avons $(story.Haven_Global_SamuelDonations) Nuyens épargnés pour notre objectif de 400 nuyen. Quelle que soit la contribution que vous pouvez encore faire, ce serait très appréciable."
 
 #: /data/convos/523bfbe4346238e41d007f96.convo:ConversationNode:text
 msgid ""
@@ -13941,7 +13941,7 @@ msgid ""
 msgstr ""
 "Notre prochain objectif est de remplir entièrement la bibliothèque.\n"
 "\n"
-"Avec 350 nuyens, nous pourrions accomplir cela. Quelle que soit la somme dont vous puissiez vous séparer, ce serait très appréciable."
+"Avec 350 nuyen, nous pourrions accomplir cela. Quelle que soit la somme dont vous puissiez vous séparer, ce serait très appréciable."
 
 #: /data/convos/523bfbe4346238e41d007f96.convo:ConversationNode:text
 msgid ""
@@ -13951,7 +13951,7 @@ msgid ""
 msgstr ""
 "Oui bien sûr. Votre dernière donnation nous a permis de remplir une grande partie de notre bibliothèque avec des livres.\n"
 "\n"
-"Grâce à votre dernier don, nous avons $(story.Haven_Global_SamuelDonations) Nuyens enregistrés vers notre objectif des 350 nuyens. Quel que soit la contribution que vous pouvez encore faire, ce serait très appréciable."
+"Grâce à votre dernier don, nous avons $(story.Haven_Global_SamuelDonations) Nuyens enregistrés vers notre objectif des 350 nuyen. Quel que soit la contribution que vous pouvez encore faire, ce serait très appréciable."
 
 #: /data/convos/523bfbe4346238e41d007f96.convo:ConversationNode:text
 msgid ""
@@ -13971,7 +13971,7 @@ msgid ""
 msgstr ""
 "Quoi qu'il en soit, le refuge a des besoins essentiels et urgents à couvrir. Les murs de l'abri ne sont pas isolés, et de nouvelles couvertures aideraient beaucoup à garder nos hôtes en bonne santé et au chaud. Dans l'idéal, nous aimerions aussi acheter des appareils de chauffage d'appoint.\n"
 "\n"
-"Avec 250 nuyens, nous pourrions conclure l'achat. Bien sûr, je n'attends pas de vous - qui êtes encore un étranger dans notre kiez - une contribution si généreuse. Mais tout ce que vous pourrez donner sera le bienvenu."
+"Avec 250 nuyen, nous pourrions conclure l'achat. Bien sûr, je n'attends pas de vous - qui êtes encore un étranger dans notre kiez - une contribution si généreuse. Mais tout ce que vous pourrez donner sera le bienvenu."
 
 #: /data/convos/523bfbe4346238e41d007f96.convo:ConversationLink:responsetext
 msgid "{{CC}}¥$(story.Haven_Global_SamuelGoal){{/CC}} Here, just take what you need. I've got you covered."
@@ -13979,15 +13979,15 @@ msgstr "{{CC}}¥$(story.Haven_Global_SamuelGoal){{/CC}} Tenez, prenez ce dont vo
 
 #: /data/convos/523bfbe4346238e41d007f96.convo:ConversationLink:responsetext
 msgid "{{CC}}¥100{{/CC}} Take 100 nuyen. I can spare the money, and you could clearly use it."
-msgstr "{{CC}}¥100{{/CC}} Prenez 100 nuyens. Je peux me passer de cet argent, et vous en avez clairement besoin."
+msgstr "{{CC}}¥100{{/CC}} Prenez 100 nuyen. Je peux me passer de cet argent, et vous en avez clairement besoin."
 
 #: /data/convos/523bfbe4346238e41d007f96.convo:ConversationLink:responsetext
 msgid "{{CC}}¥50{{/CC}} I'll pitch in 50 nuyen."
-msgstr "{{CC}}¥50{{/CC}} Je vous aide pour 50 nuyens."
+msgstr "{{CC}}¥50{{/CC}} Je vous aide pour 50 nuyen."
 
 #: /data/convos/523bfbe4346238e41d007f96.convo:ConversationLink:responsetext
 msgid "{{CC}}¥10{{/CC}} Here, take 10 nuyen."
-msgstr "{{CC}}¥10{{/CC}} Voila, prenez 10 nuyens."
+msgstr "{{CC}}¥10{{/CC}} Voila, prenez 10 nuyen."
 
 #: /data/convos/523bfbe4346238e41d007f96.convo:ConversationLink:responsetext
 msgid "Sorry, I appear to be strapped for cash."
@@ -14073,19 +14073,19 @@ msgstr "Je suis ravique ça vous plaise. Vous l'avez plus que mérité."
 
 #: /data/convos/523bfbe4346238e41d007f96.convo:ConversationNode:text
 msgid "With this contribution, we now have ¥$(story.Haven_Global_SamuelDonations) saved toward our ¥500 goal."
-msgstr "Avec cette contribution, nous avons maintenant ¥$(story.Haven_Global_SamuelDonations) nuyens encaissés vers notre objectif des ¥500."
+msgstr "Avec cette contribution, nous avons maintenant ¥$(story.Haven_Global_SamuelDonations) nuyen encaissés vers notre objectif des ¥500."
 
 #: /data/convos/523bfbe4346238e41d007f96.convo:ConversationLink:responsetext
 msgid "{{CC}}¥100{{/CC}} Take another 100 nuyen. The shadows have been good to me recently."
-msgstr "{{CC}}¥100{{/CC}} Prenez encore 100 nuyens. Les ombres ont été bonnes pour moi récemment."
+msgstr "{{CC}}¥100{{/CC}} Prenez encore 100 nuyen. Les ombres ont été bonnes pour moi récemment."
 
 #: /data/convos/523bfbe4346238e41d007f96.convo:ConversationLink:responsetext
 msgid "{{CC}}¥50{{/CC}} My pockets are a little deeper than I thought. Here's another 50 nuyen."
-msgstr "{{CC}}¥ 50{{/CC}} Mes poches sont un peu plus profondes que je ne le pensais. Voici encore 50 nuyens."
+msgstr "{{CC}}¥ 50{{/CC}} Mes poches sont un peu plus profondes que je ne le pensais. Voici encore 50 nuyen."
 
 #: /data/convos/523bfbe4346238e41d007f96.convo:ConversationLink:responsetext
 msgid "{{CC}}¥10{{/CC}} Here, I can spare a little more. Take another 10 nuyen."
-msgstr "{{CC}}¥10{{/CC}} Tenez, je peux me séparer d'un peu plus. Prenez encore 10 nuyens."
+msgstr "{{CC}}¥10{{/CC}} Tenez, je peux me séparer d'un peu plus. Prenez encore 10 nuyen."
 
 #: /data/convos/523bfbe4346238e41d007f96.convo:ConversationLink:responsetext
 msgid "Sorry, I'm afraid that I'm tapped out for now."
@@ -14131,7 +14131,7 @@ msgstr ""
 
 #: /data/convos/523bfbe4346238e41d007f96.convo:ConversationNode:text
 msgid "With this contribution,e now have ¥$(story.Haven_Global_SamuelDonations) saved toward our ¥400 goal."
-msgstr "Avec cette contribution, Nous avons maintenant ¥$(story.Haven_Global_SamuelDonations) nuyens pour notre objectif de ¥400."
+msgstr "Avec cette contribution, Nous avons maintenant ¥$(story.Haven_Global_SamuelDonations) nuyen pour notre objectif de ¥400."
 
 #: /data/convos/523bfbe4346238e41d007f96.convo:ConversationNode:text
 msgid ""
@@ -14185,7 +14185,7 @@ msgstr ""
 
 #: /data/convos/523bfbe4346238e41d007f96.convo:ConversationNode:text
 msgid "With this contribution, we now have ¥$(story.Haven_Global_SamuelDonations) saved toward our ¥250 goal."
-msgstr "Avec cette contribution, nous avons maintenant ¥$(story.Haven_Global_SamuelDonations) nuyens épargnés pour notre objectif de ¥250."
+msgstr "Avec cette contribution, nous avons maintenant ¥$(story.Haven_Global_SamuelDonations) nuyen épargnés pour notre objectif de ¥250."
 
 #: /data/convos/523bfbe4346238e41d007f96.convo:ConversationNode:text
 msgid ""
@@ -14209,7 +14209,7 @@ msgid ""
 msgstr ""
 "Bien sûr, $(l.freund). Votre don nous a rapproché de notre objectif d'achat de couvertures et des aliments essentiels qui font désespérément défaut aux gens du Kreuzbasar.\n"
 "\n"
-"Avec votre dernier don, nous avons $(story.Haven_Global_SamuelDonations) Nuyens épargnés vers notre objectif de 250 nuyens . Quelle que soit la contribution que vous pouvez encore faire, ce serait très appréciable."
+"Avec votre dernier don, nous avons $(story.Haven_Global_SamuelDonations) Nuyens épargnés vers notre objectif de 250 nuyen . Quelle que soit la contribution que vous pouvez encore faire, ce serait très appréciable."
 
 #: /data/convos/523bfbe4346238e41d007f96.convo:ConversationNode:text
 msgid ""
@@ -14219,7 +14219,7 @@ msgid ""
 msgstr ""
 "Pas en ce moment, mon ami. Je travaille toujours à faire bon usage de l'argent que vous nous avez déjà donné.\n"
 "\n"
-"Laissez nous un peu de temps, et nous allons fixer un nouvel objectif. Mais pour l'instant, gardez vous nuyens pour vous-même... vous le méritez."
+"Laissez nous un peu de temps, et nous allons fixer un nouvel objectif. Mais pour l'instant, gardez vous nuyen pour vous-même... vous le méritez."
 
 #: /data/convos/523bfbe4346238e41d007f96.convo:ConversationNode:text
 msgid "Yes? What would you like to discuss?"
@@ -14449,7 +14449,7 @@ msgid ""
 msgstr ""
 "Quoi qu'il en soit, le refuge a des besoins essentiels et urgents à couvrir. Les murs de l'abri ne sont pas isolés, et de nouvelles couvertures aideraient beaucoup à garder nos hôtes en bonne santé et au chaud. Dans l'idéal, nous aimerions aussi acheter des appareils de chauffage d'appoint.\n"
 "\n"
-"Avec 250 nuyens, nous pourrions conclure l''achat. Bien sûr, je n'attends pas de vous - qui êtes encore un étranger dans notre kiez - une contribution si généreuse. Mais tout ce que vous pourrez donner sera le bienvenu."
+"Avec 250 nuyen, nous pourrions conclure l''achat. Bien sûr, je n'attends pas de vous - qui êtes encore un étranger dans notre kiez - une contribution si généreuse. Mais tout ce que vous pourrez donner sera le bienvenu."
 
 #: /data/convos/523bfbe4346238e41d007f96.convo:ConversationNode:text
 msgid "Very well. Auf Wiedersehen, and come by any time. Your help is always appreciated."
@@ -14702,7 +14702,7 @@ msgid ""
 msgstr ""
 "{{GM}}Le Turc est pâle. Ses yeux, enfoncés dans leurs orbites, sont cerclés de sombres cernes.{{/GM}}\n"
 "\n"
-"Nous sommes fermés aujourd'hui, efendi. J'aurais fermé la porte à clé, mais… la serrure est cassée. Je dois monter la garde."
+"Nous sommes fermés aujourd'hui, efendi. J'aurais fermé la porte à clé, mais... la serrure est cassée. Je dois monter la garde."
 
 #: /data/convos/523bfc69346238e41d008008.convo:ConversationLink:responsetext
 msgid "You were attacked?"
@@ -16200,7 +16200,7 @@ msgstr "Peut-être devrais-je vous accompagner... pour vous protéger, ou quelqu
 
 #: /data/convos/523c8e7f346238e41d008a2d.convo:ConversationLink:responsetext
 msgid "Is there something I should know? Some last words of… I don’t know… wisdom?"
-msgstr "Y a-t-il quelque chose que je devrais savoir ? Quelques derniers mots de… je ne sais pas… de sagesse ?"
+msgstr "Y a-t-il quelque chose que je devrais savoir ? Quelques derniers mots de... je ne sais pas... de sagesse ?"
 
 #: /data/convos/523c8e7f346238e41d008a2d.convo:ConversationNode:text
 msgid ""
@@ -16948,7 +16948,7 @@ msgid ""
 msgstr ""
 "{{GM}}L'elfe médite un moment, faisant tourner une bague à sa main droite.{{/GM}}\n"
 "\n"
-"Feuerschwinge… l'Aile de Feu. Voilà un nom qu'on n'a plus entendu depuis quelque temps - plus de quarante ans, je crois, bien que je ne puisse l'affirmer avec certitude. Le temps et moi ne faisons pas bon ménage."
+"Feuerschwinge... l'Aile de Feu. Voilà un nom qu'on n'a plus entendu depuis quelque temps - plus de quarante ans, je crois, bien que je ne puisse l'affirmer avec certitude. Le temps et moi ne faisons pas bon ménage."
 
 #: /data/convos/523c8e7f346238e41d008a2d.convo:ConversationNode:text
 msgid "She was among the first of the Great Dragons to Awaken, and the first to be killed by metahumanity. Or so the story goes."
@@ -17142,7 +17142,7 @@ msgid ""
 "\n"
 "One must wonder what effect the radiation from a nuclear meltdown might have had upon her."
 msgstr ""
-"Les dragons sont rusés… fort, fort rusés. Et une zone d'urgence scellée est, par nature même, scellée ; on ne peut savoir avec certitude ce qui s'y passe.\n"
+"Les dragons sont rusés... fort, fort rusés. Et une zone d'urgence scellée est, par nature même, scellée ; on ne peut savoir avec certitude ce qui s'y passe.\n"
 "\n"
 "On peut se demander quel effet le rayonnement d'une fusion nucléaire a pu avoir sur elle."
 
@@ -17805,7 +17805,7 @@ msgstr "Rebonjour. Puis-je vous aider ?"
 # ──────────────────────────────────────────────
 #: /data/convos/523c8e98346238e41d008a36.convo:ConversationLink:responsetext
 msgid "What... what was that? What happened?"
-msgstr "Qu'est-ce que… c'était quoi ça ? Qu'est-ce qui s'est passé ?"
+msgstr "Qu'est-ce que... c'était quoi ça ? Qu'est-ce qui s'est passé ?"
 
 #: /data/convos/523c8e98346238e41d008a36.convo:ConversationLink:responsetext
 msgid "No harm done. If you'll excuse me, I'm going to go stand in the corner for a while."
@@ -20820,7 +20820,7 @@ msgstr "Pendant ce temps, je restais terrée à la maison avec maman, qui marqua
 
 #: /data/convos/523cb418346238d026006192.convo:ConversationLink:responsetext
 msgid "Just elves and dwarves? I'd assume that a mage or an orc would make a more tempting target."
-msgstr "Juste des elfes et des nains ? Je suppose qu'un mage ou un orc auraient fait une cible plus tentante."
+msgstr "Juste des elfes et des nains ? Je suppose qu'un mage ou un ork auraient fait une cible plus tentante."
 
 #: /data/convos/523cb418346238d026006192.convo:ConversationLink:responsetext
 msgid "I'd like to get my hands on your dad and his \"Crusaders.\" See how they like pushing someone who can push back."
@@ -21122,7 +21122,7 @@ msgstr ""
 "\n"
 "Je suppose que ça aurait été bien de voir Stahl mourir. Mais ses jours sont comptés de toute façon.\n"
 "\n"
-"Lorsque le F-State découvrira ce qu'il planifiait, il regrettera d'être né."
+"Lorsque le Flux State découvrira ce qu'il planifiait, il regrettera d'être né."
 
 #: /data/convos/523cb418346238d026006192.convo:ConversationNode:text
 msgid ""
@@ -21742,7 +21742,7 @@ msgstr ""
 "\n"
 "Je suppose que ça aurait été bien de voir Stahl mourir. Mais ses jours sont comptés de toute façon.\n"
 "\n"
-"Lorsque le F-State découvrira ce qu'il planifiait, il regrettera d'être né."
+"Lorsque le Flux State découvrira ce qu'il planifiait, il regrettera d'être né."
 
 #: /data/convos/523cb418346238d026006192.convo:ConversationNode:text
 msgid ""
@@ -27078,7 +27078,7 @@ msgid ""
 "\n"
 "He raises a bottle at your approach, then tosses it away."
 msgstr ""
-"Une silhouette solitaire se tient dans la station de U-Bahn. Dietrich.\n"
+"Une silhouette solitaire se tient dans la station du U-Bahn. Dietrich.\n"
 "\n"
 "Il lève une bouteille à votre approche, puis la jette."
 
@@ -27100,7 +27100,7 @@ msgid ""
 msgstr ""
 "{{GM}}Il prend une profonde inspiration, puis la relâche lentement. Vous regarde dans les yeux.{{/GM}}\n"
 "\n"
-"$(l.name)… il faut qu'on parle de ce boulot Humanis."
+"$(l.name)... il faut qu'on parle de ce boulot Humanis."
 
 #: /data/convos/523cc440346238d0260069af.convo:ConversationLink:responsetext
 msgid "All right, but make it quick."
@@ -27224,7 +27224,7 @@ msgid ""
 msgstr ""
 "C'était l'enfer. Je me souviens de la terreur, de la violence insensée. Les enfants assassinés.\n"
 "\n"
-"Je me souviens de ce petit garçon nain… ils ont jeté son corps dans le caniveau, $(l.name).\n"
+"Je me souviens de ce petit garçon nain... ils ont jeté son corps dans le caniveau, $(l.name).\n"
 "\n"
 "Je peux encore voir son visage, tout meurtri et brisé. Aujourd'hui encore, j'en ai le sang qui bout."
 
@@ -27560,7 +27560,7 @@ msgid ""
 msgstr ""
 "{{GM}}Dietrich arbore un large sourire.{{/GM}}\n"
 "\n"
-"Je ne peux pas te blâmer, chummer… Il faudrait que je rende mon accréditation de punk si je le faisais.\n"
+"Je ne peux pas te blâmer, chummer... Il faudrait que je rende mon accréditation de punk si je le faisais.\n"
 "\n"
 "Berlin *est* spécial. Ce que nous avons ici dans l'Etat de Flux, c'est l'anarchie mais faite *correctement.*"
 
@@ -27734,7 +27734,7 @@ msgstr "Nous étions amis."
 
 #: /data/convos/523cc440346238d0260069af.convo:ConversationLink:responsetext
 msgid "We were... very close."
-msgstr "Nous étions… très proches."
+msgstr "Nous étions... très proches."
 
 #: /data/convos/523cc440346238d0260069af.convo:ConversationNode:text
 msgid ""
@@ -31497,7 +31497,7 @@ msgstr "Ce run était un piège. Tout se passait parfaitement bien jusqu'à ce q
 
 #: /data/convos/52449597346238a0240049c3.convo:ConversationNode:text
 msgid "I've seen Monika hit Black IC before. This... this was something worse."
-msgstr "J'ai déjà vu Monika se frotter à une CI noire par le passé. Ce truc… c'était quelque chose de bien pire."
+msgstr "J'ai déjà vu Monika se frotter à une CI noire par le passé. Ce truc... c'était quelque chose de bien pire."
 
 #: /data/convos/52449597346238a0240049c3.convo:ConversationNode:text
 msgid ""
@@ -31701,7 +31701,7 @@ msgstr "Après que tout est parti en vrille, nous avons été confrontés à un 
 
 #: /data/convos/52449597346238a0240049c3.convo:ConversationLink:responsetext
 msgid "Monika lived long enough to say a name: \"Feuerschwinge.\" She fought hard to tell us... it must be important."
-msgstr "Monika a survécu assez longtemps pour prononcer un nom : \"Feuerschwinge\". Elle a lutté pour nous le dire… ça doit être important."
+msgstr "Monika a survécu assez longtemps pour prononcer un nom : \"Feuerschwinge\". Elle a lutté pour nous le dire... ça doit être important."
 
 #: /data/convos/52449597346238a0240049c3.convo:ConversationLink:responsetext
 msgid "That's all we’ve got."
@@ -31719,7 +31719,7 @@ msgstr ""
 
 #: /data/convos/52449597346238a0240049c3.convo:ConversationNode:text
 msgid "It wasn’t a minor enterprise, either. That facility took serious funds to build."
-msgstr "Ce n'était pas une entreprise mineure. Ces installations ont dû couter très cher à construire."
+msgstr "Ce n'était pas une entreprise mineure. Ces installations ont dû coûter très cher à construire."
 
 #: /data/convos/52449597346238a0240049c3.convo:ConversationNode:text
 msgid "And time. There was more to it than we saw. Places like that don’t spring up overnight."
@@ -31783,9 +31783,9 @@ msgid ""
 msgstr ""
 "{{GM}}Amsel semble interloqué. Il prend un moment avant de répondre.{{/GM}}\n"
 "\n"
-"L'Aile de Feu. C'est… inattendu.\n"
+"L'Aile de Feu. C'est... inattendu.\n"
 "\n"
-"Pardonnez-moi… Ce nom ramène beaucoup de souvenirs désagréables à la surface."
+"Pardonnez-moi... Ce nom ramène beaucoup de souvenirs désagréables à la surface."
 
 #: /data/convos/52449597346238a0240049c3.convo:ConversationNode:text
 msgid ""
@@ -31851,7 +31851,7 @@ msgstr ""
 
 #: /data/convos/52449597346238a0240049c3.convo:ConversationNode:text
 msgid "This event was called the Dragonfall."
-msgstr "Cet événement fut appelé le DragonFall (La Chute du Dragon)."
+msgstr "Cet événement fut appelé le Dragonfall (La Chute du Dragon)."
 
 #: /data/convos/52449597346238a0240049c3.convo:ConversationNode:text
 msgid "Safe at last from the dragon's wrath, Germany celebrated Vauclair as a hero... our own Siegfried, a modern-day dragonslayer. My own family practically worshiped the man."
@@ -31859,7 +31859,7 @@ msgstr "Délivrée de la colère du dragon, l'Allemagne a célébré Vauclair co
 
 #: /data/convos/52449597346238a0240049c3.convo:ConversationNode:text
 msgid "If the Dragonfall was as important an event as you make it out to be, I'm surprised that I've never heard of it."
-msgstr "Si le DragonFall était un évènement aussi important que vous le dites, je suis surpris de n'en avoir jamais entendu parler."
+msgstr "Si le Dragonfall était un évènement aussi important que vous le dites, je suis surpris de n'en avoir jamais entendu parler."
 
 #: /data/convos/52449597346238a0240049c3.convo:ConversationNode:text
 msgid ""
@@ -31869,7 +31869,7 @@ msgid ""
 msgstr ""
 "Les premières années de l'Éveil ont été traumatisantes, Eiger. Pas seulement au niveau national, mais à l'échelle mondiale aussi.\n"
 "\n"
-"De nouvelles espèces d'animaux éveillés ont été découvertes tous les jours. Moins de deux ans après le DragonFall, le monde redécouvrait l'utilisation active de la magie... une nouvelle source de terreur pour un public perplexe. Et en 2021, la soudaine émergence des orks et des trolls a généré une nouvelle vague de panique mondiale."
+"De nouvelles espèces d'animaux éveillés ont été découvertes tous les jours. Moins de deux ans après le Dragonfall, le monde redécouvrait l'utilisation active de la magie... une nouvelle source de terreur pour un public perplexe. Et en 2021, la soudaine émergence des orks et des trolls a généré une nouvelle vague de panique mondiale."
 
 #: /data/convos/52449597346238a0240049c3.convo:ConversationNode:text
 msgid ""
@@ -31915,9 +31915,9 @@ msgid ""
 msgstr ""
 "{{GM}}La voix d'Amsel tremble de frustration.{{/GM}}\n"
 "\n"
-"Non. Ça n'a pas plus de sens pour moi que pour vous... La Chute du Dragon est une histoire ancienne. Feuerschwinge est morte et enterrée depuis 42 ans.\n"
+"Non. Ça n'a pas plus de sens pour moi que pour vous... Le Dragonfall est une histoire ancienne. Feuerschwinge est morte et enterrée depuis 42 ans.\n"
 "\n"
-"Mais il y a une chose que je sais. Quel que soit ce que Monika a vu... Ou ce qu'elle essayait de nous dire… C'était *important.*"
+"Mais il y a une chose que je sais. Quel que soit ce que Monika a vu... Ou ce qu'elle essayait de nous dire... C'était *important.*"
 
 #: /data/convos/52449597346238a0240049c3.convo:ConversationNode:text
 msgid ""
@@ -31977,7 +31977,7 @@ msgid ""
 msgstr ""
 "{{GM}}Son visage rougit.{{/GM}}\n"
 "\n"
-"Je… Je l'ai prévenue. Je lui ai dit de ne pas prendre ce travail. Mais elle m'a assuré que ce serait du gâteau."
+"Je... Je l'ai prévenue. Je lui ai dit de ne pas prendre ce travail. Mais elle m'a assuré que ce serait du gâteau."
 
 #: /data/convos/52449597346238a0240049c3.convo:ConversationNode:text
 msgid ""
@@ -32011,7 +32011,7 @@ msgid ""
 msgstr ""
 "{{GM}}Son visage rougit.{{/GM}}\n"
 "\n"
-"Je… Je l'avais prévenue. Je lui ai dit de ne pas prendre ce travail. Mais elle m'a assuré que ce serait du gâteau."
+"Je... Je l'avais prévenue. Je lui ai dit de ne pas prendre ce travail. Mais elle m'a assuré que ce serait du gâteau."
 
 #: /data/convos/52449597346238a0240049c3.convo:ConversationNode:text
 msgid "That’s obvious. But why?"
@@ -32041,7 +32041,7 @@ msgid ""
 "\n"
 "I never much liked the man, and I certainly never trusted him."
 msgstr ""
-"Monika a été approchée récemment par un homme qui se faisait appeler \"Green Winters\". Il était connu pour être un militant de premier plan sur la scène politique F-State.\n"
+"Monika a été approchée récemment par un homme qui se faisait appeler \"Green Winters\". Il était connu pour être un militant de premier plan sur la scène politique Flux State.\n"
 "\n"
 "Je n'ai jamais vraiment aimé cet homme, et je ne lui ai certainement jamais fait confiance."
 
@@ -32057,7 +32057,7 @@ msgstr ""
 "\n"
 "{{GM}}Il soupire.{{/GM}}\n"
 "\n"
-"Winters a juré que les données qu'il recherchait étaient cruciales pour assurer la stabilité du F-State."
+"Winters a juré que les données qu'il recherchait étaient cruciales pour assurer la stabilité du Flux State."
 
 #: /data/convos/52449597346238a0240049c3.convo:ConversationNode:text
 msgid "And that was all it took."
@@ -33645,7 +33645,7 @@ msgid ""
 "\n"
 "Good, simple, stick-to-your-ribs food. Perfect for a cold day like this."
 msgstr ""
-"{{/GM}}Eh bien, aujourd'hui nous avons un currywurst au soja pour 5 nuyens, ou une formule soupe-sandwich pour 10.\n"
+"{{/GM}}Eh bien, aujourd'hui nous avons un currywurst au soja pour 5 nuyen, ou une formule soupe-sandwich pour 10.\n"
 "\n"
 "De la bonne cuisine simple et nourrissante. Parfait pour une journée froide comme celle-ci."
 
@@ -34351,7 +34351,7 @@ msgstr "Son nom est Green Winters. Ça te parle ?"
 
 #: /data/convos/525c39db6636611c07003b3b.convo:ConversationLink:responsetext
 msgid "He's supposed to be some sort of F-State activist. Calls himself Green Winters."
-msgstr "Il est sensé être une sorte d'activiste du F-State. Il se surnomme Green Winters."
+msgstr "Il est sensé être une sorte d'activiste du Flux State. Il se surnomme Green Winters."
 
 #: /data/convos/525c39db6636611c07003b3b.convo:ConversationLink:responsetext
 msgid "Think any of these \"interesting people\" might know him?"
@@ -34383,7 +34383,7 @@ msgid ""
 msgstr ""
 "{{GM}}Vous captez son attention.{{/GM}}\n"
 "\n"
-"Un activiste du F-State ? Pourquoi ne pas l'avoir dit plus tôt ?"
+"Un activiste du Flux State ? Pourquoi ne pas l'avoir dit plus tôt ?"
 
 #: /data/convos/525c39db6636611c07003b3b.convo:ConversationLink:responsetext
 msgid "You know him?"
@@ -34796,7 +34796,7 @@ msgid ""
 msgstr ""
 "Tu sais quoi ? Tu as absolument raison. Nous n'avons pas besoin de nous battre.\n"
 "\n"
-"Paye-nous juste une petite contribution, et nous serons plus qu'heureux de te laisser traverser notre pont. Je pense... disons... cinq cents nuyens par van."
+"Paye-nous juste une petite contribution, et nous serons plus qu'heureux de te laisser traverser notre pont. Je pense... disons... cinq cents nuyen par van."
 
 #: /data/convos/525c3d08303031d410005d43.convo:ConversationNode:text
 msgid ""
@@ -34998,7 +34998,7 @@ msgid ""
 msgstr ""
 "{{GM}}Ses yeux s'écarquillent.{{/GM}}\n"
 "\n"
-"*As*-tu même 750 nuyens ? Parce que ça ne viendra pas de notre part."
+"*As*-tu même 750 nuyen ? Parce que ça ne viendra pas de notre part."
 
 #: /data/convos/525c3d08303031d410005d43.convo:ConversationLink:responsetext
 msgid "{{CC}}¥750{{/CC}} {{GM}}Pay the gangers.{{/GM}} Yeah, I've got it. We can't risk getting shot up before the meet."
@@ -36598,7 +36598,7 @@ msgid ""
 "\n"
 "We can't finish the trade without Maxim. Those Humanis bastards, they won't even *talk* to anyone else."
 msgstr ""
-"Je… Je ne sais pas ce que nous allons faire.\n"
+"Je... Je ne sais pas ce que nous allons faire.\n"
 "\n"
 "Nous ne pouvons pas finir cette transaction sans Maxim. Ces enfoirés d'Humanis... Ils ne *parleront* à personne d'autre."
 
@@ -36897,7 +36897,7 @@ msgid ""
 msgstr ""
 "{{GM}}Maxim vous regarde, un sourcil levé.{{/GM}}\n"
 "\n"
-"Je commence à avoir l'impression que Tuck a été un peu… trop discret à votre sujet.\n"
+"Je commence à avoir l'impression que Tuck a été un peu... trop discret à votre sujet.\n"
 "\n"
 "Tu n'es pas un homme de main ordinaire. Quel est ton point de vue dans tout ça ?"
 
@@ -36945,7 +36945,7 @@ msgstr ""
 
 #: /data/convos/525f202330303154160067d0.convo:ConversationNode:text
 msgid "Yeah, I suppose... might not be a bad idea for you to look into that, $(l.name)."
-msgstr "Oui, j'imagine… que ce n'est peut-être pas une mauvaise idée de vous pencher sur cette question, $(l.name)."
+msgstr "Oui, j'imagine... que ce n'est peut-être pas une mauvaise idée de vous pencher sur cette question, $(l.name)."
 
 # ──────────────────────────────────────────────
 # CONVO #? : 120000
@@ -36956,7 +36956,7 @@ msgstr "Je suis ici pour briser des crânes d'Humanis. Rouler avec toi m'a permi
 
 #: /data/convos/525f22003030315416006864.convo:ConversationLink:responsetext
 msgid "Out of curiosity... why were you helping Humanis in the first place? You must've known that they'd double-cross you."
-msgstr "Juste Par cupiosité… pourquoi avez-vous aidé. Humanis ? Vous deviez savoir qu'ils vous trahiraient."
+msgstr "Juste Par cupiosité... pourquoi avez-vous aidé. Humanis ? Vous deviez savoir qu'ils vous trahiraient."
 
 #: /data/convos/525f22003030315416006864.convo:ConversationLink:responsetext
 msgid "Do you recognize any of these other crates out here?"
@@ -37641,7 +37641,7 @@ msgid ""
 msgstr ""
 "Je te le le dis, Alex, il se sert de toi ! C'est ce que les groupes comme Humanis *font !*\n"
 "\n"
-"{{GM}}La voix de Dietrich vascille. Ses yeux sont aussi larges que des soucoupes.{{/GM}}\n"
+"{{GM}}La voix de Dietrich vacille. Ses yeux sont aussi larges que des soucoupes.{{/GM}}\n"
 "\n"
 "Lorsque il en aura fini avec toi, il va te jeter dehors, tout comme ton père l'a fait !"
 
@@ -38457,7 +38457,7 @@ msgstr ""
 
 #: /data/convos/5266eef4663661b825002e69.convo:ConversationLink:responsetext
 msgid "You're right on that count. 50,000 nuyen."
-msgstr "Tu as raison là-dessus. 50 000 nuyens."
+msgstr "Tu as raison là-dessus. 50 000 nuyen."
 
 #: /data/convos/5266eef4663661b825002e69.convo:ConversationNode:text
 msgid ""
@@ -38747,7 +38747,7 @@ msgid ""
 "\n"
 "If Winters was right... if Vauclair is still alive... she can help us find him."
 msgstr ""
-"Une des personnes les plus importantes dans la communauté des ombres de Berlin. Ex-Schockwellenreiter. Elle fournit un service de récupération d'informations pour le F-State.\n"
+"Une des personnes les plus importantes dans la communauté des ombres de Berlin. Ex-Schockwellenreiter. Elle fournit un service de récupération d'informations pour le Flux State.\n"
 "\n"
 "{{GM}}Amsel tourne l'écran de l'ordinateur face à lui et fait courir ses doigts sur le clavier virtuel. La machine commence à bourdonner.{{/GM}}\n"
 "\n"
@@ -38871,7 +38871,7 @@ msgstr ""
 "\n"
 "{{GM}}La voix d'Amsel sonne incroyablement lasse.{{/GM}}\n"
 "\n"
-"$(l.name)... dragon ou pas, foncer tête baissée au manoir Harfeld serait une mauvaise idée. Vous avez survécu de justesse la dernière fois."
+"$(l.name)... dragon ou pas, foncer tête baissée au manoir Harfeld serait une mauvaise idée. Tu as survécu de justesse la dernière fois."
 
 #: /data/convos/5266eef4663661b825002e69.convo:ConversationNode:text
 msgid ""
@@ -39165,7 +39165,7 @@ msgid ""
 msgstr ""
 "{{GM}}Amsel hoche la tête gravement.{{/GM}}\n"
 "\n"
-"Je sais que Eiger et vous avez vos différents. Je voudrais vous dire qu'elle a été fortement ébranlée par la vue du corps de Winters."
+"Je sais que Eiger et vous avez vos différents. Je voudrais te dire qu'elle a été fortement ébranlée par la vue du corps de Winters."
 
 # ──────────────────────────────────────────────
 # CONVO #? : 142000
@@ -40855,7 +40855,7 @@ msgid ""
 msgstr ""
 "D'accord. Continuons à penser en dehors des sentiers battus.\n"
 "\n"
-"Après la chute du Dragon, le Grand Dragon Kaltenstein est venu à la SOX pour sauver l'Aile de Feu. Mais il a été chassé - certains disent tué - par Lofwyr et Nebelherr.\n"
+"Après le Dragonfall, le Grand Dragon Kaltenstein est venu à la SOX pour sauver l'Aile de Feu. Mais il a été chassé - certains disent tué - par Lofwyr et Nebelherr.\n"
 "\n"
 "Et... s'il y avait un autre dragon impliqué dans tout ça ?"
 
@@ -41457,7 +41457,7 @@ msgid ""
 msgstr ""
 "Je veux dire, ils ont essayé. Ils ont tiré des milliers de cartouches dans l'air autour d'elle, et ils ont envoyé des roquettes sur elle pendant des mois. Ils ont perdu beaucoup d'hélicoptères d'attaque et d'avions de combat dans le processus.\n"
 "\n"
-"Mais aucune de ces actions n'a servi à l'abattre. La chute du dragon a été causée par une ogive expérimentale... qu'Adrian et son équipe de chercheurs à Diehl Défense ont conçue."
+"Mais aucune de ces actions n'a servi à l'abattre. Le Dragonfall a été causé par une ogive expérimentale... qu'Adrian et son équipe de chercheurs à Diehl Défense ont conçue."
 
 #: /data/convos/5266f911663661b825003110.convo:ConversationNode:text
 msgid ""
@@ -41783,7 +41783,7 @@ msgstr ""
 "J'aime la randonnée, les discothèques, et toutes sortes d'animaux de compagnie !\n"
 "Je recherche une fille mignonne, drôle et aventureuse\n"
 "qui aime faire la fête. Je ne réponds pas aux profils\n"
-"sans photos ! Pas d'orcs, pas de trolls (désolé, les filles) !\n"
+"sans photos ! Pas d'orks, pas de trolls (désolé, les filles) !\n"
 
 #: /data/convos/5266f911663661b825003110.convo:ConversationNode:text
 msgid "The disc rattles again, and you find yourself sitting at the main menu."
@@ -42301,7 +42301,7 @@ msgid ""
 msgstr ""
 "Je dois avoir mal entendu.\n"
 "\n"
-"Pendant une seconde, on aurait dit que vous envisagiez de poignarder notre client dans le dos pour quelques nuyens de plus."
+"Pendant une seconde, on aurait dit que vous envisagiez de poignarder notre client dans le dos pour quelques nuyen de plus."
 
 #: /data/convos/52675434626164703000513a.convo:ConversationNode:text
 msgid ""
@@ -42443,7 +42443,7 @@ msgid ""
 "\n"
 "Really bad call."
 msgstr ""
-"Ce que tu es en train de dire, c'est que tu vas démolir notre réputation pour quelques nuyens de plus. Mauvais calcul, chef intrépide.\n"
+"Ce que tu es en train de dire, c'est que tu vas démolir notre réputation pour quelques nuyen de plus. Mauvais calcul, chef intrépide.\n"
 "\n"
 "{{GM}}Elle secoue la tête.{{/GM}}\n"
 "\n"
@@ -43454,7 +43454,7 @@ msgstr ""
 "\n"
 "D'accord, voici comment cela va fonctionner. Lorsque vous me donnez le feu vert, je vais commencer à recueillir de l'information pour vous.\n"
 "\n"
-"Une fois terminé, vous m'apporterez un créditube codé avec une clé de cryptage que je vais vous fournir. Ce créditube aura 50 000 nuyens sur lui."
+"Une fois terminé, vous m'apporterez un créditube codé avec une clé de cryptage que je vais vous fournir. Ce créditube aura 50 000 nuyen sur lui."
 
 #: /data/convos/526839f36636619c0a001769.convo:ConversationNode:text
 msgid ""
@@ -43468,7 +43468,7 @@ msgstr ""
 
 #: /data/convos/526839f36636619c0a001769.convo:ConversationLink:responsetext
 msgid "50,000 nuyen? Do you *know* what that kind of money can buy?"
-msgstr "50 000 nuyens ? Avez-vous une *idée* de ce que ce genre d'argent peut acheter ?"
+msgstr "50 000 nuyen ? Avez-vous une *idée* de ce que ce genre d'argent peut acheter ?"
 
 #: /data/convos/526839f36636619c0a001769.convo:ConversationLink:responsetext
 msgid "Price gouging, huh? For a neo-anarchist, you behave an awful lot like an old-world profiteer."
@@ -46486,7 +46486,7 @@ msgstr "{{GM}}Appuyer sur le bouton.{{/GM}}"
 
 #: /data/convos/527a93bd636134b83400260e.convo:ConversationNode:text
 msgid "Alice's console stands alone against the filthy wall of the U-Bahn platform. The colorful sprites that flicker across the screen stand in sharp contrast to the surrounding grime."
-msgstr "La console d'Alice est la seule sur le mur sale de la plate-forme de U-Bahn. Les sprites colorés qui clignotent à l'écran sont en contraste frappant avec la crasse environnante."
+msgstr "La console d'Alice est la seule sur le mur sale de la plate-forme du U-Bahn. Les sprites colorés qui clignotent à l'écran sont en contraste frappant avec la crasse environnante."
 
 #: /data/convos/527a93bd636134b83400260e.convo:ConversationLink:responsetext
 msgid "{{GM}}Insert Alice's payment into the machine.{{/GM}}"
@@ -46986,7 +46986,7 @@ msgid ""
 msgstr ""
 "Très bien. Début de la présentation.\n"
 "\n"
-"{{GM}}Le simulacre se raidit un instant, puis semble se détendre. Quand il parle, sa voix sonne plus naturellement… comme si la véritable Alice parlait à travers lui.{{/GM}}"
+"{{GM}}Le simulacre se raidit un instant, puis semble se détendre. Quand il parle, sa voix sonne plus naturellement... comme si la véritable Alice parlait à travers lui.{{/GM}}"
 
 #: /data/convos/527abf9e636134b83400302e.convo:ConversationNode:text
 msgid ""
@@ -47360,7 +47360,7 @@ msgid ""
 msgstr ""
 "{{GM}}Blitz regarde le texte à l'écran.{{/GM}}\n"
 "\n"
-"Elle… euh, *ça *… ne plaisante pas, chef. Cette discussion remonte à 2036. C'est une histoire ancienne dans la communauté des deckers.\n"
+"Elle... euh, *ça *... ne plaisante pas, chef. Cette discussion remonte à 2036. C'est une histoire ancienne dans la communauté des deckers.\n"
 "\n"
 "Il n'est probablement même pas correct d'appeler ces gars-là des \"deckers\". \"Hackers\" serait le terme le plus approprié."
 
@@ -47778,7 +47778,7 @@ msgid ""
 "\n"
 "Don’t try to contact me again."
 msgstr ""
-"C'est tout ce que j'avais à dire… Je suis mon propre conseil. Je suis *partie.*\n"
+"C'est tout ce que j'avais à dire... Je suis mon propre conseil. Je suis *partie.*\n"
 "\n"
 "N'essayez plus de me contacter."
 
@@ -48107,7 +48107,7 @@ msgstr ""
 ">>*Mettbach, Gunari*\n"
 ">>à : $(l.name)\n"
 "\n"
-"Si vous appréciez le nouveau matériel qui arrive au Kreuzbasar, nous devons en parler. Une de mes expéditions d'armes a été détournée par un gang local. Je peux vous promettre 500 nuyens - et si vous pouvez récupérer cette expédition, j'aurai du nouvel équipement sur l'étagère.\n"
+"Si vous appréciez le nouveau matériel qui arrive au Kreuzbasar, nous devons en parler. Une de mes expéditions d'armes a été détournée par un gang local. Je peux vous promettre 500 nuyen - et si vous pouvez récupérer cette expédition, j'aurai du nouvel équipement sur l'étagère.\n"
 "\n"
 "Venez me voir pour les détails."
 
@@ -48581,7 +48581,7 @@ msgstr ""
 ">>*Mettbach, Gunari*\n"
 ">>à : $(l.name)\n"
 "\n"
-"Si vous tenez à voir du nouveau matériel arriver au Kreuzbasar, nous devons parler. L'une de mes livraisons d'armes a été détournée par un gang local. Je peux promettre 500 nuyens, mais si vous récupérez la marchandise, j'aurai du nouvel équipement en rayon.\n"
+"Si vous tenez à voir du nouveau matériel arriver au Kreuzbasar, nous devons parler. L'une de mes livraisons d'armes a été détournée par un gang local. Je peux promettre 500 nuyen, mais si vous récupérez la marchandise, j'aurai du nouvel équipement en rayon.\n"
 "\n"
 "Venez me voir pour les détails."
 
@@ -49207,11 +49207,11 @@ msgid ""
 "\n"
 "GUEST: 22,500 nuyen. Final offer."
 msgstr ""
-"ANONYME : Affronter de tels dangers est la raison d'être d'un shadowrunner, Herr Amsel. Votre équipe sera grassement récompensée pour ses services... mes employeurs ont mis de côté 20 000 nuyens pour ce boulot. Considérez cela comme une prime de risque si vous voulez.\n"
+"ANONYME : Affronter de tels dangers est la raison d'être d'un shadowrunner, Herr Amsel. Votre équipe sera grassement récompensée pour ses services... mes employeurs ont mis de côté 20 000 nuyen pour ce boulot. Considérez cela comme une prime de risque si vous voulez.\n"
 "\n"
-"P_AMSEL : Faites 25 000 nuyens, ou adressez-vous ailleurs.\n"
+"P_AMSEL : Faites 25 000 nuyen, ou adressez-vous ailleurs.\n"
 "\n"
-"ANONYME : 22 500 nuyens. Offre finale."
+"ANONYME : 22 500 nuyen. Offre finale."
 
 #: /data/convos/527abf9e636134b83400302e.convo:ConversationNode:text
 msgid ""
@@ -49903,7 +49903,7 @@ msgid ""
 "\n"
 "- WraithLike44 <15:55:01/11-$(story.date_Humanis)-54>"
 msgstr ""
-">>>>>[Donc le muscle a décidé que raser tout l'endroit lui rendrait ses nuyens ? Eh ben, c'est une façon de gagner sa vie, j'imagine.]<<<<<\n"
+">>>>>[Donc le muscle a décidé que raser tout l'endroit lui rendrait ses nuyen ? Eh ben, c'est une façon de gagner sa vie, j'imagine.]<<<<<\n"
 "\n"
 "- WraithLike44 <15:55:01/11-$(story.date_Humanis)-54>"
 
@@ -49913,7 +49913,7 @@ msgid ""
 "\n"
 "- Jast <16:12:01/11-$(story.date_Humanis)-54>"
 msgstr ""
-">>>>>[Même si ton « ami » s'est fait pigeonner de quelques nuyens, je ne pense pas qu'Humanis vaille les balles. Surtout à cette échelle.]<<<<<\n"
+">>>>>[Même si ton « ami » s'est fait pigeonner de quelques nuyen, je ne pense pas qu'Humanis vaille les balles. Surtout à cette échelle.]<<<<<\n"
 "\n"
 "- Jast <16:12:01/11-$(story.date_Humanis)-54>"
 
@@ -49943,7 +49943,7 @@ msgid ""
 "\n"
 "- WraithLike44 <09:55:01/11-$(story.date_Humanis)-54>"
 msgstr ""
-">>>>>[Donc le muscle a décidé que raser tout l'endroit lui rendrait ses nuyens ? Eh ben, c'est une façon de gagner sa vie, j'imagine.]<<<<<\n"
+">>>>>[Donc le muscle a décidé que raser tout l'endroit lui rendrait ses nuyen ? Eh ben, c'est une façon de gagner sa vie, j'imagine.]<<<<<\n"
 "\n"
 "- WraithLike44 <09:55:01/11-$(story.date_Humanis)-54>"
 
@@ -49953,7 +49953,7 @@ msgid ""
 "\n"
 "- Jast <10:12:01/11-$(story.date_Humanis)-54>"
 msgstr ""
-">>>>>[Même si ton « ami » s'est fait pigeonner de quelques nuyens, je ne pense pas qu'Humanis vaille les balles. Surtout à cette échelle. ]<<<<<\n"
+">>>>>[Même si ton « ami » s'est fait pigeonner de quelques nuyen, je ne pense pas qu'Humanis vaille les balles. Surtout à cette échelle. ]<<<<<\n"
 "\n"
 "- Jast <10:12:01/11-$(story.date_Humanis)-54>"
 
@@ -50331,7 +50331,7 @@ msgid ""
 "\n"
 "- The Smiling Bandit <Strikes Again!/Ha-Ha-Ha>"
 msgstr ""
-">>>>>[Tolstoi, mon estimé collègue, c'est en effet une recette pour un drek haut de gamme. Les chuchotements des ombres disent que cela provient directement du F-State.]<<<<<\n"
+">>>>>[Tolstoi, mon estimé collègue, c'est en effet une recette pour un drek haut de gamme. Les chuchotements des ombres disent que cela provient directement du Flux State.]<<<<<\n"
 "\n"
 "- Le bandit souriant <Frappe à nouveau !/Ha-Ha-Ha>"
 
@@ -50635,7 +50635,7 @@ msgid ""
 "\n"
 "- Ruby <14:21:29/11-13-54>"
 msgstr ""
-">>>>>[Si t'as les nuyens, t'es venue au bon endroit. Je t'ai envoyé un numéro où me joindre.]<<<<<\n"
+">>>>>[Si t'as les nuyen, t'es venue au bon endroit. Je t'ai envoyé un numéro où me joindre.]<<<<<\n"
 "\n"
 "- Ruby <14:21:29/11-13-54>"
 
@@ -50955,7 +50955,7 @@ msgid ""
 "\n"
 "- Tolstoi <19:01:29/11-$(story.date_Trust_Eiger)-54>"
 msgstr ""
-">>>>>[Okay… mauvaise nouvelle pour le Schattennest. Mais si le Rammbock ne va pas les arrêter, et j'entends dire que Surfturf est hors jeu... \n"
+">>>>>[Okay... mauvaise nouvelle pour le Schattennest. Mais si le Rammbock ne va pas les arrêter, et j'entends dire que Surfturf est hors jeu... \n"
 "\n"
 "Eh bien, je suis sûr qu'il y a *bien un* policlub quelque part qui voudra cette part du gâteau. Je sais qu'on en a assez.]<<<<<\n"
 "\n"
@@ -51021,7 +51021,7 @@ msgid ""
 "\n"
 "- ProShot <19:18:32/11-$(story.date_Trust_Eiger)-54>"
 msgstr ""
-">>>>>[...Cela dit, mon pote *roule* sur les nuyens, et je suis foutu de savoir d'où ils viennent. Ou peut-être je devrais dire « venaient ».]<<<<<\n"
+">>>>>[...Cela dit, mon pote *roule* sur les nuyen, et je suis foutu de savoir d'où ils viennent. Ou peut-être je devrais dire « venaient ».]<<<<<\n"
 "\n"
 "- ProShot <19:18:32/11-$(story.date_Trust_Eiger)-54>"
 
@@ -51155,7 +51155,7 @@ msgid ""
 "\n"
 "- Tolstoi <17:12:54/11-$(story.date_Trust_Blitz)-54>"
 msgstr ""
-">>>>>[On dirait qu'il y a eu une bonne vieille attaque à main armée au Drogenkippe l'autre jour... une de ces vieilles banques démentelées avait apparemment encore des fonds. Qui que ce soit, ils ont joué ça propre... ils sont entrés en dansant, ont transféré une belle somme de nuyens, et sont partis avant que ça tourne au vinaigre.]<<<<<\n"
+">>>>>[On dirait qu'il y a eu une bonne vieille attaque à main armée au Drogenkippe l'autre jour... une de ces vieilles banques démentelées avait apparemment encore des fonds. Qui que ce soit, ils ont joué ça propre... ils sont entrés en dansant, ont transféré une belle somme de nuyen, et sont partis avant que ça tourne au vinaigre.]<<<<<\n"
 "\n"
 "- Tolstoi <17:12:54/11-$(story.date_Trust_Blitz)-54>"
 
@@ -51205,7 +51205,7 @@ msgid ""
 "\n"
 "- Tolstoi <17:12:54/11-$(story.date_Trust_Blitz)-54>"
 msgstr ""
-">>>>>[On dirait qu'il y a eu un bon vieux braquage de banque au Drogenkippe ! Une de ces vieilles banques démentelées avait apparemment encore des fonds. Les responsables sont entrés en dansant et ont transféré une belle somme de nuyens.]<<<<<\n"
+">>>>>[On dirait qu'il y a eu un bon vieux braquage de banque au Drogenkippe ! Une de ces vieilles banques démentelées avait apparemment encore des fonds. Les responsables sont entrés en dansant et ont transféré une belle somme de nuyen.]<<<<<\n"
 "\n"
 "- Tolstoi <17:12:54/11-$(story.date_Trust_Blitz)-54>"
 
@@ -54863,7 +54863,7 @@ msgid ""
 "\n"
 "How's that sound?"
 msgstr ""
-"Si vous pouviez entrer dans le bâtiment et faire quelques dégâts à ces Magnifikers mangeurs de drek, les Arbeiters seraient prêts à vous payer. Deux cents nuyens par tête - vous me rapportez leurs amulettes et vous êtes payé.\n"
+"Si vous pouviez entrer dans le bâtiment et faire quelques dégâts à ces Magnifikers mangeurs de drek, les Arbeiters seraient prêts à vous payer. Deux cents nuyen par tête - vous me rapportez leurs amulettes et vous êtes payé.\n"
 "\n"
 "Ça vous tente ?"
 
@@ -54883,7 +54883,7 @@ msgstr "C'est d'accord, Ullrich."
 
 #: /data/convos/528519976261640406004f03.convo:ConversationLink:responsetext
 msgid "{{CC}}Charisma: 5{{/CC}} 200 nuyen per head ain't bad. But from where I'm standing, it looks like you need my help... and that tells me that you can do better."
-msgstr "{{CC}}Charisme : 5{{/CC}} 200 nuyens par tête n'est pas mal. Mais de ma position, il semble que vous avez besoin de mon aide... et ça me dit que vous pouvez faire mieux."
+msgstr "{{CC}}Charisme : 5{{/CC}} 200 nuyen par tête n'est pas mal. Mais de ma position, il semble que vous avez besoin de mon aide... et ça me dit que vous pouvez faire mieux."
 
 #: /data/convos/528519976261640406004f03.convo:ConversationLink:responsetext
 msgid "Thanks, but no thanks. I don't have time to go mage-hunting."
@@ -54957,7 +54957,7 @@ msgstr ""
 
 #: /data/convos/528519976261640406004f03.convo:ConversationLink:responsetext
 msgid "You're not a fan of the F-State, then?"
-msgstr "Vous n'êtes pas un fan de la F-State, alors ?"
+msgstr "Vous n'êtes pas un fan du Flux State, alors ?"
 
 #: /data/convos/528519976261640406004f03.convo:ConversationLink:responsetext
 msgid "I support your ideals."
@@ -54987,7 +54987,7 @@ msgstr "{{GM}}Il hoche la tête, un regard de satisfaction sur son visage.{{/GM}
 
 #: /data/convos/528519976261640406004f03.convo:ConversationNode:text
 msgid "{{GM}}The ork's brow furrows, but he says nothing.{{/GM}}"
-msgstr "{{GM}}Les sourcils de l'orc se froncent, mais il ne dit rien.{{/GM}}"
+msgstr "{{GM}}Les sourcils de l'ork se froncent, mais il ne dit rien.{{/GM}}"
 
 #: /data/convos/528519976261640406004f03.convo:ConversationNode:text
 msgid ""
@@ -55063,7 +55063,7 @@ msgid ""
 "\n"
 "And when we do, those scrawny bastards are gonna pay."
 msgstr ""
-"La plupart d'entre nous sont sortis vivants, mais nous sommes restés ici depuis. Mais donnez-nous juste un peu de temps. Nous reprendrons le bâtiment… nous les affamerons s'il le faut.\n"
+"La plupart d'entre nous sont sortis vivants, mais nous sommes restés ici depuis. Mais donnez-nous juste un peu de temps. Nous reprendrons le bâtiment... nous les affamerons s'il le faut.\n"
 "\n"
 "Et quand nous le ferons, ces enfoirés d'allumettes vont payer."
 
@@ -55189,7 +55189,7 @@ msgid ""
 "\n"
 "What I need is Trithemius' head on a fucking platter."
 msgstr ""
-"Tu te fais de fausses idées. Je n'ai pas besoin de nuyens, mon ami.\n"
+"Tu te fais de fausses idées. Je n'ai pas besoin de nuyen, mon ami.\n"
 "\n"
 "Ce dont j'ai besoin c'est de la tête de Trithemius sur un putain de plateau."
 
@@ -55415,7 +55415,7 @@ msgstr ""
 
 #: /data/convos/528519976261640406004f03.convo:ConversationNode:text
 msgid "Excellent, $(scene.iNumMagnifikerToSell) amulets means $(scene.iBountyToCollect) nuyen in your pocket."
-msgstr "Excellent, $(scene.iNumMagnifikerToSell) amulettes signifient $(scene.iBountyToCollect) nuyens dans votre poche."
+msgstr "Excellent, $(scene.iNumMagnifikerToSell) amulettes signifient $(scene.iBountyToCollect) nuyen dans votre poche."
 
 #: /data/convos/528519976261640406004f03.convo:ConversationNode:text
 msgid "Here you are, payment in full."
@@ -57565,7 +57565,7 @@ msgid ""
 "\n"
 "GET AWAY FROM ME!"
 msgstr ""
-"Voilà EXACTEMENT ce qu'un esprit dirait ! Et alors quand il sera rentré, et qu'il….qu'il…qu'il voudra manger mes yeux ! Il les aspirera hors de mon crâne ! Je L'AI DÉJÀ VU !\n"
+"Voilà EXACTEMENT ce qu'un esprit dirait ! Et alors quand il sera rentré, et qu'il....qu'il...qu'il voudra manger mes yeux ! Il les aspirera hors de mon crâne ! Je L'AI DÉJÀ VU !\n"
 "\n"
 "{{GM}}Vous entendez une inspiration rauque, puis la voix aiguë se mue en un cri.{{/GM}}\n"
 "\n"
@@ -58827,7 +58827,7 @@ msgid ""
 msgstr ""
 "Eh bien, Viktor est descendu dans les égouts pendant que je prenais des affaires dans le camion.\n"
 "\n"
-"Quand je suis revenu… eh bien, j'étais sur le point de descendre, mais j'ai entendu ces cris horribles. Ils ont continué encore et encore. Et puis ils se sont juste… arrêtés."
+"Quand je suis revenu... eh bien, j'étais sur le point de descendre, mais j'ai entendu ces cris horribles. Ils ont continué encore et encore. Et puis ils se sont juste... arrêtés."
 
 #: /data/convos/529f95756636615817005f37.convo:ConversationNode:text
 msgid ""
@@ -58837,7 +58837,7 @@ msgid ""
 msgstr ""
 "Je me suis figé. J'ai failli me chier dessus, pour être honnête.\n"
 "\n"
-"Je ne sais pas quoi faire. Mais je ne peux pas y aller… pas après ça."
+"Je ne sais pas quoi faire. Mais je ne peux pas y aller... pas après ça."
 
 #: /data/convos/529f95756636615817005f37.convo:ConversationNode:text
 msgid ""
@@ -58865,7 +58865,7 @@ msgstr "Très bien, je vais le faire. "
 
 #: /data/convos/529f95756636615817005f37.convo:ConversationLink:responsetext
 msgid "How many nuyen are we talking about, here?"
-msgstr "De combien de nuyens parlons-nous, ici ?"
+msgstr "De combien de nuyen parlons-nous, ici ?"
 
 #: /data/convos/529f95756636615817005f37.convo:ConversationLink:responsetext
 msgid "I'm not a plumber. No deal."
@@ -58887,7 +58887,7 @@ msgid ""
 msgstr ""
 "Attendez... écoutez-moi, mon pote.\n"
 "\n"
-"Il faut le faire, mais… je pense… Je crois que quelque chose a attrapé Viktor. C'est pourquoi j'ai besoin de votre aide."
+"Il faut le faire, mais... je pense... Je crois que quelque chose a attrapé Viktor. C'est pourquoi j'ai besoin de votre aide."
 
 #: /data/convos/529f95756636615817005f37.convo:ConversationLink:responsetext
 msgid "All right. Keep talking."
@@ -59285,7 +59285,7 @@ msgstr ""
 # ──────────────────────────────────────────────
 #: /data/convos/52a65dfa6636619427000342.convo:ConversationLink:responsetext
 msgid "Cafe Cezve. Altuğ’s going to find out about this anyway… might as well have this discussion in comfort."
-msgstr "Café Cezve. Altuğ va le découvrir de toute façon… autant avoir cette discussion confortablement."
+msgstr "Café Cezve. Altuğ va le découvrir de toute façon... autant avoir cette discussion confortablement."
 
 #: /data/convos/52a65dfa6636619427000342.convo:ConversationNode:text
 msgid "Noted. I will set up the meet."
@@ -59800,7 +59800,7 @@ msgstr ""
 "\n"
 "{{GM}}Il agite sa main en direction de la salle d'opération.{{/GM}}\n"
 "\n"
-"Vos nuyens aussi. Je vais les attraper pour vous."
+"Vos nuyen aussi. Je vais les attraper pour vous."
 
 #: /data/convos/52a90f6b6361340408008351.convo:ConversationLink:responsetext
 msgid "About time."
@@ -59977,7 +59977,7 @@ msgid ""
 msgstr ""
 "{{GM}}Elle fait tourner les glaçons dans son verre. Vous pouvez sentir l'odeur de gin bon marché de là où vous êtes.{{/GM}}\n"
 "\n"
-"Mais c'est l'enfer partout, ces temps-ci. J'arrive même plus à boire assez pour oublier certaines choses que j'ai vu. Je suis pour le communisme, l'anarchie et l'amour libre, mais... parfois le F-State va un peu loin."
+"Mais c'est l'enfer partout, ces temps-ci. J'arrive même plus à boire assez pour oublier certaines choses que j'ai vu. Je suis pour le communisme, l'anarchie et l'amour libre, mais... parfois le Flux State va un peu loin."
 
 #: /data/convos/52ab4537643431431fd37135.convo:ConversationLink:responsetext
 msgid "How do you mean?"
@@ -60081,9 +60081,9 @@ msgid ""
 "\n"
 "Seems like everyone and everything down here is a ghost. Ghosts of the past, ghost trains, ghostly thin folks pale for lack of sunlight…"
 msgstr ""
-"Raben... Geister… Les corbeaux fantômes hein ? Peut-être un truc dans le Gesundbrunnen.\n"
+"Raben... Geister... Les corbeaux fantômes hein ? Peut-être un truc dans le Gesundbrunnen.\n"
 "\n"
-"On dirait que les gens et les choses là bas sont tous des fantômes. Des fantômes du passé, des trains fantômes, des personnes minces et pâles par manque de lumière…"
+"On dirait que les gens et les choses là bas sont tous des fantômes. Des fantômes du passé, des trains fantômes, des personnes minces et pâles par manque de lumière..."
 
 #: /data/convos/52ab4537643431431fd37135.convo:ConversationNode:text
 msgid ""
@@ -60127,7 +60127,7 @@ msgid ""
 msgstr ""
 "Les Rabengeister-truc c'est ça ? Les corbeaux fantômes hein ? Peut-être quelque chose dans le Gesundbrunnen.\n"
 "\n"
-"On dirait que les gens et les choses là bas sont tous des fantômes. Des fantômes du passé, des trains fantômes, des personnes minces et pâles par manque de lumière…"
+"On dirait que les gens et les choses là bas sont tous des fantômes. Des fantômes du passé, des trains fantômes, des personnes minces et pâles par manque de lumière..."
 
 #: /data/convos/52ab4537643431431fd37135.convo:ConversationNode:text
 msgid "I need sunlight too. I like to joke I photosynthesize, but it just gives me so much energy. Energy these people don’t have anymore."
@@ -60144,7 +60144,7 @@ msgstr ""
 
 #: /data/convos/52ab4537643431431fd37135.convo:ConversationNode:text
 msgid "All right, that’s it, Fräulein. You’re officially cut off. Your total is 36 nuyen."
-msgstr "Bon, ça y est, Fräulein. J'arrête officiellement de vous servir. Ça fera un total de 36 nuyens."
+msgstr "Bon, ça y est, Fräulein. J'arrête officiellement de vous servir. Ça fera un total de 36 nuyen."
 
 #: /data/convos/52ab4537643431431fd37135.convo:ConversationNode:text
 msgid "Can I at least buy something for my friend here? $(l.he)’s been talking with me a bit and hasn’t had anything."
@@ -60414,7 +60414,7 @@ msgid ""
 msgstr ""
 "Bien que, si vous êtes à la recherche de fantômes, cela semble être un bon endroit pour cela.\n"
 "\n"
-"On dirait que tout le monde et toute chose ici est un fantôme. Les fantômes du passé, trains fantômes, les gens minces et fantomatiques pâles par manque de lumière…"
+"On dirait que tout le monde et toute chose ici est un fantôme. Les fantômes du passé, trains fantômes, les gens minces et fantomatiques pâles par manque de lumière..."
 
 #: /data/convos/52ab4537643431431fd37135.convo:ConversationNode:text
 msgid ""
@@ -60448,7 +60448,7 @@ msgid ""
 msgstr ""
 "Raben Geister ? Les corbeaux fantômes hein ? Peut-être un truc dans le Gesundbrunnen.\n"
 "\n"
-"On dirait que les gens et les choses là bas sont tous des fantômes. Des fantômes du passé, des trains fantômes, des personnes minces et pâles par manque de lumière…"
+"On dirait que les gens et les choses là bas sont tous des fantômes. Des fantômes du passé, des trains fantômes, des personnes minces et pâles par manque de lumière..."
 
 #: /data/convos/52ab4537643431431fd37135.convo:ConversationNode:text
 msgid ""
@@ -60958,7 +60958,7 @@ msgstr "Merci."
 
 #: /data/convos/52abaca1663661942900532e.convo:ConversationLink:responsetext
 msgid "{{CC}}¥100{{/CC}} It's 100 nuyen. You can take it or leave it."
-msgstr "{{CC}}100¥{{/CC}} C'est 100 nuyens. À prendre ou à laisser."
+msgstr "{{CC}}100¥{{/CC}} C'est 100 nuyen. À prendre ou à laisser."
 
 # ──────────────────────────────────────────────
 # CONVO #? : 261000
@@ -61422,7 +61422,7 @@ msgstr ""
 "\n"
 ">>Temps écoulé depuis la dernière mise à jour : 52:07:11:05:22.\n"
 ">>ERREUR : Base de données primaire non trouvée. Redémarrage en mode hors ligne.\n"
-">>Redémarrage…\n"
+">>Redémarrage...\n"
 
 #: /data/convos/52af8984663661f820000fd9.convo:ConversationNode:text
 msgid ""
@@ -62113,7 +62113,7 @@ msgid ""
 "\n"
 "That's what I have allocated for the job."
 msgstr ""
-"Trente-six mille nuyens. Comme je l'ai dit à votre Herr Amsel.\n"
+"Trente-six mille nuyen. Comme je l'ai dit à votre Herr Amsel.\n"
 "\n"
 "C'est ce que j'ai pu allouer pour ce travail."
 
@@ -62474,7 +62474,7 @@ msgid ""
 msgstr ""
 "{{GM}}Son visage se brise en morceaux. Ses jointures lâchent. Une lumière blanc bleuté jaillit de ses blessures. Quand elle parle, sa voix est caverneuse.{{/GM}}\n"
 "\n"
-"Voilà contre quoi tu te bats. Voilà ce que tu dois arrêter. Et si tu ne le fais pas, le F-State va tomber."
+"Voilà contre quoi tu te bats. Voilà ce que tu dois arrêter. Et si tu ne le fais pas, le Flux State va tomber."
 
 #: /data/convos/52b20f7b626164081c0068f6.convo:ConversationNode:text
 msgid ""
@@ -63016,7 +63016,7 @@ msgid ""
 "\n"
 "We shouldn't have let it go free."
 msgstr ""
-"Je ne fais pas confiance cette chose, $(l.name). Elle a tué. Monika.\n"
+"Je ne fais pas confiance cette chose, $(l.name). Elle a tué Monika.\n"
 "\n"
 "Nous n'aurions pas du la libérer."
 
@@ -63488,7 +63488,7 @@ msgstr ""
 
 #: /data/convos/52b2266f346238601800433d.convo:ConversationLink:responsetext
 msgid "The ghouls can't offer you nuyen because they don't have any. But maybe they could pay you in a different way?"
-msgstr "Les goules ne peuvent pas vous filer de nuyens qu'elles n'ont pas. Mais peut-être qu'elles pourraient vous payer autrement ?"
+msgstr "Les goules ne peuvent pas vous filer de nuyen qu'elles n'ont pas. Mais peut-être qu'elles pourraient vous payer autrement ?"
 
 #: /data/convos/52b2266f346238601800433d.convo:ConversationNode:text
 msgid "What, like the barter system? I don't think so... I can't imagine that a bunch of sewer-dwelling monsters would have much of value to trade."
@@ -63608,7 +63608,7 @@ msgstr ""
 
 #: /data/convos/52b2266f346238601800433d.convo:ConversationNode:text
 msgid "...a thousand nuyen? Paid up front, here and now, via the commlink's input port."
-msgstr "...un millier de nuyens ? Payé d'avance, ici et maintenant, via le port d'entrée du commlink."
+msgstr "...un millier de nuyen ? Payé d'avance, ici et maintenant, via le port d'entrée du commlink."
 
 #: /data/convos/52b2266f346238601800433d.convo:ConversationLink:responsetext
 msgid "{{CC}}Etiquette: Socialite{{/CC}} Come now, doctor. You could resell this material to a chop shop, yes, but that would take time and effort. The ghouls, on the other hand, are right beneath your feet. Surely that merits a discount?"
@@ -63616,7 +63616,7 @@ msgstr "{{CC}}Étiquette : Social{{/CC}} Allons, docteur. Vous pourriez revendr
 
 #: /data/convos/52b2266f346238601800433d.convo:ConversationLink:responsetext
 msgid "{{CC}}Etiquette: Shadowrunner{{/CC}} I've dealt with a lot of street docs in my time. Never heard of much demand for what you're selling. If you want me to shell out, you'd better quote a lower price."
-msgstr "{{CC}}Étiquette : shadowrunner{{/CC}} J'ai déjà traité avec beaucoup de docs de rue. Jamais un seul n'a demandé autant pour ce genre de demande. Si vous voulez voir des nuyens, vous feriez mieux de réviser votre prix."
+msgstr "{{CC}}Étiquette : shadowrunner{{/CC}} J'ai déjà traité avec beaucoup de docs de rue. Jamais un seul n'a demandé autant pour ce genre de demande. Si vous voulez voir des nuyen, vous feriez mieux de réviser votre prix."
 
 #: /data/convos/52b2266f346238601800433d.convo:ConversationLink:responsetext
 msgid "{{CC}}¥1,000{{/CC}} {{GM}}Transfer the money.{{/GM}} Deal."
@@ -63738,7 +63738,7 @@ msgstr ""
 
 #: /data/convos/52b2266f346238601800433d.convo:ConversationLink:responsetext
 msgid "The ghouls aren't rolling in nuyen, either. Maybe they could pay you in some other way?"
-msgstr "Les goules ne roulent pas sur les nuyens, soit. Peut-être qu'ils pourraient vous payer d'une autre façon ?"
+msgstr "Les goules ne roulent pas sur les nuyen, soit. Peut-être qu'ils pourraient vous payer d'une autre façon ?"
 
 #: /data/convos/52b2266f346238601800433d.convo:ConversationLink:responsetext
 msgid "I'm thinking that you'll just go on feeding these ghouls, whether you want to or not."
@@ -63885,7 +63885,7 @@ msgid ""
 msgstr ""
 "{{GM}}À la vue du chien de Monika, Amsel relève la tête. Il inspire, mais ne peut pas tout à fait reprendre son souffle.{{/GM}}\n"
 "\n"
-"Il a commencé à gémir, il y a environ une heure. Ça c'est transformé en un grand hurlement... il ne voulait pas s'arrêter… du tout…"
+"Il a commencé à gémir, il y a environ une heure. Ça c'est transformé en un grand hurlement... il ne voulait pas s'arrêter... du tout..."
 
 #: /data/convos/52b231cc663661f02100377b.convo:ConversationNode:text
 msgid ""
@@ -64114,7 +64114,7 @@ msgstr "Dante lève la tête et vous regarde avec tristesse. L'agressivité sauv
 
 #: /data/convos/52b4e4af64343172ad639989.convo:ConversationNode:text
 msgid "So…$(l.name)... Dante was very helpful out there… but… I am a bit concerned about his... "
-msgstr "Alors… $(l.name)… Dante a été bien utile là-bas… mais… son comportement m'inquiète un peu... "
+msgstr "Alors... $(l.name)... Dante a été bien utile là-bas... mais... son comportement m'inquiète un peu... "
 
 #: /data/convos/52b4e4af64343172ad639989.convo:ConversationLink:responsetext
 msgid "Fire-breathing? Pretty cool trick, don’t you think?"
@@ -64324,7 +64324,7 @@ msgid ""
 "\n"
 "I'm going to bury him for that. You're welcome to help."
 msgstr ""
-"Cela n'a *aucune* importance pourquoi Vauclair a tué. Monika, Paul, et tous les autres du Kreuzbasar. La seule chose qui importe c'est qu'il l'a fait.\n"
+"Cela n'a *aucune* importance pourquoi Vauclair a tué Monika, Paul, et tous les autres du Kreuzbasar. La seule chose qui importe c'est qu'il l'a fait.\n"
 "\n"
 "Je suis pour qu'on l'enterre pour cela. Et vous êtes les bienvenus pour aider."
 
@@ -66871,7 +66871,7 @@ msgid ""
 msgstr ""
 "{{GM}}L'homme incline légèrement la tête en guise de présentation.{{/GM}}\n"
 "\n"
-"Hans Brackhaus. Je représente une « partie intéressée ». Quelqu'un qui souhaite être informé de votre… rencontre avec le Dr Vauclair."
+"Hans Brackhaus. Je représente une « partie intéressée ». Quelqu'un qui souhaite être informé de votre... rencontre avec le Dr Vauclair."
 
 #: /data/convos/52c5d802643431411bb69ee2.convo:ConversationLink:responsetext
 msgid "And how do you know about that?"
@@ -66971,7 +66971,7 @@ msgid ""
 msgstr ""
 "{{GM}}Il fronce les lèvres. Réfléchit.{{/GM}}\n"
 "\n"
-"C'est indéniable… et il en va de soi. Les Grands Dragons sont très vieux, très puissants et très, très rusés. D'une ruse qui vous est inconcevable."
+"C'est indéniable... et il en va de soi. Les Grands Dragons sont très vieux, très puissants et très, très rusés. D'une ruse qui vous est inconcevable."
 
 #: /data/convos/52c5d802643431411bb69ee2.convo:ConversationNode:text
 msgid ""
@@ -67029,7 +67029,7 @@ msgid ""
 "\n"
 "Poor moth."
 msgstr ""
-"Vous regardez un papillon de nuit et ne percevez qu'une lueur de conscience. Vous jetez un œil amusé dans sa direction tandis qu'il vole vers une lumière vive, dans une vaine tentative de… quoi ? \n"
+"Vous regardez un papillon de nuit et ne percevez qu'une lueur de conscience. Vous jetez un œil amusé dans sa direction tandis qu'il vole vers une lumière vive, dans une vaine tentative de... quoi ? \n"
 "\n"
 "Y entrer ? En tirer des forces ? Brûler ? Il l'ignore. Son combat épique dure à peine un centième de votre existence. La somme totale de son être n'est rien face à l'immensité de vos luttes, de vos espoirs, de vos rêves - qu'il ne pourrait saisir en un millier de milliers d'années. \n"
 "\n"
@@ -67189,7 +67189,7 @@ msgstr ""
 "\n"
 "Comme c'est décevant.\n"
 "\n"
-"Nous suivons votre… œuvre depuis un certain temps déjà, et nous avions cru discerner en vous une faible étincelle de perspicacité."
+"Nous suivons votre... œuvre depuis un certain temps déjà, et nous avions cru discerner en vous une faible étincelle de perspicacité."
 
 #: /data/convos/52c5d802643431411bb69ee2.convo:ConversationNode:text
 msgid ""
@@ -67367,7 +67367,7 @@ msgid ""
 msgstr ""
 "{{GM}}Il plonge la main dans sa poche, en sort une paire de lunettes de soleil rondes et les enfile.{{/GM}}\n"
 "\n"
-"Eh bien, ce fut un plaisir de vous rencontrer, $(l.name). Cette affaire avec le Dr Vauclair aurait pu tourner au… désordre… et mon employeur tient à vous exprimer sa gratitude. \n"
+"Eh bien, ce fut un plaisir de vous rencontrer, $(l.name). Cette affaire avec le Dr Vauclair aurait pu tourner au... désordre... et mon employeur tient à vous exprimer sa gratitude. \n"
 "\n"
 "Vous êtes un $(l.race) des plus remarquables."
 
@@ -67389,7 +67389,7 @@ msgid ""
 "\n"
 "But as you shadowrunners are fond of saying..."
 msgstr ""
-"Je ne le crois pas, non. Je ne crois pas que vous soyez faits l'un pour l'autre, même si vous semblez capable de… vous immiscer dans toutes sortes d'affaires intéressantes. \n"
+"Je ne le crois pas, non. Je ne crois pas que vous soyez faits l'un pour l'autre, même si vous semblez capable de... vous immiscer dans toutes sortes d'affaires intéressantes. \n"
 "\n"
 "Mais comme vous, shadowrunners, avez coutume de dire..."
 
@@ -67399,7 +67399,7 @@ msgid ""
 "\n"
 "But as you shadowrunners are fond of saying..."
 msgstr ""
-"Je ne crois pas que vous voudriez de son argent, $(l.freund), même si vous semblez capable de… vous immiscer dans toutes sortes d'affaires intéressantes. \n"
+"Je ne crois pas que vous voudriez de son argent, $(l.freund), même si vous semblez capable de... vous immiscer dans toutes sortes d'affaires intéressantes. \n"
 "\n"
 "Mais comme vous, shadowrunners, avez coutume de dire..."
 
@@ -67423,7 +67423,7 @@ msgid ""
 msgstr ""
 "{{GM}}Il plonge la main dans sa poche, en sort une paire de lunettes de soleil rondes et les enfile.{{/GM}}\n"
 "\n"
-"Eh bien, ce fut un plaisir de vous rencontrer, $(l.name). Cette affaire avec le Dr Vauclair aurait pu tourner au… désordre… et mon employeur tient à vous exprimer sa gratitude. \n"
+"Eh bien, ce fut un plaisir de vous rencontrer, $(l.name). Cette affaire avec le Dr Vauclair aurait pu tourner au... désordre... et mon employeur tient à vous exprimer sa gratitude. \n"
 "\n"
 "Vous êtes un $(l.man) des plus remarquables."
 
@@ -67437,7 +67437,7 @@ msgid ""
 "\n"
 "But as you shadowrunners are fond of saying..."
 msgstr ""
-"Je ne le crois pas, non. Je ne crois pas que vous soyez faits l'un pour l'autre, même si vous semblez capable de… vous immiscer dans toutes sortes d'affaires intéressantes. \n"
+"Je ne le crois pas, non. Je ne crois pas que vous soyez faits l'un pour l'autre, même si vous semblez capable de... vous immiscer dans toutes sortes d'affaires intéressantes. \n"
 "\n"
 "Mais comme vous, shadowrunners, avez coutume de dire..."
 
@@ -67795,7 +67795,7 @@ msgstr "Et maintenant, elle est partie. Le Sixième Monde fut son dernier. "
 
 #: /data/convos/52c5d802643431411bb69ee2.convo:ConversationNode:text
 msgid "And now she is free again… and insane. The perfect addition to the Sixth World. "
-msgstr "Et maintenant, elle est de nouveau libre… et folle. Le parfait ornement du Sixième Monde. "
+msgstr "Et maintenant, elle est de nouveau libre... et folle. Le parfait ornement du Sixième Monde. "
 
 #: /data/convos/52c5d802643431411bb69ee2.convo:ConversationNode:text
 msgid ""
@@ -67893,7 +67893,7 @@ msgid ""
 msgstr ""
 ">>Contrôle transféré.\n"
 "\n"
-">>Système de contrôle des opérations se met hors ligne…\n"
+">>Système de contrôle des opérations se met hors ligne...\n"
 
 #: /data/convos/52c5f14e663661d81d007fc6.convo:ConversationNode:text
 msgid "WARNING: This process will lock down all further terminal access. Are you sure you wish to proceed?"
@@ -67909,7 +67909,7 @@ msgid ""
 "\n"
 ">> System offline.\n"
 msgstr ""
-">> Processus de destruction de la base entamé…\n"
+">> Processus de destruction de la base entamé...\n"
 "\n"
 ">> Système hors ligne.\n"
 
@@ -69809,7 +69809,7 @@ msgstr ""
 "\n"
 "{{GM}}Elle secoue la tête.{{/GM}}\n"
 "\n"
-"Je ne sais pas. Peut-être qu'elle va utiliser tout cela pour protéger le F-State, comme elle l'a dit. On verra bien."
+"Je ne sais pas. Peut-être qu'elle va utiliser tout cela pour protéger le Flux State, comme elle l'a dit. On verra bien."
 
 #: /data/convos/52cb1fbd64343103bfa408b9.convo:ConversationNode:text
 msgid ""
@@ -69833,7 +69833,7 @@ msgstr ""
 "\n"
 "J'imagine que cela aurait été mieux pour tout le monde si nous avions tué le dragon. Mais alors, APEX nous aurait tué.\n"
 "\n"
-"Qui sait ? Peut-être qu'elle va même utiliser tout cela pour protéger le F-State, comme elle a dit qu'elle le ferait."
+"Qui sait ? Peut-être qu'elle va même utiliser tout cela pour protéger le Flux State, comme elle a dit qu'elle le ferait."
 
 #: /data/convos/52cb1fbd64343103bfa408b9.convo:ConversationNode:text
 msgid ""
@@ -69853,7 +69853,7 @@ msgid ""
 "\n"
 "Let's go home."
 msgstr ""
-"Seul le temps nous le dira, je suppose. Mais au moins nous avons eu l'IA hors de notre dos. Qui sait ? Peut-être que ça va même utiliser tout cela pour protéger le F-State, comme il dit qu'il le ferait.\n"
+"Seul le temps nous le dira, je suppose. Mais au moins nous avons eu l'IA hors de notre dos. Qui sait ? Peut-être que ça va même utiliser tout cela pour protéger le Flux State, comme il dit qu'il le ferait.\n"
 "\n"
 "Allons-y, $(l.name). Revenons au Kreuzbasar.\n"
 "\n"
@@ -69889,7 +69889,7 @@ msgstr ""
 "\n"
 "{{GM}}Il soupire.{{/GM}}\n"
 "\n"
-"Je ne sais pas. Peut-être qu'elle va utiliser tout cela pour protéger le F-State, comme elle l'a dit. On verra bien."
+"Je ne sais pas. Peut-être qu'elle va utiliser tout cela pour protéger le Flux State, comme elle l'a dit. On verra bien."
 
 #: /data/convos/52cb1fbd64343103bfa408b9.convo:ConversationNode:text
 msgid ""
@@ -69903,7 +69903,7 @@ msgstr ""
 "\n"
 "{{GM}}Il soupire.{{/GM}}\n"
 "\n"
-"Je ne sais pas. Peut-être qu'elle va utiliser tout cela pour protéger le F-State, comme elle l'a dit. On verra bien."
+"Je ne sais pas. Peut-être qu'elle va utiliser tout cela pour protéger le Flux State, comme elle l'a dit. On verra bien."
 
 #: /data/convos/52cb1fbd64343103bfa408b9.convo:ConversationNode:text
 msgid ""
@@ -69931,7 +69931,7 @@ msgstr ""
 "\n"
 "{{GM}}Elle secoue la tête.{{/GM}}\n"
 "\n"
-"Je ne sais pas. Peut-être qu'elle va utiliser tout cela pour protéger le F-State, comme elle l'a dit. On verra bien."
+"Je ne sais pas. Peut-être qu'elle va utiliser tout cela pour protéger le Flux State, comme elle l'a dit. On verra bien."
 
 # ──────────────────────────────────────────────
 # CONVO #? : 292000
@@ -72019,7 +72019,7 @@ msgid ""
 msgstr ""
 "JE TE REMERCIE DE M'AVOIR APPRIS CETTE LEÇON, $++(l.name). JE TE PROMETS QUE JE NE L'OUBLIERAI PAS.\n"
 "\n"
-"ET MAINTENANT, PETIT $++(L.NAME)… TU VAS *MOURIR !*"
+"ET MAINTENANT, PETIT $++(L.NAME)... TU VAS *MOURIR !*"
 
 #: /data/convos/52d888ab373937f0430013b7.convo:ConversationNode:text
 msgid ""
@@ -72839,7 +72839,7 @@ msgid ""
 msgstr ""
 "J'ai donné tout ce que j'avais.\n"
 "\n"
-"Tout… tout ce que j'aimais."
+"Tout... tout ce que j'aimais."
 
 #: /data/convos/52f2877c323437940500498c.convo:ConversationNode:text
 msgid "I'm sorry, Hermie."
@@ -78612,7 +78612,7 @@ msgstr "Ça va ?"
 
 #: /data/convos/5355946532343720180045a9.convo:ConversationLink:responsetext
 msgid "{{CC}}¥25{{/CC}} {{GM}}Hand over 25 nuyen.{{/GM}} "
-msgstr "{{CC}}25¥{{/CC}} {{GM}}Donnez 25 nuyens.{{/GM}} "
+msgstr "{{CC}}25¥{{/CC}} {{GM}}Donnez 25 nuyen.{{/GM}} "
 
 #: /data/convos/5355946532343720180045a9.convo:ConversationLink:responsetext
 msgid "{{CC}}Etiquette: Street{{/CC}} I'll be doing you a favor once I get that code, you know."
@@ -78620,7 +78620,7 @@ msgstr "{{CC}}Étiquette : Gamin des Rues{{/CC}} Je vous ferai une faveur une f
 
 #: /data/convos/5355946532343720180045a9.convo:ConversationLink:responsetext
 msgid "{{CC}}¥500{{/CC}} {{GM}}Hand over 500 nuyen.{{/GM}} "
-msgstr "{{CC}}500¥{{/CC}} {{GM}}Remettre 500 nuyens.{{/GM}} "
+msgstr "{{CC}}500¥{{/CC}} {{GM}}Remettre 500 nuyen.{{/GM}} "
 
 # ──────────────────────────────────────────────
 # CONVO #? : 357000
@@ -80174,7 +80174,7 @@ msgid ""
 "\n"
 "D-does $(l.he) have the s-stomach for this? N-not many do."
 msgstr ""
-"{{GM}}Les yeux de l'orc passent d'Eiger à vous.{{/GM}}\n"
+"{{GM}}Les yeux de l'ork passent d'Eiger à vous.{{/GM}}\n"
 "\n"
 "Ou-oui. Je te connais, la t-troll. M-mais pas v-votre ami.\n"
 "\n"
@@ -80202,7 +80202,7 @@ msgid ""
 "\n"
 "After a few panicked seconds, he manages to gasp out a word."
 msgstr ""
-"Le vent explose hors des poumons de l'orc alors que vous abattez vos poings dans son ventre. Son souffle pue la harissa et l'ail.\n"
+"Le vent explose hors des poumons de l'ork alors que vous abattez vos poings dans son ventre. Son souffle pue la harissa et l'ail.\n"
 "\n"
 "Après quelques secondes de panique, il parvient à haleter un mot."
 
@@ -81889,7 +81889,7 @@ msgstr ""
 
 #: /data/convos/5356d86b323437d02500679a.convo:ConversationLink:responsetext
 msgid "I guess there's nothing left to do but inform the F-State."
-msgstr "Je suppose qu'il n'y a plus rien à faire à part informer le F-State."
+msgstr "Je suppose qu'il n'y a plus rien à faire à part informer le Flux State."
 
 #: /data/convos/5356d86b323437d02500679a.convo:ConversationNode:text
 msgid "All right... but be quick. And $(l.name)?"
@@ -82311,7 +82311,7 @@ msgid ""
 "\n"
 "The light on his chipjack begins to blink."
 msgstr ""
-"Les bras cybernétiques Milspec de l'orc ont des contractions musculaires. Ses doigts semblent se déplacer de leur propre gré, se tordant sans but dans l'air.\n"
+"Les bras cybernétiques Milspec de l'ork ont des contractions musculaires. Ses doigts semblent se déplacer de leur propre gré, se tordant sans but dans l'air.\n"
 "\n"
 "Les voyants de son Chipjack commencent à clignoter."
 
@@ -82679,7 +82679,7 @@ msgstr ""
 
 #: /data/convos/5356d86b323437d02500679a.convo:ConversationLink:responsetext
 msgid "Any time. Ready to head back to the Kreuzbasar? We need to let the F-State know about this."
-msgstr "Toujours prêt. On retourne au Kreuzbasar ? Nous devons en informer le F-State."
+msgstr "Toujours prêt. On retourne au Kreuzbasar ? Nous devons en informer le Flux State."
 
 #: /data/convos/5356d86b323437d02500679a.convo:ConversationLink:responsetext
 msgid "No problem, but we aren't done yet. We still have Winternight to deal with."
@@ -85617,7 +85617,7 @@ msgid ""
 msgstr ""
 "{{GM}}Alors qu'il refroidit, l'esprit soulève sa tête. Son corps est aussi fragile qu'un poulain nouveau-né.{{/GM}}\n"
 "\n"
-"<Qu'est-ce que… qu'est-ce qui nous est arrivé ?\n"
+"<Qu'est-ce que... qu'est-ce qui nous est arrivé ?\n"
 "\n"
 "Qu'avons-nous fait ?>"
 
@@ -85981,7 +85981,7 @@ msgstr ""
 
 #: /data/convos/5359caba3030316403004de3.convo:ConversationNode:text
 msgid "<But... we couldn't have...>"
-msgstr "<Mais… nous ne pouvions pas…>"
+msgstr "<Mais... nous ne pouvions pas...>"
 
 #: /data/convos/5359caba3030316403004de3.convo:ConversationNode:text
 msgid ""
@@ -87723,7 +87723,7 @@ msgstr ""
 "\n"
 "{{GM}}Il y a une rafale de grésillements alors qu'il tousse dans le microphone.{{/GM}}\n"
 "\n"
-"... D'ailleurs, qu'est ce qui est arrivé à ta voix ? Tu n'as pas l'air toi-même."
+"... D'ailleurs, qu'est-ce qui est arrivé à ta voix ? Tu n'as pas l'air toi-même."
 
 #: /data/convos/5362c867373937040e006702.convo:ConversationLink:responsetext
 msgid "I have a cold."
@@ -88382,7 +88382,7 @@ msgid ""
 msgstr ""
 "Nous n'allons pas résoudre ça à nous tout seuls. Cela n'a jamais été le plan. Mais si tu as encore besoin de faire ton deuil, jette un dernier regard sur ce qui reste de l'ingénieur.\n"
 "\n"
-"{{GM}}Elle branle son pouce dans la direction du cadavre encore fumant de l'orc.{{/GM}}\n"
+"{{GM}}Elle branle son pouce dans la direction du cadavre encore fumant de l'ork.{{/GM}}\n"
 "\n"
 "Il est mort et enterré, et nous en sommes la raison."
 
@@ -88450,7 +88450,7 @@ msgstr ""
 "\n"
 "Oui. Oui.\n"
 "\n"
-"Il semble que ces mods l'aient plus ou moins verrouillé dans une configuration de fusil d'assaut. Mais ce n'est pas grave… Je cherchais une arme a mi-distance, et ça convient parfaitement."
+"Il semble que ces mods l'aient plus ou moins verrouillé dans une configuration de fusil d'assaut. Mais ce n'est pas grave... Je cherchais une arme a mi-distance, et ça convient parfaitement."
 
 #: /data/convos/536be8a36361341005007546.convo:ConversationNode:text
 msgid ""
@@ -88506,7 +88506,7 @@ msgid ""
 msgstr ""
 "{{GM}}Elle prend le fusil à l'épaule et regarde a travers la lunette. Un large sourire se dessine sur son visage.{{/GM}}\n"
 "\n"
-"Il semble que ces mods l'aient plus ou moins verrouillé dans une configuration de fusil d'assaut. Mais ce n'est pas grave… Je cherchais une arme a mi-distance, et ça convient parfaitement."
+"Il semble que ces mods l'aient plus ou moins verrouillé dans une configuration de fusil d'assaut. Mais ce n'est pas grave... Je cherchais une arme a mi-distance, et ça convient parfaitement."
 
 # ──────────────────────────────────────────────
 # CONVO #? : 419000
@@ -90740,7 +90740,7 @@ msgid ""
 msgstr ""
 "\"Beaucoup de choses ont changé depuis 2012,\" a poursuivi le porte-parole. \"La technologie des armes conventionnelles est plus que capable de faire tomber un dragon de nos jours - même un dragon aussi redoutable que Feuerschwinge\".\n"
 "\n"
-"« Cela dit, le combat n'était pas à sens unique. Nous avons perdu plusieurs appareils dans notre poursuite de Feuerschwinge, pour un coût de plusieurs centaines de millions de nuyens. »"
+"« Cela dit, le combat n'était pas à sens unique. Nous avons perdu plusieurs appareils dans notre poursuite de Feuerschwinge, pour un coût de plusieurs centaines de millions de nuyen. »"
 
 #: /data/convos/53b9efb63462385c1b00009a.convo:ConversationNode:text
 msgid ""
@@ -91099,7 +91099,7 @@ msgstr ""
 "\n"
 "{{GM}}Il retire les cendres du bout de sa cigarette.{{/GM}}\n"
 "\n"
-"A moins d'employer une arme nucléaire tactique, APEX ne peut pas nous atteindre ici… et c'est peu probable, c'est le moins qu'on puisse dire."
+"A moins d'employer une arme nucléaire tactique, APEX ne peut pas nous atteindre ici... et c'est peu probable, c'est le moins qu'on puisse dire."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationLink:responsetext
 msgid "That's something, at least. But from what you just said, I'm guessing that we have other problems to contend with."
@@ -91119,7 +91119,7 @@ msgid ""
 msgstr ""
 "C'est possible, semble-t-il.\n"
 "\n"
-"Beaucoup de choses terribles se sont passées au cours des derniers mois, $(l.name)… et je ne crois pas aux coïncidences.\n"
+"Beaucoup de choses terribles se sont passées au cours des derniers mois, $(l.name)... et je ne crois pas aux coïncidences.\n"
 "\n"
 "Ces événements sont tous reliés d'une manière ou d'une autre - J'en suis sûr."
 
@@ -91143,7 +91143,7 @@ msgid ""
 msgstr ""
 "Parce que j'ai besoin de votre aide, $(l.name).\n"
 "\n"
-"Je suis encore en vie, mais à peine… Je n'ai plus la force de faire grand-chose par moi-même, et Audran ne peut gérer cette tâche tout seul."
+"Je suis encore en vie, mais à peine... Je n'ai plus la force de faire grand-chose par moi-même, et Audran ne peut gérer cette tâche tout seul."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationLink:responsetext
 msgid "What task? Tell me what you need."
@@ -91169,7 +91169,7 @@ msgstr ""
 "\n"
 "{{GM}}Il trébuche vers vous de façon instable, ses jambes tremblantes.{{/GM}}\n"
 "\n"
-"Mon corps est peut-être défaillant, mais j'ai encore mon esprit. Nous pouvons trouver une solution… il doit y avoir une solution."
+"Mon corps est peut-être défaillant, mais j'ai encore mon esprit. Nous pouvons trouver une solution... il doit y avoir une solution."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationLink:responsetext
 msgid "All right, Vauclair. Tell me what you need me to do."
@@ -91223,7 +91223,7 @@ msgstr "N'en dites pas plus. Je vais aller les voir."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationLink:responsetext
 msgid "And you want me to...?"
-msgstr "Et vous voulez que … ?"
+msgstr "Et vous voulez que ... ?"
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
 msgid ""
@@ -91257,7 +91257,7 @@ msgstr ""
 "\n"
 "{{GM}}Il laisse échapper un lourd soupir.{{/GM}}\n"
 "\n"
-"Très bien, vous serez payé. Combien voulez-vous ? Cent mille nuyens ? Deux cent ? Qu'est-ce que le monde vaut pour vous ?"
+"Très bien, vous serez payé. Combien voulez-vous ? Cent mille nuyen ? Deux cent ? Qu'est-ce que le monde vaut pour vous ?"
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationLink:responsetext
 msgid "A hundred would do fine."
@@ -91265,7 +91265,7 @@ msgstr "Une centaine ferait l'affaire."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationLink:responsetext
 msgid "Well, now that you mention it, two hundred thousand doesn't sound bad..."
-msgstr "Eh bien, maintenant que vous le dites, deux cent mille ne me semblent pas mal…"
+msgstr "Eh bien, maintenant que vous le dites, deux cent mille ne me semblent pas mal..."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationLink:responsetext
 msgid "Make it two-fifty, and you've got a deal."
@@ -91273,7 +91273,7 @@ msgstr "Disons 250, et marché conclu."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
 msgid "Very well. Fine. Money holds no value for me anymore... and it won't for you, either, unless we can find a way to stop what is happening."
-msgstr "Très bien. L'argent n'a plus de valeur pour moi… et n'en aura pas pour vous non plus, à moins que nous puissions trouver un moyen d'arrêter ce qui arrive."
+msgstr "Très bien. L'argent n'a plus de valeur pour moi... et n'en aura pas pour vous non plus, à moins que nous puissions trouver un moyen d'arrêter ce qui arrive."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
 msgid ""
@@ -91345,7 +91345,7 @@ msgid ""
 msgstr ""
 "J'attends de vous que vous *m'aidiez*\n"
 "\n"
-"Je suis encore en vie, mais à peine… Je n'ai plus la force de faire grand-chose par moi-même, et Audran ne peut pas gérer cette tâche tout seul."
+"Je suis encore en vie, mais à peine... Je n'ai plus la force de faire grand-chose par moi-même, et Audran ne peut pas gérer cette tâche tout seul."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
 msgid ""
@@ -91383,7 +91383,7 @@ msgstr ""
 "\n"
 "{{GM}}Il retire les cendres du bout de sa cigarette.{{/GM}}\n"
 "\n"
-"Eh bien, vous n'avez plus à vous inquiéter maintenant. A moins d'employer une arme nucléaire tactique, APEX ne peut pas nous atteindre ici… et c'est peu probable, c'est le moins qu'on puisse dire."
+"Eh bien, vous n'avez plus à vous inquiéter maintenant. A moins d'employer une arme nucléaire tactique, APEX ne peut pas nous atteindre ici... et c'est peu probable, c'est le moins qu'on puisse dire."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
 msgid ""
@@ -91393,7 +91393,7 @@ msgid ""
 msgstr ""
 "Vous êtes ici parce que quelque chose arrive au monde, $(l.name). Quelque chose d'inquiétant.\n"
 "\n"
-"Beaucoup de choses terribles se sont passées au cours des derniers mois. Je ne crois pas aux coïncidences… aussi disparates qu'elles puissent paraître, elles sont toutes liées d'une manière ou d'une autre. Je suis sur et certain."
+"Beaucoup de choses terribles se sont passées au cours des derniers mois. Je ne crois pas aux coïncidences... aussi disparates qu'elles puissent paraître, elles sont toutes liées d'une manière ou d'une autre. Je suis sur et certain."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
 msgid ""
@@ -91699,7 +91699,7 @@ msgstr ""
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationLink:responsetext
 msgid "...You mean, like a dragon?"
-msgstr "…Vous voulez dire, comme un dragon ?"
+msgstr "...Vous voulez dire, comme un dragon ?"
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
 msgid ""
@@ -91795,7 +91795,7 @@ msgid ""
 "\n"
 "I acted without considering all of the variables... didn't even consider that such variables could exist! I was *blind!*"
 msgstr ""
-"…Mais ce n'était pas juste, n'est-ce pas ?\n"
+"...Mais ce n'était pas juste, n'est-ce pas ?\n"
 "\n"
 "{{GM}}Il fixe ses mains tremblantes.{{/GM}}\n"
 "\n"
@@ -91989,7 +91989,7 @@ msgid ""
 msgstr ""
 "{{GM}}Il avale un autre souffle profond et bruyant. Il se calme. Quand il parle à nouveau, sa voix se fait monotone.{{/GM}}\n"
 "\n"
-"Mais vous avez tout à fait raison. J'ai agi sans tenir compte de toutes les variables… je n'ai même pas envisagé que de telles variables puissent exister !\n"
+"Mais vous avez tout à fait raison. J'ai agi sans tenir compte de toutes les variables... je n'ai même pas envisagé que de telles variables puissent exister !\n"
 "\n"
 "J'étais *aveugle !*"
 
@@ -95218,7 +95218,7 @@ msgstr ""
 
 #: /data/convos/53ce8f8e303031f014001550.convo:ConversationNode:text
 msgid "--But we really need to finish our shopping trip. So if you wouldn't mind...?"
-msgstr "--Mais nous avons réellement besoin de finir notre sortie shopping. Donc, si ça ne vous dérange pas… ?"
+msgstr "--Mais nous avons réellement besoin de finir notre sortie shopping. Donc, si ça ne vous dérange pas... ?"
 
 #: /data/convos/53ce8f8e303031f014001550.convo:ConversationLink:responsetext
 msgid "No, of course not. You two have a good day."
@@ -95446,7 +95446,7 @@ msgid ""
 msgstr ""
 "C'est ma faute, et toutes mes excuses. Parfois, quand je rêve, j'emmène les autres avec moi\n"
 "\n"
-"C'était… involontaire. Oui. Mais il n'y a pas de mal, non ? Tout ira bien."
+"C'était... involontaire. Oui. Mais il n'y a pas de mal, non ? Tout ira bien."
 
 # ──────────────────────────────────────────────
 # CONVO #? : 467000
@@ -98690,7 +98690,7 @@ msgid ""
 msgstr ""
 "{{GM}}Il y a une longue pause.{{/GM}}\n"
 "\n"
-"Tu ne veux pas dire… ?"
+"Tu ne veux pas dire... ?"
 
 #: /data/convos/53ebc364323437ac45005b67.convo:ConversationNode:text
 msgid ""
@@ -100404,7 +100404,7 @@ msgstr "La porte se déverrouille avec un déclic. Votre sortie de secours est t
 
 #: /data/scenes/a1_intro_s2.srt:TsCall:Display Text over Actor:text
 msgid "Monika! No... no, this isn't happening. This can't be happening."
-msgstr "Monika ! Non… non, ce n'est pas possible. Ce n'est pas possible."
+msgstr "Monika ! Non... non, ce n'est pas possible. Ce n'est pas possible."
 
 #: /data/scenes/a1_intro_s2.srt:TsCall:Display Text over Actor:text
 msgid "We've got hostiles! This clearly isn't a data vault... we need to get out of here fast."
@@ -101864,7 +101864,7 @@ msgid ""
 msgstr ""
 "Le trajet en train jusqu'à Gesundbrunnen est court. Vous sortez du métro en marchant sur le vieux quai délabré. L'endroit est désert, bien que les signes de vie soient partout. Un trou béant dans le plafond filtre la lumière fraîche et brumeuse qui pénètre par le haut. Sur votre droite, une petite parcelle de cultures lutte pour survivre dans le froid et la lumière réduite de la station. Les ordures et les déchets jonchent la plate-forme. Il est clair que cet endroit n'a pas vu le service de nettoyage depuis un certain temps.\n"
 "\n"
-"Quelque part dans cette vieille station délabrée de la U-Bahn se trouve l'entrée du kiez Gesundbrunnen, et avec un peu d'espoir, quelques indices sur l'endroit où se trouvent les Rabengeister et la cargaison manquante de Gunari."
+"Quelque part dans cette vieille station délabrée du U-Bahn se trouve l'entrée du kiez Gesundbrunnen, et avec un peu d'espoir, quelques indices sur l'endroit où se trouvent les Rabengeister et la cargaison manquante de Gunari."
 
 #: /data/scenes/a2_subwayslums_s1.srt:TsCall:Display Text over Actor:text
 msgid "Man, I am parched."
@@ -102671,7 +102671,7 @@ msgstr "Trouver un moyen de revenir dans l'installation"
 
 #: /data/scenes/a3_endgame_s5.srt:SceneDef:scene_title
 msgid "DRAGONFALL"
-msgstr "LA CHUTE DU DRAGON"
+msgstr "DRAGONFALL"
 
 #: /data/scenes/a3_endgame_s5.srt:SceneDef:scene_synopsis
 msgid ""
@@ -103364,7 +103364,7 @@ msgstr ""
 "\n"
 "Aussi dangereux que Schattennest puisse être, cela pourrait être bien pire. Les gangs sont vicieux, mais désorganisés - ils ne présentent pas un grand danger pour leurs voisins. Avec l'aide d'une barricade de fortune et de quelques bénévoles, le Kreuzbasar s'est correctement isolé du chaos de sa kiez voisine.\n"
 "\n"
-"L'Ingénieur pourrait bien renverser cet équilibre fragile. Il doit être arrêté, et le F-State tout entier doit être mis au courant des intentions de ses clients. C'est maintenant à vous de vous assurer que cette tâche soit menée à bien."
+"L'Ingénieur pourrait bien renverser cet équilibre fragile. Il doit être arrêté, et le Flux State tout entier doit être mis au courant des intentions de ses clients. C'est maintenant à vous de vous assurer que cette tâche soit menée à bien."
 
 #: /data/scenes/bonus_trust_eiger_s1.srt:TsCall:Display Text over Actor:text
 msgid "Rammbock gang up ahead. Maybe there's a way around?"
@@ -104446,7 +104446,7 @@ msgstr "Carte Magnétique d'Officier de Knight Errant"
 
 #: /data/items/a2_earwig_s1-paydata.item:UIRep:description
 msgid "Financial records for OTK International. Definitely worth nuyen to the right buyer."
-msgstr "Les dossiers financiers d'OTK international. Avec le bon acheteur, ça vaut beaucoup de nuyens."
+msgstr "Les dossiers financiers d'OTK international. Avec le bon acheteur, ça vaut beaucoup de nuyen."
 
 #: /data/items/a2_earwig_s1-paydata.item:UIRep:name
 msgid "Paydata: OTK Financial Data"
@@ -104526,7 +104526,7 @@ msgstr "Codes d'accès des recrues"
 
 #: /data/items/a2_humanis_s2-safehousepaydata.item:UIRep:description
 msgid "A list of Humanis safe houses, worth some nuyen in the right hands."
-msgstr "Une liste des planques d'Humanis, ça vaudrait pas mal de nuyens dans certaines mains."
+msgstr "Une liste des planques d'Humanis, ça vaudrait pas mal de nuyen dans certaines mains."
 
 #: /data/items/a2_humanis_s2-safehousepaydata.item:UIRep:name
 msgid "Paydata: Humanis Safe House List"
@@ -106955,11 +106955,11 @@ msgstr "\\n\\nLa dernière sauvegarde date de "
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "Aimed Shot: Increases To Hit by 10%, Cooldown: 3 RNDS"
-msgstr "Tir visé : augmente les chances de toucher de 10 %. Recharge : 3 tours"
+msgstr "Tir visé : augmente les chances de toucher de 10 %. Recharge : 3 tours"
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "Aimed Shot: Increases To Hit by 15%, Cooldown: 3 RNDS"
-msgstr "Tir visé : augmente les chances de toucher de 15 %. Recharge : 3 tours"
+msgstr "Tir visé : augmente les chances de toucher de 15 %. Recharge : 3 tours"
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "AVAILABLE"
@@ -106987,7 +106987,7 @@ msgstr "jour."
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "Dead-eye: Increases To Hit by 20%, Cooldown: 3 RNDS"
-msgstr "Œil de lynx : augmente les chances de toucher de 20 %. Recharge : 3 tours"
+msgstr "Œil de lynx : augmente les chances de toucher de 20 %. Recharge : 3 tours"
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "Defense Bonus: Gain a defense bonus to all non-magical close combat attacks"
@@ -107135,7 +107135,7 @@ msgstr "Plus vous donnez de PA à l'esprit, plus il a de chances de se libérer.
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "Thrust: Increase HP damage, -15% to hit"
-msgstr "Estocade : augmente les dégâts de PV, -15 % pour toucher"
+msgstr "Estocade : augmente les dégâts de PV, -15 % pour toucher"
 
 #: engine/StringManager_DEPRECATED.cs
 msgid "Use Story Character"
@@ -109161,7 +109161,7 @@ msgid ""
 "\n"
 "{{GM}}She hands over a small cup of steaming soup and a sandwich. You take a quick bite and swig down some soup. It's wonderful.{{/GM}}"
 msgstr ""
-"Cela fera 10 nuyens, s'il vous plaît.\n"
+"Cela fera 10 nuyen, s'il vous plaît.\n"
 "\n"
 "{{GM}}Elle vous tend une petite tasse de soupe fumante et un sandwich. Vous mordez à pleine bouche et avalez une gorgée de soupe. C'est un régal.{{/GM}}"
 
@@ -109309,7 +109309,7 @@ msgid ""
 msgstr ""
 "Bien. D'accord.\n"
 "\n"
-"{{GM}}Elle vous fourre un billet froissé de 5 nuyens dans les mains.{{/GM}}\n"
+"{{GM}}Elle vous fourre un billet froissé de 5 nuyen dans les mains.{{/GM}}\n"
 "\n"
 "Prenez-le et dégagez de là."
 
@@ -114294,7 +114294,7 @@ msgid "And you'll deliver those rations?"
 msgstr "Et vous livrerez ces rations ?"
 
 msgid "Take the tunnel to the Kreuzbasar and talk to Paul Amsel. He runs a import-export shop not far from the U-Bahn station. Tell him I sent you, and he'll take care of the rest."
-msgstr "Prenez le tunnel jusqu'au Kreuzbasar et parlez à Paul Amsel. Il tient une boutique d'import-export pas loin de la station de U-Bahn. Dites-lui que c'est moi qui vous envoie, et il s'occupera du reste."
+msgstr "Prenez le tunnel jusqu'au Kreuzbasar et parlez à Paul Amsel. Il tient une boutique d'import-export pas loin de la station du U-Bahn. Dites-lui que c'est moi qui vous envoie, et il s'occupera du reste."
 
 msgid ""
 "I see. That's... an interesting offer, friend.\n"
@@ -114312,7 +114312,7 @@ msgid "And you'll let us in on those data taps?"
 msgstr "Et vous nous donnerez accès à ces prises de données ?"
 
 msgid "Take the tunnel to the Kreuzbasar and talk to Altuğ. He runs a small cafe not far from the U-Bahn station. Tell him I sent you, and he'll set you up."
-msgstr "Prenez le tunnel jusqu'au Kreuzbasar et parlez à Altuğ. Il tient un petit café pas loin de la station de U-Bahn. Dites-lui que c'est moi qui vous envoie, et il vous arrangera ça."
+msgstr "Prenez le tunnel jusqu'au Kreuzbasar et parlez à Altuğ. Il tient un petit café pas loin de la station du U-Bahn. Dites-lui que c'est moi qui vous envoie, et il vous arrangera ça."
 
 msgid ""
 "Well, well. \n"
@@ -114694,7 +114694,7 @@ msgid ""
 "\n"
 "Nothing can be implanted with that much chrome and live."
 msgstr ""
-"Ça… ça ne devrait pas être possible.\n"
+"Ça... ça ne devrait pas être possible.\n"
 "\n"
 "Rien ne peut recevoir autant de chrome en implant et survivre."
 
@@ -114719,7 +114719,7 @@ msgid ""
 "\n"
 "The lights are on, but nobody's home."
 msgstr ""
-"Restez calmes, les gars. Elle ne bouge pas. Je crois qu'elle est… je sais pas, en veille ou un truc du genre.\n"
+"Restez calmes, les gars. Elle ne bouge pas. Je crois qu'elle est... je sais pas, en veille ou un truc du genre.\n"
 "\n"
 "Les lumières sont allumées, mais personne n'est à la maison."
 
@@ -114752,7 +114752,7 @@ msgid ""
 "\n"
 "The lights are on, but nobody's home."
 msgstr ""
-"Elle ne bouge pas. Je crois qu'elle est… je sais pas, en veille ou un truc du genre.\n"
+"Elle ne bouge pas. Je crois qu'elle est... je sais pas, en veille ou un truc du genre.\n"
 "\n"
 "Les lumières sont allumées, mais personne n'est à la maison."
 
@@ -114773,7 +114773,7 @@ msgid ""
 "\n"
 "The lights are on, but nobody's home."
 msgstr ""
-"Reste tranquille, Dietrich. Elle ne bouge pas. Je crois qu'elle est… je sais pas, en veille ou un truc du genre.\n"
+"Reste tranquille, Dietrich. Elle ne bouge pas. Je crois qu'elle est... je sais pas, en veille ou un truc du genre.\n"
 "\n"
 "Les lumières sont allumées, mais personne n'est à la maison."
 
@@ -114782,7 +114782,7 @@ msgid ""
 "\n"
 "The lights are on, but nobody's home."
 msgstr ""
-"Ouais… t'as raison. Je crois qu'elle est… je sais pas, en veille ou un truc du genre.\n"
+"Ouais... t'as raison. Je crois qu'elle est... je sais pas, en veille ou un truc du genre.\n"
 "\n"
 "Les lumières sont allumées, mais personne n'est à la maison."
 
@@ -114791,7 +114791,7 @@ msgid ""
 "\n"
 "The lights are on, but nobody's home."
 msgstr ""
-"Reste tranquille, Eiger. Elle ne bouge pas. Je crois qu'elle est… je sais pas, en veille ou un truc du genre.\n"
+"Reste tranquille, Eiger. Elle ne bouge pas. Je crois qu'elle est... je sais pas, en veille ou un truc du genre.\n"
 "\n"
 "Les lumières sont allumées, mais personne n'est à la maison."
 
@@ -114833,7 +114833,7 @@ msgid ""
 "\n"
 "She wants to meet with you in a half an hour's time, at a location of your choosing."
 msgstr ""
-"Elle ne le dira pas. Pas à moi, en tout cas… elle a insisté : elle ne parlera qu'avec vous.\n"
+"Elle ne le dira pas. Pas à moi, en tout cas... elle a insisté : elle ne parlera qu'avec vous.\n"
 "\n"
 "Elle souhaite vous rencontrer dans une demi-heure, à un endroit de votre choix."
 
@@ -114874,7 +114874,7 @@ msgid "By the statue in the park. It’s public, but secluded enough to discuss 
 msgstr "Près de la statue, dans le parc. C'est un lieu public, mais assez à l'écart pour parler affaires."
 
 msgid "No need for her to wander around. I'll meet her at the U-Bahn station."
-msgstr "Pas la peine qu'elle se promène. Je la retrouverai à la station de U-Bahn."
+msgstr "Pas la peine qu'elle se promène. Je la retrouverai à la station du U-Bahn."
 
 msgid "$(l.name), there is one other thing. You sh--"
 msgstr "$(l.name), il y a encore autre chose. Vous dev--"
@@ -116041,7 +116041,7 @@ msgid "Anyone know what the hell she’s talking about?"
 msgstr "Quelqu'un sait de quoi elle parle, bon sang ?"
 
 msgid "{{CC}}Intelligence: 3{{/CC}} The “forever task”… is to protect something. Something important. Something sacred."
-msgstr "{{CC}}Intelligence : 3{{/CC}} La « tâche perpétuelle »… est de protéger quelque chose. Quelque chose d'important. Quelque chose de sacré."
+msgstr "{{CC}}Intelligence : 3{{/CC}} La « tâche perpétuelle »... est de protéger quelque chose. Quelque chose d'important. Quelque chose de sacré."
 
 msgid ""
 "{{GM}}Dietrich nods.{{/GM}}\n"
@@ -116122,7 +116122,7 @@ msgid "The all-encompassing cold hits you like a sledgehammer and your mind is o
 msgstr "Le froid total vous frappe comme un marteau-pilon et votre esprit est submergé par l'épreuve."
 
 msgid "Awakening. Eyes opening for the first time in… an age. The spectrum of colors is beautiful - broader than humanity can imagine. Astral and physical space are one to you and the green is alive, waiting to show you its growth during your long sleep."
-msgstr "L'éveil. Des yeux qui s'ouvrent pour la première fois depuis… un âge. Le spectre des couleurs est magnifique, plus vaste que l'humanité ne peut l'imaginer. L'espace astral et l'espace physique ne font qu'un pour vous, et le vert est vivant, impatient de vous montrer sa croissance pendant votre long sommeil."
+msgstr "L'éveil. Des yeux qui s'ouvrent pour la première fois depuis... un âge. Le spectre des couleurs est magnifique, plus vaste que l'humanité ne peut l'imaginer. L'espace astral et l'espace physique ne font qu'un pour vous, et le vert est vivant, impatient de vous montrer sa croissance pendant votre long sommeil."
 
 msgid ""
 "The nest has served its purpose and you leave it behind, taking to the air, exulting in the flex of your muscles, the spread of your wings, the wind on your scales.\n"
@@ -116380,7 +116380,7 @@ msgid ""
 msgstr ""
 "{{GM}}Ses yeux s'écarquillent tandis que les souvenirs reviennent.{{/GM}}\n"
 " \n"
-"Ils bâtiraient des murs autour d'elle… comme avant."
+"Ils bâtiraient des murs autour d'elle... comme avant."
 
 msgid ""
 "{{GM}}Her brow furrows and her head of stringy hair inclines.{{/GM}}\n"
@@ -116472,9 +116472,9 @@ msgid ""
 msgstr ""
 "Peut-être n'est-il pas trop tard.\n"
 "\n"
-"Dormir… dormir apporterait la guérison.\n"
+"Dormir... dormir apporterait la guérison.\n"
 "\n"
-"Mon nid… "
+"Mon nid... "
 
 msgid "Her fragile form trembles but she steadies herself. When she speaks again, her voice is calm. At peace."
 msgstr "Sa forme fragile tremble, mais elle se rassied. Quand elle reparle, sa voix est calme. Apaisée."
@@ -116570,7 +116570,7 @@ msgstr ""
 "enfantàlamère"
 
 msgid "Nothing goes unrepaid…"
-msgstr "Rien ne reste impayé…"
+msgstr "Rien ne reste impayé..."
 
 msgid ""
 "Then I am free...\n"
@@ -119477,7 +119477,7 @@ msgid ""
 msgstr ""
 "Maintenant, ce sont les relations publiques. Le marketing. Les fusions-acquisitions.\n"
 "\n"
-"Vous le voyez tous les jours. Des dragons à la tridéo… dans les salles de conseil. Ils amassent de l'influence… de la richesse… du pouvoir… \n"
+"Vous le voyez tous les jours. Des dragons à la tridéo... dans les salles de conseil. Ils amassent de l'influence... de la richesse... du pouvoir... \n"
 "\n"
 "Amassant, amassant toujours, jusqu'à ce que l'un d'eux règne sur le tout. "
 
@@ -119510,7 +119510,7 @@ msgid ""
 msgstr ""
 "Non, nous ne le sommes pas. Pas au sens conventionnel. À la guerre, il y a des camps. Des lignes de front. De la clarté. \n"
 "\n"
-"C'est tout autre chose… mais les enjeux sont tout aussi élevés. Plus élevés, peut-être. "
+"C'est tout autre chose... mais les enjeux sont tout aussi élevés. Plus élevés, peut-être. "
 
 msgid ""
 "Fine. Call it what you will. \n"
@@ -119538,7 +119538,7 @@ msgid "He gestures to his left."
 msgstr "Il fait un geste vers sa gauche."
 
 msgid "…She has no choice."
-msgstr "…Elle n'a pas le choix."
+msgstr "...Elle n'a pas le choix."
 
 msgid ""
 "The gaunt woman in the containment cell stands rigidly, her face pressed against the glass, her haunted yellow eyes tracking your every move. \n"
@@ -119811,7 +119811,7 @@ msgstr ""
 "\n"
 "Un seul.\n"
 "\n"
-"Quarante-deux ans d'isolement. De secret. Mort pour le monde… mort pour mon frère. Tout pour ça. La mission de ma vie."
+"Quarante-deux ans d'isolement. De secret. Mort pour le monde... mort pour mon frère. Tout pour ça. La mission de ma vie."
 
 msgid ""
 "It will work.\n"
@@ -120183,7 +120183,7 @@ msgid ""
 msgstr ""
 "{{GM}}Il essuie ses larmes. Vous regarde dans les yeux.{{/GM}}\n"
 "\n"
-"Ceci… cela ne change rien. \n"
+"Ceci... cela ne change rien. \n"
 "\n"
 "La mort de mon frère ne fait que renforcer ma détermination. Si je m'arrêtais maintenant, sa perte serait vaine... il voudrait que je continue."
 
@@ -122726,7 +122726,7 @@ msgid ""
 "\n"
 "That might explain why the late Doctor Vauclair chose this place for his operation. It can’t be easy to find a secret underground base big enough to house a dragon."
 msgstr ""
-"On est dans une sorte d'installation abandonnée sous le domaine. Ça me semble militaire… une vieille base de missiles, peut-être.\n"
+"On est dans une sorte d'installation abandonnée sous le domaine. Ça me semble militaire... une vieille base de missiles, peut-être.\n"
 "\n"
 "Ça expliquerait pourquoi feu le docteur Vauclair a choisi cet endroit pour son opération. Ça doit être dur de trouver une base souterraine secrète assez grande pour abriter un dragon."
 
@@ -122801,7 +122801,7 @@ msgid ""
 "\n"
 "That might explain why Vauclair chose this place for his operation. It can’t be easy to find a secret underground base big enough to house a dragon."
 msgstr ""
-"On est dans une sorte d'installation abandonnée sous le domaine. Ça me semble militaire… une vieille base de missiles, peut-être.\n"
+"On est dans une sorte d'installation abandonnée sous le domaine. Ça me semble militaire... une vieille base de missiles, peut-être.\n"
 "\n"
 "Ça expliquerait pourquoi Vauclair a choisi cet endroit pour son opération. Ça doit être dur de trouver une base souterraine secrète assez grande pour abriter un dragon."
 
@@ -123040,7 +123040,7 @@ msgstr ""
 "Ensuite je disparais, je vous embête plus jamais. Foi de scout."
 
 msgid "Sorry. I can't justify giving up a fifteen-thousand-nuyen payday for a trinket."
-msgstr "Désolé. Je peux pas laisser filer une prime de quinze mille nuyens pour un bibelot."
+msgstr "Désolé. Je peux pas laisser filer une prime de quinze mille nuyen pour un bibelot."
 
 msgid ""
 "{{GM}}She turns back to Enstad, staring him down.{{/GM}}\n"
@@ -123049,7 +123049,7 @@ msgid ""
 msgstr ""
 "{{GM}}Elle se retourne vers Enstad et le toise.{{/GM}}\n"
 "\n"
-"...Vous pensiez vraiment qu'on sacrifierait notre intégrité ET une prime de quinze mille nuyens pour un bibelot ?"
+"...Vous pensiez vraiment qu'on sacrifierait notre intégrité ET une prime de quinze mille nuyen pour un bibelot ?"
 
 msgid ""
 "{{GM}}He nods slowly.{{/GM}}\n"
@@ -123115,7 +123115,7 @@ msgid ""
 msgstr ""
 "Euh, patron... j'adore les nouveaux jouets autant que n'importe qui, mais on a plus besoin du fric.\n"
 "\n"
-"Les boulots à quinze mille nuyens, ça pousse pas sur les arbres."
+"Les boulots à quinze mille nuyen, ça pousse pas sur les arbres."
 
 msgid ""
 "Uh, chief... I love new toys as much as the next guy, but we need the money more.\n"
@@ -123124,7 +123124,7 @@ msgid ""
 msgstr ""
 "Euh, chef... j'adore les nouveaux jouets autant que n'importe qui, mais on a plus besoin du fric.\n"
 "\n"
-"Les boulots à quinze mille nuyens, ça pousse pas sur les arbres."
+"Les boulots à quinze mille nuyen, ça pousse pas sur les arbres."
 
 msgid ""
 "Forget the trinket, $(l.name). We need the money.\n"
@@ -123133,7 +123133,7 @@ msgid ""
 msgstr ""
 "Oublie le bibelot, $(l.name). On a besoin du fric.\n"
 "\n"
-"Laisser filer quinze mille nuyens, c'est déjà dur, mais pour notre réputation, ce serait encore pire."
+"Laisser filer quinze mille nuyen, c'est déjà dur, mais pour notre réputation, ce serait encore pire."
 
 msgid "He nods, eyes wide, and licks his lips again."
 msgstr "Il hoche la tête, les yeux écarquillés, et se lèche de nouveau les lèvres."
@@ -123213,7 +123213,7 @@ msgstr ""
 "\n"
 "Idiots.\n"
 "\n"
-"Quarante ans... quarante ans, et on avait enfin une chance de changer les choses… et vous l'avez gâchée."
+"Quarante ans... quarante ans, et on avait enfin une chance de changer les choses... et vous l'avez gâchée."
 
 msgid "You're the one who's bleeding out on the floor. Looks to me like *you* blew it."
 msgstr "C'est vous qui êtes en train de vous vider de votre sang par terre. À ce que je vois, c'est *vous* qui avez gâché."
@@ -123245,9 +123245,9 @@ msgid ""
 msgstr ""
 "{{GM}}Il tousse à nouveau, se tordant d'agonie sur le sol. Puis ses yeux se ressaisissent et il parle.{{/GM}}\n"
 "\n"
-"Vauclair avait raison… les wyrms… qui prennent le monde. Mais ils ne sont que les derniers… les derniers d'une longue lignée à nous baiser.\n"
+"Vauclair avait raison... les wyrms... qui prennent le monde. Mais ils ne sont que les derniers... les derniers d'une longue lignée à nous baiser.\n"
 "\n"
-"Les corporations… les politiciens… les dragons… tous une énorme blague, dont nous, les autres… sommes la chute."
+"Les corporations... les politiciens... les dragons... tous une énorme blague, dont nous, les autres... sommes la chute."
 
 msgid ""
 "{{GM}}Another bloody cough. Sounds like he's struggling against a collapsed lung.{{/GM}}\n"
@@ -123258,9 +123258,9 @@ msgid ""
 msgstr ""
 "{{GM}}Encore une toux sanglante. On dirait qu'il se bat contre un poumon effondré.{{/GM}}\n"
 "\n"
-"Le monde… le monde entier part… en couilles. On est dans… dans un train fou fonçant vers l'enfer, et quelqu'un…\n"
+"Le monde... le monde entier part... en couilles. On est dans... dans un train fou fonçant vers l'enfer, et quelqu'un...\n"
 "\n"
-"…quelqu'un doit le faire… dérailler…"
+"...quelqu'un doit le faire... dérailler..."
 
 msgid ""
 "I... I was...\n"
@@ -123269,9 +123269,9 @@ msgid ""
 "\n"
 "{{GM}}He tries to speak, but the only thing that pours from his mouth is blood. A wet whisper, devoid of meaning.{{/GM}}"
 msgstr ""
-"Je… j'allais…\n"
+"Je... j'allais...\n"
 "\n"
-"…le faire…\n"
+"...le faire...\n"
 "\n"
 "{{GM}}Il essaie de parler, mais la seule chose qui coule de sa bouche est du sang. Un murmure mouillé, vidé de sens.{{/GM}}"
 
@@ -123300,7 +123300,7 @@ msgid ""
 msgstr ""
 "{{GM}}Il esquisse un sourire malgré la douleur.{{/GM}}\n"
 "\n"
-"Ma fête à moi… je mourrai quand j'en aurai envie."
+"Ma fête à moi... je mourrai quand j'en aurai envie."
 
 msgid ""
 "{{GM}}He smirks through the pain, then coughs up a great wad of bloody phlegm.{{/GM}}\n"
@@ -123311,9 +123311,9 @@ msgid ""
 msgstr ""
 "{{GM}}Il esquisse un sourire malgré la douleur, puis crache une grosse boule de crachat sanglant.{{/GM}}\n"
 "\n"
-"Vous cherchez ma motivation secrète ? Genre, peut-être… un dragon m'aurait brûlé quand j'étais gamin… et maintenant je les veux tous morts ?\n"
+"Vous cherchez ma motivation secrète ? Genre, peut-être... un dragon m'aurait brûlé quand j'étais gamin... et maintenant je les veux tous morts ?\n"
 "\n"
-"Il va falloir… vous décevoir."
+"Il va falloir... vous décevoir."
 
 msgid ""
 "Audran's eyes go wide as you reach for his weapon. He tries to bat your hands away, but a wave of coughing sends him into a fit. A bloody mist fills the air.\n"
@@ -123862,7 +123862,7 @@ msgid ""
 "\n"
 "You made a deal with *her.*"
 msgstr ""
-"Non, sérieusement, comment avez-vous… ?\n"
+"Non, sérieusement, comment avez-vous... ?\n"
 "\n"
 "{{GM}}Ses yeux brillent, triomphants.{{/GM}}\n"
 "\n"
@@ -126132,7 +126132,7 @@ msgid ""
 "\n"
 "I'm sorry."
 msgstr ""
-"J'étais hors de position quand ils sont venus te chercher… Je n'ai pas pu te sauver.\n"
+"J'étais hors de position quand ils sont venus te chercher... Je n'ai pas pu te sauver.\n"
 "\n"
 "Je suis désolée."
 
@@ -126340,7 +126340,7 @@ msgid "The team is waiting when you walk in. Their faces are haggard, their shou
 msgstr "L'équipe vous attend quand vous entrez. Leurs visages sont hâves, leurs épaules affaissées."
 
 msgid "Was there a point to all this, $(l.name)? We lost Paul. Lost Monika. The Kreuzbasar… so many people dead..."
-msgstr "Tout ça avait-il un sens, $(l.name) ? Nous avons perdu Paul. Perdu Monika. Le Kreuzbasar… tant de morts..."
+msgstr "Tout ça avait-il un sens, $(l.name) ? Nous avons perdu Paul. Perdu Monika. Le Kreuzbasar... tant de morts..."
 
 msgid ""
 "It was just supposed to be a simple job, remember? \n"
@@ -126660,7 +126660,7 @@ msgstr ""
 "\n"
 "Il y a un homme dehors qui a besoin de souffrir, et je vais veiller à ce qu'il souffre.\n"
 "\n"
-"Mais je reviendrai… quand ce sera fini."
+"Mais je reviendrai... quand ce sera fini."
 
 msgid "Say \"hi\" to Harrow for me."
 msgstr "Dis « bonjour » à Harrow de ma part."
@@ -126723,9 +126723,9 @@ msgid ""
 msgstr ""
 "Eh bien, moi, je suis du parti. \n"
 "\n"
-"Je commence à être un peu vieux pour un shadowrunner, mais je préférerais mourir dans les ombres avec vous autres que de vivre… \n"
+"Je commence à être un peu vieux pour un shadowrunner, mais je préférerais mourir dans les ombres avec vous autres que de vivre... \n"
 "\n"
-"Je ne sais pas…"
+"Je ne sais pas..."
 
 msgid ""
 "...I thought I had something going there.\n"
@@ -126863,7 +126863,7 @@ msgstr ""
 "\n"
 "{{GM}}L'expression de Blitz est sobre.{{/GM}}\n"
 "\n"
-"Je veux dire, bien sûr… pareil… je n'ai nulle part où aller et personne pour se soucier de moi. Pourquoi ne pas traîner avec des dragons déments, des trous du cul avec des mitrailleuses énormes, et des chiens du diable qui me sautent sur la jambe quand personne ne regarde ?"
+"Je veux dire, bien sûr... pareil... je n'ai nulle part où aller et personne pour se soucier de moi. Pourquoi ne pas traîner avec des dragons déments, des trous du cul avec des mitrailleuses énormes, et des chiens du diable qui me sautent sur la jambe quand personne ne regarde ?"
 
 msgid ""
 "{{GM}}He sighs.{{/GM}}\n"
@@ -126986,7 +126986,7 @@ msgstr ""
 "Pas très étonnant, vu le tempérament de ses ravisseurs."
 
 msgid "The only incongruous element is his outfit. He's decked out, head to toe, in patched black riding leathers. A pair of oversized, studded combat boots shine in the halogen glare of the cell's lighting panels."
-msgstr "Seule incongruité : sa tenue. Il est habillé de la tête aux pieds de cuir de moto noir rapiécé. Une paire de grosses bottes de combat à clous luit sous l'éclat halogène des panneaux lumineux de la cellule."
+msgstr "Seule incongruité : sa tenue. Il est habillé de la tête aux pieds en cuir de moto noir rapiécé. Une paire de grosses bottes de combat à clous luit sous l'éclat halogène des panneaux lumineux de la cellule."
 
 msgid ""
 "From his style of dress, it's obvious that this dwarf is not a corporate employee.\n"
@@ -127890,13 +127890,13 @@ msgid ""
 "\n"
 "...made one hell of a mistake."
 msgstr ""
-"Moi, non. Ce petit salaud, en revanche…\n"
+"Moi, non. Ce petit salaud, en revanche...\n"
 "\n"
 "{{GM}}Eiger s'essuie la bouche du revers de la main, puis hisse un cadavre au-dessus de sa barricade de fortune. Un jeune homme, début de vingtaine peut-être, les yeux figés écarquillés de surprise. \n"
 "\n"
 "Ce qui reste de sa gorge pend en lambeaux déchiquetés.{{/GM}}\n"
 "\n"
-"…a fait une sacrée erreur."
+"...a fait une sacrée erreur."
 
 msgid "I'm surprised you let him close the distance on you like that."
 msgstr "Je suis étonnée que tu l'aies laissé t'approcher de si près."
@@ -127944,7 +127944,7 @@ msgstr ""
 "\n"
 "{{GM}}Eiger renifle.{{/GM}}\n"
 "\n"
-"Je ne dis pas que tu n'es pas dure à cuire. Mais une rame de U-Bahn, ce n'est pas exactement un transport blindé. Ils t'auraient trouée avant même que tu atteignes le quai."
+"Je ne dis pas que tu n'es pas dure à cuire. Mais une rame du U-Bahn, ce n'est pas exactement un transport blindé. Ils t'auraient trouée avant même que tu atteignes le quai."
 
 msgid ""
 "{{GM}}She smirks at you.{{/GM}}\n"
@@ -127990,13 +127990,13 @@ msgid ""
 "\n"
 "...the other guy looks worse."
 msgstr ""
-"En plus…\n"
+"En plus...\n"
 "\n"
 "{{GM}}D'un geste brusque, elle hisse un cadavre au-dessus de sa barricade de fortune. Un jeune homme, début de vingtaine peut-être, les yeux figés écarquillés de surprise. \n"
 "\n"
 "Ce qui reste de sa gorge pend en lambeaux déchiquetés.{{/GM}}\n"
 "\n"
-"…l'autre gars, lui, a l'air pire."
+"...l'autre gars, lui, a l'air pire."
 
 msgid ""
 "I'm fine. He only nicked my thigh.\n"
@@ -128013,7 +128013,7 @@ msgstr ""
 "\n"
 "Ce qui reste de sa gorge pend en lambeaux déchiquetés.{{/GM}}\n"
 "\n"
-"Ça, là-haut… ce n'est pas mon sang."
+"Ça, là-haut... ce n'est pas mon sang."
 
 msgid "Your PDA buzzes. An incoming comm, sender unknown."
 msgstr "Votre PDA vibre. Un appel entrant, expéditeur inconnu."
@@ -128358,7 +128358,7 @@ msgstr ""
 "\n"
 "Dietrich a raison. Monika est morte.\n"
 "\n"
-"Cette… chose… se sert de son image pour nous manipuler."
+"Cette... chose... se sert de son image pour nous manipuler."
 
 msgid ""
 "{{GM}}Monika's pixie grin softens into a concerned frown.{{/GM}}\n"
@@ -133570,7 +133570,7 @@ msgstr "Vous vous fraiez un chemin entre les arbres de la forêt de Schönbuch, 
 "
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Control Panel"
-msgstr "Panneau de contrôle"
+msgstr "Console de contrôle"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Vault Door"
@@ -133939,7 +133939,7 @@ msgstr "Vous émergez de la station U-Bahn pour retrouver les rues familières d
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Your trip back to the Kreuzbasar is a restless one. Now that APEX has been dealt with, the window of opportunity that you've been waiting for has opened. The Harfeld Manor is vulnerable. \n\nThe video feed that the AI showed you circles over and over in your head. Vauclair, and Audran, and the strange woman in the containment device. The revelation that Vauclair runs the Harfeld estate. And his assertion that… *something*... was set to happen tonight."
-msgstr "Votre retour au Kreuzbasar est agité. Maintenant qu'APEX a été neutralisé, la fenêtre d'opportunité que vous attendiez s'est ouverte. Le manoir d'Harfeld est vulnérable. \n\nLes images que l'IA vous a montrées tournent encore et encore dans votre tête. Vauclair, Audran, et la mystérieuse femme dans le caisson de confinement. La révélation que Vauclair dirige le domaine d'Harfeld. Et son assertion que… *quelque chose*... devait se produire ce soir."
+msgstr "Votre retour au Kreuzbasar est agité. Maintenant qu'APEX a été neutralisé, la fenêtre d'opportunité que vous attendiez s'est ouverte. Le manoir d'Harfeld est vulnérable. \n\nLes images que l'IA vous a montrées tournent encore et encore dans votre tête. Vauclair, Audran, et la mystérieuse femme dans le caisson de confinement. La révélation que Vauclair dirige le domaine d'Harfeld. Et son assertion que... *quelque chose*... devait se produire ce soir."
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "You step out of the van, climbing down into the tunnel leading back to your safehouse. \n\nJust hours ago, you saved Berlin from fire and ash, from the would-be sacrifice of Dr. Adrian Vauclair. It feels strange now, returning in secret. In silence. The other residents of the Kreuzbasar go about their business, unaware of what almost happened here tonight.\n\nIt's finally over. Your team, and your kiez, are safe once again."
@@ -135742,7 +135742,7 @@ msgstr "Envoyer le code."
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Persona"
-msgstr "Persona"
+msgstr "persona"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Dispelled!"
@@ -139419,7 +139419,7 @@ msgstr "Brume"
 
 #: /data/items/berlin_spell fog.item:UIRep:description
 msgid "An area effect spell that reduces the chance to target someone by 15%. Lasts for 3 RNDS."
-msgstr "Sort de zone qui réduit de 15 % les chances de toucher une cible. Cet effet dure 3 tours."
+msgstr "Sort de zone qui réduit de 15 % les chances de toucher une cible. Cet effet dure 3 tours."
 
 #: /data/items/berlin_spell fog.item:UIRep:name
 msgid "Fog: Accuracy -15%"
@@ -141237,7 +141237,7 @@ msgid "Your return trip to the Kreuzbasar is a lonely one. \n\nYou spend the rid
 msgstr "Votre retour au Kreuzbasar est bien solitaire. \n\nVous passez le trajet en contemplation silencieuse. Les mouchards que vous deviez planter dans le penthouse d'Aleshire s'entrechoquent dans votre poche ; un son presque réjouissant, et le rappel tenace de votre décision d'annuler le run.\n\nVotre audition est terminée. La Loge - qui qu'ils soient - devra se trouver un autre shadowrunner.\n"
 
 msgid "Your trip back to the Kreuzbasar is a restless one. Now that APEX has been dealt with, the window of opportunity that you’ve been waiting for has opened. The Harfeld Manor is vulnerable. \n\nThe video feed that the AI showed you circles over and over in your head. Vauclair, and Audran, and the strange woman in the containment device. The revelation that Vauclair runs the Harfeld estate. And his assertion that… *something*... was set to happen tonight.\n\nThe train glides to a stop. You push through the doors and onto the platform. There’s no time to waste.\n"
-msgstr "Votre retour au Kreuzbasar est agité. Maintenant qu'APEX a été neutralisé, la fenêtre d'opportunité que vous attendiez s'est ouverte. Le manoir d'Harfeld est vulnérable. \n\nLes images que l'IA vous a montrées tournent encore et encore dans votre tête. Vauclair, Audran, et la mystérieuse femme dans le caisson de confinement. La révélation que Vauclair dirige le domaine d'Harfeld. Et son assertion que… *quelque chose*... devait se produire ce soir.\n\nLe train s'immobilise en douceur. Vous forcez les portes et débouchez sur le quai. Pas une seconde à perdre.\n"
+msgstr "Votre retour au Kreuzbasar est agité. Maintenant qu'APEX a été neutralisé, la fenêtre d'opportunité que vous attendiez s'est ouverte. Le manoir d'Harfeld est vulnérable. \n\nLes images que l'IA vous a montrées tournent encore et encore dans votre tête. Vauclair, Audran, et la mystérieuse femme dans le caisson de confinement. La révélation que Vauclair dirige le domaine d'Harfeld. Et son assertion que... *quelque chose*... devait se produire ce soir.\n\nLe train s'immobilise en douceur. Vous forcez les portes et débouchez sur le quai. Pas une seconde à perdre.\n"
 
 
 # ═══ FUSION DONNÉES SEATTLE PARTAGÉES — dossier FUSION-SEATTLE-DONNEES-001 (20/12, HawK-EyE) ═══
@@ -141257,7 +141257,7 @@ msgid "A claw attack that does -10 HP of DMG and then -1 AP for 3 RNDS."
 msgstr "Attaque déchirante qui inflige un dégât de -10 PV puis -1 PA pendant 3 tours."
 
 msgid "A deck and confidence is all a good decker needs. And nuyen. Always need more of that."
-msgstr "Un bon Decker n'a besoin que d'un deck et de confiance en soi. Et de nuyens. Ça, on n'en a jamais assez."
+msgstr "Un bon Decker n'a besoin que d'un deck et de confiance en soi. Et de nuyen. Ça, on n'en a jamais assez."
 
 msgid "A decker doesn’t escape reality in the Matrix, a decker makes it. Quality is variable."
 msgstr "Un Decker n'échappe pas à la réalité dans la Matrice. C'est lui qui crée cette réalité. Sa qualité varie."
@@ -141275,7 +141275,7 @@ msgid "A good brawl is a lot like a mosh pit – only with less blood and death.
 msgstr "Une bonne bagarre, c'est comme un bon pogo, en moins gore."
 
 msgid "A good run needs novahot drones, wiz firepower, tactical smarts, and nuyen upfront."
-msgstr "Pour réussir une mission, on a besoin de drones novahot, d'armes puissantes et magiques, d'une stratégie à toute épreuve et d'un tas de nuyens."
+msgstr "Pour réussir une mission, on a besoin de drones novahot, d'armes puissantes et magiques, d'une stratégie à toute épreuve et d'un tas de nuyen."
 
 msgid "A heavy pistol created to perform perfectly under the most extreme situations."
 msgstr "Un pistolet lourd infaillible même dans les circonstances les plus extrêmes."
@@ -141587,7 +141587,7 @@ msgid "Blunt Slash"
 msgstr "Balafre"
 
 msgid "Bodyguard? Hired muscle? Street soldier? Done it and lived to spend the nuyen."
-msgstr "Garde du corps ? Homme de main ? Soldat des rues ? J'ai fait tout ça et j'ai survécu pour le dire. Et pour dépenser mes nuyens."
+msgstr "Garde du corps ? Homme de main ? Soldat des rues ? J'ai fait tout ça et j'ai survécu pour le dire. Et pour dépenser mes nuyen."
 
 msgid "Broom"
 msgstr "Balai"
@@ -142760,7 +142760,7 @@ msgid "The vital lesson for an adept is the ability to focus their power no matt
 msgstr "Pour un adepte, il est capitale de savoir concentrer au maximum ses pouvoirs quoi qu'il fasse"
 
 msgid "There’s almost nothing better than breaking IC, cracking codes, and stealing paydata."
-msgstr "Il n'y a rien de plus excitant que de casser des CI, déchiffrer des codes et dérober des données de paiement."
+msgstr "Il n'y a rien de plus excitant que de casser des CI, déchiffrer des codes et dérober des données de valeur."
 
 msgid "There’s more to this world than flesh & blood. There’s will, heart, & knowledge, too."
 msgstr "La chair et le sang ne font pas tout dans ce monde. Il y a aussi la volonté, le cœur et le savoir."
@@ -143112,7 +143112,7 @@ msgid ""
 msgstr ""
 "Votre retour au Kreuzbasar est agité. Maintenant qu'APEX a été neutralisé, la fenêtre d'opportunité que vous attendiez s'est ouverte. Le manoir d'Harfeld est vulnérable. \n"
 "\n"
-"Les images que l'IA vous a montrées tournent encore et encore dans votre tête. Vauclair, Audran, et la mystérieuse femme dans le caisson de confinement. La révélation que Vauclair dirige le domaine d'Harfeld. Et son assertion que… *quelque chose*... devait se produire ce soir.\n"
+"Les images que l'IA vous a montrées tournent encore et encore dans votre tête. Vauclair, Audran, et la mystérieuse femme dans le caisson de confinement. La révélation que Vauclair dirige le domaine d'Harfeld. Et son assertion que... *quelque chose*... devait se produire ce soir.\n"
 "Le train s'immobilise en douceur. Vous poussez les portes et déboulez sur le quai. Pas une minute à perdre.\n"
 ""
 
@@ -143318,7 +143318,7 @@ msgstr "Entretien"
 
 #. TRADFR-AJOUT
 msgid "Paydata Node"
-msgstr "Nœud de données de paiement"
+msgstr "Nœud de données de valeur"
 
 #. TRADFR-AJOUT
 msgid "Penthouse Door Console"
