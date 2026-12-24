@@ -101518,7 +101518,7 @@ msgstr "Caméra de sécurité 2"
 
 #: /data/scenes/a2_lodge_s1.srt:SceneDef:scene_title
 msgid "TRIAL RUN"
-msgstr "TOUR D'ESSAI"
+msgstr "RUN D'ESSAI"
 
 #: /data/scenes/a2_lodge_s1.srt:SceneDef:scene_synopsis
 msgid ""
@@ -101527,12 +101527,7 @@ msgid ""
 "\"The moment you step off this train,\" the note said, \"your trial run begins. You are to rendezvous with the rest of your team, reconnoiter the building, and plant the specified devices in Aleshire's suite. Beyond that, your approach will be left to you.\n"
 "\n"
 "\"Do not disappoint us. You are being watched.\""
-msgstr ""
-"Pendant que l'U-Bahn vrombit vers le Frankfurter Tor, vous tirez distraitement sur le tissu de votre uniforme d'entretien. Vous l'avez trouvé dans un sac de sport sur votre siège en montant, avec une note de Duerr vous demandant de le revêtir avant d'arriver.\n"
-"\n"
-"« Dès que vous descendrez de ce train », disait la note, « votre période d'essai commence. Vous devez rejoindre le reste de l'équipe, repérer le bâtiment et poser les appareils prévus dans la suite d'Aleshire. En dehors de ça, votre approche vous appartient.\n"
-"\n"
-"Ne nous décevez pas. Vous êtes surveillé. »"
+msgstr "Pendant que l'U-Bahn vrombit vers le Frankfurter Tor, vous tirez distraitement sur le tissu de votre uniforme d'entretien. Vous l'avez trouvé dans un sac de sport sur votre siège en montant, avec une note de Duerr vous demandant de le revêtir avant d'arriver.\n\n« Dès que vous descendrez de ce train », disait la note, « votre run d'essai commence. Vous devez rejoindre le reste de l'équipe, repérer le bâtiment et poser les appareils prévus dans la suite d'Aleshire. En dehors de ça, votre approche vous appartient.\n\nNe nous décevez pas. Vous êtes surveillé. »"
 
 #: /data/scenes/a2_lodge_s1.srt:TsCall:Display Text over Actor:text
 msgid "Don't you have somewhere to be?"

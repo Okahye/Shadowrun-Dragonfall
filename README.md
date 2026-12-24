@@ -68,7 +68,7 @@ Bonnes runs dans les ombres.
 
 ## Changelog
 
-- **24/12/2026, 0.198** : 21779 entrées uniques ; ajouts : 81, suppressions : 0, msgstr modifiés : 23 ; exemples : « Dis-moi si j'ai bien compris. Ils ont chargé dans le bâti… » → « Dis-moi si j'ai bien compris. Ils ont foncé dans le bâtim… » ; « En plus, je ne suis pas une criminelle comme vous autres.… » → « En plus, je ne suis pas une criminelle comme les autres.… » ; + « Accès au U-Bahn » ; MO recompilé ; DLL modifiée ; autres fichiers : Passer_le_jeu_en_francais.reg
+- **24/12/2026, 0.198** : 21779 entrées uniques ; ajouts : 0, suppressions : 0, msgstr modifiés : 2 ; répartition : carte a2_lodge_s1 (TOUR D'ESSAI) : 2 entrées modifiées ; MO recompilé
 - **22/12/2026 — 0.197** : file v197 traitée (Stressed Suit → Cadre stressé) ; 21 699 entrées.
 - **22/12/2026 — 0.196** : file v196 traitée (36 clés ajoutées, correction msgid a2_lodge_s1, 3 msgstr Blitz/Kami) ; 21 699 entrées.
 - **22/12/2026, 0.194-0.195** : 0.194, file v194 traitée (Persona en minuscule, harmonisations nuyen / Flux State / U-Bahn / ork / paydata, Dragonfall, ellipses, Console de contrôle, espaces insécables, cuir de moto) ; 245 msgstr modifiés. 0.195, file v195 traitée (Eiger, Dietrich, portes du Run Pharma, PDA Amsel) ; 9 msgstr modifiés, 21 663 entrées.
