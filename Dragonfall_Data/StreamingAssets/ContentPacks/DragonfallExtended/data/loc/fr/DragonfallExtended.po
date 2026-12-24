@@ -90035,7 +90035,7 @@ msgstr ""
 
 #: /data/convos/53b3571c3030317402003d8a.convo:ConversationLink:responsetext
 msgid "Let me get this straight. They charged on into the building, and you didn't do anything to stop them?"
-msgstr "Dis-moi si j'ai bien compris. Ils ont chargé dans le bâtiment, et tu n'as rien fait pour les arrêter ?"
+msgstr "Dis-moi si j'ai bien compris. Ils ont foncé dans le bâtiment, et tu n'as rien fait pour les arrêter ?"
 
 #: /data/convos/53b3571c3030317402003d8a.convo:ConversationLink:responsetext
 msgid "Well, I guess I can't fault their enthusiasm."
@@ -90386,10 +90386,7 @@ msgid ""
 "Besides, I'm not a career criminal like the rest of you. I've never broken into anything, or shot at anyone in my *life.*\n"
 "\n"
 "I'm just an electrician!"
-msgstr ""
-"En plus, je ne suis pas une criminelle comme vous autres. Je n'ai jamais attaqué quoi que ce soit ou tiré sur quelqu'un de toute ma *vie.*\n"
-"\n"
-"Je suis juste une électricienne, moi !"
+msgstr "En plus, je ne suis pas une criminelle comme les autres. Je n'ai jamais attaqué quoi que ce soit ou tiré sur quelqu'un de toute ma *vie.*\n\nJe suis juste une électricienne, moi !"
 
 #: /data/convos/53b3571c3030317402003d8a.convo:ConversationNode:text
 msgid ""
@@ -90412,20 +90409,15 @@ msgid ""
 "Well. Um. No.\n"
 "\n"
 "I'm not like you... not like the others. You should probably know that."
-msgstr ""
-"{{GM}}Elle déglutit{{/GM}}\n"
-"\n"
-"Eh bien, euh.\n"
-"\n"
-"Je ne suis pas comme vous... ou comme les autres. Vous devez probablement le savoir."
+msgstr "{{GM}}Elle déglutit{{/GM}}\n\nEh bien, euh.\n\nJe ne suis pas comme toi... ou comme les autres. Tu devrais probablement le savoir."
 
 #: /data/convos/53b3571c3030317402003d8a.convo:ConversationLink:responsetext
 msgid "Then what *are* you like?"
-msgstr "Alors qu'est-ce que vous *êtes* ?"
+msgstr "Alors qu'est-ce que tu *es* ?"
 
 #: /data/convos/53b3571c3030317402003d8a.convo:ConversationLink:responsetext
 msgid "You'll have to clarify that."
-msgstr "Vous devez être précise."
+msgstr "Tu devras clarifier cela."
 
 #: /data/convos/53b3571c3030317402003d8a.convo:ConversationNode:text
 msgid ""
@@ -90442,10 +90434,7 @@ msgid ""
 "Violence makes me sick to my stomach. I've never broken into a building or stolen anything in my life.\n"
 "\n"
 "I guess that what I'm trying to say is that I'm not a criminal. I'm just an electrician."
-msgstr ""
-"La violence me retourne l'estomac. Je n'ai jamais attaqué un bâtiment ou même volé quoi que ce soit dans ma vie.\n"
-"\n"
-"Ce que j'essaie de vous dire c'est que je ne suis pas une criminelle, . juste une électricienne."
+msgstr "La violence me retourne l'estomac. Je n'ai jamais attaqué un bâtiment ou même volé quoi que ce soit dans ma vie.\n\nCe que j'essaie de te dire c'est que je ne suis pas une criminelle, . juste une électricienne."
 
 #: /data/convos/53b3571c3030317402003d8a.convo:ConversationNode:text
 msgid ""
@@ -90454,12 +90443,7 @@ msgid ""
 "{{GM}}She opens the box and shows you its contents. It's packed to the brim with an assortment of hand tools.{{/GM}}\n"
 "\n"
 "I'm not like you... not like the others. You should probably know that."
-msgstr ""
-"Bien. Euh. Façon de parler.\n"
-"\n"
-"{{GM}}Elle ouvre la boîte et vous montre son contenu. Elle est remplie à ras bord avec une panoplie d'outillages manuels.{{/GM}}\n"
-"\n"
-"Je ne suis pas comme vous... ou comme les autres. Vous devez le savoir."
+msgstr "Bien. Euh. Façon de parler.\n\n{{GM}}Elle ouvre la boîte et vous montre son contenu. Elle est remplie à ras bord avec une panoplie d'outillages manuels.{{/GM}}\n\nJe ne suis pas comme toi... ou comme les autres. Tu devrais le savoir."
 
 #: /data/convos/53b3571c3030317402003d8a.convo:ConversationNode:text
 msgid ""
@@ -90540,10 +90524,7 @@ msgid ""
 "None.\n"
 "\n"
 "I'm not like you... you should probably know that."
-msgstr ""
-"Aucun.\n"
-"\n"
-"Je ne suis pas comme vous... vous devez le savoir."
+msgstr "Aucun.\n\nJe ne suis pas comme toi... tu devrais le savoir."
 
 #: /data/convos/53b3571c3030317402003d8a.convo:ConversationNode:text
 msgid ""
@@ -92876,12 +92857,7 @@ msgid ""
 "If you can get me to a building access panel that's on the same circuit as the penthouse, I should be able to put its security system into maintenance mode.\n"
 "\n"
 "The job will take some creative rewiring... well, that, and whatever's in the pack that the elf is carrying. Our employers gave me the schematics."
-msgstr ""
-"Je m'en charge.\n"
-"\n"
-"Si vous pouvez m'amener à un panneau d'accès au bâtiment, qui soit sur le même circuit que le penthouse, je devrais pouvoir mettre son système de sécurité en mode maintenance.\n"
-"\n"
-"Le travail demandera un peu de recâblage créatif... plus tout ce qu'il y a dans le sac de l'elfe. Nos employeurs m'ont donné les schémas."
+msgstr "Je m'en charge.\n\nSi vous pouvez m'amener à un panneau d'accès au bâtiment, qui soit sur le même circuit que le penthouse, je devrais pouvoir mettre son système de sécurité en mode maintenance.\n\nLe travail demandera un peu de recâblage créatif... plus tout ce qu'il y a dans le sac de l'elfe. Nos employeurs m'ont donné les schémas."
 
 #: /data/convos/53c42515303031d40b000286.convo:ConversationNode:text
 msgid "And do you know where we'll find that access panel, mouse?"
@@ -92894,12 +92870,7 @@ msgid ""
 "{{GM}}She takes a moment to calm herself.{{/GM}}\n"
 "\n"
 "And yes, I do. There's an access panel in one of the mid-range apartments on the same floor. My contact gave me a key code that should get us in."
-msgstr ""
-"Arrête de m'appeler comme ça !\n"
-"\n"
-"{{GM}}Elle prend un moment pour se calmer.{{/GM}}\n"
-"\n"
-"Et oui, je le ferai. Il y a un panneau d'accès dans l'un des appartements de milieu de gamme sur le même étage. Mon contact m'a donné un code qui devrait nous faire entrer."
+msgstr "Arrête de m'appeler comme ça !\n\n{{GM}}Elle prend un moment pour se calmer.{{/GM}}\n\nEt oui, je le ferai. Il y a un panneau d'accès dans l'un des appartements de milieu de gamme sur le même étage. Mon contact m'a donné un code qui devrait nous faire entrer."
 
 #: /data/convos/53c42515303031d40b000286.convo:ConversationNode:text
 msgid "You've said \"should\" twice already. That makes me feel uneasy."
@@ -92980,10 +92951,7 @@ msgid ""
 "If you can get me to a building access panel that's on the same circuit as the penthouse, I should be able to put its security system into maintenance mode.\n"
 "\n"
 "The job will take some creative rewiring... well, that, and whatever's in that pack that the elf is carrying. Our employers gave me the schematics."
-msgstr ""
-"Si vous pouvez m'amener à un panneau d'accès au bâtiment, qui soit sur le même circuit que le penthouse, je devrais pouvoir mettre son système de sécurité en mode maintenance.\n"
-"\n"
-"Le travail demandera un peu de recâblage créatif... plus tout ce qu'il y a dans le sac de l'elfe. Nos employeurs m'ont donné les schémas."
+msgstr "Si vous pouvez m'amener à un panneau d'accès au bâtiment, qui soit sur le même circuit que le penthouse, je devrais pouvoir mettre son système de sécurité en mode maintenance.\n\nLe travail demandera un peu de recâblage créatif... plus tout ce qu'il y a dans le sac de l'elfe. Nos employeurs m'ont donné les schémas."
 
 #: /data/convos/53c42515303031d40b000286.convo:ConversationNode:text
 msgid ""
@@ -93199,17 +93167,14 @@ msgstr "Pas encore."
 
 #: /data/convos/53c5c516303031900200155f.convo:ConversationLink:responsetext
 msgid "Do it."
-msgstr "Faites-le."
+msgstr "Fais-le."
 
 #: /data/convos/53c5c516303031900200155f.convo:ConversationNode:text
 msgid ""
 "{{GM}}Jana studies the junction box for a moment, then turns to face you.{{/GM}}\n"
 "\n"
 "See that guard in the hallway? Well, he was standing next to a junction box just like this one. Looks like they're both on the same circuit, too."
-msgstr ""
-"{{GM}}Jana étudie le boîtier de jonction un moment, puis se tourne vers vous.{{/GM}}\n"
-"\n"
-"Vous voyez ce garde dans le couloir ? Il se tenait juste à côté d'un boîtier de jonction pareil à celui-ci. Et ils semblent tous les deux sur le même circuit, en plus."
+msgstr "{{GM}}Jana étudie la boîte de jonction électrique un moment, puis se tourne vers vous.{{/GM}}\n\nTu vois ce garde dans le couloir ? Il se tenait juste à côté d'une boîte de jonction électrique pareille à celle-ci. Et elles semblent toutes les deux sur le même circuit, en plus."
 
 #: /data/convos/53c5c516303031900200155f.convo:ConversationNode:text
 msgid "So?"
@@ -93222,12 +93187,7 @@ msgid ""
 "{{GM}}She looks at the junction box again and nods.{{/GM}}\n"
 "\n"
 "Yeah... I could feed a nice power spike into that one from here. Y'know, if you wanted me to."
-msgstr ""
-"Alors je pourrais utiliser celui-ci pour surcharger celui près duquel le garde se tient.\n"
-"\n"
-"{{GM}}Elle regarde à nouveau le boîtier de jonction et hoche la tête.{{/GM}}\n"
-"\n"
-"Ouais... je pourrais envoyer une belle pointe de courant dans celui-là, depuis ici. Vous savez, si vous me le demandiez."
+msgstr "Alors je pourrais utiliser celle-ci pour surcharger celle près de laquelle le garde se tient.\n\n{{GM}}Elle regarde à nouveau la boîte de jonction électrique et hoche la tête.{{/GM}}\n\nOuais... je pourrais envoyer une belle pointe de courant dans celle-là, depuis ici. Tu sais, si tu me le demandais."
 
 #: /data/convos/53c5c516303031900200155f.convo:ConversationLink:responsetext
 msgid "What would that do?"
@@ -93235,7 +93195,7 @@ msgstr "Ça ferait quoi ?"
 
 #: /data/convos/53c5c516303031900200155f.convo:ConversationLink:responsetext
 msgid "Leave it alone, Jana. We'll find another way."
-msgstr "Laissez-le tranquille, Jana. On trouvera un autre moyen."
+msgstr "Laisse-le tranquille, Jana. On trouvera un autre moyen."
 
 #: /data/convos/53c5c516303031900200155f.convo:ConversationNode:text
 msgid "Make a loud bang, and arc enough voltage into that hallway to knock out a gang of trolls."
@@ -93243,15 +93203,15 @@ msgstr "Un joli vacarme, et un arc électrique assez costaud dans ce couloir pou
 
 #: /data/convos/53c5c516303031900200155f.convo:ConversationLink:responsetext
 msgid "All right. Fry him."
-msgstr "D'accord. Grillez-le."
+msgstr "D'accord. Grille-le."
 
 #: /data/convos/53c5c516303031900200155f.convo:ConversationLink:responsetext
 msgid "I'd rather you didn't. We'll find another way past the guard."
-msgstr "Je préfère que vous ne le fassiez pas. Nous trouverons un autre moyen de passer le garde."
+msgstr "Je préfère que tu ne le fasses pas. Nous trouverons un autre moyen de passer le garde."
 
 #: /data/convos/53c5c516303031900200155f.convo:ConversationNode:text
 msgid "Fine by me, just thought I'd offer."
-msgstr "Comme vous voulez, je proposais, c'est tout."
+msgstr "Comme tu veux, je proposais, c'est tout."
 
 #: /data/convos/53c5c516303031900200155f.convo:ConversationNode:text
 msgid "So... is it time to zap some guards?"
@@ -93306,7 +93266,7 @@ msgstr "Touchant. Je ne sais pas ce que cela a à voir avec mon rendez-vous, mai
 
 #: /data/convos/53c5d1433030319002001611.convo:ConversationLink:responsetext
 msgid "I couldn't care less about your meeting, James. But we should keep moving all the same."
-msgstr "Je ne pouvais pas moins me soucier de ta réunion, James. Mais nous devons tout de même aller de l'avant."
+msgstr "Je m'en fiche complètement de ta réunion, James. Mais nous devons tout de même continuer d'avancer."
 
 #: /data/convos/53c5d1433030319002001611.convo:ConversationLink:responsetext
 msgid "Are you ever not a dick?"
@@ -96155,11 +96115,11 @@ msgstr "Allons-y, alors. Au diable le nettoyage, nous serons partis avant que qu
 
 #: /data/convos/53e00f4e303031d8070027b2.convo:ConversationLink:responsetext
 msgid "Just a second. What was that canister that you put into the terminal?"
-msgstr "Juste une seconde. C'était quoi cette cartouche que vous avez mis dans le terminal ?"
+msgstr "Juste une seconde. C'était quoi cette cartouche que tu as mis dans le terminal ?"
 
 #: /data/convos/53e00f4e303031d8070027b2.convo:ConversationLink:responsetext
 msgid "You're sure that whatever you did disarmed the security system?"
-msgstr "Vous êtes sûr que ce que vous avez fait a désarmé le système de sécurité ?"
+msgstr "Tu es sûr que ce que tu as fait a désarmé le système de sécurité ?"
 
 #: /data/convos/53e00f4e303031d8070027b2.convo:ConversationNode:text
 msgid ""
@@ -101600,7 +101560,7 @@ msgstr "James"
 
 #: /data/scenes/a2_lodge_s1.srt:CharacterInstance:char_name
 msgid "Foreign Elf"
-msgstr "Elfe étrangère"
+msgstr "Elfe étranger"
 
 #: /data/scenes/a2_lodge_s1.srt:CharacterInstance:char_name
 msgid "Corporate Man"
@@ -101612,11 +101572,11 @@ msgstr "Fournisseur de technologie"
 
 #: /data/scenes/a2_lodge_s1.srt:CharacterInstance:char_name
 msgid "Corporate Woman"
-msgstr "Femme corporative"
+msgstr "Femme corporatiste"
 
 #: /data/scenes/a2_lodge_s1.srt:CharacterInstance:char_name
 msgid "Tailor"
-msgstr "Tailor"
+msgstr "Couturière"
 
 #: /data/scenes/a2_lodge_s1.srt:CharacterInstance:char_name
 msgid "Stressed Suit"
@@ -105273,7 +105233,7 @@ msgstr "Trouvée sur un bureau du bâtiment Landenberg Ring."
 
 #: /data/items/bonus_trust_blitz-serverpasscard.item:UIRep:name
 msgid "Keycard"
-msgstr "Carte d'accès"
+msgstr "carte d'accès"
 
 #: /data/items/bonus_trust_eiger_s1-1stclue.item:UIRep:name
 #: /data/items/bonus_trust_eiger_s1-1stclue.item:UIRep:description
@@ -143426,7 +143386,7 @@ msgstr "Utiliser le terminal"
 
 #. TRADFR-AJOUT
 msgid "Utility Grid Hub"
-msgstr "Concentrateur du réseau"
+msgstr "Panneau d'accès au bâtiment"
 
 #. TRADFR-AJOUT
 msgid "Vid Phone"
@@ -143624,3 +143584,327 @@ msgstr "Bureau du superviseur"
 #. TRADFR-AJOUT
 msgid "Turrets"
 msgstr "Tourelles"
+
+#. TRADFR-AJOUT
+msgid "U-bahn Access"
+msgstr "Accès au U-Bahn"
+
+#. TRADFR-AJOUT
+msgid "U-bahn Station"
+msgstr "Station U-Bahn"
+
+#. TRADFR-AJOUT
+msgid "Apartment 301 Door Console"
+msgstr "Console de porte de l'appartement 301"
+
+#. TRADFR-AJOUT
+msgid "Apartment 302 Door Console"
+msgstr "Console de porte de l'appartement 302"
+
+#. TRADFR-AJOUT
+msgid "Apartment 303 Door Console"
+msgstr "Console de porte de l'appartement 303"
+
+#. TRADFR-AJOUT
+msgid "Make a Bomb"
+msgstr "Fabriquer une bombe"
+
+#. TRADFR-AJOUT
+msgid "Bronn Z"
+msgstr "Bronn"
+
+#. TRADFR-AJOUT
+msgid "Friendly Turrets"
+msgstr "Tourelles amies"
+
+#. TRADFR-AJOUT
+msgid "Hostile Turrets"
+msgstr "Tourelles hostiles"
+
+#. TRADFR-AJOUT
+msgid "Matrix"
+msgstr "Matrice"
+
+#. TRADFR-AJOUT
+msgid "Does an additional 1 AP DMG. ignores the weapon's HP damage. -10% to hit."
+msgstr "Inflige 1 dégât PA supplémentaire, mais aucun dégât PV. -10 % de chances de toucher."
+
+#. TRADFR-AJOUT
+msgid "Ar-P"
+msgstr "Perce-armure"
+
+#. TRADFR-AJOUT
+msgid "1st Floor Workstation"
+msgstr "Poste de travail du premier étage"
+
+#. TRADFR-AJOUT
+msgid "Apartment 301"
+msgstr "Appartement 301"
+
+#. TRADFR-AJOUT
+msgid "Apartment 302"
+msgstr "Appartement 302"
+
+#. TRADFR-AJOUT
+msgid "Apartment 303 Panel"
+msgstr "Boîtier de commande de l’appartement 303"
+
+#. TRADFR-AJOUT
+msgid "BathroomDoor1"
+msgstr "Porte des toilettes 1"
+
+#. TRADFR-AJOUT
+msgid "BathroomDoor2"
+msgstr "Porte des toilettes 2"
+
+#. TRADFR-AJOUT
+msgid "Belljar Elevator Compartment"
+msgstr "Compartiment de l’ascenseur de confinement"
+
+#. TRADFR-AJOUT
+msgid "BigGenerator"
+msgstr "Gros générateur diesel"
+
+#. TRADFR-AJOUT
+msgid "Bonus Apartment Panel"
+msgstr "Boîtier de commande de l’appartement bonus"
+
+#. TRADFR-AJOUT
+msgid "Bonus Room Terminal"
+msgstr "Terminal de la pièce bonus"
+
+#. TRADFR-AJOUT
+msgid "BossSquad"
+msgstr "Escouade d’Audran"
+
+#. TRADFR-AJOUT
+msgid "Control Room Door"
+msgstr "Porte de la salle de contrôle"
+
+#. TRADFR-AJOUT
+msgid "Drakes"
+msgstr "Drakes de feu"
+
+#. TRADFR-AJOUT
+msgid "DroneCivilians"
+msgstr "Civils des drones"
+
+#. TRADFR-AJOUT
+msgid "DrugBox"
+msgstr "Casier de drogues"
+
+#. TRADFR-AJOUT
+msgid "Family Apartment Door"
+msgstr "Porte de l’appartement de la famille"
+
+#. TRADFR-AJOUT
+msgid "FirstDoorPanel"
+msgstr "Boîtier de commande de la première porte"
+
+#. TRADFR-AJOUT
+msgid "FriendlyDante"
+msgstr "Dante allié"
+
+#. TRADFR-AJOUT
+msgid "GasShelf"
+msgstr "Étagère à carburant"
+
+#. TRADFR-AJOUT
+msgid "Grenade"
+msgstr "Grenade"
+
+#. TRADFR-AJOUT
+msgid "Group First Aid"
+msgstr "Poste de premiers secours"
+
+#. TRADFR-AJOUT
+msgid "HarrowsTerminal"
+msgstr "Terminal de Harrow"
+
+#. TRADFR-AJOUT
+msgid "HellHoundPanel"
+msgstr "Console des cages des chiens des Enfers"
+
+#. TRADFR-AJOUT
+msgid "HellhoundSquad"
+msgstr "Escouade de sécurité paramilitaire"
+
+#. TRADFR-AJOUT
+msgid "Hellhounds"
+msgstr "Chiens des Enfers"
+
+#. TRADFR-AJOUT
+msgid "HostileGuards"
+msgstr "Gardes hostiles"
+
+#. TRADFR-AJOUT
+msgid "InnerEnemies"
+msgstr "Ennemis internes"
+
+#. TRADFR-AJOUT
+msgid "InnerGateControls"
+msgstr "Commandes de la porte intérieure"
+
+#. TRADFR-AJOUT
+msgid "IntakePanel"
+msgstr "Console d’admission d’air"
+
+#. TRADFR-AJOUT
+msgid "Matrix Ops Panel"
+msgstr "Console des Opérations matricielles"
+
+#. TRADFR-AJOUT
+msgid "Matrix Room Door"
+msgstr "Porte des Opérations matricielles"
+
+#. TRADFR-AJOUT
+msgid "MatrixEnemy"
+msgstr "Ennemis matriciels"
+
+#. TRADFR-AJOUT
+msgid "MixingRoomFrontDoor"
+msgstr "Porte principale du laboratoire de mélange"
+
+#. TRADFR-AJOUT
+msgid "MixingRoomSideDoor1"
+msgstr "Porte latérale 1 du laboratoire de mélange"
+
+#. TRADFR-AJOUT
+msgid "MixingRoomSideDoor2"
+msgstr "Porte latérale 2 du laboratoire de mélange"
+
+#. TRADFR-AJOUT
+msgid "NeutralEnemy"
+msgstr "Ennemis neutres"
+
+#. TRADFR-AJOUT
+msgid "NorthSquad"
+msgstr "Escouade nord"
+
+#. TRADFR-AJOUT
+msgid "OfficeWorkstation"
+msgstr "Poste de travail du bureau"
+
+#. TRADFR-AJOUT
+msgid "PDA"
+msgstr "PDA"
+
+#. TRADFR-AJOUT
+msgid "Panel Painting"
+msgstr "Tableau dissimulant un panneau d’accès"
+
+#. TRADFR-AJOUT
+msgid "Penthouse Console"
+msgstr "Console du penthouse"
+
+#. TRADFR-AJOUT
+msgid "Penthouse Door"
+msgstr "Porte du penthouse"
+
+#. TRADFR-AJOUT
+msgid "PictureOfGloryAndMarta"
+msgstr "Photo de Glory et Marta"
+
+#. TRADFR-AJOUT
+msgid "PipeRoomDoor"
+msgstr "Porte de la salle des tuyaux"
+
+#. TRADFR-AJOUT
+msgid "RFID Card"
+msgstr "Carte d’identification RFID"
+
+#. TRADFR-AJOUT
+msgid "Scorps"
+msgstr "Scorpyrines"
+
+#. TRADFR-AJOUT
+msgid "Security Grate Door 1"
+msgstr "Grille de sécurité 1"
+
+#. TRADFR-AJOUT
+msgid "Security Grate Door 2"
+msgstr "Grille de sécurité 2"
+
+#. TRADFR-AJOUT
+msgid "Security Grate Door 3"
+msgstr "Grille de sécurité 3"
+
+#. TRADFR-AJOUT
+msgid "Security Station Door"
+msgstr "Porte du poste de sécurité"
+
+#. TRADFR-AJOUT
+msgid "SecurityTerminal Console"
+msgstr "Console du terminal de sécurité"
+
+#. TRADFR-AJOUT
+msgid "ShamanRock"
+msgstr "Rocher chamanique"
+
+#. TRADFR-AJOUT
+msgid "SmallGenerator"
+msgstr "Petit générateur à essence portable"
+
+#. TRADFR-AJOUT
+msgid "SouthSquad"
+msgstr "Escouade sud"
+
+#. TRADFR-AJOUT
+msgid "StorageRoomDoor"
+msgstr "Porte de la salle de stockage"
+
+#. TRADFR-AJOUT
+msgid "Stressed Suit's Apartment Panel"
+msgstr "Boîtier de commande de l’appartement du Cadre stressé"
+
+#. TRADFR-AJOUT
+msgid "Suit Store Electrial Box 2"
+msgstr "Boîte de jonction électrique 2 du magasin de costumes"
+
+#. TRADFR-AJOUT
+msgid "Switch Box 1"
+msgstr "Boîtier d’interrupteurs 1"
+
+#. TRADFR-AJOUT
+msgid "Switch Box 2"
+msgstr "Boîtier d’interrupteurs 2"
+
+#. TRADFR-AJOUT
+msgid "Switch Box 3"
+msgstr "Boîtier d’interrupteurs 3"
+
+#. TRADFR-AJOUT
+msgid "TableNote"
+msgstr "Papiers sur la table"
+
+#. TRADFR-AJOUT
+msgid "Theta Keycard"
+msgstr "Carte d’accès Theta"
+
+#. TRADFR-AJOUT
+msgid "Utility Electrical box 2"
+msgstr "Boîte de jonction électrique 2 de la buanderie"
+
+#. TRADFR-AJOUT
+msgid "Utility Hatch"
+msgstr "Trappe utilitaire"
+
+#. TRADFR-AJOUT
+msgid "Utility Panel"
+msgstr "Console du concentrateur du réseau"
+
+#. TRADFR-AJOUT
+msgid "Utility Room Door"
+msgstr "Porte de la buanderie"
+
+#. TRADFR-AJOUT
+msgid "Van"
+msgstr "Camionnette"
+
+#. TRADFR-AJOUT
+msgid "VentMap"
+msgstr "Plan de ventilation"
+
+#. TRADFR-AJOUT
+msgid "WarehouseDoor"
+msgstr "Porte de l’entrepôt"
