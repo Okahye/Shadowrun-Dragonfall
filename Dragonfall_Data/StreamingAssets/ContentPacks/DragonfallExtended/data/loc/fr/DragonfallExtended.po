@@ -23428,14 +23428,11 @@ msgid ""
 "I owe *everything* to my time in the KSK. From my street name on down.\n"
 "\n"
 "So. You tell me what you want to know, and we'll see where this goes."
-msgstr ""
-"Je dois *tout* à mon passage au KSK. De mon nom de la rue jusqu'au reste.\n"
-"\n"
-"Alors. Tu me dis ce que tu veux savoir, et on verra où ça nous mène."
+msgstr "Je dois *tout* à mon passage au KSK. De mon nom de rue jusqu'au reste.\n\nAlors. Tu me dis ce que tu veux savoir, et on verra où ça nous mène."
 
 #: /data/convos/523cb4ff346238d026006513.convo:ConversationLink:responsetext
 msgid "Tell me how you got your street name."
-msgstr "Raconte-moi comment tu as eu ton nom de la rue."
+msgstr "Raconte-moi comment tu as eu ton nom de rue."
 
 #: /data/convos/523cb4ff346238d026006513.convo:ConversationLink:responsetext
 msgid "Tell me about your team."
@@ -23479,7 +23476,7 @@ msgstr ""
 
 #: /data/convos/523cb4ff346238d026006513.convo:ConversationLink:responsetext
 msgid "Served him right."
-msgstr "Il ne l'avait que mérité."
+msgstr "Il l'avait bien mérité."
 
 #: /data/convos/523cb4ff346238d026006513.convo:ConversationLink:responsetext
 msgid "Remind me not to proposition you."
@@ -31319,7 +31316,7 @@ msgstr "{{GM}}Tentative de connexion.{{/GM}}"
 
 #: /data/convos/52434f81626164ac12002d7d.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Crack the password.{{/GM}}"
-msgstr "{{CC}}Piratage : $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Cracker le mot de passe{{/GM}}"
+msgstr "{{CC}}Piratage : $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Craquer le mot de passe{{/GM}}"
 
 #: /data/convos/52434f81626164ac12002d7d.convo:ConversationLink:responsetext
 msgid "{{GM}}Shut the terminal down.{{/GM}}"
@@ -31327,7 +31324,7 @@ msgstr "{{GM}}Éteindre le terminal.{{/GM}}"
 
 #: /data/convos/52434f81626164ac12002d7d.convo:ConversationLink:responsetext
 msgid "{{GM}}Have your decker crack the password.{{/GM}}"
-msgstr "{{GM}}Demander à votre decker de casser le mot de passe.{{/GM}}"
+msgstr "{{GM}}Demander à votre decker de craquer le mot de passe.{{/GM}}"
 
 #: /data/convos/52434f81626164ac12002d7d.convo:ConversationNode:text
 msgid "Enter Username:"
@@ -36623,7 +36620,7 @@ msgstr "naperville"
 
 #: /data/convos/525d7598663661ac04001e51.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: 2{{/CC}}{{GM}}Bypass the security protocol.{{/GM}}"
-msgstr "{{CC}}Piratage : 2{{/CC}} {{GM}}Hacker le mot de passe.{{/GM}}"
+msgstr "{{CC}}Piratage : 2{{/CC}} {{GM}}Hacker le protocole de sécurité.{{/GM}}"
 
 #: /data/convos/525d7598663661ac04001e51.convo:ConversationNode:text
 msgid "Safe Unlocked!"
@@ -43012,7 +43009,7 @@ msgstr "{{CC}}Piratage : $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Hacker 
 
 #: /data/convos/5267edc86261649834000de0.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Have your decker bypass the authorization code.{{/GM}}"
-msgstr "{{CC}}Piratage : $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Demandez à votre decker de hacker le code d'autorisation.{{/GM}}"
+msgstr "{{CC}}Piratage : $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Demander à votre decker de hacker le code d'autorisation.{{/GM}}"
 
 #: /data/convos/5267edc86261649834000de0.convo:ConversationNode:text
 msgid ""
@@ -43178,7 +43175,7 @@ msgstr "L'AUTORISATION À ÉCHOUÉE."
 
 #: /data/convos/5267edc86261649834000de0.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Have your decker bypass the authorization code{{/GM}}"
-msgstr "{{CC}}Piratage : $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Faites hacker le code d'autorisation par votre decker{{/GM}}"
+msgstr "{{CC}}Piratage : $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Demander à votre decker de hacker le code d'autorisation{{/GM}}"
 
 #: /data/convos/5267edc86261649834000de0.convo:ConversationNode:text
 msgid ""
@@ -43911,7 +43908,7 @@ msgstr "{{CC}}Piratage : $(story.Global_Skillcheck_Medium){{/CC}} Pirater le te
 
 #: /data/convos/52698d6b303031bc14000f4e.convo:ConversationLink:responsetext
 msgid "{{GM}}Get your decker to hack the terminal.{{/GM}}"
-msgstr "{{GM}}Demandez à votre decker de pirater le terminal.{{/GM}}"
+msgstr "{{GM}}Demander à votre decker de pirater le terminal.{{/GM}}"
 
 #: /data/convos/52698d6b303031bc14000f4e.convo:ConversationLink:responsetext
 msgid "Forever"
@@ -46043,7 +46040,7 @@ msgstr "{{CC}}Piratage : $(story.Global_Skillcheck_Medium){{/CC}} Hacker les pr
 
 #: /data/convos/5272e3766636611c16007ee6.convo:ConversationLink:responsetext
 msgid "{{GM}}Get your decker to bypass the safety protocols.{{/GM}}"
-msgstr "{{GM}}Demander au Decker de hacker les protocoles de sécurité.{{/GM}}"
+msgstr "{{GM}}Demander à votre decker de hacker les protocoles de sécurité.{{/GM}}"
 
 #: /data/convos/5272e3766636611c16007ee6.convo:ConversationNode:text
 msgid "Safety lock disengaged."
@@ -48347,13 +48344,7 @@ msgid ""
 "I guess that I should thank you - you got me out of that horrible job alive. I don't think I could've made it on my own.\n"
 "\n"
 "What happened on that run took everything else away from me, but at least I'm still breathing."
-msgstr ""
-">>*Jana*\n"
-">>à : $(l.name)\n"
-"\n"
-"Je suppose que je devrais vous remercier - vous m'avez sorti de ce travail horrible vivante. Je ne pense pas que j'aurais pu réussir toute seul.\n"
-"\n"
-"Ce qui s'est passé lors de cette course m'a enlevé tout le reste, mais au moins je respire encore."
+msgstr ">>*Jana*\n>>à : $(l.name)\n\nJe suppose que je devrais vous remercier - vous m'avez sorti de ce travail horrible vivante. Je ne pense pas que j'aurais pu réussir toute seul.\n\nCe qui s'est passé lors de ce run m'a enlevé tout le reste, mais au moins je respire encore."
 
 #: /data/convos/527abf9e636134b83400302e.convo:ConversationNode:text
 msgid ""
@@ -48699,7 +48690,7 @@ msgstr "{{GM}}Réclamez le paiement pour l'extraction du prototype MKVI.{{/GM}}"
 
 #: /data/convos/527abf9e636134b83400302e.convo:ConversationLink:responsetext
 msgid "{{GM}}Claim payment for the Aztechnology sabotage run.{{/GM}}"
-msgstr "{{GM}}Réclamez le paiement pour la course de sabotage d'Aztechnology.{{/GM}}"
+msgstr "{{GM}}Réclamez le paiement pour le run de sabotage d'Aztechnology.{{/GM}}"
 
 #: /data/convos/527abf9e636134b83400302e.convo:ConversationLink:responsetext
 msgid "{{GM}}Claim payment for the Pharma cleanup job.{{/GM}}"
@@ -53922,7 +53913,7 @@ msgstr "{{CC}}Piratage : 5{{/CC}}{{GM}}Pirater un compte.{{/GM}} "
 
 #: /data/convos/5282f52b30303104140000a4.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: 5{{/CC}}{{GM}}Have your decker hack an account.{{/GM}} "
-msgstr "{{CC}}Piratage : 5{{/CC}} {{GM}}Demandez à votre decker de pirater un compte.{{/GM}} "
+msgstr "{{CC}}Piratage : 5{{/CC}} {{GM}}Demander à votre decker de pirater un compte.{{/GM}} "
 
 #: /data/convos/5282f52b30303104140000a4.convo:ConversationLink:responsetext
 msgid "{{GM}}Leave the terminal alone. {{/GM}}"
@@ -56675,11 +56666,11 @@ msgstr "La porte est verrouillée. Il y a un panneau d'intercom à côté."
 
 #: /data/convos/52858d38626164981e004e4a.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: 6{{/CC}} {{GM}}Bypass the lock and open the door.{{/GM}}"
-msgstr "{{CC}}Piratage : 6{{/CC}} {{GM}}Forcer la serrure et ouvrir la porte{{/GM}}."
+msgstr "{{CC}}Piratage : 6{{/CC}} {{GM}}Hacker la serrure et ouvrir la porte{{/GM}}."
 
 #: /data/convos/52858d38626164981e004e4a.convo:ConversationLink:responsetext
 msgid "{{GM}}Have your decker bypass the lock and open the door.{{/GM}}"
-msgstr "{{GM}}Demander à votre decker de forcer la serrure et ouvrir la porte.{{/GM}}"
+msgstr "{{GM}}Demander à votre decker de hacker la serrure et ouvrir la porte.{{/GM}}"
 
 #: /data/convos/52858d38626164981e004e4a.convo:ConversationLink:responsetext
 msgid "{{GM}}Press the intercom button.{{/GM}}"
@@ -58746,7 +58737,7 @@ msgstr "{{CC}}Piratage : 7{{/CC}} {{GM}}Hackez le verrou.{{/GM}}"
 
 #: /data/convos/529f6b03626164e811004295.convo:ConversationLink:responsetext
 msgid "{{GM}}Ask your decker to bypass the lock.{{/GM}}"
-msgstr "{{GM}}Demandez à votre decker de hacker le verrou.{{/GM}}"
+msgstr "{{GM}}Demander à votre decker de hacker le verrou.{{/GM}}"
 
 #: /data/convos/529f6b03626164e811004295.convo:ConversationLink:responsetext
 msgid "{{GM}}Use Ullrich's key.{{/GM}}"
@@ -67923,7 +67914,7 @@ msgstr "Attends. Feuerschwinge - le dragon et la femme - seraient alors brûlés
 
 #: /data/convos/52c5f14e663661d81d007fc6.convo:ConversationLink:responsetext
 msgid "{{GM}}Press the \"Y\" key.{{/GM}} Yes. It serves her right."
-msgstr "{{GM}}Appuyez sur la touche \"Y\".{{/GM}} C'est son droit."
+msgstr "{{GM}}Appuyez sur la touche \"Y\".{{/GM}} Oui. Elle l'a bien mérité."
 
 #: /data/convos/52c5f14e663661d81d007fc6.convo:ConversationLink:responsetext
 msgid "Hmm. Let me reconsider."
@@ -68617,7 +68608,7 @@ msgstr "C'est réglé ! Allez, patron, on dégage d'ici !"
 
 #: /data/convos/52cb1fbd64343103bfa408b9.convo:ConversationNode:text
 msgid "Right behind you."
-msgstr "Juste derrière toi."
+msgstr "Je suis juste derrière toi"
 
 #: /data/convos/52cb1fbd64343103bfa408b9.convo:ConversationNode:text
 msgid "You don't have to tell me twice!"
@@ -70473,10 +70464,7 @@ msgid ""
 "Audran stops in his tracks.\n"
 "\n"
 "He stares at Vauclair, unblinking."
-msgstr ""
-"Audran stop sa course.\n"
-"\n"
-"Il fixe Vauclair, sans ciller."
+msgstr "Audran s'arrête net.\n\nIl fixe Vauclair, sans ciller."
 
 #: /data/convos/52d1da4c636134f049006669.convo:ConversationNode:text
 msgid ""
@@ -71820,14 +71808,7 @@ msgid ""
 "I asked you to take me on that Humanis run. It was important. It was family. \n"
 "\n"
 "And you didn’t."
-msgstr ""
-"{{GM}}Il vous regarde, durement, et vous pouvez voir l'âge autour de ses yeux.{{/GM}}\n"
-"\n"
-"C'est vous.\n"
-"\n"
-"Je vous ai demandé de m'emmener sur cette course Humanis. C'était important. C'était la famille.\n"
-"\n"
-"Et vous ne l'avez pas fait."
+msgstr "{{GM}}Il vous regarde, durement, et vous pouvez voir l'âge autour de ses yeux.{{/GM}}\n\nC'est vous.\n\nJe vous ai demandé de m'emmener sur ce run Humanis. C'était important. C'était la famille.\n\nEt vous ne l'avez pas fait."
 
 #: /data/convos/52d5d21e323437a012004f71.convo:ConversationLink:responsetext
 msgid "Guess I have to live with that."
@@ -77382,7 +77363,7 @@ msgstr "La porte de l'entrepôt est une dalle de densiplast renforcé sans fenê
 
 #: /data/convos/5351946a3234372c2a007c39.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Bypass the code input mechanism.{{/GM}}"
-msgstr "{{CC}}Piratage : $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Court-circuitez le mécanisme de saisie du code.{{/GM}}"
+msgstr "{{CC}}Piratage : $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Hackez le mécanisme de saisie du code.{{/GM}}"
 
 #: /data/convos/5351946a3234372c2a007c39.convo:ConversationLink:responsetext
 msgid "{{GM}}Try inputting a code.{{/GM}}"
@@ -87471,7 +87452,7 @@ msgstr "{{GM}}Utilisez le panneau de comm.{{/GM}}"
 
 #: /data/convos/5362c867373937040e006702.convo:ConversationNode:text
 msgid "Enter Keycode:"
-msgstr "Entrez le mot de passe :"
+msgstr "Entrez le code d'activation :"
 
 #: /data/convos/5362c867373937040e006702.convo:ConversationLink:responsetext
 msgid "8814"
@@ -87479,7 +87460,7 @@ msgstr "8814"
 
 #: /data/convos/5362c867373937040e006702.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Bypass the keycode.{{/GM}}"
-msgstr "{{CC}}Piratage : $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Hacker le mot de passe{{/GM}}"
+msgstr "{{CC}}Piratage : $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Hacker le code d'activation{{/GM}}"
 
 #: /data/convos/5362c867373937040e006702.convo:ConversationNode:text
 msgid "The door unlocks with a solid \"thunk.\""
@@ -98334,7 +98315,7 @@ msgstr "{{CC}}Piratage : $(story.Global_Skillcheck_Medium){{/CC}} {{GM}}Profite
 
 #: /data/convos/53ea4bae32343728430007ef.convo:ConversationLink:responsetext
 msgid "{{GM}}Get your decker to hack the panel.{{/GM}}"
-msgstr "{{GM}}Demandez à votre decker de pirater le panneau.{{/GM}}"
+msgstr "{{GM}}Demander à votre decker de pirater le panneau.{{/GM}}"
 
 #: /data/convos/53ea4bae32343728430007ef.convo:ConversationNode:text
 msgid "Your hack successfully unlocks the door."
@@ -103575,10 +103556,7 @@ msgid ""
 "You now command a team of Shadowrunners. When traveling to new mission locations you will be able to choose which members of your team to bring, and modify their loadout for the run.\n"
 "\n"
 "When members of your team become permanently incapacitated on a mission, they'll be automatically extracted for emergency medical care. They will be patched up and ready for action the next time you return to your safehouse. Avoid this loss of firepower by always carrying some BuMoNa Trauma Kits into the field. These can be purchased at the Street Doc's office in the Kreuzbasar."
-msgstr ""
-"Vous commandez désormais une équipe de shadowrunners. En vous rendant sur les lieux de vos missions, vous pourrez choisir les membres de l'équipe à emmener et ajuster leur équipement pour la course.\n"
-"\n"
-"Si des membres de votre équipe sont mis hors combat de façon permanente en mission, ils seront automatiquement extraits pour recevoir des soins médicaux d'urgence. Ils seront remis sur pied et prêts à l'action dès votre retour dans votre planque. Évitez cette perte de puissance de feu en emportant toujours des trousses de traumatologie BuMoNa sur le terrain. On peut en acheter au cabinet du doc de rue dans le Kreuzbasar."
+msgstr "Vous commandez désormais une équipe de shadowrunners. En vous rendant sur les lieux de vos missions, vous pourrez choisir les membres de l'équipe à emmener et ajuster leur équipement pour le run.\n\nSi des membres de votre équipe sont mis hors combat de façon permanente en mission, ils seront automatiquement extraits pour recevoir des soins médicaux d'urgence. Ils seront remis sur pied et prêts à l'action dès votre retour dans votre planque. Évitez cette perte de puissance de feu en emportant toujours des trousses de traumatologie BuMoNa sur le terrain. On peut en acheter au cabinet du doc de rue dans le Kreuzbasar."
 
 #: /data/scenes/haven.srt:TsCall:Display Text In Popup:title
 msgid " "
@@ -104353,7 +104331,7 @@ msgstr "Islay Scotch"
 #: /data/items/a2_agchemie-littleblackbox.item:UIRep:name
 #: /data/items/a2_agchemie-littleblackbox.item:UIRep:description
 msgid "A nondescript box of matte black plastic. Herr Schmidt says that you can use this to disrupt building security on the MKVI run."
-msgstr "Une boîte quelconque en plastique noir mat. Herr Schmidt affirme que vous pouvez l'utiliser pour perturber la sécurité du bâtiment lors de la course MKVI."
+msgstr "Une boîte quelconque en plastique noir mat. Herr Schmidt affirme que vous pouvez l'utiliser pour perturber la sécurité du bâtiment lors de ce run MKVI."
 
 #: /data/items/a2_aztechnologyraid_s1_entrancekeycard.item:UIRep:description
 msgid "A standard key card with the Aztechnology logo printed on it."
@@ -104409,7 +104387,7 @@ msgstr "Données de valeur : Données financières d'OTK"
 
 #: /data/items/a2_earwig_s1-serverkey.item:UIRep:name
 msgid "Server Room Door Key"
-msgstr "Clé de la porte de la salle des serveur"
+msgstr "Clé de la salle des serveurs"
 
 #: /data/items/a2_earwig_s1-supervisorkey.item:UIRep:description
 msgid "A supervisor's ID Badge, it probably has higher security clearance than the badge Amsel provided you with."
@@ -104433,7 +104411,7 @@ msgstr "\"Purity\""
 
 #: /data/items/a2_humanis_s2-armorypassword.item:UIRep:name
 msgid "Armory Door Code"
-msgstr "Code de la porte de l'armurerie"
+msgstr "Code de l'armurerie"
 
 #: /data/items/a2_humanis_s2-donordetails.item:UIRep:description
 msgid "A long list of Humanis Berlin secret donors. The names come from every social strata and corner of Berlin."
@@ -104449,7 +104427,7 @@ msgstr "> Pride"
 
 #: /data/items/a2_humanis_s2-doorcode.item:UIRep:name
 msgid "Humanis Office Door Code"
-msgstr "Code de la porte du Bureau Humanis"
+msgstr "Code du bureau Humanis"
 
 #: /data/items/a2_humanis_s2-operationsdetailsdatapad.item:UIRep:description
 msgid "A data plan that details Humanis' plans to drive metahumans into a violent rage."
@@ -131652,23 +131630,23 @@ msgstr "Porte des serveurs"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Server Room Door"
-msgstr "Porte de la salle des serveurs"
+msgstr "Porte des serveurs"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Server Room Door 2"
-msgstr "Porte de la salle des serveurs"
+msgstr "Porte des serveurs"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Server Room Door No Alarm"
-msgstr "Porte de la salle des serveurs"
+msgstr "Porte des serveurs"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Drone Room Door"
-msgstr "Porte de la salle des drones"
+msgstr "Porte des drones"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Drone Room Door No Alarm"
-msgstr "Porte de la salle des drones"
+msgstr "Porte des drones"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Door Control"
@@ -131676,39 +131654,39 @@ msgstr "Commande de porte"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Server Room Computer"
-msgstr "Ordinateur de la salle des serveurs"
+msgstr "Ordinateur des serveurs"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Server Room Keycard"
-msgstr "Carte d'accès de la salle des serveurs"
+msgstr "Carte d'accès des serveurs"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Financial Data Server"
-msgstr "Serveur de données financières"
+msgstr "Serveur financier"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Secure Data Server 1"
-msgstr "Serveur de données sécurisé 1"
+msgstr "Serveur sécurisé 1"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Secure Data Server 2"
-msgstr "Serveur de données sécurisé 2"
+msgstr "Serveur sécurisé 2"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Secure Data Server 3"
-msgstr "Serveur de données sécurisé 3"
+msgstr "Serveur sécurisé 3"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Secure Data Server Node"
-msgstr "Nœud de serveur de données sécurisé"
+msgstr "Nœud de données sécurisé"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Secure Data Server Node 2"
-msgstr "Nœud de serveur de données sécurisé 2"
+msgstr "Nœud de données sécurisé 2"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Secure Data Server Node 3"
-msgstr "Nœud de serveur de données sécurisé 3"
+msgstr "Nœud de données sécurisé 3"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Smashed Server 1"
@@ -132912,11 +132890,11 @@ msgstr "Commande d'ascenseur"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Main Floor Door Control Node"
-msgstr "Nœud de commande des portes du hall principal"
+msgstr "Nœud de contrôle du hall"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Camera Control Node"
-msgstr "Nœud de commande des caméras"
+msgstr "Nœud contrôle caméras"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Attack Program"
@@ -133048,15 +133026,15 @@ msgstr "Porte de la cellule est"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "West Cell Door Control"
-msgstr "Commande de la porte de la cellule ouest"
+msgstr "Contrôle cellule ouest"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "North Cell Door Control"
-msgstr "Commande de la porte de la cellule nord"
+msgstr "Contrôle cellule nord"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "East Cell Door Control"
-msgstr "Commande de la porte de la cellule est"
+msgstr "Contrôle cellule est"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Bloodline Terminal Access Node"
@@ -133076,7 +133054,7 @@ msgstr "Commandes de porte d'accès sécurisée"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Blast Door Control Node"
-msgstr "Nœud de commande de la porte blindée"
+msgstr "Contrôle porte blindée"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Biometric Scanner"
@@ -133910,7 +133888,7 @@ msgstr "Prêté"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Control Node Terminal"
-msgstr "Terminal de nœud de contrôle"
+msgstr "Terminal de contrôle"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Note"
@@ -134382,7 +134360,7 @@ msgstr "Station médicale"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Freight Elevator Door Panel"
-msgstr "Boîtier de commande de l'ascenseur de fret"
+msgstr "Boîtier ascenseur de fret"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Fuel Canister"
@@ -140535,7 +140513,7 @@ msgstr "Distraction I"
 
 #. CP-005 / classification_v149.tsv (19/12/2026) : SR6 VF « Bliss (Extase) » pour la drogue.
 msgid "Bliss"
-msgstr "Bliss (Extase)"
+msgstr "Bliss"
 
 msgid "Beretta Model 70"
 msgstr "Beretta Model 70"
@@ -141178,7 +141156,7 @@ msgstr "Le retour en U-Bahn depuis l'Adenauerplatz est cahoteux. Étonnamment, l
 msgid "The U-Bahn feels especially cramped on your ride back to the Kreuzbasar. In your mind’s eye, you can still see the carnage that you left behind at the AG Chemie building. Memories replay themselves over and over in your mind - fleeting visions of a hulking thing made of muscle and chrome.\n\nYou put them aside. Shelve them for later. The job is over; it’s time to collect your pay.\n"
 msgstr "Le U-Bahn semble particulièrement exigu pendant votre trajet de retour vers le Kreuzbasar. Dans votre esprit, vous revoyez encore le carnage que vous avez laissé derrière vous dans le bâtiment d'AG Chemie. Les souvenirs se rejouent encore et encore dans votre tête - visions fugaces d'une chose massive faite de muscles et de chrome.\n\nVous les mettez de côté. Les rangez pour plus tard. Le travail est terminé ; il est temps d'aller toucher votre paie.\n"
 
-msgid "The U-Bahn ride home is smooth and uneventful. The high-ups at OTK International must be scrambling to try and recover their losses. It’s only a matter of time before they make the call and Amsel’s compromised data is uploaded to Knight Errant’s commlinks.\n\nYou’re going to be rolling into Aztechnology with one hell of an advantage. Not bad for a night’s work...\n"
+msgid "The U-Bahn ride home is smooth and uneventful. The high-ups at OTK International must be scrambling to try and recover their losses. It’s only a matter of time before they make the call and Amsel’s compromised data is uploaded to Knight Errant’s commlinks.\n\nYou’re going to be rolling into Aztechnology with one hell of an advantage. Not bad for a night’s work..."
 msgstr "Le retour en U-Bahn se passe sans histoire. Les pontes d'OTK International doivent se démener pour limiter les dégâts. Ce n'est qu'une question de temps avant qu'ils passent l'appel et que les données compromises d'Amsel atterrissent sur les commlinks de Knight Errant.\n\nVous allez débarquer chez Aztechnology avec un sacré avantage. Pas mal pour une nuit de boulot...\n"
 
 msgid "Your trip back to the Kreuzbasar is an unsettling one. Every time you close your eyes, horrible visions flash through your mind. Bodies torn apart and by surgical machines. Mouths frozen open in neverending screams. Walls coated floor-to-ceiling in congealing blood. And through it all, the smiling face of Thorvald Enstad.\n\nYou blink. Banish the visions. They’re behind you now. You’re on your way home."
@@ -143293,7 +143271,7 @@ msgstr "Corbeau"
 
 #. TRADFR-AJOUT
 msgid "Reinforcement Door Node"
-msgstr "Nœud de la porte des renforts"
+msgstr "Nœud porte renforts"
 
 #. TRADFR-AJOUT
 msgid "Repaired Jack Point"
@@ -143349,7 +143327,7 @@ msgstr "Caméra de sécurité 5"
 
 #. TRADFR-AJOUT
 msgid "Server Room Vent"
-msgstr "Ventilation de la salle des serveurs"
+msgstr "Ventilation des serveurs"
 
 #. TRADFR-AJOUT
 msgid "Shadowrunners"
@@ -143590,15 +143568,15 @@ msgstr "Station U-Bahn"
 
 #. TRADFR-AJOUT
 msgid "Apartment 301 Door Console"
-msgstr "Console de porte de l'appartement 301"
+msgstr "Console appartement 301"
 
 #. TRADFR-AJOUT
 msgid "Apartment 302 Door Console"
-msgstr "Console de porte de l'appartement 302"
+msgstr "Console appartement 302"
 
 #. TRADFR-AJOUT
 msgid "Apartment 303 Door Console"
-msgstr "Console de porte de l'appartement 303"
+msgstr "Console appartement 303"
 
 #. TRADFR-AJOUT
 msgid "Make a Bomb"
@@ -143642,7 +143620,7 @@ msgstr "Appartement 302"
 
 #. TRADFR-AJOUT
 msgid "Apartment 303 Panel"
-msgstr "Boîtier de commande de l’appartement 303"
+msgstr "Boîtier appartement 303"
 
 #. TRADFR-AJOUT
 msgid "BathroomDoor1"
@@ -143662,7 +143640,7 @@ msgstr "Gros générateur diesel"
 
 #. TRADFR-AJOUT
 msgid "Bonus Apartment Panel"
-msgstr "Boîtier de commande de l’appartement bonus"
+msgstr "Boîtier appartement bonus"
 
 #. TRADFR-AJOUT
 msgid "Bonus Room Terminal"
@@ -143674,7 +143652,7 @@ msgstr "Escouade d’Audran"
 
 #. TRADFR-AJOUT
 msgid "Control Room Door"
-msgstr "Porte de la salle de contrôle"
+msgstr "Porte de contrôle"
 
 #. TRADFR-AJOUT
 msgid "Drakes"
@@ -143694,7 +143672,7 @@ msgstr "Porte de l’appartement de la famille"
 
 #. TRADFR-AJOUT
 msgid "FirstDoorPanel"
-msgstr "Boîtier de commande de la première porte"
+msgstr "Boîtier première porte"
 
 #. TRADFR-AJOUT
 msgid "FriendlyDante"
@@ -143802,7 +143780,7 @@ msgstr "Photo de Glory et Marta"
 
 #. TRADFR-AJOUT
 msgid "PipeRoomDoor"
-msgstr "Porte de la salle des tuyaux"
+msgstr "Porte des tuyaux"
 
 #. TRADFR-AJOUT
 msgid "RFID Card"
@@ -143846,11 +143824,11 @@ msgstr "Escouade sud"
 
 #. TRADFR-AJOUT
 msgid "StorageRoomDoor"
-msgstr "Porte de la salle de stockage"
+msgstr "Porte de stockage"
 
 #. TRADFR-AJOUT
 msgid "Stressed Suit's Apartment Panel"
-msgstr "Boîtier de commande de l’appartement du Cadre stressé"
+msgstr "Boîtier du Cadre stressé"
 
 #. TRADFR-AJOUT
 msgid "Suit Store Electrial Box 2"
@@ -143903,3 +143881,83 @@ msgstr "Plan de ventilation"
 #. TRADFR-AJOUT
 msgid "WarehouseDoor"
 msgstr "Porte de l’entrepôt"
+
+#. TRADFR-AJOUT
+msgid "IC"
+msgstr "CI"
+
+#. TRADFR-AJOUT
+msgid "TurnedElf"
+msgstr "Elfe retourné"
+
+#. TRADFR-AJOUT
+msgid "ParsonTeam"
+msgstr "Équipe Parson"
+
+#. TRADFR-AJOUT
+msgid "1st Hellhound"
+msgstr "1er Chien des Enfers"
+
+#. TRADFR-AJOUT
+msgid "FinalDoor"
+msgstr "Porte finale"
+
+#. TRADFR-AJOUT
+msgid "EastDoor1"
+msgstr "Porte est 1"
+
+#. TRADFR-AJOUT
+msgid "EastDoor2"
+msgstr "Porte est 2"
+
+#. TRADFR-AJOUT
+msgid "LowerCentreDoor1"
+msgstr "Porte centre inférieur 1"
+
+#. TRADFR-AJOUT
+msgid "LowerCentreDoor3"
+msgstr "Porte centre inférieur 3"
+
+#. TRADFR-AJOUT
+msgid "LowerCentreDoor4"
+msgstr "Porte centre inférieur 4"
+
+#. TRADFR-AJOUT
+msgid "LowerNorthWestDoor"
+msgstr "Porte nord-ouest inférieur"
+
+#. TRADFR-AJOUT
+msgid "LowerWestDoor1"
+msgstr "Porte ouest inférieur 1"
+
+#. TRADFR-AJOUT
+msgid "LowerWestDoor2"
+msgstr "Porte ouest inférieur 2"
+
+#. TRADFR-AJOUT
+msgid "PDA2"
+msgstr "PDA 2"
+
+#. TRADFR-AJOUT
+msgid "Firewall"
+msgstr "Pare-feu"
+
+#. TRADFR-AJOUT
+msgid "New Program"
+msgstr "Nouveau programme"
+
+#. TRADFR-AJOUT
+msgid "Control Mode"
+msgstr "Contrôler"
+
+#. TRADFR-AJOUT
+msgid "Follow"
+msgstr "Suivre"
+
+#. TRADFR-AJOUT
+msgid "Exploder Program"
+msgstr "Programme Exploseur"
+
+#. TRADFR-AJOUT
+msgid "Shield Program"
+msgstr "Programme Bouclier"

@@ -68,6 +68,7 @@ Bonnes runs dans les ombres.
 
 ## Changelog
 
+- **25/12/2026, 0.199** : 21799 entrées uniques ; ajouts : 21, suppressions : 1, msgstr modifiés : 64 ; répartition : convos a3_haven (LE KREUZBASAR) (3 conversations) : 6 entrées modifiées; convos a2_agchemie_s1 (1 conversation) : 2 entrées modifiées; convos a2_earwig_s1 (EARWIG) (1 conversation) : 2 entrées modifiées; convos a3_apexrising_s1 (L'ASCENSION D'APEX) (1 conversation) : 2 entrées modifiées; convos a3_endgame_s5 (RETOUR À HARFELD → LE LABO SOUTERRAIN → PANACEA → DANS LES TÉNÈBRES → LA CHUTE DU DRAGON) (2 conversations) : 2 entrées modifiées; convos bonus_trust_blitz_s1 (RÉGLER LES DETTES) (1 conversation) : 2 entrées modifiées; autres groupes : 9 entrées ; sans référence : 39 entrées modifiées, 21 entrées ajoutées, 1 entrée supprimée ; MO recompilé
 - **24/12/2026, 0.198** : 21779 entrées uniques ; ajouts : 0, suppressions : 0, msgstr modifiés : 2 ; répartition : carte a2_lodge_s1 (TOUR D'ESSAI) : 2 entrées modifiées ; MO recompilé
 - **22/12/2026 — 0.197** : file v197 traitée (Stressed Suit → Cadre stressé) ; 21 699 entrées.
 - **22/12/2026 — 0.196** : file v196 traitée (36 clés ajoutées, correction msgid a2_lodge_s1, 3 msgstr Blitz/Kami) ; 21 699 entrées.
