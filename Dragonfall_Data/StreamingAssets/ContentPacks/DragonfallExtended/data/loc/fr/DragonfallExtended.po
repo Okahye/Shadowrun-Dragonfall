@@ -4326,10 +4326,7 @@ msgid ""
 "Two weeks ago would've been a good time to handle that. But now? No.\n"
 "\n"
 "Vauclair's guardian AI just went down. Call me crazy, but I think that he's gonna notice. We need to act now, before he hires more goons to fill the gap."
-msgstr ""
-"Deux semaines avant, ça aurait été parfait pour s'en occuper. Mais maintenant ? Non\n"
-"\n"
-"L'IA gardienne de Vauclair est morte. Vous pouvez me prendre pour un fou, mais je pense qu'il va vite s'en rendre compte. Nous devons agir maintenant, avant qu'il n'embauche une armée de crétins pour combler le vide."
+msgstr "Deux semaines avant, ça aurait été parfait pour s'en occuper. Mais maintenant ? Non\n\nL'IA gardienne de Vauclair est morte. Tu peux me prendre pour un fou, mais je pense qu'il va vite s'en rendre compte. Nous devons agir maintenant, avant qu'il n'embauche une armée de crétins pour combler le vide."
 
 #: /data/convos/52336c1638336110170073fa.convo:ConversationNode:text
 msgid ""
@@ -5980,12 +5977,7 @@ msgid ""
 "All right, chief. Best of luck handling the dragon without me.\n"
 "\n"
 "You're gonna need it."
-msgstr ""
-"{{GM}}Blitz soupire.{{/GM}}\n"
-"\n"
-"Très bien, chef. Bonne chance pour gérer le dragon sans moi.\n"
-"\n"
-"Vous allez en avoir besoin."
+msgstr "{{GM}}Blitz soupire.{{/GM}}\n\nTrès bien, chef. Bonne chance pour gérer le dragon sans moi.\n\nTu en auras besoin."
 
 #: /data/convos/52336c1638336110170073fa.convo:ConversationNode:text
 msgid ""
@@ -6302,12 +6294,7 @@ msgid ""
 "{{GM}}He cracks his knuckles with a smile.{{/GM}}\n"
 "\n"
 "And believe me, it will be *masterful.*"
-msgstr ""
-"Pas besoin. Dès que tu m'emmèneras sur une autre run, je vais te montrer ce que je peux faire.\n"
-"\n"
-"{{GM}}Il fait craquer ses articulations en souriant.{{/GM}}\n"
-"\n"
-"Et croyez-moi, ce sera *magistral.*"
+msgstr "Pas besoin. Dès que tu m'emmèneras sur une autre run, je vais te montrer ce que je peux faire.\n\n{{GM}}Il fait craquer ses articulations en souriant.{{/GM}}\n\nEt crois-moi, ce sera *magistral.*"
 
 #: /data/convos/52336c1638336110170073fa.convo:ConversationNode:text
 msgid ""
@@ -6372,10 +6359,7 @@ msgid ""
 "*Thank* you.\n"
 "\n"
 "Now, what else do you want? Go ahead, get it out in the open...better that than letting it fester."
-msgstr ""
-"*Merci*.\n"
-"\n"
-"Et maintenant, il y a t-il autre chose ? Allez-y, balancez tout... Il vaut mieux que ça sorte."
+msgstr "*Merci*.\n\nEt maintenant, il y a t-il autre chose ? Vas-y, balance tout... Il vaut mieux que ça sorte."
 
 #: /data/convos/52336c1638336110170073fa.convo:ConversationNode:text
 msgid ""
@@ -6530,12 +6514,7 @@ msgid ""
 "{{GM}}He shakes his head irritably.{{/GM}}\n"
 "\n"
 "You need something else? Or can I get on with my day?"
-msgstr ""
-"Oh, laissez tomber.\n"
-"\n"
-"{{GM}}Il secoue la tête avec irritation.{{/GM}}\n"
-"\n"
-"Vous avez besoin d'autre chose ? Ou puis-je continuer mes activités ?"
+msgstr "Oh, laisse tomber.\n\n{{GM}}Il secoue la tête avec irritation.{{/GM}}\n\nTu as besoin d'autre chose ? Ou puis-je continuer mes activités ?"
 
 #: /data/convos/52336c1638336110170073fa.convo:ConversationNode:text
 msgid ""
@@ -6962,10 +6941,7 @@ msgid ""
 "Yeah, you're tellin' me. The worst part of it is that I don't even know what the data she stole *was.*\n"
 "\n"
 "The file was encrypted all to hell, and I never could get it open."
-msgstr ""
-"Ouais, m'en parlez pas. Le pire c'est que je ne sais même pas ce que les données qu'elle a volé *contenaient*.\n"
-"\n"
-"Le dossier était crypté à mort, et je n'ai jamais pu l'ouvrir."
+msgstr "Ouais, m'en parles pas. Le pire c'est que je ne sais même pas ce que les données qu'elle a volé *contenaient*.\n\nLe dossier était crypté à mort, et je n'ai jamais pu l'ouvrir."
 
 #: /data/convos/52336c1638336110170073fa.convo:ConversationNode:text
 msgid ""
@@ -24928,7 +24904,7 @@ msgstr "Repousser ça ne va pas le rendre plus facile."
 
 #: /data/convos/523cb4ff346238d026006513.convo:ConversationLink:responsetext
 msgid "Sounds like your priorities are in the right place."
-msgstr "On dirait que tes priorités sont au bon endroit."
+msgstr "On dirait que tu as les bonnes priorités."
 
 #: /data/convos/523cb4ff346238d026006513.convo:ConversationLink:responsetext
 msgid "When you are ready to start looking, you can call on me for help. I've got your back, Eiger."
@@ -32857,12 +32833,7 @@ msgid ""
 "{{GM}}He rubs his hands together excitedly.{{/GM}}\n"
 "\n"
 "...It's time to get *creative.*"
-msgstr ""
-"Puis...\n"
-"\n"
-"{{GM}}Il se frotte les mains avec excitation.{{/GM}}\n"
-"\n"
-"...Il est temps d'être *créatif. *"
+msgstr "Puis...\n\n{{GM}}Il se frotte les mains avec excitation.{{/GM}}\n\n...Il est temps d'être *créatif.*"
 
 # ──────────────────────────────────────────────
 # CONVO #? : 91000
@@ -32872,10 +32843,7 @@ msgid ""
 "The leader of the group is an elf with Asian features. He's obviously a vatjob; the bands of corded muscle that bulge out under his sleeves have a distinctly store-bought look to them.\n"
 "\n"
 "When he speaks, his voice comes out in a gravelly rumble."
-msgstr ""
-"Le leader du groupe est un elfe aux traits asiatiques. C'est manifestement un charcuté ; les bandes de muscle qui bossellent ses manches ont un aspect *acheté en magasin*.\n"
-"\n"
-"Lorsqu'il parle, sa voix sort en un grondement caverneux."
+msgstr "Le leader du groupe est un elfe aux traits asiatiques. C'est manifestement un charcuté ; les bandes de muscle qui bossellent sous ses manches ont un aspect *acheté en magasin*.\n\nLorsqu'il parle, sa voix sort en un grondement caverneux."
 
 #: /data/convos/52538089626164c8220015b4.convo:ConversationNode:text
 msgid ""
@@ -32889,7 +32857,7 @@ msgstr ""
 
 #: /data/convos/52538089626164c8220015b4.convo:ConversationLink:responsetext
 msgid "Let's talk about this."
-msgstr "Parlons en."
+msgstr "Parlons-en."
 
 #: /data/convos/52538089626164c8220015b4.convo:ConversationLink:responsetext
 msgid "{{GM}}Draw your weapon.{{/GM}} Back off. Way off."
@@ -32919,17 +32887,14 @@ msgstr "Qu'est-ce qui se passe maintenant ?"
 
 #: /data/convos/52538089626164c8220015b4.convo:ConversationLink:responsetext
 msgid "I was never planning on letting him go. As soon as he gave me the money he'd promised, I was going to take him out."
-msgstr "J'ai jamais eu l'intention de le laisser partir. Dès qu'il m'aurait donné l'argent qu'il avait promis, j'allais l'enlever."
+msgstr "J'ai jamais eu l'intention de le laisser partir. Dès qu'il m'a donné l'argent qu'il avait promis, j'allais l'enlever."
 
 #: /data/convos/52538089626164c8220015b4.convo:ConversationNode:text
 msgid ""
 "You will relinquish Enstad to us. We will dispatch him, quickly and cleanly.\n"
 "\n"
 "As you were meant to."
-msgstr ""
-"Vous allez nous laisser Enstad. On va s'occuper de l'abattre, rapidement et proprement.\n"
-"\n"
-"Comme vous étiez censé le faire."
+msgstr "Vous allez nous remettre Enstad. On va s'occuper de l'abattre, rapidement et proprement.\n\nComme vous étiez censé le faire."
 
 #: /data/convos/52538089626164c8220015b4.convo:ConversationLink:responsetext
 msgid "And what about my pay?"
@@ -32996,12 +32961,7 @@ msgid ""
 "If you kill him, here and now, I will report to Herr Fuchs that you fulfilled your end of the contract.\n"
 "\n"
 "But you must do it now. No hesitation, and no trickery."
-msgstr ""
-"{{GM}}Le Corpo s'arrête un instant.{{/GM}}\n"
-"\n"
-"Si vous le tuez, ici et maintenant, je vais signaler à Herr Fuchs que vous avez bien accompli la fin du contrat.\n"
-"\n"
-"Mais vous devez le faire immédiatement. Aucune hésitation, et aucune tricherie."
+msgstr "{{GM}}Le Corpo s'arrête un instant.{{/GM}}\n\nSi vous le tuez, ici et maintenant, je vais signaler à Herr Fuchs que vous avez bien accompli votre part du contrat.\n\nMais vous devez le faire immédiatement. Aucune hésitation, et aucune tricherie."
 
 #: /data/convos/52538089626164c8220015b4.convo:ConversationNode:text
 msgid ""
@@ -33050,10 +33010,7 @@ msgid ""
 "You don't intimidate us, $(l.name).\n"
 "\n"
 "Even if you managed to kill us - a doubtful proposition at best - you'd destroy your own reputation in the process."
-msgstr ""
-"Vous ne nous faites pas peur $(l.name)\n"
-"\n"
-"Même si vous réussisez à tous nous tuer - une assertion plus que douteuse - vous détruiriez votre propre réputation au passage."
+msgstr "Vous ne nous faites pas peur, $(l.name).\n\nMême si vous réussissiez à tous nous tuer - une assertion plus que douteuse - vous détruiriez votre propre réputation au passage."
 
 #: /data/convos/52538089626164c8220015b4.convo:ConversationNode:text
 msgid ""
@@ -33080,14 +33037,11 @@ msgid ""
 "My, my. The intrepid $(l.name), with no rigger in sight.\n"
 "\n"
 "I must admit, I am surprised."
-msgstr ""
-"Eh bien, Eh bien. L'intrépide $(l.name), et pas de rigger en vue.\n"
-"\n"
-"Je dois admettre que je suis surpris."
+msgstr "Eh bien, eh bien. L'intrépide $(l.name), et pas de rigger en vue.\n\nJe dois admettre que je suis surpris."
 
 #: /data/convos/52538089626164c8220015b4.convo:ConversationLink:responsetext
 msgid "Yeah? Well that makes two of us, who the hell are you?"
-msgstr "Ouais ? et bien comme ça on est deux, qui diable êtes-vous ?"
+msgstr "Ouais ? Eh bien comme ça on est deux, qui diable êtes-vous ?"
 
 #: /data/convos/52538089626164c8220015b4.convo:ConversationNode:text
 msgid ""
@@ -43841,7 +43795,7 @@ msgstr "Un petit gadget bien utile."
 # ──────────────────────────────────────────────
 #: /data/convos/527028b86636614822004e81.convo:ConversationLink:responsetext
 msgid "Go on."
-msgstr "Continuez."
+msgstr "J'écoute."
 
 #: /data/convos/527028b86636614822004e81.convo:ConversationLink:responsetext
 msgid "Yeah? What's that?"
@@ -58761,7 +58715,7 @@ msgstr ""
 
 #: /data/convos/52a90f6b6361340408008351.convo:ConversationLink:responsetext
 msgid "You said that you were a \"spider,\" right? Is... this... your handiwork?"
-msgstr "Vous avez dit que vous étiez une \"araignée\", c'est ça ? Est-ce... votre œuvre ?"
+msgstr "Vous avez dit que vous étiez une « araignée », c'est ça ? Est-ce... votre œuvre ?"
 
 #: /data/convos/52a90f6b6361340408008351.convo:ConversationLink:responsetext
 msgid "See something funny?"
@@ -58820,12 +58774,7 @@ msgid ""
 "{{GM}}He barks out a snorting laugh.{{/GM}}\n"
 "\n"
 "It was hilarious, man. I tell you."
-msgstr ""
-"Et pendant tout ce temps, il criait comme une petite fille. \"Eeeeeeeee ! Eeeeeeeee !\" Et il a fait ça pendant... oh, dix, quinze minutes ? \"Eeeeeeeee !\"\n"
-"\n"
-"{{GM}}Il laisse échapper ses rires en reniflant.{{/GM}}\n"
-"\n"
-"C'était hilarant, mec. J'te le dit."
+msgstr "Et pendant tout ce temps, il criait comme une petite fille. \"Eeeeeeeee ! Eeeeeeeee !\" Et il a fait ça pendant... oh, dix, quinze minutes ? \"Eeeeeeeee !\"\n\n{{GM}}Il laisse échapper ses rires en reniflant.{{/GM}}\n\nC'était hilarant, mec. J'te le dis."
 
 #: /data/convos/52a90f6b6361340408008351.convo:ConversationNode:text
 msgid ""
@@ -58844,12 +58793,7 @@ msgid ""
 "{{GM}}He wipes a tear from the corner of his eye.{{/GM}}\n"
 "\n"
 "It was fuckin' *classic.*"
-msgstr ""
-"Je vous montrerai d'autres choses quand nous y serons... Il y avait ce gars que j'ai enfermé dans une pièce avec un bras manipulateur...\n"
-"\n"
-"{{GM}}Il essuie une larme au coin de son oeil.{{/GM}}\n"
-"\n"
-"C'était du pur *bonheur.*"
+msgstr "Je vous montrerai d'autres choses quand nous y serons... Il y avait ce gars que j'ai enfermé dans une pièce avec un bras manipulateur...\n\n{{GM}}Il essuie une larme au coin de son œil.{{/GM}}\n\nC'était du pur *bonheur.*"
 
 #: /data/convos/52a90f6b6361340408008351.convo:ConversationLink:responsetext
 msgid "You disgust me, Enstad."
@@ -58878,10 +58822,7 @@ msgid ""
 "{{GM}}Abruptly, Enstad's laughter stops.{{/GM}}\n"
 "\n"
 "The fuck is he talkin' about? We have a deal..."
-msgstr ""
-"{{GM}}Brusquement, le rire de Enstad s'arrête.{{/GM}}\n"
-"\n"
-"Mais de quoi il parle lui putain ? Nous avions un accord..."
+msgstr "{{GM}}Brusquement, le rire d'Enstad s'arrête.{{/GM}}\n\nMais de quoi il parle lui putain ? Nous avions un accord..."
 
 #: /data/convos/52a90f6b6361340408008351.convo:ConversationNode:text
 msgid ""
@@ -58890,12 +58831,7 @@ msgid ""
 "{{GM}}Dietrich stares the wounded rigger down. You can feel the crackle of magic swelling around him.{{/GM}}\n"
 "\n"
 "Let *me* do it."
-msgstr ""
-"Si tu ne veux pas le tuer, ce n'est pas grave.\n"
-"\n"
-"{{GM}}Dietrich regarde le rigger blessé avec ardeur. Vous pouvez sentir des crépitements magiques s'enflammer autour de lui.{{/GM}}\n"
-"\n"
-"Alors laisse-*moi* faire."
+msgstr "Si tu ne veux pas le tuer, ce n'est pas grave.\n\n{{GM}}Dietrich regarde le rigger blessé avec ardeur. Vous pouvez sentir des crépitements magiques s'enflammer autour de lui.{{/GM}}\n\nAlors laisse *moi* faire."
 
 #: /data/convos/52a90f6b6361340408008351.convo:ConversationNode:text
 msgid "I'll help. It's what we should've done in the first place."
@@ -58906,10 +58842,7 @@ msgid ""
 "At that moment, the door behind you slides open.\n"
 "\n"
 "A trio of figures make their way into the room."
-msgstr ""
-"A ce moment précis, la porte derrière vous s'ouvre.\n"
-"\n"
-"Un trio de personnages font leur apparition dans la pièce."
+msgstr "À ce moment précis, la porte derrière vous s'ouvre.\n\nUn trio de personnages fait leur apparition dans la pièce."
 
 #: /data/convos/52a90f6b6361340408008351.convo:ConversationNode:text
 msgid ""
@@ -58932,12 +58865,7 @@ msgid ""
 "{{GM}}Blitz looks you in the eye.{{/GM}}\n"
 "\n"
 "Let *me* do it."
-msgstr ""
-"Si tu ne veux pas le tuer, ce n'est pas grave.\n"
-"\n"
-"{{GM}}Blitz vous regarde avec détermination.{{/GM}}\n"
-"\n"
-"Alors laisse-*moi* faire."
+msgstr "Si tu ne veux pas le tuer, ce n'est pas grave.\n\n{{GM}}Blitz vous regarde avec détermination.{{/GM}}\n\nAlors laisse *moi* faire."
 
 #: /data/convos/52a90f6b6361340408008351.convo:ConversationNode:text
 msgid ""
@@ -58958,10 +58886,7 @@ msgid ""
 "{{GM}}The mirth has disappeared from the rigger's face. In its place are incredulity and anger.{{/GM}}\n"
 "\n"
 "The fuck is she talkin' about? I *told* you..."
-msgstr ""
-"{{GM}}La joie a disparu du visage du rigger. À la place, tu observes de l'incrédulité et de la colère.{{/GM}}\n"
-"\n"
-"Maid de quoi elle parle là, putain ? Je t'ai dit..."
+msgstr "{{GM}}La joie a disparu du visage du rigger. À la place, tu observes de l'incrédulité et de la colère.{{/GM}}\n\nMais de quoi elle parle là, putain ? Je t'ai dit..."
 
 #: /data/convos/52a90f6b6361340408008351.convo:ConversationNode:text
 msgid ""
@@ -58972,14 +58897,7 @@ msgid ""
 "There was no \"bad intel.\" And there was *no* reason for these deaths.\n"
 "\n"
 "None but your own diseased mind."
-msgstr ""
-"Vous avez menti.\n"
-"\n"
-"{{GM}}Les lames glissent sur le bout des doigts sculptés de Glory et se verrouiller en position dans un clic caractéristique.{{/GM}}\n"
-"\n"
-"Il n'y a pas eu de \"mauvais renseignements\". Et il n'y avait *pas* de raison pour tous ces meurtres.\n"
-"\n"
-"Aucune sauf votre pauvre petit esprit malade."
+msgstr "Vous avez menti.\n\n{{GM}}Les lames glissent sur le bout des doigts sculptés de Glory et se verrouillent en position dans un clic caractéristique.{{/GM}}\n\nIl n'y a pas eu de « mauvais renseignements ». Et il n'y avait *pas* de raison pour tous ces meurtres.\n\nAucune sauf votre pauvre petit esprit malade."
 
 #: /data/convos/52a90f6b6361340408008351.convo:ConversationNode:text
 msgid ""
@@ -59006,30 +58924,21 @@ msgid ""
 "{{GM}}Abruptly, Enstad's laughter stops.{{/GM}}\n"
 "\n"
 "The fuck is she talkin' about? We have a deal..."
-msgstr ""
-"{{GM}}Brusquement, le rire de Enstad s'arrête.{{/GM}}\n"
-"\n"
-"Mais de quoi elle parle, putain ? Nous avions un accord..."
+msgstr "{{GM}}Brusquement, le rire d'Enstad s'arrête.{{/GM}}\n\nMais de quoi elle parle, putain ? Nous avions un accord..."
 
 #: /data/convos/52a90f6b6361340408008351.convo:ConversationNode:text
 msgid ""
 "Everyone in this room knows what went down here. He lied to us, $(l.name).\n"
 "\n"
 "There was no \"bad intel.\" He brought security down on his own team when he chose to murder these people."
-msgstr ""
-"Tout le monde dans cette salle a compris ce qui se passait ici. Il nous a menti, $(l.name).\n"
-"\n"
-"Il n'y a pas eu de \"mauvais renseignements\". Il a envoyé les gardes sur sa propre équipe quand il a choisi de tuer ces gens."
+msgstr "Tout le monde dans cette salle a compris ce qui se passait ici. Il nous a menti, $(l.name).\n\nIl n'y a pas eu de « mauvais renseignements ». Il a envoyé les gardes sur sa propre équipe quand il a choisi de tuer ces gens."
 
 #: /data/convos/52a90f6b6361340408008351.convo:ConversationNode:text
 msgid ""
 "It's not too late to fix this.\n"
 "\n"
 "Just say the word, and I'll put a bullet in his brain. Quick and easy."
-msgstr ""
-"Il est pas trop tard pour résoudre le problème.\n"
-"\n"
-"Faites-moi signe, et je lui collerai une balle dans le cerveau. Simple et efficace."
+msgstr "Il n'est pas trop tard pour résoudre le problème.\n\nFaites-moi signe, et je lui collerai une balle dans le cerveau. Simple et efficace."
 
 #: /data/convos/52a90f6b6361340408008351.convo:ConversationNode:text
 msgid ""
@@ -59038,12 +58947,7 @@ msgid ""
 "Well, screw you, too. Didn't mean to offend your delicate sensibilities.\n"
 "\n"
 "I guess I just assumed that you'd have a sense of humo-"
-msgstr ""
-"{{GM}}Les yeux du rigger s'élargissent de surprise.{{/GM}}\n"
-"\n"
-"Mais, allez vous faire foutre, vous aussi. Je ne voulais pas offenser votre délicate sensibilité.\n"
-"\n"
-"Je pensais que vous auriez au moins le sens de l'humou-"
+msgstr "{{GM}}Les yeux du rigger s'élargissent de surprise.{{/GM}}\n\nMais, allez-vous faire foutre, vous aussi. Je ne voulais pas offenser votre délicate sensibilité.\n\nJe pensais que vous auriez au moins le sens de l'humou-"
 
 #: /data/convos/52a90f6b6361340408008351.convo:ConversationNode:text
 msgid ""
@@ -59118,12 +59022,7 @@ msgid ""
 "{{GM}}He looks you dead in the eye, his expression neutral.\n"
 "\n"
 "Then that sickly grin returns, and he starts to giggle again.{{/GM}}"
-msgstr ""
-"Eh bien, j'en sais rien. Et pourquoi *tu* ne me le dirait pas ?\n"
-"\n"
-"{{GM}}Il te regarde fixement dans les yeux, avec une expression neutre.\n"
-"\n"
-"Puis son sourire sadique revient et il recommence à rire tout seul.{{/GM}}"
+msgstr "Eh bien, j'en sais rien. Et pourquoi *tu* ne me le dirais pas ?\n\n{{GM}}Il te regarde fixement dans les yeux, avec une expression neutre.\n\nPuis son sourire sadique revient et il recommence à rire tout seul.{{/GM}}"
 
 # ──────────────────────────────────────────────
 # CONVO #? : 252000
@@ -59159,12 +59058,7 @@ msgid ""
 "{{GM}}He takes a few steps forward and kicks the Company Man's corpse in the head.{{/GM}}\n"
 "\n"
 "I'll just nip into the other room and grab your payment for you. Then we can all be on our way."
-msgstr ""
-"Eh biiiien ! Bon choix, mon ami. *Bon* choix.\n"
-"\n"
-"{{GM}}Il s'avance de quelques pas et donne un coup de pied dans la tête du cadavre de l'Homme de la compagnie.{{/GM}}\n"
-"\n"
-"Je file dans la pièce d'à côté vous chercher votre paiement. Ensuite, nous pourrons tous passer notre chemin."
+msgstr "Eh biiiien ! Bon choix, mon ami. *Bon* choix.\n\n{{GM}}Il s'avance de quelques pas et donne un coup de pied dans la tête du cadavre de l'Homme de la compagnie.{{/GM}}\n\nJe file dans la pièce d'à côté pour vous chercher votre paiement. Ensuite, nous pourrons tous passer notre chemin."
 
 # ──────────────────────────────────────────────
 # CONVO #? : 255000
@@ -59739,12 +59633,7 @@ msgid ""
 "{{GM}}She nods at you.{{/GM}}\n"
 "\n"
 "We all knew what we were here to do. Good on you for stepping up and doing it."
-msgstr ""
-"Pour une fois, $(l.name) et moi sommes d'accord.\n"
-"\n"
-"{{GM}}Elle hoche la tête à vous.{{/GM}}\n"
-"\n"
-"Nous savions tous pourquoi nous étions ici. Bien joué pour avoir pris l'initiative et l'avoir fait."
+msgstr "Pour une fois, $(l.name) et moi sommes d'accord.\n\n{{GM}}Elle hoche la tête vers vous.{{/GM}}\n\nNous savions tous pourquoi nous étions ici. Bien joué pour avoir pris l'initiative et l'avoir fait."
 
 #: /data/convos/52ab5f04626164481d00509c.convo:ConversationNode:text
 msgid ""
@@ -59781,12 +59670,7 @@ msgid ""
 "{{GM}}She nods at you.{{/GM}}\n"
 "\n"
 "We both knew what we were here to do. Good on you for stepping up and doing it."
-msgstr ""
-"Eh bien, $(l.name). Pour une fois, vous et moi sommes d'accord.\n"
-"\n"
-"{{GM}}Elle hoche la tête à vous.{{/GM}}\n"
-"\n"
-"On savaient tous les deux pourquoi nous étions ici. C'est une bonne chose d'être intervenu et de l'avoir fait."
+msgstr "Eh bien, $(l.name). Pour une fois, vous et moi sommes d'accord.\n\n{{GM}}Elle hoche la tête vers vous.{{/GM}}\n\nOn savait tous les deux pourquoi nous étions ici. C'est une bonne chose d'être intervenu et de l'avoir fait."
 
 #: /data/convos/52ab5f04626164481d00509c.convo:ConversationNode:text
 msgid ""
@@ -59795,12 +59679,7 @@ msgid ""
 "{{GM}}Eiger nods at you.{{/GM}}\n"
 "\n"
 "We all knew what we were here to do. Good on you for stepping up and doing it."
-msgstr ""
-"Bien vu, $(l.name).\n"
-"\n"
-"{{GM}}Eiger hoche la tête.{{/GM}}\n"
-"\n"
-"On savaient tous les deux pourquoi nous étions ici. C'est une bonne chose d'être intervenu et de l'avoir fait."
+msgstr "Bien vu, $(l.name).\n\n{{GM}}Eiger hoche la tête.{{/GM}}\n\nOn savait tous les deux pourquoi nous étions ici. C'est une bonne chose d'être intervenu et de l'avoir fait."
 
 # ──────────────────────────────────────────────
 # CONVO #? : 257000
@@ -60051,12 +59930,7 @@ msgid ""
 "Let's just get out of here. Pack up your toy, $(l.name).\n"
 "\n"
 "I hope it was worth our reputation."
-msgstr ""
-"{{GM}}Eiger secoue la tête.{{/GM}}\n"
-"\n"
-"Allons nous en d'ici. Emballe ton jouet, $(l.name).\n"
-"\n"
-"J'espère que cela valait le prix de notre réputation."
+msgstr "{{GM}}Eiger secoue la tête.{{/GM}}\n\nAllons-nous d'ici. Emballe ton jouet, $(l.name).\n\nJ'espère que cela valait le prix de notre réputation."
 
 #: /data/convos/52ab9edc626164441c0041c9.convo:ConversationNode:text
 msgid ""
@@ -60121,10 +59995,7 @@ msgid ""
 "You can't help but notice a touch-based console mounted a few feet away from you.\n"
 "\n"
 "It appears to be a control system for the autosurgeon."
-msgstr ""
-"Vous ne pouvez pas aider mais vous remarquez une console tactile à quelques pas de vous.\n"
-"\n"
-"Cela semble être un système de contrôle pour l'autochirurgien."
+msgstr "Vous ne pouvez vous empêcher de remarquer une console tactile à quelques pas de vous.\n\nCela semble être un système de contrôle pour l'autochirurgien."
 
 #: /data/convos/52ab9edc626164441c0041c9.convo:ConversationNode:text
 msgid "It looks as though, with the press of a button, you could put the machine into something called \"Exploratory Surgery Mode.\""
@@ -60830,7 +60701,7 @@ msgstr ""
 
 #: /data/convos/52af8d2d663661f82000102f.convo:ConversationLink:responsetext
 msgid "Enough with the history lesson."
-msgstr "Assez de leçon d'histoire."
+msgstr "Assez de cette leçon d'histoire."
 
 #: /data/convos/52af8d2d663661f82000102f.convo:ConversationNode:text
 msgid "Hi, I'm Quorin."
@@ -60852,10 +60723,7 @@ msgid ""
 "It appears that the Rabengeister keep a detailed inventory of their stolen goods. \n"
 "\n"
 "A quick scan of the data indicates that while the medical supplies bound for the Kreuzbasar are long gone, Gunari's missing weapons shipment is currently in a storage locker at Frankfurter Tor. The locker number is marked as 49. "
-msgstr ""
-"Il semble que la Rabengeister garder un inventaire détaillé de leurs marchandises volés.\n"
-"\n"
-"Une rapide analyse des données indique que, bien que les fournitures médicales destinée au Kreuzbasar ont disparu depuis longtemps, la cargaison d'armes manquantes des Gunaris est actuellement stockée dans un casier à la Frankfurter Tor. Le numéro 49 est inscrit dessus. "
+msgstr "Il semble que les Rabengeister gardent un inventaire détaillé de leurs marchandises volées.\n\nUne rapide analyse des données indique que, bien que les fournitures médicales destinées au Kreuzbasar ont disparu depuis longtemps, la cargaison d'armes manquantes des Gunaris est actuellement stockée dans un casier à la Frankfurter Tor. Le numéro 49 est inscrit dessus. "
 
 #: /data/convos/52b0cadc663661b424001ea0.convo:ConversationNode:text
 msgid "You copy the information to your PDA and forward it on to Gunari."
@@ -60866,7 +60734,7 @@ msgstr "Vous copiez les informations sur votre PDA et les transmettez à Gunari.
 # ──────────────────────────────────────────────
 #: /data/convos/52b0f0bd6636610c26002942.convo:ConversationNode:text
 msgid "It looks like the console can be used to retract the nearby bridge."
-msgstr "Il semble que la console peut être utilisée pour relever le pont à proximité."
+msgstr "Il semble que la console puisse être utilisée pour relever le pont à proximité."
 
 #: /data/convos/52b0f0bd6636610c26002942.convo:ConversationLink:responsetext
 msgid "{{GM}}Retract the bridge.{{/GM}}"
@@ -60878,11 +60746,11 @@ msgstr "Le pont mécanique recule doucement et se replie en hauteur, dégageant 
 
 #: /data/convos/52b0f0bd6636610c26002942.convo:ConversationNode:text
 msgid "It looks like the console could extend the nearby bridge to cross the tracks - but with the power out, the entire thing is nonfunctional."
-msgstr "Il semble que la console peut être utilisée pour abaisser le pont au dessus des voies - mais avec la coupure de l'alimentation, rien ne fonctionne."
+msgstr "Il semble que la console puisse être utilisée pour abaisser le pont au-dessus des voies - mais avec la coupure de l'alimentation, rien ne fonctionne."
 
 #: /data/convos/52b0f0bd6636610c26002942.convo:ConversationNode:text
 msgid "It looks like the console can extend the nearby bridge to cross the tracks."
-msgstr "Il semble que la console peut être utilisée pour abaisser le pont au dessus des voies."
+msgstr "Il semble que la console puisse être utilisée pour abaisser le pont au-dessus des voies."
 
 #: /data/convos/52b0f0bd6636610c26002942.convo:ConversationLink:responsetext
 msgid "{{GM}}Extend the bridge.{{/GM}}"
@@ -60890,7 +60758,7 @@ msgstr "{{GM}}Abaisser le pont.{{/GM}}"
 
 #: /data/convos/52b0f0bd6636610c26002942.convo:ConversationNode:text
 msgid "The mechanical bridge smoothly slides out and spans the gap over the tracks."
-msgstr "Le pont mécanique glisse doucement et se déplie au dessus des voies."
+msgstr "Le pont mécanique glisse doucement et se déplie au-dessus des voies."
 
 # ──────────────────────────────────────────────
 # CONVO #? : 271000
@@ -63114,21 +62982,18 @@ msgstr "{{CC}}Contrôle de drones : 3{{/CC}} Envoyer les codes d'autodestructio
 # ──────────────────────────────────────────────
 #: /data/convos/52b37b446636618815005944.convo:ConversationNode:text
 msgid "See anything you like?"
-msgstr "T'as vu quelque chose qui t'interresse ?"
+msgstr "T'as vu quelque chose qui t'intéresse ?"
 
 #: /data/convos/52b37b446636618815005944.convo:ConversationNode:text
 msgid ""
 "Hello there, newcomer! I have many exciting and rare weapons for you to peruse! Instruments of death of the sort you'll not find anywhere else in Berlin.\n"
 "\n"
 "Care to take a look around?"
-msgstr ""
-"Bien le bonjour, nouveau venu ! J'ai beaucoup d'armes intéressantes et rares à vous présenter ! Des instruments de mort d'une sorte que vous ne trouverez nulle part ailleurs à Berlin.\n"
-"\n"
-"Ça vous intéresse d'y jeter un œil ??"
+msgstr "Bien le bonjour, nouveau venu ! J'ai beaucoup d'armes intéressantes et rares à vous présenter ! Des instruments de mort d'une sorte que vous ne trouverez nulle part ailleurs à Berlin.\n\nÇa vous intéresse d'y jeter un œil ?"
 
 #: /data/convos/52b37b446636618815005944.convo:ConversationNode:text
 msgid "Despite the shopkeeper's claims, her inventory looks decidedly poor. Most of these weapons appear rusty and in ill repair. A particularly cobbled-together pistol stands out from the bunch."
-msgstr "Malgré les prétentions du commerçant, son inventaire semble décidément pauvres. La plupart de ces armes sont rouillées et mal réparées. Un pistolet particulièrement bricolé se démarque de la grappe."
+msgstr "Malgré les prétentions du commerçant, son inventaire semble décidément pauvre. La plupart de ces armes sont rouillées et mal réparées. Un pistolet particulièrement bricolé se démarque de la grappe."
 
 #: /data/convos/52b37b446636618815005944.convo:ConversationLink:responsetext
 msgid "Sure, let's see what you have."
@@ -63136,11 +63001,11 @@ msgstr "Bien sûr, voyons voir ce que vous avez."
 
 #: /data/convos/52b37b446636618815005944.convo:ConversationLink:responsetext
 msgid "Can I take another look?"
-msgstr "Je peux y jeter un autre coup d'oeil ?"
+msgstr "Je peux y jeter un autre coup d'œil ?"
 
 #: /data/convos/52b37b446636618815005944.convo:ConversationLink:responsetext
 msgid "I don't know... doesn't seem like there's much here that would interest me."
-msgstr "Je ne sais pas... Il ne semble pas y avoir grand chose qui puisse m'intéresser."
+msgstr "Je ne sais pas... Il ne semble pas y avoir grand-chose qui puisse m'intéresser."
 
 #: /data/convos/52b37b446636618815005944.convo:ConversationLink:responsetext
 msgid "What's up with the shoddy-looking pistol?"
@@ -63165,10 +63030,7 @@ msgid ""
 "Exquisite, is it not? The work of a master craftsman who used to live here. Forged some of the finest slugthrowers you'll find this side of the Atlantic.\n"
 "\n"
 "And at that price? A steal!"
-msgstr ""
-"Exquis, est-ce pas ? Le travail d'un maître artisan qui vivait ici. Il a forgé certains des plus beaux lance-roquette vous trouverez ce côté de l'Atlantique.\n"
-"\n"
-"Et à ce prix ? C'est du vol !"
+msgstr "Exquis, est-ce pas ? Le travail d'un maître artisan qui vivait ici. Il a forgé certains des plus beaux lance-roquettes que vous trouverez ce côté de l'Atlantique.\n\nEt à ce prix ? C'est du vol !"
 
 #: /data/convos/52b37b446636618815005944.convo:ConversationLink:responsetext
 msgid "It looks like a piece of junk."
@@ -63188,11 +63050,11 @@ msgstr "Vous êtes un client exigeant. Eh bien, j'ai beaucoup plus d'armes tradi
 
 #: /data/convos/52b37b446636618815005944.convo:ConversationNode:text
 msgid "As I said, the work of a master craftsman! A weapon made by any other would simply break after being fired!"
-msgstr "Comme je l'ai dit, le travail d'un maître artisan ! Une telle arme fabriquée par tout autre personne se briserait au premier tir !"
+msgstr "Comme je l'ai dit, le travail d'un maître artisan ! Une telle arme fabriquée par toute autre personne se briserait au premier tir !"
 
 #: /data/convos/52b37b446636618815005944.convo:ConversationNode:text
 msgid "Welcome back, friend! Can I interest you in more weaponry?"
-msgstr "Rebonjour, mon ami ! Puis-je vous présenter encore d'autres d'armes ?"
+msgstr "Rebonjour, mon ami ! Puis-je vous présenter encore d'autres armes ?"
 
 # ──────────────────────────────────────────────
 # CONVO #? : 278000
@@ -70904,10 +70766,7 @@ msgid ""
 "Thanks! You're a lifesaver.\n"
 "\n"
 "{{GM}}The young ork takes the beer, pops the cap off with his tusk, and takes a long swig.{{/GM}}"
-msgstr ""
-"Merci ! Tu me sauves.\n"
-"\n"
-"{{GM}}Le jeune ork prend la bière, fait saute la capsule avec sa défense, et prend une longue gorgée.{{/GM}}"
+msgstr "Merci ! Tu me sauves.\n\n{{GM}}Le jeune ork prend la bière, fait sauter la capsule avec sa défense, et prend une longue gorgée.{{/GM}}"
 
 #: /data/convos/52d5bca2323437c01c005e5e.convo:ConversationNode:text
 msgid ""
@@ -91925,7 +91784,7 @@ msgstr "Ouais, super. Je ne toucherai pas à ça."
 
 #: /data/convos/53c43473323437602b004529.convo:ConversationLink:responsetext
 msgid "{{GM}}Move the trash aside.{{/GM}}"
-msgstr "{{GM}}Déplacer les ordures sur le coté.{{/GM}}"
+msgstr "{{GM}}Déplacer les ordures sur le côté.{{/GM}}"
 
 #: /data/convos/53c43473323437602b004529.convo:ConversationNode:text
 msgid "It might not be decomposition. That steam could be coming from a grate or a vent hidden under the pile."
@@ -91933,7 +91792,7 @@ msgstr "Ils ne sont peut-être pas décomposés. Cette vapeur pourrait venir d'u
 
 #: /data/convos/53c43473323437602b004529.convo:ConversationNode:text
 msgid "That steam might not be comin' from the trash. Could be there's a vent or a grate underneath all of that."
-msgstr "Cette vapeur ne vient pas de la poubelle. Il y a peut-être une grille ou un évent de ventilation en dessus."
+msgstr "Cette vapeur ne vient pas de la poubelle. Il y a peut-être une grille ou un évent de ventilation en dessous."
 
 #: /data/convos/53c43473323437602b004529.convo:ConversationNode:text
 msgid "Ye gods, that's rank. I'll stay back here, if you don't mind... I have better things to do than dig through a pile of decomposing trash."
@@ -91971,10 +91830,7 @@ msgid ""
 "The garbage pile was concealing a small HVAC vent. The steam that pours from it smells much cleaner now that it isn't being filtered through a heap of filth.\n"
 "\n"
 "A dwarf might be able to fit inside the vent, but nothing larger."
-msgstr ""
-"Le tas d'ordures masquait un petit conduit de climatisation. La vapeur d'eau sortant de celui ci semble beaucoup plus propre maintenant qu'elle n'est filtrée par un tas d'ordures.\n"
-"\n"
-"Un nain pourrait se glisser à l'intérieur, mais rien de plus grand."
+msgstr "Le tas d'ordures masquait un petit conduit de climatisation. La vapeur d'eau sortant de celui-ci semble beaucoup plus propre maintenant qu'elle n'est filtrée par un tas d'ordures.\n\nUn nain pourrait se glisser à l'intérieur, mais rien de plus grand."
 
 #: /data/convos/53c436bc323437602b004559.convo:ConversationLink:responsetext
 msgid "{{GM}}Hop in.{{/GM}}"
@@ -92377,10 +92233,7 @@ msgid ""
 "Thank you, my friend. You have granted me the secret desire that my heart yearned for most: a respectable supply of non-organ-based foods.\n"
 "\n"
 "You will always be welcome in these hallowed halls. I, Philip Rex, do so swear it."
-msgstr ""
-"Merci, mon ami. Tu m'as accordé le désir secret auquel mon cœur aspirait le plus : une alimentation non basée sur une culture d'organes.\n"
-"\n"
-"Tu seras toujours le bienvenu dans ce lieu sacré. Moi, Philip Rex, en fait le serment."
+msgstr "Merci, mon ami. Tu m'as accordé le désir secret auquel mon cœur aspirait le plus : une alimentation non basée sur une culture d'organes.\n\nTu seras toujours le bienvenu dans ce lieu sacré. Moi, Philip Rex, je te le jure."
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationNode:text
 msgid ""
@@ -92519,10 +92372,7 @@ msgid ""
 "Abandoned?! This is my territory! My *home!*\n"
 "\n"
 "You are an invader in my territory, $(scene.badfantasy), and you have *murdered* my peasantry!"
-msgstr ""
-"Abandonné ?! C'est mon territoire ! Ma *maison*!\n"
-"\n"
-"Tu es un envahisseur dans mon royaume, $(scene.badfantasy), et tu as *assassiné* mes gens !"
+msgstr "Abandonné ?! C'est mon territoire ! Ma *maison* !\n\nTu es un envahisseur dans mon royaume, $(scene.badfantasy), et tu as *assassiné* mes gens !"
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationNode:text
 msgid ""
@@ -92564,11 +92414,11 @@ msgstr ""
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationLink:responsetext
 msgid "Slow down there, \"Knight-King.\" What are you talking about?"
-msgstr "Du calme, \"Chevalier-Roi.\" Qu'est-ce que tu racontes ?"
+msgstr "Du calme, « Chevalier-Roi ». Qu'est-ce que tu racontes ?"
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationLink:responsetext
 msgid "Your \"peasants\" opened fire on me. I destroyed them in self-defense."
-msgstr "Tes \"paysans\" ont ouvert le feu sur moi. Je les ai détruits en état de légitime défense."
+msgstr "Tes « paysans » ont ouvert le feu sur moi. Je les ai détruits en état de légitime défense."
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationLink:responsetext
 msgid "I think that we got off on the wrong foot here."
@@ -92644,7 +92494,7 @@ msgstr "Eh bien, j'ai une bonne nouvelle pour toi, ton altesse. Les portes sont 
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationLink:responsetext
 msgid "All right, \"sire.\" I'm sorry about your \"peasants,\" but I'm on an important... um... \"quest.\""
-msgstr "Très bien, \"sire\". Je suis désolé pour vos \"paysans\", mais je suis sur une importante... hum... \"quête\"."
+msgstr "Très bien, « sire ». Je suis désolé pour vos « paysans », mais je suis sur une importante... hum... « quête »."
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationLink:responsetext
 msgid "I see what's going on here. Living here alone for two years has reduced your mind to pudding."
@@ -92702,7 +92552,7 @@ msgstr "Je dois mettre la main sur des prototypes de bioware stockés dans l'ail
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationLink:responsetext
 msgid "I'm here to \"liberate\" some prototype bioware. The stuff that Dr. Xabier Ezkibel funded."
-msgstr "Je suis ici pour \"libérer\" quelques prototypes de bioware. L'équipement que le Dr Xavier Ezkibel a financé."
+msgstr "Je suis ici pour « libérer » quelques prototypes de bioware. L'équipement que le Dr Xavier Ezkibel a financé."
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationNode:text
 msgid ""
@@ -92724,15 +92574,15 @@ msgstr "Très bien. Qui - ou quoi - est Billy ?"
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationLink:responsetext
 msgid "I think I've read about this \"Billy.\" He was Sutterlin's albino basilisk, right?"
-msgstr "Je pense avoir lu des choses sur ce \"Billy\". C'était le basilic albinos de Sutterlin, non ?"
+msgstr "Je pense avoir lu des choses sur ce « Billy ». C'était le basilic albinos de Sutterlin, non ?"
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationLink:responsetext
 msgid "If this \"Billy\" is standing in my way, I guess that I'll have to kill him."
-msgstr "Si ce \"Billy\" me barre la route, je suppose que je vais devoir le tuer."
+msgstr "Si ce « Billy » me barre la route, je suppose que je vais devoir le tuer."
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationLink:responsetext
 msgid "I think that I've heard all that I need to about Billy. Just tell me how to get into the Executive Wing."
-msgstr "Je pense avoir entendu tout ce dont j'avais besoin à propos de Billy. Dis moi juste comment rejoindre l'aile des managers."
+msgstr "Je pense avoir entendu tout ce dont j'avais besoin à propos de Billy. Dis-moi juste comment rejoindre l'aile des managers."
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationNode:text
 msgid ""
@@ -92741,12 +92591,7 @@ msgid ""
 "{{GM}}He pauses for a moment, thinking.{{/GM}}\n"
 "\n"
 "Well, technically, he's a basilisk that one of the executives was performing experiments on. Sort of a passion project, you might say."
-msgstr ""
-"Une grande bête ! Une créature de légende !\n"
-"\n"
-"{{GM}}Il réfléchit un instant.{{/GM}}\n"
-"\n"
-"Eh bien, techniquement, c'est un basilic sur lequel les dirigeants ont fait des expérimentations. Une sorte de projet qui lui tenait à coeur, pourrait-on dire."
+msgstr "Une grande bête ! Une créature de légende !\n\n{{GM}}Il réfléchit un instant.{{/GM}}\n\nEh bien, techniquement, c'est un basilic sur lequel les dirigeants ont fait des expérimentations. Une sorte de projet qui lui tenait à cœur, pourrait-on dire."
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationLink:responsetext
 msgid "I've dealt with basilisks before."
@@ -92754,7 +92599,7 @@ msgstr "J'ai déjà eu affaire à des basilics."
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationLink:responsetext
 msgid "Doesn't sound too bad."
-msgstr "Ça semble pas si mauvais."
+msgstr "Ça ne semble pas si mauvais."
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationLink:responsetext
 msgid "Great. I hate those things."
@@ -92769,20 +92614,14 @@ msgid ""
 "I warn you, Billy is not just \"one of those things\"! Years of experimentation have remade him into the ultimate killing machine.\n"
 "\n"
 "He's smarter than ten men, and five times as deadly!"
-msgstr ""
-"Je te préviens, Billy n'est pas juste \"une de ces bestioles\"! Des années d'expérimentations l'ont transformé en une machine à tuer ultime.\n"
-"\n"
-"Il est plus intelligent que dix hommes, et cinq fois plus mortel !"
+msgstr "Je te préviens, Billy n'est pas juste « une de ces bestioles » ! Des années d'expérimentations l'ont transformé en une machine à tuer ultime.\n\nIl est plus intelligent que dix hommes, et cinq fois plus mortel !"
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationNode:text
 msgid ""
 "\"Was\" is right. Now he is so much more... a creature of legend!\n"
 "\n"
 "Years of experimentation have remade the beast into the ultimate killing machine. He's smarter than ten men, and five times as deadly!"
-msgstr ""
-"\"Était\" est juste. Maintenant il est bien plus... une créature de légende !\n"
-"\n"
-"Des années d'expérimentations l'ont transformé en une machine à tuer ultime. Il est plus intelligent que dix hommes, et cinq fois plus mortel !"
+msgstr "« Était » est juste. Maintenant il est bien plus... une créature de légende !\n\nDes années d'expérimentations l'ont transformé en une machine à tuer ultime. Il est plus intelligent que dix hommes, et cinq fois plus mortel !"
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationNode:text
 msgid ""
@@ -92963,10 +92802,7 @@ msgid ""
 "Back down? Back *down?!* You have invaded my home, $(scene.badfantasy)!\n"
 "\n"
 "My peasantry lies dead at your hands! As a matter of honor, I must confront you!"
-msgstr ""
-"Me calmer ? Me *calmer*?! Tu as envahi ma maison, $(scene.badfantasy) !\n"
-"\n"
-"Mes gens sont morts de tes mains ! C'est une question d'honneur, je dois te faire face !"
+msgstr "Me calmer ? Me *calmer* ?! Tu as envahi ma maison, $(scene.badfantasy) !\n\nMes gens sont morts de tes mains ! C'est une question d'honneur, je dois te faire face !"
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationNode:text
 msgid "You are a murderer! A monster! You will pay!"
@@ -92974,17 +92810,14 @@ msgstr "Tu es un meurtrier ! Un monstre ! Tu vas payer !"
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationLink:responsetext
 msgid "{{GM}}Attack him.{{/GM}} Warned you."
-msgstr "{{GM}}Attaquez le.{{/GM}} Je t'avais prévenu."
+msgstr "{{GM}}Attaquez-le.{{/GM}} Je t'avais prévenu."
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationNode:text
 msgid ""
 "Well, $(l.name), I am *not* pleased to meet you! You stand as a trespasser in my sovereign territory, and you have *murdered* my citizens!\n"
 "\n"
 "You have invaded my home!"
-msgstr ""
-"Eh bien, $(l.name), je ne suis *pas* heureux de te rencontrer ! Tu es un intrus en mon royaume souverain, et tu as *assassiné* mes citoyens !\n"
-"\n"
-"Tu as envahi ma maison !"
+msgstr "Eh bien, $(l.name), je ne suis *pas* heureux de te rencontrer ! Tu es un intrus dans mon royaume souverain, et tu as *assassiné* mes citoyens !\n\nTu as envahi ma maison !"
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationNode:text
 msgid ""
@@ -93052,7 +92885,7 @@ msgstr "{{CC}}Carte d'accès E{{/CC}} Très bien, Phil. Voilà la carte."
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationLink:responsetext
 msgid "You're really into that \"Knight-Kings of Lightninghold\" show, aren't you?"
-msgstr "Tu es vraiment à fond dans cette série \"Knight-Kings of Lightninghold\", n'est-ce pas ?"
+msgstr "Tu es vraiment à fond dans cette série « Knight-Kings of Lightninghold », n'est-ce pas ?"
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationLink:responsetext
 msgid "The quarantine's off now. The final episode of your show is on the records computer."
@@ -93064,15 +92897,15 @@ msgstr "J'aurais quelques questions à propos du prototype de bioware."
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationLink:responsetext
 msgid "Tell me about your \"peasantry.\""
-msgstr "Parle-moi de tes \"gens\"."
+msgstr "Parle-moi de tes « gens »."
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationLink:responsetext
 msgid "Maybe you could use your \"peasants\" to kill Billy for you."
-msgstr "Peut-être pourrais-tu envoyer tes \"paysans\" pour tuer Billy pour toi."
+msgstr "Peut-être pourrais-tu envoyer tes « paysans » pour tuer Billy pour toi."
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationLink:responsetext
 msgid "I want to know a little more about the \"underworld.\""
-msgstr "Je voudrais en savoir un peu plus sur ce \"monde souterrain\"."
+msgstr "Je voudrais en savoir un peu plus sur ce « monde souterrain »."
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationLink:responsetext
 msgid "What happened here? What caused the lockdown?"
@@ -93153,10 +92986,7 @@ msgid ""
 "{{GM}}He lurches forward, his hands clasped in supplication.{{/GM}}\n"
 "\n"
 "You must help me! You must find a way to show me the final episode! I *need* it!"
-msgstr ""
-"{{GM}}Il bascule vers l'avant, ses mains jointes en signe de supplication.{{/GM}}\n"
-"\n"
-"Tu dois m'aider ! Tu dois trouver un moyen pour que je puisse voir le dernier épisode ! J'en ai *besoin*!"
+msgstr "{{GM}}Il bascule vers l'avant, ses mains jointes en signe de supplication.{{/GM}}\n\nTu dois m'aider ! Tu dois trouver un moyen pour que je puisse voir le dernier épisode ! J'en ai *besoin* !"
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: $(story.Global_Skillcheck_Easy){{/CC}} Well, I guess that I could disengage the quarantine. That'd reestablish the building's Matrix link, and then I could download the show for you."
@@ -93199,12 +93029,7 @@ msgid ""
 "In that case, there is nothing left for me but suffering. The same suffering that Titonius Rex faced when he sent Brenna-thay back to Trala-sheen.\n"
 "\n"
 "It hurts."
-msgstr ""
-"{{GM}}Le laborantin secoue la tête.{{/GM}}\n"
-"\n"
-"Dans ce cas, il n'y a plus rien d'autre pour moi que la souffrance. La même souffrance que celle de Titonius Rex lorsqu'il a renvoyé. Brenna-thay à Trala-sheen.\n"
-"\n"
-"Ça fait mal."
+msgstr "{{GM}}Le laborantin secoue la tête.{{/GM}}\n\nDans ce cas, il n'y a plus rien d'autre pour moi que la souffrance. La même souffrance que celle de Titonius Rex lorsqu'il a renvoyé Brenna-thay à Trala-sheen.\n\nÇa fait mal."
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationNode:text
 msgid ""
@@ -93243,10 +93068,7 @@ msgid ""
 "No, stranger. I cannot leave this place. I am its sworn protector, and I *will not* shirk my responsibilities.\n"
 "\n"
 "I will suffer, as Titonius Rex suffered when he sent Brenna-thay back to Trala-sheen. This is my burden to bear."
-msgstr ""
-"Non, étranger. Je ne peux pas quitter cet endroit. Je suis son protecteur sous serment, et je ne *peux* pas fuir mes responsabilités.\n"
-"\n"
-"Je souffrirai, comme Titonius Rex a souffert lorsqu'il a renvoyé. Brenna-thay à Trala-sheen. Cela sera mon fardeau."
+msgstr "Non, étranger. Je ne peux pas quitter cet endroit. Je suis son protecteur sous serment, et je ne *peux* pas fuir mes responsabilités.\n\nJe souffrirai, comme Titonius Rex a souffert lorsqu'il a renvoyé Brenna-thay à Trala-sheen. Cela sera mon fardeau."
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: $(story.Global_Skillcheck_Easy){{/CC}} The hell with it. I'll bring down the quarantine and download your show for you."
@@ -93267,12 +93089,7 @@ msgid ""
 "Mine? But I... I cannot leave... I can't abandon my kingdom! Not even for my heart's greatest desire!\n"
 "\n"
 "Responsibility is what being a Knight-King is all about!"
-msgstr ""
-"{{GM}}Il cligne des yeux.{{/GM}}\n"
-"\n"
-"La mienne ? Mais je... Je ne peux pas partir... Je ne peux pas abandonner mon royaume ! Pas même pour le plus grand désir de mon coeur !\n"
-"\n"
-"La responsabilité signifie tout pour un Chevalier-Roi !"
+msgstr "{{GM}}Il cligne des yeux.{{/GM}}\n\nLa mienne ? Mais je... Je ne peux pas partir... Je ne peux pas abandonner mon royaume ! Pas même pour le plus grand désir de mon cœur !\n\nLa responsabilité signifie tout pour un Chevalier-Roi !"
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationLink:responsetext
 msgid "Then perhaps you could appoint a vassal to undertake this quest for you. You have worthy peasants at your disposal, do you not?"
@@ -93385,10 +93202,7 @@ msgid ""
 "The... yes! Peace will be known, and brought to the land!\n"
 "\n"
 "{{GM}}Phil takes off running in the direction of the records room.{{/GM}}"
-msgstr ""
-"Le... oui ! La Paix sera connue, et portée en mon royaume !\n"
-"\n"
-"{{GM}}Phil se met à courir en direction de la salle des archives.{{/GM}}"
+msgstr "Le... oui ! La Paix sera connue, et portée dans mon royaume !\n\n{{GM}}Phil se met à courir en direction de la salle des archives.{{/GM}}"
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationNode:text
 msgid ""
@@ -93406,7 +93220,7 @@ msgstr "Attends un peu... ces choses que tu as nommées sont toutes disponibles 
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationLink:responsetext
 msgid "And all of it was reverse-engineered from existing bioware products, right? I've read up on Sutterlin's \"process.\""
-msgstr "Et tout ça a été copié à partir de bioware existant, non ? J'ai lu le nécessaire sur le \"procédé\" de Sutterlin."
+msgstr "Et tout ça a été copié à partir de bioware existant, non ? J'ai lu le nécessaire sur le « procédé » de Sutterlin."
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationNode:text
 msgid ""
@@ -93415,12 +93229,7 @@ msgid ""
 "Sutterlin BioScience wasn't \"developing\" anything.\n"
 "\n"
 "Well, nothing other than Billy, I guess. We \"developed\" him all too well."
-msgstr ""
-"{{GM}}Il hausse les épaules.{{/GM}}\n"
-"\n"
-"Sutterlin BioScience ne *développait* rien du tout.\n"
-"\n"
-"Eh bien, rien d'autre que Billy, je suppose. Et nous l'avons trop bien \"développé\"."
+msgstr "{{GM}}Il hausse les épaules.{{/GM}}\n\nSutterlin BioScience ne *développait* rien du tout.\n\nEh bien, rien d'autre que Billy, je suppose. Et nous l'avons trop bien « développé »."
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationNode:text
 msgid "Then what were you doing here?"
@@ -93431,10 +93240,7 @@ msgid ""
 "We were... copying? Making copies. No, wait... just a second, it will come to me.\n"
 "\n"
 "{{GM}}He screws up his face, struggling to dredge up the memories.{{/GM}}"
-msgstr ""
-"Nous faisions... de la copie ? Faire des copies. Non, attends... juste une seconde, ça va me revenir.\n"
-"\n"
-"{{GM}}Il se tapote le visage, se rafraichissant la mémoire.{{/GM}}"
+msgstr "Nous faisions... de la copie ? Faire des copies. Non, attends... juste une seconde, ça va me revenir.\n\n{{GM}}Il se tapote le visage, se rafraîchissant la mémoire.{{/GM}}"
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationNode:text
 msgid ""
@@ -93492,7 +93298,7 @@ msgstr "Pas pour moi. J'ai besoin de cet équipement, et je ne partirai pas sans
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationLink:responsetext
 msgid "If you won't miss that, um, \"meat,\" I'll take it off your hands."
-msgstr "Si tu ne veux pas de cette, hum, \"viande\", je t'en débarrasserai."
+msgstr "Si tu ne veux pas de cette, hum, « viande », je t'en débarrasserai."
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationNode:text
 msgid ""
@@ -93571,12 +93377,7 @@ msgid ""
 "{{GM}}He crosses his arms over his chest.{{/GM}}\n"
 "\n"
 "Just because you can't understand our bond, that doesn't mean it isn't real!"
-msgstr ""
-"Ils *sont* des personnes. Ils sont *mes* gens.\n"
-"\n"
-"{{GM}}Il croise les bras sur son torse.{{/GM}}\n"
-"\n"
-"Juste parce que tu ne peux pas comprendre notre lien, alors cela signifie qu'il n'existe pas !"
+msgstr "Ils *sont* des personnes. Ils sont *mes* gens.\n\n{{GM}}Il croise les bras sur son torse.{{/GM}}\n\nJuste parce que tu ne peux pas comprendre notre lien, cela ne signifie pas qu'il n'existe pas !"
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationNode:text
 msgid "Leave this one alone, boss. You ain't gonna change his mind - he's too far gone."
@@ -93620,7 +93421,7 @@ msgstr ""
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationLink:responsetext
 msgid "Hang on a second. Just how many more \"peasants\" do you have in this building?"
-msgstr "Attends une seconde. Combien de \"gens\" as-tu dans ce bâtiment ?"
+msgstr "Attends une seconde. Combien de « gens » as-tu dans ce bâtiment ?"
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationLink:responsetext
 msgid "...Aaand that's enough of that. Let's change the subject, huh?"
@@ -93675,12 +93476,7 @@ msgid ""
 "No, of course not.\n"
 "\n"
 "They're private."
-msgstr ""
-"{{GM}}Il cligne des yeux.{{/GM}}\n"
-"\n"
-"Non, bien sûr.\n"
-"\n"
-"C'est personnel."
+msgstr "{{GM}}Il cligne des yeux.{{/GM}}\n\nNon, bien sûr que non.\n\nC'est personnel."
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationNode:text
 msgid ""
@@ -93697,10 +93493,7 @@ msgid ""
 "True, Titonius Rex sent his peasants up against the ravening Jubuthon hordes, and they emerged victorious. But Billy is no Jubuthon!\n"
 "\n"
 "Nay, if he is anything, Billy is more like the Demon Lord Karabork... a slavering destroyer, a terror without mercy. An atrocity with feet!"
-msgstr ""
-"Il est vrai que Titonius Rex a envoyé ses paysans contre les ravisseurs de la horde Jubuthon, et ils en sont sortis victorieux. Mais Billy n'est pas un Jubuthon !\n"
-"\n"
-"Nay, s'il devait être quelque chose, Billy serait plutôt le Seigneur Démon Karabork... un destructeur bavant, une terreur sans pitié. Une atrocité sur pattes !"
+msgstr "Il est vrai que Titonius Rex a envoyé ses paysans contre la horde Jubuthon dévorante, et ils en sont sortis victorieux. Mais Billy n'est pas un Jubuthon !\n\nNay, s'il devait être quelque chose, Billy serait plutôt le Seigneur Démon Karabork... un destructeur bavant, une terreur sans pitié. Une atrocité sur pattes !"
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationNode:text
 msgid ""
@@ -93738,7 +93531,7 @@ msgstr ""
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationLink:responsetext
 msgid "Just to get this straight, we are talking about a sewer, right? The \"underworld\" is just the sewer."
-msgstr "Juste pour être sûr, nous parlons bien d'un égout, non ? Le \"monde souterrain\" est juste un égout."
+msgstr "Juste pour être sûr, nous parlons bien d'un égout, non ? Le « monde souterrain » est juste un égout."
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationLink:responsetext
 msgid "Strange that somebody would build a labyrinth under a biotech company."
@@ -93809,10 +93602,7 @@ msgid ""
 "As well you should! Nobody knows more about the treachery of the underworld better than I do! No one has *tasted* the pungent stench of its winding passageways as I have.\n"
 "\n"
 "It is a nightmare world of slippery walkways and subpar architecture! A Hell of our own devising! A dark, twisting, mouldering pit that stretches into the abyssal realms of--"
-msgstr ""
-"Et pour cause ! Personne ne connaît mieux que moi la traitrise du monde souterrain ! Personne d'autre n'a goûté l'*odeur* acre de ses passages sinueux comme moi.\n"
-"\n"
-"C'est un monde cauchemardesque de passerelles glissantes et d'architecture décevante ! Un enfer de notre propre conception ! Une sombre fosse tordue et moisie qui s'étend dans les royaumes abyssaux de --"
+msgstr "Et pour cause ! Personne ne connaît mieux que moi la traîtrise du monde souterrain ! Personne d'autre n'a goûté l'*odeur* acre de ses passages sinueux comme moi.\n\nC'est un monde cauchemardesque de passerelles glissantes et d'architecture décevante ! Un enfer de notre propre conception ! Une sombre fosse tordue et moisie qui s'étend dans les royaumes abyssaux de--"
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationNode:text
 msgid "A calamitous series of events. It began with a spilled cup of soykaf, and ended in terror and blood."
@@ -93889,12 +93679,7 @@ msgid ""
 "There was a terrible snap of shorting circuits, coupled with the stench of ozone. All over the building, emergency lights flashed and alarms blared.\n"
 "\n"
 "The building went into quarantine mode."
-msgstr ""
-"Sa fierté était notre perte. Il trébucha et tomba, et son soykaf se renversa sur le terminal de l'aile des expérimentations animales.\n"
-"\n"
-"Il y a eu un terrible grésillement des circuits, couplé à la puanteur de l'ozone. Partout dans le bâtiment, l'éclairage de secours et les alarmes se sont déclenchées.\n"
-"\n"
-"Le bâtiment est entré en mode quarantaine."
+msgstr "Sa fierté était notre perte. Il trébucha et tomba, et son soykaf se renversa sur le terminal de l'aile des expérimentations animales.\n\nIl y a eu un terrible grésillement des circuits, couplé à la puanteur de l'ozone. Partout dans le bâtiment, l'éclairage de secours et les alarmes se sont déclenchés.\n\nLe bâtiment est entré en mode quarantaine."
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationNode:text
 msgid ""
@@ -93915,10 +93700,7 @@ msgid ""
 "Unbeknownst to any of us, Gieszler's devil-beverage had done more than initiate a false quarantine. It had also shorted the locks on Billy's cage!\n"
 "\n"
 "The albino basilisk slipped its bonds, and in that moment, its reign of terror began!"
-msgstr ""
-"A notre insu, le breuvage diabolique de Gieszler avait fait plus que lancer une fausse quarantaine. Il avait aussi déverrouillé la cage de Billy !\n"
-"\n"
-"Le basilic albinos a brisé ses liens, et à ce moment, son règne de terreur a débuté !"
+msgstr "À notre insu, le breuvage diabolique de Gieszler avait fait plus que lancer une fausse quarantaine. Il avait aussi déverrouillé la cage de Billy !\n\nLe basilic albinos a brisé ses liens, et à ce moment, son règne de terreur a débuté !"
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationNode:text
 msgid ""
@@ -93952,7 +93734,7 @@ msgstr ""
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationLink:responsetext
 msgid "It's been two years. Someone must have come knocking before now."
-msgstr "Ça fait deux ans. Quelqu'un a dû venir frapper à la porte avant moi."
+msgstr "Ça fait deux ans. Quelqu'un a dû venir frapper à la porte avant ce moment."
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationLink:responsetext
 msgid "Why not? Couldn't you have just called for help?"
@@ -94005,10 +93787,7 @@ msgid ""
 "You call it luck.\n"
 "\n"
 "I call it providence."
-msgstr ""
-"Tu appelles ça de la malchance.\n"
-"\n"
-"J'appelle ça la providence."
+msgstr "Tu appelles ça de la chance.\n\nJ'appelle ça la providence."
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationNode:text
 msgid ""
@@ -94017,12 +93796,7 @@ msgid ""
 "In the time that Heiner and I were trapped here, we vowed to make the best of our situation. We persevered, and eventually transformed this husk of a building into the glorious kingdom that you find yourself standing in today.\n"
 "\n"
 "It was all for the best, in the end! I tamed this land, and I have grown to love it. I will never live anywhere else!"
-msgstr ""
-"{{GM}}Il écarte les bras, un sourire entendu sur son visage.{{/GM}}\n"
-"\n"
-"Pendant que nous étions coincés ici Heiner et moi, nous nous sommes engagés à tirer parti de la situation. Nous avons persévéré, et finalement transformé ce bâtiment ordinaire en un glorieux royaume dans lequel tu te tiens aujourd'hui.\n"
-"\n"
-"Tout était pour le mieux, en fin de compte ! J'ai apprivoisé cette terre, et j'ai appris à l'aimer. Je ne pourrais plus jamais vivre ailleurs !"
+msgstr "{{GM}}Il écarte les bras, un sourire entendu sur son visage.{{/GM}}\n\nPendant que Heiner et moi étions coincés ici, nous nous sommes engagés à tirer parti de la situation. Nous avons persévéré, et finalement transformé ce bâtiment ordinaire en un glorieux royaume dans lequel tu te tiens aujourd'hui.\n\nTout était pour le mieux, en fin de compte ! J'ai apprivoisé cette terre, et j'ai appris à l'aimer. Je ne pourrais plus jamais vivre ailleurs !"
 
 #: /data/convos/53cd96c1323437c03b00323e.convo:ConversationNode:text
 msgid ""
@@ -96871,10 +96645,7 @@ msgid ""
 "Broken beyond repair, the door is easy enough to push your way through.\n"
 "\n"
 "The path into the lab is clear."
-msgstr ""
-"Bonnes pour la casse, la porte se franchit sans difficulté.\n"
-"\n"
-"Le chemin vers le laboratoire est libre."
+msgstr "Bonne pour la casse, la porte se franchit sans difficulté.\n\nLe chemin vers le laboratoire est libre."
 
 #: /data/convos/53e8f4a6323437c03d003bf7.convo:ConversationNode:text
 msgid ""
@@ -96921,10 +96692,7 @@ msgid ""
 "My shoulder is going to give out before this door does, $(l.name).\n"
 "\n"
 "We're going to have to find a different way in."
-msgstr ""
-"Mon épaule va lâcher avant cette porte, $(l.name).\n"
-"\n"
-"On va devoir trouver un autre moyen d'entrer."
+msgstr "Mon épaule va lâcher avant que cette porte ne lâche, $(l.name).\n\nOn va devoir trouver un autre moyen d'entrer."
 
 #: /data/convos/53e8f4a6323437c03d003bf7.convo:ConversationNode:text
 msgid "Your runner shoulder-checks the door. The metal reverberates, but nothing happens."
@@ -97045,34 +96813,27 @@ msgid ""
 "C. ORGCHEM WING :: REPLICATION / FABRICATION\n"
 "D. EXECUTIVE WING :: CONTRACT FULFILLMENT\n"
 "E. ANIMAL TESTING WING :: SPECIAL PROJECTS"
-msgstr ""
-"SUTTERLIN BIOSCIENCE :: INVENTAIRE DES PRODUITS ET SPECIMENS\n"
-"\n"
-"A. AILE CHIMIE ORGANIQUE :: BANQUE DE TISSU | FERME D'ORGANE\n"
-"B. AILE CHIMIE ORGANIQUE :: RÉPARTITION ET ANALYSE\n"
-"C. AILE CHIMIE ORGANIQUE :: RÉPLIQUE / FABRICATION\n"
-"D. AILE DES MANAGERS :: EXÉCUTION DES CONTRATS\n"
-"E. AILE DES EXPÉRIMENATIONS ANIMALES :: PROJETS SPÉCIAUX"
+msgstr "SUTTERLIN BIOSCIENCE :: INVENTAIRE DES PRODUITS ET SPÉCIMENS\n\nA. AILE CHIMIE ORGANIQUE :: BANQUES DE TISSU | FERME D'ORGANE\nB. AILE CHIMIE ORGANIQUE :: DÉCOMPOSITION ET ANALYSE\nC. AILE CHIMIE ORGANIQUE :: RÉPLICATION / FABRICATION\nD. AILE DES MANAGERS :: EXÉCUTION DES CONTRATS\nE. AILE DES EXPÉRIMENTATIONS ANIMALES :: PROJETS SPÉCIAUX"
 
 #: /data/convos/53e93d9b323437c03d003e5c.convo:ConversationLink:responsetext
 msgid "{{GM}}Select \"TISSUE BANKS | ORGAN FARM\"{{/GM}}"
-msgstr "{{GM}}Sélectionner \"BANQUE DE TISSU | FERME D'ORGANE\"{{/GM}}"
+msgstr "{{GM}}Sélectionner « BANQUES DE TISSU | FERME D'ORGANE »{{/GM}}"
 
 #: /data/convos/53e93d9b323437c03d003e5c.convo:ConversationLink:responsetext
 msgid "{{GM}}Select \"BREAKDOWN & ANALYSIS\"{{/GM}}"
-msgstr "{{GM}}Sélectionner \"RÉPARTITION ET ANALYSE\"{{/GM}}"
+msgstr "{{GM}}Sélectionner « DÉCOMPOSITION ET ANALYSE »{{/GM}}"
 
 #: /data/convos/53e93d9b323437c03d003e5c.convo:ConversationLink:responsetext
 msgid "{{GM}}Select \"REPLICATION / FABRICATION\"{{/GM}}"
-msgstr "{{GM}}Sélectionner \"REPLICATION / FABRICATION\"{{/GM}}"
+msgstr "{{GM}}Sélectionner « RÉPLICATION / FABRICATION »{{/GM}}"
 
 #: /data/convos/53e93d9b323437c03d003e5c.convo:ConversationLink:responsetext
 msgid "{{GM}}Select \"CONTRACT FULFILLMENT\"{{/GM}}"
-msgstr "{{GM}}Sélectionner \"EXÉCUTION DES CONTRATS\"{{/GM}}"
+msgstr "{{GM}}Sélectionner « EXÉCUTION DES CONTRATS »{{/GM}}"
 
 #: /data/convos/53e93d9b323437c03d003e5c.convo:ConversationLink:responsetext
 msgid "{{GM}}Select \"SPECIAL PROJECTS\"{{/GM}}"
-msgstr "{{GM}}Sélectionner \"PROJETS SPECIAUX\"{{/GM}}"
+msgstr "{{GM}}Sélectionner « PROJETS SPÉCIAUX »{{/GM}}"
 
 #: /data/convos/53e93d9b323437c03d003e5c.convo:ConversationNode:text
 msgid ""
@@ -97089,30 +96850,21 @@ msgid ""
 "This entry provides a complete breakdown of the \"standard\" organs that are being grown in the Organic Chemistry Wing of Sutterlin BioScience.\n"
 "\n"
 "It seems that the lab was outfitted with the capacity to mass-produce vat-grown metahuman organs, including hearts, kidneys, livers, and lungs. This material would then be used for testing purposes."
-msgstr ""
-"Cet article présente une ventilation complète des organes « standards » qui sont cultivés dans l'aile de chimie organique de Sutterlin BioScience.\n"
-"\n"
-"Il semble que le laboratoire soit équipé de la capacité de produire en masse des organes métahumain cultivés en cuve, incluant cœurs, reins, foies et poumons. Ces matériau servirait à des fins de test."
+msgstr "Cet article présente une analyse complète des organes « standards » qui sont cultivés dans l'aile de chimie organique de Sutterlin BioScience.\n\nIl semble que le laboratoire soit équipé de la capacité de produire en masse des organes métahumains cultivés en cuve, incluant cœurs, reins, foies et poumons. Ces matériaux serviraient à des fins de test."
 
 #: /data/convos/53e93d9b323437c03d003e5c.convo:ConversationNode:text
 msgid ""
 "This entry contains a complete log of studies performed by Sutterlin employees on the products of competing biotech companies.\n"
 "\n"
 "Bioware samples by Universal Omnitech, Shiawase, Proteus AG, and BioGene have all gone under the knife here, and the results of each dissection have been meticulously recorded."
-msgstr ""
-"Cet article contient un registre complet des études effectuées par les employés de Sutterlin sur les produits des entreprises de biotechnologie concurrentes.\n"
-"\n"
-"Des échantillons de Bioware d'Universal Omnitech, de Shiawase, de Proteus AG et de BioGene se sont tous retrouvés sous le microscope et les résultats de chaque dissection ont été méticuleusement enregistrés."
+msgstr "Cet article contient un registre complet des études effectuées par les employés de Sutterlin sur les produits des entreprises de biotechnologie concurrentes.\n\nDes échantillons de Bioware d'Universal Omnitech, de Shiawase, de Proteus AG et de BioGene ont tous été disséqués ici et les résultats de chaque dissection ont été méticuleusement enregistrés."
 
 #: /data/convos/53e93d9b323437c03d003e5c.convo:ConversationNode:text
 msgid ""
 "This entry contains notes on Sutterlin's attempts to replicate products that it had previously dissected and studied.\n"
 "\n"
 "According to the information here, Sutterlin had achieved a shocking level of success at producing generic versions of a wide variety of commercial  - and restricted - bioware products."
-msgstr ""
-"Cet article contient des notes sur les tentatives de Sutterlin pour dupliquer les produits qu'elle avait préalablement disséqué et étudié.\n"
-"\n"
-"Selon ces informations, Sutterlin avait atteint un niveau surprenant de succès dans la production de versions génériques d'une grande variété de produits de bioware commerciaux - et restreint."
+msgstr "Cet article contient des notes sur les tentatives de Sutterlin pour dupliquer les produits qu'elle avait préalablement disséqués et étudiés.\n\nSelon ces informations, Sutterlin avait atteint un niveau surprenant de succès dans la production de versions génériques d'une grande variété de produits de bioware commerciaux - et restreints."
 
 #: /data/convos/53e93d9b323437c03d003e5c.convo:ConversationNode:text
 msgid "These knockoff products were commissioned by an outside investor, and had been moved into cold storage in the Executive Wing pending transport."
@@ -97123,20 +96875,14 @@ msgid ""
 "This entry contains a complete breakdown of the organs waiting in cold storage to be claimed by clients and investors.\n"
 "\n"
 "Scanning over the list, you see a number of high-end, security-level enhancements in inventory. Bioware like this would normally run tens of thousands of nuyen; if this was what Ezkibel was commissioning Sutterlin to produce, he could undercut all of his competitors and still make an ungodly profit."
-msgstr ""
-"Cet article contient une répartition complète des organes en attente dans un entrepôt frigorifique pouvant être réclamés par les clients et les investisseurs.\n"
-"\n"
-"En parcourant la liste, vous voyez un certain nombre d'améliorations de haute de gamme dans l'inventaire. Du Bioware comme ça couterait normalement des dizaines de milliers de nuyen ; Si c'est pour cela qu'Ezkibel avait missionné. Sutterlin, il aurait pu casser les prix du marché et toujours faire un profit incroyable."
+msgstr "Cet article contient une analyse complète des organes en attente dans un entrepôt frigorifique pouvant être réclamés par les clients et les investisseurs.\n\nEn parcourant la liste, vous voyez un certain nombre d'améliorations de sécurité de haut niveau dans l'inventaire. Du Bioware comme ça coûterait normalement des dizaines de milliers de nuyen ; si c'est pour cela qu'Ezkibel avait missionné Sutterlin, il aurait pu casser les prix du marché et toujours faire un profit incroyable."
 
 #: /data/convos/53e93d9b323437c03d003e5c.convo:ConversationNode:text
 msgid ""
 "This entry details a number of projects that involve invasive testing on Awakened animals.\n"
 "\n"
 "There are listings for a number of hellhounds, including their complete medical histories. It appears that most of the experimental procedures listed were performed on a subject named \"Billy,\" but who - or what - Billy might be has been left undisclosed."
-msgstr ""
-"Cet article détaille un certain nombre de projets qui impliquent des tests invasifs sur des animaux éveillés.\n"
-"\n"
-"Il y a des listes pour un certain nombre de chien de l'enfer, y compris leurs antécédents médicaux complets. Il semble que la plupart des procédures expérimentales énumérées ont été effectuées sur un sujet nommé « Billy », mais qui est - ou ce qu'est - Billy n'a jamais été indiqué."
+msgstr "Cet article détaille un certain nombre de projets qui impliquent des tests invasifs sur des animaux éveillés.\n\nIl y a des listes pour un certain nombre de chiens de l'enfer, y compris leurs antécédents médicaux complets. Il semble que la plupart des procédures expérimentales énumérées aient été effectuées sur un sujet nommé « Billy », mais on n'a jamais précisé qui - ou ce que - Billy pourrait être."
 
 # ──────────────────────────────────────────────
 # CONVO #? : 494000
@@ -97157,29 +96903,22 @@ msgid ""
 "\n"
 "A. HELLHOUND TESTING PROTOCOLS\n"
 "B. BASILISK TESTING PROTOCOLS"
-msgstr ""
-"SUTTERLIN BIOSCIENCE :: TERMINAL D'OBSERVATION DES TESTS ANIMALS\n"
-"\n"
-"A. PROTOCOLE DE TEST SUR CHIEN DE L'ENFER\n"
-"B. PROTOCOLE DE TEST SUR BASILISQUE"
+msgstr "SUTTERLIN BIOSCIENCE :: TERMINAL D'OBSERVATION DES TESTS ANIMAUX\n\nA. PROTOCOLES DE TEST SUR CHIEN DE L'ENFER\nB. PROTOCOLES DE TEST SUR BASILISQUE"
 
 #: /data/convos/53e93dc7323437c03d003e68.convo:ConversationLink:responsetext
 msgid "{{GM}}Select \"HELLHOUND TESTING PROTOCOLS\"{{/GM}}"
-msgstr "{{GM}}Choisir \"PROTOCOLE DE TEST SUR CHIEN DE L'ENFER\"{{/GM}}"
+msgstr "{{GM}}Choisir « PROTOCOLES DE TEST SUR CHIEN DE L'ENFER »{{/GM}}"
 
 #: /data/convos/53e93dc7323437c03d003e68.convo:ConversationLink:responsetext
 msgid "{{GM}}Select \"BASILISK TESTING PROTOCOLS.\"{{/GM}}"
-msgstr "{{GM}}Choisir \"PROTOCOLE DE TEST SUR BASILISQUE\"{{/GM}}"
+msgstr "{{GM}}Choisir « PROTOCOLES DE TEST SUR BASILISQUE ».{{/GM}}"
 
 #: /data/convos/53e93dc7323437c03d003e68.convo:ConversationNode:text
 msgid ""
 "This entry contains notes on a variety of invasive test procedures that were performed on a kennel of hellhound test subjects.\n"
 "\n"
 "There are several memos appended to the file. Apparently, the scientists working in the Animal Testing Wing were less convinced that working with dangerous, fire-breathing animals would yield useful results than the executives were."
-msgstr ""
-"Cette entrée contient des notes sur diverses procédures de tests invasifs ayant été réalisé sur un cheptel de chiens de l'enfer cobayes.\n"
-"\n"
-"Il y a plusieurs mémos annexés au fichier. Apparemment, les scientifiques travaillant dans l'aile des tests animals étaient moins convaincus des résultats des tests sur de dangereux animaux cracheurs de feu, que ne l'étaient les cadres dirigeants."
+msgstr "Cette entrée contient des notes sur diverses procédures de tests invasifs ayant été réalisées sur un cheptel de chiens de l'enfer cobayes.\n\nIl y a plusieurs mémos annexés au fichier. Apparemment, les scientifiques travaillant dans l'aile des tests animaux étaient moins convaincus des résultats des tests sur de dangereux animaux cracheurs de feu, que ne l'étaient les cadres dirigeants."
 
 #: /data/convos/53e93dc7323437c03d003e68.convo:ConversationNode:text
 msgid "This entry covers the various forms of experimentation and testing performed on Sutterlin's prize possession: a rare albino basilisk, acquired from an exotic animals dealer in Portugal."
@@ -97190,10 +96929,7 @@ msgid ""
 "It appears that the basilisk was being used as the primary focus of a passion project at Sutterlin: an attempt to create a magically active piece of bioware. Why the executives in charge of the project felt that a basilisk would make an appropriate test subject is not clarified.\n"
 "\n"
 "The list of procedures performed on the creature is extensive, including a series of unanesthetized thoracic surgeries."
-msgstr ""
-"Il semblerait que le basilic ait été utilisé dans un projet de premier plan de Sutterlin : un essai pour créer une pièce de bioware magique. Pourquoi les dirigeants en charge du projet ont estimé qu'un basilique ferait un sujet de test approprié n'est pas très clair.\n"
-"\n"
-"La liste des tests effectués sur la créature est vaste, incluant une série de chirurgies thoraciques non anesthésiées."
+msgstr "Il semblerait que le basilic ait été utilisé dans un projet de premier plan de Sutterlin : un essai pour créer une pièce de bioware magique. Pourquoi les dirigeants en charge du projet ont estimé qu'un basilic ferait un sujet de test approprié n'est pas très clair.\n\nLa liste des tests effectués sur la créature est vaste, incluant une série de chirurgies thoraciques non anesthésiées."
 
 # ──────────────────────────────────────────────
 # CONVO #? : 495000
@@ -97204,7 +96940,7 @@ msgstr "{{GM}}Déverrouiller la porte.{{/GM}}"
 
 #: /data/convos/53ea3d6c3234372843000758.convo:ConversationNode:text
 msgid "This security computer governs the locks on the door leading back into the main lab. If you wanted to, you could unlock the door remotely from here."
-msgstr "Cet ordinateur de sécurité régit les verrous de la porte menant dans le laboratoire principal. Si vous le vouliez, vous pourriez ouvrir la porte à distance à partir d'ici."
+msgstr "Cet ordinateur de sécurité régit les verrous de la porte menant dans le laboratoire principal. Si vous le vouliez, vous pourriez déverrouiller la porte à distance à partir d'ici."
 
 # ──────────────────────────────────────────────
 # CONVO #? : 496000
@@ -97214,10 +96950,7 @@ msgid ""
 "The door is hermetically sealed. Months of disuse have left it covered in a thick coat of dust.\n"
 "\n"
 "A simple swipe-key access system has been mounted into the door frame. Block letters on the system's case read \"EXECUTIVE CLEARANCE ONLY.\""
-msgstr ""
-"La porte est hermétiquement scellée. Des mois d'inactivités ont laissé sur elle une épaisse couche de poussière.\n"
-"\n"
-"Un lecteur de carte électronique a été installé dans le cadre de la porte. Un message sur le boîtier indique \"ACCES DE NIVEAU ADMINISTRATEUR UNIQUEMENT\"."
+msgstr "La porte est hermétiquement scellée. Des mois d'inactivités ont laissé sur elle une épaisse couche de poussière.\n\nUn lecteur de carte électronique a été installé dans le cadre de la porte. Un message sur le boîtier indique « ACCÈS DE NIVEAU ADMINISTRATEUR UNIQUEMENT »."
 
 #: /data/convos/53ea43c632343728430007bf.convo:ConversationLink:responsetext
 msgid "{{GM}}Swipe your Executive Clearance keycard.{{/GM}}"
@@ -97225,7 +96958,7 @@ msgstr "{{GM}}Glissez votre carte d’accès de la Direction.{{/GM}}"
 
 #: /data/convos/53ea43c632343728430007bf.convo:ConversationNode:text
 msgid "The key panel's light blips to a more pleasant hue, and the door unlocks."
-msgstr "Les lumières du panneau de contrôle glissent vers d'autres plus plaisantes, et la porte s'ouvre."
+msgstr "Le voyant du panneau de touches passe à une teinte plus agréable, et la porte se déverrouille."
 
 # ──────────────────────────────────────────────
 # CONVO #? : 497000
@@ -97235,10 +96968,7 @@ msgid ""
 "The door is maglocked shut, and it appears that someone in the not-too-distant past has smeared its surface with feces.\n"
 "\n"
 "The door's key-swipe access system has \"CLEARANCE B ACCESS ONLY\" printed on its case."
-msgstr ""
-"La porte est fermée par maglock, et il semblerait que quelqu'un, dans un passé pas si lointain, ait enduit sa surface d'excréments.\n"
-"\n"
-"Le système d'accès à glissement de clé de la porte l'inscription « ACCÈS AUTORISATION B UNIQUEMENT » sur son boîtier."
+msgstr "La porte est fermée par maglock, et il semblerait que quelqu'un, dans un passé pas si lointain, ait enduit sa surface d'excréments.\n\nLe système d'accès à glissement de clé de la porte affiche l'inscription « ACCÈS AUTORISATION B UNIQUEMENT » sur son boîtier."
 
 #: /data/convos/53ea446e32343728430007d0.convo:ConversationNode:text
 msgid "The key panel's LED indicator blips from red to green, and the lock thunks open."
@@ -97271,10 +97001,7 @@ msgid ""
 "This dumpster looks - and smells - like it hasn't been emptied in years. A slick, oily liquid that reeks of rotting meat leaks from the corners of the corroded metal bin.\n"
 "\n"
 "It's possible - if unlikely - that materials from the lab were disposed of here and then forgotten."
-msgstr ""
-"Cette benne à ordures semble - et sent - comme si elle n'avait pas été vidée depuis des années. Un liquide huileux, au relent de viande pourrie, fuit par les coins du bac de métal corrodé.\n"
-"\n"
-"C'est possible - même si improbable - que les matériaux de laboratoire aient été déposé dedans puis oublié."
+msgstr "Cette benne à ordures semble - et sent - comme si elle n'avait pas été vidée depuis des années. Un liquide huileux, au relent de viande pourrie, fuit par les coins du bac de métal corrodé.\n\nC'est possible - même si improbable - que les matériaux de laboratoire aient été déposés dedans puis oubliés."
 
 #: /data/convos/53eb9277323437ac45005a9f.convo:ConversationLink:responsetext
 msgid "{{GM}}Dig through the garbage.{{/GM}}"
@@ -97296,35 +97023,29 @@ msgstr ""
 
 #: /data/convos/53eb9277323437ac45005a9f.convo:ConversationNode:text
 msgid "Eventually, you find a batch of lab keycards coated with a vile liquid, but they've been snapped in half."
-msgstr "Finalement, vous trouverez un lot de cartes d'accès de laboratoire recouvert d'un liquide ignoble, mais elles ont été cassé en deux."
+msgstr "Finalement, vous trouverez un lot de cartes d'accès de laboratoire recouvert d'un liquide ignoble, mais elles ont été cassées en deux."
 
 #: /data/convos/53eb9277323437ac45005a9f.convo:ConversationLink:responsetext
 msgid "{{GM}}Keep digging for an intact card.{{/GM}}"
-msgstr "{{GM}}Continuer à fouiller après une carte intacte.{{/GM}}"
+msgstr "{{GM}}Continuer à fouiller pour trouver une carte intacte.{{/GM}}"
 
 #: /data/convos/53eb9277323437ac45005a9f.convo:ConversationNode:text
 msgid ""
 "You hold your breath and dive deeper into the dumpster. Deeper, through piles of half-rotted diapers and ancient chicken carcasses. Deeper, until you can feel the bottom of the rough metal bin.\n"
 "\n"
 "Your fingers touch plastic. Instinctively, they close around it, and you pull the object back to the surface."
-msgstr ""
-"Vous retenez votre souffle et plongez plus profondément dans la benne. Profondément à travers des piles de couche à moitié pourrie et de carcasses de poulet. Tout au fond. Profondément, jusqu'à ce que vous puissiez sentir le fond en métal rugueux du bac.\n"
-"\n"
-"Vos doigts effleurent du plastique. Instinctivement, ils se referment dessus, et vous remontez un objet à la surface."
+msgstr "Vous retenez votre souffle et plongez plus profondément dans la benne. Profondément à travers des piles de couches à moitié pourries et de carcasses de poulet. Tout au fond. Profondément, jusqu'à ce que vous puissiez sentir le fond en métal rugueux du bac.\n\nVos doigts effleurent du plastique. Instinctivement, ils se referment dessus, et vous remontez un objet à la surface."
 
 #: /data/convos/53eb9277323437ac45005a9f.convo:ConversationNode:text
 msgid "The object in your hand is a keycard. It's filthy, but intact. From what's left of the label, you gather that this card's designation was \"CSTDN.\""
-msgstr "L'objet dans votre main est une carte d'accès. c'est immonde, mais intact. De ce qu'il reste de l'étiquette, vous déduisez que l'inscription sur la carte était \"CSTDN\"."
+msgstr "L'objet dans votre main est une carte d'accès. C'est immonde, mais intact. De ce qu'il reste de l'étiquette, vous déduisez que l'inscription sur la carte était « CSTDN »."
 
 #: /data/convos/53eb9277323437ac45005a9f.convo:ConversationNode:text
 msgid ""
 "{{GM}}Dietrich coughs and chokes on the stench that's wafting out of the dumpster.{{/GM}}\n"
 "\n"
 "That's pretty vile, boss."
-msgstr ""
-"{{GM}}Dietrich tousse et recule sous la puanteur qui s'échappe de la benne à ordures{{/GM}}\n"
-"\n"
-"C'est vraiment immonde, patron."
+msgstr "{{GM}}Dietrich tousse et recule sous la puanteur qui s'échappe de la benne à ordures.{{/GM}}\n\nC'est vraiment immonde, patron."
 
 #: /data/convos/53eb9277323437ac45005a9f.convo:ConversationNode:text
 msgid "Eiger coughs and chokes on the stench that's wafting out of the dumpster. She mutters something under her breath and backs away."
@@ -97343,21 +97064,18 @@ msgstr "{{CC}}Piratage : $(story.Global_Skillcheck_Easy){{/CC}} {{GM}}Désactiv
 
 #: /data/convos/53ebc364323437ac45005b67.convo:ConversationNode:text
 msgid "All right, chief. Watch me work."
-msgstr "Très bien, chef. Regarde moi bosser."
+msgstr "Très bien, chef. Regarde-moi bosser."
 
 #: /data/convos/53ebc364323437ac45005b67.convo:ConversationNode:text
 msgid ""
 "Blitz plugs his cyberdeck into the terminal and punches the \"Escape\" key with a flourish. A second later, he hits the \"Y\" key.\n"
 "\n"
 "The building lights flicker."
-msgstr ""
-"Blitz branche son cyberdeck dans le terminal et frappe sur la touche \"Escape\" avec panache. Une seconde plus tard, il appui sur la touche \"O\".\n"
-"\n"
-"Les lumières du bâtiment vacillent."
+msgstr "Blitz branche son cyberdeck dans le terminal et frappe sur la touche \"Escape\" avec panache. Une seconde plus tard, il appuie sur la touche \"Y\".\n\nLes lumières du bâtiment vacillent."
 
 #: /data/convos/53ebc364323437ac45005b67.convo:ConversationNode:text
 msgid "That can't have been it. You still have to do something else, right? Jack into the Matrix or something...?"
-msgstr "C'est pas possible. Tu as du faire autre chose, non ? Un tour dans la Matrice ou autre... ?"
+msgstr "C'est pas possible. Tu as dû faire autre chose, non ? Un tour dans la Matrice ou autre... ?"
 
 #: /data/convos/53ebc364323437ac45005b67.convo:ConversationNode:text
 msgid ""
@@ -97384,14 +97102,11 @@ msgid ""
 "Done and done. The horrible conclusion to that terrible show is waiting for Phil on his media center.\n"
 "\n"
 "You wanna know how it ends?"
-msgstr ""
-"Fait et fait. L'horrible conclusion de ce terrible show est bien au chaud pour Phil sur son media center.\n"
-"\n"
-"Tu veux savoir comment ça se termine ??"
+msgstr "Fait et fait. L'horrible conclusion de ce terrible show est bien au chaud pour Phil sur son media center.\n\nTu veux savoir comment ça se termine ?"
 
 #: /data/convos/53ebc364323437ac45005b67.convo:ConversationLink:responsetext
 msgid "Sure, lay it on me."
-msgstr "Bien sûr, fais moi rêver."
+msgstr "Bien sûr, fais-moi rêver."
 
 #: /data/convos/53ebc364323437ac45005b67.convo:ConversationNode:text
 msgid "Not particularly."
@@ -97402,14 +97117,11 @@ msgid ""
 "Too bad, 'cause I'm tellin' you anyway: Titonius Rex and his elf sweetie's dad make up, a bunch of elves fight the Jubuthons and get their asses kicked, and the whole \"Karabork the Demon Lord\" subplot is dropped because the show's effects budget got cut.\n"
 "\n"
 "In the end, Titonius saves Lightninghold by rallying a peasant revolt. It comes out of nowhere, barely makes sense, and the whole thing ends in a vomit-inducing love scene. It's a goddamned train wreck."
-msgstr ""
-"Dommage, parce que je te le dis quand même : Titonius Rex et le père de sa chérie elfique aident un groupe d'elfes à combattre les Jubuthons et ils se font défoncer, et toute l'intrigue sur \"Karabork le Seigneur Démon\" est annulée car le budget effets spéciaux a été réduit.\n"
-"\n"
-"A la fin, Titonius sauve Lightninghold en fomentant une révolte paysanne. Ça sort de nulle part, ça n'a aucun sens, et tout se termine avec une scène d'amour tellement téléphonée qu'elle en est à vomir. C'est un putain de désastre."
+msgstr "Dommage, parce que je te le dis quand même : Titonius Rex et le père de sa chérie elfique aident un groupe d'elfes à combattre les Jubuthons et ils se font défoncer, et toute l'intrigue sur \"Karabork le Seigneur Démon\" est annulée car le budget effets spéciaux a été réduit.\n\nÀ la fin, Titonius sauve Lightninghold en fomentant une révolte paysanne. Ça sort de nulle part, ça n'a aucun sens, et tout se termine avec une scène d'amour tellement téléphonée qu'elle en est à vomir. C'est un putain de désastre."
 
 #: /data/convos/53ebc364323437ac45005b67.convo:ConversationLink:responsetext
 msgid "Hey, whatever. As long as it keeps Phil happy."
-msgstr "Hey, peu importe. Tant que ça plait à Phil."
+msgstr "Hey, peu importe. Tant que ça plaît à Phil."
 
 #: /data/convos/53ebc364323437ac45005b67.convo:ConversationLink:responsetext
 msgid "It sounds magnificent."
@@ -97448,10 +97160,7 @@ msgid ""
 "According to the synopsis, the show ends with Titonius Rex's victory over the Jubuthon horde after he inspires a peasant revolt to defeat the invaders.\n"
 "\n"
 "This development was not well-received by the show's (admittedly few) fans, who complained that it came out of nowhere. In addition, many of the show's ongoing plot threads were left unresolved."
-msgstr ""
-"Selon le synopsis, le show se termine par la victoire de Titonius Rex sur la horde Jubuthon après qu'il fomente une révolte paysanne pour vaincre les envahisseurs.\n"
-"\n"
-"Cette fin n'a pas été très bien recu par les fans (certes peu nombreux), qui se sont plaints qu'elle était sortie de nulle part. En outre, beaucoup d'intrigues secondaires sont passés à la trappe."
+msgstr "Selon le synopsis, le show se termine par la victoire de Titonius Rex sur la horde Jubuthon après qu'il fomente une révolte paysanne pour vaincre les envahisseurs.\n\nCette fin n'a pas été très bien reçu par les fans (certes peu nombreux), qui se sont plaints qu'elle était sortie de nulle part. En outre, beaucoup d'intrigues secondaires sont passées à la trappe."
 
 #: /data/convos/53ebc364323437ac45005b67.convo:ConversationNode:text
 msgid "You download the episode to Phil's media center and power down the machine."
@@ -97462,10 +97171,7 @@ msgid ""
 "It looks like this media setup is wired into the building's security system.\n"
 "\n"
 "Video feeds from cameras all over the facility can be viewed here."
-msgstr ""
-"Il ressemble à cette installation multimédia est raccordé dans le système de sécurité du bâtiment.\n"
-"\n"
-"Les enregistrements des caméras vidéo de tout le bâtiment peuvent être consultés ici."
+msgstr "Il semble que cette installation multimédia soit raccordée dans le système de sécurité du bâtiment.\n\nLes enregistrements des caméras vidéo de tout le bâtiment peuvent être consultés ici."
 
 #: /data/convos/53ebc364323437ac45005b67.convo:ConversationLink:responsetext
 msgid "{{GM}}Search the machine's video archive.{{/GM}}"
@@ -97536,10 +97242,7 @@ msgid ""
 "...Look, we've survived this long. If we play our cards right and do a proper bit of rationing, I reckon that we can live off of the executive snack bar for a long time to come.\n"
 "\n"
 "We'll have plenty of fat and sugar - those won't be a problem. We've got mixed nuts for protein. And we can get our vitamins and minerals from diet bars... There aren't many of those, but like I said, we'll ration."
-msgstr ""
-"...Écoutez, nous avons survécu si longtemps. Si on la joue bien et qu'on fait un peu de rationnement, je pense que nous pouvons encore tenir pendant un bon moment avec la bouffe de la cafétéria de la direction.\n"
-"\n"
-"Nous avons beaucoup de gras et de sucre - c'est pas un problème. On peut mélanger des cacahuètes pour les protéines. Et nous pouvons obtenir des vitamines et minéraux des barres énergétiques... On en a pas des masses, mais comme je disais, on se rationnera."
+msgstr "...Écoutez, nous avons survécu si longtemps. Si on la joue bien et qu'on fait un peu de rationnement, je pense que nous pouvons encore tenir pendant un bon moment avec la bouffe de la cafétéria de la direction.\n\nNous avons beaucoup de gras et de sucre - c'est pas un problème. On peut mélanger des cacahuètes pour les protéines. Et nous pouvons obtenir des vitamines et minéraux des barres énergétiques... On n'en a pas des masses, mais comme je disais, on se rationnera."
 
 #: /data/convos/53ebc364323437ac45005b67.convo:ConversationNode:text
 msgid ""
@@ -97602,12 +97305,7 @@ msgid ""
 "Organ meats are rich in vitamins and minerals - choline, CoQ10, vitamin D, bioavailable iron. All things that we're gonna need if we want to survive in the long term.\n"
 "\n"
 "You won't find much vitamin D in licorice sticks and choco nubs."
-msgstr ""
-"Sauf si tu veux mourir de malnutrition, tu vas devoir le faire. Tu le sais aussi bien que moi.\n"
-"\n"
-"Les abats sont riches en vitamines et en minéraux - choline, COQ10, vitamine D, fer biodisponible. Toutes les choses dont nous avons besoin si nous voulons survivre à long terme.\n"
-"\n"
-"Tu ne vas pas trouver beaucoup de vitamine D dans les bâtons de réglisse et les marshmallow au chocolat."
+msgstr "Sauf si tu veux mourir de malnutrition, tu vas devoir le faire. Tu le sais aussi bien que moi.\n\nLes abats sont riches en vitamines et en minéraux - choline, COQ10, vitamine D, fer biodisponible. Tout ce dont nous avons besoin si nous voulons survivre à long terme.\n\nTu ne vas pas trouver beaucoup de vitamine D dans les bâtons de réglisse et les marshmallow au chocolat."
 
 #: /data/convos/53ebc364323437ac45005b67.convo:ConversationNode:text
 msgid "You're talking like they're never going to rescue us."
@@ -97618,10 +97316,7 @@ msgid ""
 "We're in Berlin, Heiner. What \"they\"? Who do you think is coming?\n"
 "\n"
 "We need to be prepared to survive here for a long time. Maybe years. And that means making the most of the resources at our disposal."
-msgstr ""
-"Nous sommes à Berlin, Heiner. C'est qui « ils » ? Qui crois tu qui va venir ?\n"
-"\n"
-"Nous devons être prêts à survivre ici pendant un long moment. Des années peut-être. Et ça signifie utiliser toutes les ressources à notre disposition."
+msgstr "Nous sommes à Berlin, Heiner. C'est qui « ils » ? Qui crois-tu qui va venir ?\n\nNous devons être prêts à survivre ici pendant un long moment. Des années peut-être. Et ça signifie utiliser toutes les ressources à notre disposition."
 
 #: /data/convos/53ebc364323437ac45005b67.convo:ConversationNode:text
 msgid "You're talking about resorting to cannibalism, man."
@@ -97684,12 +97379,7 @@ msgid ""
 "Once we can get down into the sewers again, we might be able to find a way out. This is our chance, Philip!\n"
 "\n"
 "Wish me luck."
-msgstr ""
-"Je vais buter cette putain de chose - tu vois. Cette foutue basilic va se *coucher*.\n"
-"\n"
-"Si nous pouvons redescendre dans les égouts à nouveau, nous pourrions trouver un moyen de sortir d'ici. C'est notre chance, Philip.\n"
-"\n"
-"Souhaite moi bonne chance."
+msgstr "Je vais buter cette putain de chose - tu vois. Ce foutu basilic va se *coucher*.\n\nSi nous pouvons redescendre dans les égouts à nouveau, nous pourrions trouver un moyen de sortir d'ici. C'est notre chance, Philip.\n\nSouhaite-moi bonne chance."
 
 #: /data/convos/53ebc364323437ac45005b67.convo:ConversationNode:text
 msgid ""
@@ -97716,10 +97406,7 @@ msgid ""
 "Cheap, synthesized music pipes in from somewhere off-screen. Philip turns to stare in the direction that the music came from.\n"
 "\n"
 "A smooth baritone voice sings out a phrase in Slovak. A half-second later, a different voice shouts a translation in German."
-msgstr ""
-"Un tube de musique synthétique bon marché retentit hors de l'écran. Philip se tourne pour regarder dans la direction de la musique.\n"
-"\n"
-"Une voix de baryton chante une phrase en slovaque. Une demi seconde plus tard, une voix différente crie la traduction en Allemand."
+msgstr "Un tube de musique synthétique bon marché retentit hors de l'écran. Philip se tourne pour regarder dans la direction de la musique.\n\nUne voix de baryton chante une phrase en slovaque. Une demi-seconde plus tard, une voix différente crie la traduction en allemand."
 
 #: /data/convos/53ebc364323437ac45005b67.convo:ConversationNode:text
 msgid "KNIGHT-KINGS of LLLLLIGHTNINGHOLD!"
@@ -97776,30 +97463,22 @@ msgid ""
 "{{GM}}Her voice comes out in a lilting wail.{{/GM}}\n"
 "\n"
 "You cannot die! I... I *love* you!"
-msgstr ""
-"Mais Titonius !\n"
-"\n"
-"{{GM}}Sa voix sort en un gémissement mélodieux.{{/GM}}\n"
-"\n"
-"Tu ne peux pas mourir ! Je... Je t'*aime*!"
+msgstr "Mais Titonius !\n\n{{GM}}Sa voix sort en un gémissement mélodieux.{{/GM}}\n\nTu ne peux pas mourir ! Je... Je t'*aime* !"
 
 #: /data/convos/53ebc364323437ac45005b67.convo:ConversationNode:text
 msgid "Then go to your father, and beseech him to rally his elf-troops southward! For if TITONIUS REX falls, LIGHTNINGHOLD will fall! And Lightninghold WILL NOT FALL!"
-msgstr "Alors va voir ton père, et supplie le de rallier ses troupes elfiques au sud ! Car si TITONIUS REX tombe, LIGHTNINGHOLD tombera aussi ! Et Lightninghold NE TOMBERA PAS !"
+msgstr "Alors va voir ton père, et supplie-le de rallier ses troupes elfiques au sud ! Car si TITONIUS REX tombe, LIGHTNINGHOLD tombera aussi ! Et Lightninghold NE TOMBERA PAS !"
 
 #: /data/convos/53ebc364323437ac45005b67.convo:ConversationNode:text
 msgid ""
 "The troll drones on, audibly struggling to emote and occasionally tripping over his lines. Overall, the acting quality is roughly on par with what you'd expect from a primary school Christmas pageant.\n"
 "\n"
 "Philip stares at the screen, listlessly chewing his meat. His nose is wrinkled in distaste, and his fists clench and unclench."
-msgstr ""
-"Le troll galère, surjouant le coté tragique et se trompant occasionnellement dans son texte. Globalement, le jeu d'acteur est à peu près comparable à ce que vous attendez du spectacle de fin d'année d'une école primaire.\n"
-"\n"
-"Philip regarde l'écran, mâchant nonchalamment sa viande. Son nez est plissé de dégoût, et ses poings se serrent et se desserrent."
+msgstr "Le troll galère, surjouant le côté tragique et se trompant occasionnellement dans son texte. Globalement, le jeu d'acteur est à peu près comparable à ce que vous attendez du spectacle de fin d'année d'une école primaire.\n\nPhilip regarde l'écran, mâchant nonchalamment sa viande. Son nez est plissé de dégoût, et ses poings se serrent et se desserrent."
 
 #: /data/convos/53ebc364323437ac45005b67.convo:ConversationNode:text
 msgid "Mercifully, the video feed cuts to static."
-msgstr "Heureusement, le flux vidéo se stoppe."
+msgstr "Heureusement, le flux vidéo s'arrête."
 
 #: /data/convos/53ebc364323437ac45005b67.convo:ConversationNode:text
 msgid ""
@@ -97816,10 +97495,7 @@ msgid ""
 "...But Father! Titonius Rex is risking his life - nay, his very SOUL - to defend Lightninghold from the Jubuthons!\n"
 "\n"
 "His enchanted sword, Argo-Nar, *feeds* upon his honor and bravery, and it seeks to transform him from a noble Knight-King into an evil Demon Lord!"
-msgstr ""
-"...Mais Père ! Titonius Rex risque sa vie - si ce n'est, son âme - pour défendre Lightninghold des Jubuthons !\n"
-"\n"
-"Son épée magique, Argo-nar, se *nourrit* de son honneur et sa bravoure, cherchant à le transformer d'un noble Roi-Chevalier en un Seigneur démon maléfique !"
+msgstr "...Mais Père ! Titonius Rex risque sa vie - si ce n'est, son âme - pour défendre Lightninghold des Jubuthons !\n\nSon épée magique, Argo-Nar, se *nourrit* de son honneur et de sa bravoure, cherchant à le transformer d'un noble Roi-Chevalier en un Seigneur démon maléfique !"
 
 #: /data/convos/53ebc364323437ac45005b67.convo:ConversationNode:text
 msgid "Philip's lips move silently, mouthing the words as they are spoken. Evidently, he has committed the entire script to memory."
@@ -97830,10 +97506,7 @@ msgid ""
 "My darling daughter, that is *why* I cannot send my troops. Your beloved Titonius Rex walks the knife's edge between light and darkness every time he draws that devil-blade from its scabbard.\n"
 "\n"
 "It is long past time that you learned the truth about me, Brenna-thay. *I* was the one who trapped the Demon Lord Karabork within that blade."
-msgstr ""
-"Ma fille chérie, c'est *pourquoi* je ne peux envoyer mes troupes. Ton bien aimé. Titonius Rex s'éloigne de la lumière et s'approche des ténèbres chaque fois qu'il tire cette maudite épée de son fourreau.\n"
-"\n"
-"Il est grand temps que tu apprennes la vérité sur moi, Brenna-thay. *Je* suis celui qui a emprisonné le Seigneur Démon Karabork dans cette épée."
+msgstr "Ma fille chérie, c'est *pourquoi* je ne peux envoyer mes troupes. Ton bien-aimé Titonius Rex s'éloigne de la lumière et s'approche des ténèbres chaque fois qu'il tire cette maudite épée de son fourreau.\n\nIl est grand temps que tu apprennes la vérité sur moi, Brenna-thay. *Je* suis celui qui a emprisonné le Seigneur Démon Karabork dans cette épée."
 
 #: /data/convos/53ebc364323437ac45005b67.convo:ConversationNode:text
 msgid ""
@@ -97864,10 +97537,7 @@ msgid ""
 "It was the only way to save Trala-sheen, my darling daughter.\n"
 "\n"
 "Trala-sheen... and your *mother,* whom I hid away when you were but a girl. She's *still alive,* Brenna-thay!"
-msgstr ""
-"C'était le seul moyen de sauver Trala-sheen, ma fille chérie.\n"
-"\n"
-"Trala-sheen... et ta *mère*, de qui je me suis caché alors que tu n'étais qu'une enfant. Elle est *toujours en vie*, Brenna-thay !"
+msgstr "C'était le seul moyen de sauver Trala-sheen, ma fille chérie.\n\nTrala-sheen... et ta *mère*, que j'ai cachée alors que tu n'étais qu'une enfant. Elle est *toujours en vie*, Brenna-thay !"
 
 #: /data/convos/53ebc364323437ac45005b67.convo:ConversationNode:text
 msgid ""
@@ -97936,10 +97606,7 @@ msgid ""
 "I Repeat: Clear the Area.\n"
 "\n"
 "Hostiles Inbound."
-msgstr ""
-"Je répète : Evacuez la zone.\n"
-"\n"
-"Ennemis en approche."
+msgstr "Je répète : Évacuez la zone.\n\nEnnemis en approche."
 
 #: /data/convos/53ebc364323437ac45005b67.convo:ConversationNode:text
 msgid ""
@@ -97964,20 +97631,14 @@ msgid ""
 "Philip turns and steps out of camera range. The drone is joined by two others, which wait in a holding position facing the camera.\n"
 "\n"
 "The picture breaks into static, and the video feed cuts off."
-msgstr ""
-"Philip se tourne et sort du champ de la caméra. Le drone est rejoins par deux autres, qui attendent face à la caméra.\n"
-"\n"
-"L'image se fige, et la vidéo s'arrête."
+msgstr "Philip se tourne et sort du champ de la caméra. Le drone est rejoint par deux autres, qui attendent face à la caméra.\n\nL'image se fige, et la vidéo s'arrête."
 
 #: /data/convos/53ebc364323437ac45005b67.convo:ConversationNode:text
 msgid ""
 "I've heard of that show. Supposed to be horrible. I mean, really, *really* bad.\n"
 "\n"
 "Never watched it myself, but I hear that it made \"Neil the Ork Barbarian\" look like high art."
-msgstr ""
-"J'ai entendu parler de cette série. C'est supposé être horrible. Je veux dire, vraiment, *vraiment* mauvais.\n"
-"\n"
-"Je l'ai jamais vu, mais on m'a dit qu'en comparaison \"Neil the Ork Barbarian\" c'était du grand art."
+msgstr "J'ai entendu parler de cette série. C'est supposé être horrible. Je veux dire, vraiment, *vraiment* mauvais.\n\nJe ne l'ai jamais vu, mais on m'a dit qu'en comparaison \"Neil the Ork Barbarian\" c'était du grand art."
 
 # ──────────────────────────────────────────────
 # CONVO #? : 501000
@@ -98003,12 +97664,7 @@ msgid ""
 "{{GM}}She spits out a wad of phlegm. It lands with a splat on the filthy asphalt.{{/GM}}\n"
 "\n"
 "Frag off, chumbnuts! Or on second thought, maybe we'll *frag* you off!"
-msgstr ""
-"Hé, c'est *notre* poubelle !\n"
-"\n"
-"{{GM}}Elle crache une liasse de mucosités. Elle atterrit avec une éclaboussure sur l'asphalte sale.{{/GM}}\n"
-"\n"
-"Dégagez, abrutis ! Ou à la réflexion, peut-être qu'on va vous *exploser*!"
+msgstr "Hé, c'est *notre* poubelle !\n\n{{GM}}Elle crache une liasse de mucosités. Elle atterrit avec une éclaboussure sur l'asphalte sale.{{/GM}}\n\nDégagez, abrutis ! Ou à la réflexion, peut-être qu'on va vous *exploser* !"
 
 #: /data/convos/53ebf2cb32343718420073fb.convo:ConversationLink:responsetext
 msgid "{{CC}}Etiquette: Street{{/CC}}That dumpster ain't yours, pal. It's mine. Look at the gear I'm packing and tell me I'm wrong."
@@ -98033,12 +97689,7 @@ msgid ""
 "All right, friend. We don't want any trouble with someone like you.\n"
 "\n"
 "We'll share the dumpster."
-msgstr ""
-"{{GM}}La bagarreuse vous dévisage de haut en bas, puis recule lentement. Ses amis suivent son exemple.{{/GM}}\n"
-"\n"
-"Très bien, l'ami. On veut pas d'ennuis avec quelqu'un comme vous.\n"
-"\n"
-"On partagera la benne."
+msgstr "{{GM}}La bagarreuse vous dévisage de haut en bas, puis recule lentement. Ses amis suivent son exemple.{{/GM}}\n\nTrès bien, l'ami. On ne veut pas d'ennuis avec quelqu'un comme vous.\n\nOn partagera la benne."
 
 #: /data/convos/53ebf2cb32343718420073fb.convo:ConversationNode:text
 msgid ""
@@ -98091,7 +97742,7 @@ msgstr "Je crois qu'on est sur le point de le découvrir."
 
 #: /data/convos/53ed57d2636134d005006567.convo:ConversationLink:responsetext
 msgid "Don't know, don't care. I just want to find that bioware."
-msgstr "Je sais pas, et je m'en fiche. Je veux juste trouver ce bioware."
+msgstr "Je ne sais pas, et je ne m'en fiche pas. Je veux juste trouver ce bioware."
 
 #: /data/convos/53ed57d2636134d005006567.convo:ConversationNode:text
 msgid ""
@@ -98199,10 +97850,7 @@ msgid ""
 "You will place the stolen bioware samples that you're carrying on the ground, then lie on your belly with your hands on your head!\n"
 "\n"
 "Do it now, or I will order my men to open fire!"
-msgstr ""
-"Vous allez déposer les échantillons de bioware volés que vous transporté sur le sol, puis vous vous allongerez sur le ventre avec les mains sur la tête !\n"
-"\n"
-"Faites le maintenant, ou j'ordonnerai à mes hommes d'ouvrir le feu !"
+msgstr "Vous allez déposer les échantillons de bioware volés que vous transportez sur le sol, puis vous vous allongerez sur le ventre avec les mains sur la tête !\n\nFaites-le maintenant, ou j'ordonnerai à mes hommes d'ouvrir le feu !"
 
 #: /data/convos/53f0fa5463613480180096d5.convo:ConversationLink:responsetext
 msgid "I didn't steal anything! The owner of this material commissioned me to retrieve it for him!"
@@ -98232,7 +97880,7 @@ msgstr "Ne me force pas à vous tuer, mec."
 
 #: /data/convos/53f0fa5463613480180096d5.convo:ConversationLink:responsetext
 msgid "This is unbelievable. This place is locked down for two years, and you choose *today* to come vist?"
-msgstr "C'est incroyable. Cet endroit est verrouillé depuis deux ans, et vous choisissez de venir le visiter *aujourd'hui*?"
+msgstr "C'est incroyable. Cet endroit est verrouillé depuis deux ans, et vous choisissez de venir le visiter *aujourd'hui* ?"
 
 #: /data/convos/53f0fa5463613480180096d5.convo:ConversationNode:text
 msgid ""
@@ -98260,17 +97908,14 @@ msgstr "...C'est quoi ce bordel ?"
 
 #: /data/convos/53f0fa5463613480180096d5.convo:ConversationNode:text
 msgid "TOO LONG have my people lived in fear of your aggression! I, PHILIP REX, will PROTECT THIS LAND from your mongrel deprivations!"
-msgstr "TROP longtemps mes gens ont vaicu dans la crainte de vos agressions ! Moi, PHILIP REX, protégerai CETTE TERRE de vos incursions bâtardes !"
+msgstr "TROP longtemps mes gens ont vécu dans la crainte de vos agressions ! Moi, PHILIP REX, je protégerai CETTE TERRE de vos incursions bâtardes !"
 
 #: /data/convos/53f0fa5463613480180096d5.convo:ConversationNode:text
 msgid ""
 "{{GM}}The corporate spokesman turns to address the security officers behind him.{{/GM}}\n"
 "\n"
 "You two. Enter the building, find whoever's on that intercom, and silence him."
-msgstr ""
-"{{GM}}Le porte-parole de l'entreprise se tourne vers les agents de sécurité derrière lui.{{/GM}}\n"
-"\n"
-"Vous deux. Entrez dans le bâtiment, trouvez qui utilise cet intercom, et faites le taire."
+msgstr "{{GM}}Le porte-parole de l'entreprise se tourne vers les agents de sécurité derrière lui.{{/GM}}\n\nVous deux. Entrez dans le bâtiment, trouvez qui utilise cet intercom, et faites-le taire."
 
 #: /data/convos/53f0fa5463613480180096d5.convo:ConversationNode:text
 msgid "Yessir."
@@ -98291,20 +97936,14 @@ msgid ""
 "{{GM}}The lab tech's voice rings down from the speakers. Underneath it, you can hear the distinctive sound of fingers hammering on a keyboard.{{/GM}}\n"
 "\n"
 "PEASANTS! Arise and DEFEND YOUR HOME! You need only believe in yourselves! THE POWER IS YOURS!"
-msgstr ""
-"{{GM}}La voix du technicien de laboratoire disparaît des haut-parleurs. À la place, vous pouvez entendre le bruit reconnaissable des doigts pianotant sur un clavier{{/GM}}\n"
-"\n"
-"PAYSANS ! Levez vous et DEFENDEZ VOTRE MAISON ! Vous devez seulement croire en vous mêmes ! LA PUISSANCE EST VOTRE !"
+msgstr "{{GM}}La voix du technicien de laboratoire disparaît des haut-parleurs. À la place, vous pouvez entendre le bruit reconnaissable des doigts pianotant sur un clavier.{{/GM}}\n\nPAYSANS ! Levez-vous et DÉFENDEZ VOTRE MAISON ! Vous devez seulement croire en vous-mêmes ! LA PUISSANCE EST VOTRE !"
 
 #: /data/convos/53f0fa5463613480180096d5.convo:ConversationNode:text
 msgid ""
 "Have it your way.\n"
 "\n"
 "{{GM}}The security personnel raise their weapons into an attack posture.{{/GM}}"
-msgstr ""
-"Comme vous voulez.\n"
-"\n"
-"{{GM}}Le personnel de sécurité soulèvent leurs armes en une posture d'attaque.{{/GM}}"
+msgstr "Comme vous voulez.\n\n{{GM}}Le personnel de sécurité soulève leurs armes en une posture d'attaque.{{/GM}}"
 
 #: /data/convos/53f0fa5463613480180096d5.convo:ConversationNode:text
 msgid ""
@@ -98313,12 +97952,7 @@ msgid ""
 "Idiot shadowrunner. You people don't know when to keep your mouths shut.\n"
 "\n"
 "Men, OPEN FI--"
-msgstr ""
-"{{GM}}Il secoue la tête avec dégoût.{{/GM}}\n"
-"\n"
-"Idiot de shadowrunner. Vous autres ne savez pas quand la boucler.\n"
-"\n"
-"Messieurs, OUVREZ LE FE--"
+msgstr "{{GM}}Il secoue la tête avec dégoût.{{/GM}}\n\nIdiot de shadowrunner. Vous autres ne savez pas quand se la boucler.\n\nMessieurs, OUVREZ LE FE--"
 
 #: /data/convos/53f0fa5463613480180096d5.convo:ConversationNode:text
 msgid ""
@@ -98453,7 +98087,7 @@ msgstr ""
 
 #: /data/convos/53f7778d6361340021004fe8.convo:ConversationNode:text
 msgid "With this great victory, I declare a new age of exploration and commerce! My peasants will form trade agreements with our neighboring kingdoms, for the betterment of all!"
-msgstr "Avec cette grande victoire, je déclare un nouvel age d'exploration et de commerce ! Mes gens vont nouer des accords commerciaux avec nos royaumes voisins, pour le bien de tous !"
+msgstr "Avec cette grande victoire, je déclare un nouvel âge d'exploration et de commerce ! Mes gens vont nouer des accords commerciaux avec nos royaumes voisins, pour le bien de tous !"
 
 #: /data/convos/53f7778d6361340021004fe8.convo:ConversationLink:responsetext
 msgid "Um. Yeah, Phil! I hope that works out for you."
@@ -98487,11 +98121,11 @@ msgstr "Oui. C'est tout à fait ça."
 
 #: /data/convos/53f7778d6361340021004fe8.convo:ConversationNode:text
 msgid "Empire? Since when is--"
-msgstr "Empire ? depuis quand s'est--"
+msgstr "Empire ? Depuis quand s'est--"
 
 #: /data/convos/53f7778d6361340021004fe8.convo:ConversationNode:text
 msgid "Don't question him, just roll with it. We need to get this bioware back to Ezkibel before it starts to thaw."
-msgstr "Ne lui poses pas de question, fait avec. Nous devons rapporter ce bioware à Ezkibel avant qu'il ne commence à dégeler."
+msgstr "Ne lui pose pas de question, laisse-le faire. Nous devons rapporter ce bioware à Ezkibel avant qu'il ne commence à dégeler."
 
 #: /data/convos/53f7778d6361340021004fe8.convo:ConversationNode:text
 msgid ""
@@ -98500,22 +98134,14 @@ msgid ""
 "Farewell, stalwart $(scene.badfantasy)!\n"
 "\n"
 "We will remember you always!"
-msgstr ""
-"{{GM}}L'interphone crépite de nouveau.{{/GM}}\n"
-"\n"
-"Adieu, vaillent $(scene.badfantasy) !\n"
-"\n"
-"Nous nous souviendrons toujours de toi !"
+msgstr "{{GM}}L'interphone crépite de nouveau.{{/GM}}\n\nAdieu, vaillant $(scene.badfantasy) !\n\nNous nous souviendrons toujours de toi !"
 
 #: /data/convos/53f7778d6361340021004fe8.convo:ConversationNode:text
 msgid ""
 "You hear the rustling sound of Phil pushing himself away from the intercom.\n"
 "\n"
 "A few seconds later, the building's external speakers fall silent."
-msgstr ""
-"Vous entendez le bruissement de Phil repoussant l'interphone.\n"
-"\n"
-"Quelques secondes plus tard, les haut-parleurs externes du bâtiment retombent dans le silence."
+msgstr "Vous entendez le bruissement de Phil qui s'éloigne de l'interphone.\n\nQuelques secondes plus tard, les haut-parleurs externes du bâtiment retombent dans le silence."
 
 #: /data/convos/53f7778d6361340021004fe8.convo:ConversationNode:text
 msgid ""
@@ -98524,12 +98150,7 @@ msgid ""
 "{{GM}}She lowers her voice to a whisper.{{/GM}}\n"
 "\n"
 "Just play along with him. We need to get this bioware back to Ezkibel before it starts to thaw."
-msgstr ""
-"Oui, bien sûr, votre altesse !\n"
-"\n"
-"{{GM}}Elle murmure.{{/GM}}\n"
-"\n"
-"Jouons simplement le jeu. Nous devons rapporter ce bioware à Ezkibel avant qu'il ne dégèle."
+msgstr "Oui, bien sûr, votre altesse !\n\n{{GM}}Elle murmure.{{/GM}}\n\nJouons simplement le jeu. Nous devons rapporter ce bioware à Ezkibel avant qu'il ne commence à dégeler."
 
 #: /data/convos/53f7778d6361340021004fe8.convo:ConversationNode:text
 msgid ""
@@ -98546,20 +98167,14 @@ msgid ""
 "And with that, I bid you farewell, stalwart $(scene.badfantasy).\n"
 "\n"
 "The people of Sutterlin BioScience will remember you always!"
-msgstr ""
-"Et en cela, je te dit adieu, vaillant $(scene.badfantasy).\n"
-"\n"
-"Le peuple de Sutterlin BioScience se souviendra toujours de toi !"
+msgstr "Et en cela, je te dis adieu, vaillant $(scene.badfantasy).\n\nLe peuple de Sutterlin BioScience se souviendra toujours de toi !"
 
 #: /data/convos/53f7778d6361340021004fe8.convo:ConversationNode:text
 msgid ""
 "Yes, of course!\n"
 "\n"
 "You must return your samples to their rightful owner before they thaw."
-msgstr ""
-"Oui, bien sûr !\n"
-"\n"
-"Tu dois rapporter ses échantillons à leur propriétaire légitime avant qu'ils ne dégèlent."
+msgstr "Oui, bien sûr !\n\nTu dois rapporter tes échantillons à leur propriétaire légitime avant qu'ils ne dégèlent."
 
 #: /data/convos/53f7778d6361340021004fe8.convo:ConversationNode:text
 msgid ""
@@ -98577,7 +98192,7 @@ msgstr "Ouais... bonne chance avec ça, Phil."
 
 #: /data/convos/53f7778d6361340021004fe8.convo:ConversationNode:text
 msgid "I will not need luck! My Knight-Thanes will prevail, for providence is on our side!"
-msgstr "Je n'ai pas besoin de la chance ! Mes Chevalier-Thanes prévaudront, et la providence est de notre coté !"
+msgstr "Je n'ai pas besoin de la chance ! Mes Chevalier-Thanes prévaudront, et la providence est de notre côté !"
 
 #: /data/convos/53f7778d6361340021004fe8.convo:ConversationLink:responsetext
 msgid "Absolutely, Phil! Go get that lost episode - the world owes it to you!"
@@ -98594,34 +98209,26 @@ msgid ""
 "{{GM}}He elbows you in the ribs, grinning ear to ear.{{/GM}}\n"
 "\n"
 "You go get 'em, man! Show the world! You can do it!"
-msgstr ""
-"'Sur, qu'elle l'est ! Car tu es le Chevalier-Roi, hein, Phil ?\n"
-"\n"
-"{{GM}}Il vous donne un coup de coude dans les côtes, souriant jusqu'aux oreilles.{{/GM}}\n"
-"\n"
-"Tu vas les avoir, mec ! Montre au monde qui tu es ! Tu peux le faire !"
+msgstr "Bien sûr que si ! Car tu es le Chevalier-Roi, hein, Phil ?\n\n{{GM}}Il vous donne un coup de coude dans les côtes, souriant jusqu'aux oreilles.{{/GM}}\n\nTu vas les avoir, mec ! Montre au monde qui tu es ! Tu peux le faire !"
 
 #: /data/convos/53f7778d6361340021004fe8.convo:ConversationNode:text
 msgid "Yeah, I'm sure that it is."
-msgstr "Ouais, je suis sur que c'est le cas."
+msgstr "Ouais, je suis sûr que c'est le cas."
 
 #: /data/convos/53f7778d6361340021004fe8.convo:ConversationNode:text
 msgid "Don't engage with him. Just let him hang onto his little fantasy... we need to get out of here before those bioware samples start to thaw."
-msgstr "Ne blablate pas avec lui. Laissons simplement dans son petit monde fantastique... Nous devons rapporter ces échantillons de bioware avant qu'ils ne dégèlent."
+msgstr "Ne t'occupe pas de lui. Laisse-le simplement dans sa petite fantaisie... Nous devons rapporter ces échantillons de bioware avant qu'ils ne dégèlent."
 
 #: /data/convos/53f7778d6361340021004fe8.convo:ConversationNode:text
 msgid "Don't engage with him. Just let him hang onto his little fantasy... we need to get out of here before these bioware samples thaw."
-msgstr "Ne blablate pas avec lui. Laissons simplement dans son petit monde fantastique... Nous devons rapporter ces échantillons de bioware avant qu'ils ne dégèlent."
+msgstr "Ne t'occupe pas de lui. Laisse-le simplement dans sa petite fantaisie... Nous devons rapporter ces échantillons de bioware avant qu'ils ne dégèlent."
 
 #: /data/convos/53f7778d6361340021004fe8.convo:ConversationNode:text
 msgid ""
 "Don't engage with him. Just let him hang onto his little fantasy.\n"
 "\n"
 "We need to get out of here before these bioware samples thaw."
-msgstr ""
-"Ne blablate pas avec lui. Laissons simplement dans son petit monde fantastique.\n"
-"\n"
-"Nous devons rapporter ces échantillons de bioware avant qu'ils ne dégèlent."
+msgstr "Ne t'occupe pas de lui. Laisse-le simplement dans sa petite fantaisie.\n\nNous devons rapporter ces échantillons de bioware avant qu'ils ne dégèlent."
 
 #: /data/convos/53f7778d6361340021004fe8.convo:ConversationNode:text
 msgid "I'm sure that it is."
@@ -98632,10 +98239,7 @@ msgid ""
 "{{GM}}She shoots you a cautionary glance.{{/GM}}\n"
 "\n"
 "Don't engage with him. Just let him hang onto his little fantasy... we need to get out of here before those bioware samples start to thaw."
-msgstr ""
-"{{GM}}Elle vous lance un regard de mise en garde.{{/GM}}\n"
-"\n"
-"Ne blablate pas avec lui. Laissons simplement dans son petit monde fantastique. Nous devons rapporter ces échantillons de bioware avant qu'ils ne dégèlent."
+msgstr "{{GM}}Elle vous lance un regard de mise en garde.{{/GM}}\n\nNe t'occupe pas de lui. Laisse-le simplement dans sa petite fantaisie. Nous devons rapporter ces échantillons de bioware avant qu'ils ne dégèlent."
 
 #: /data/convos/53f7778d6361340021004fe8.convo:ConversationNode:text
 msgid ""
@@ -98656,10 +98260,7 @@ msgid ""
 "Of course you are! And as a wandering knight, your job is legendary heroism!\n"
 "\n"
 "I will sing your tale to my peasants, and they will rejoice!"
-msgstr ""
-"Bien entendu ! Et comme un chevalier errant, ton travail est fait d'héroïsme légendaire !\n"
-"\n"
-"Je va chanter ton histoire à mes paysans, et ils se réjouiront !"
+msgstr "Bien entendu ! Et comme un chevalier errant, ton travail est fait d'héroïsme légendaire !\n\nJe vais chanter ton histoire à mes paysans, et ils se réjouiront !"
 
 #: /data/convos/53f7778d6361340021004fe8.convo:ConversationLink:responsetext
 msgid "Yeah, look, Phil... I've gotta go. These samples won't stay frozen forever."
@@ -98674,20 +98275,14 @@ msgid ""
 "I could listen to this guy all day, chief - all *day* - but that bioware isn't gonna stay frozen forever.\n"
 "\n"
 "We should probably get going."
-msgstr ""
-"Je pourrais écouter ce gars toute la journée, Chef - toute *entière* - Mais ce Bioware ne va pas rester figé à jamais\n"
-"\n"
-"On devrait probablement y aller."
+msgstr "Je pourrais écouter ce gars toute la journée, chef - toute la *journée* - Mais ce bioware ne va pas rester figé à jamais.\n\nOn devrait probablement y aller."
 
 #: /data/convos/53f7778d6361340021004fe8.convo:ConversationNode:text
 msgid ""
 "This is just sad.\n"
 "\n"
 "C'mon, boss. Those bioware samples aren't gonna stay frozen forever."
-msgstr ""
-"Comme c'est triste.\n"
-"\n"
-"Allez, Chef. Ces échantillons de Bioware ne vont pas rester figés éternellement."
+msgstr "Comme c'est triste.\n\nAllez, chef. Ces échantillons de bioware ne vont pas rester figés éternellement."
 
 #: /data/convos/53f7778d6361340021004fe8.convo:ConversationNode:text
 msgid ""
@@ -98704,10 +98299,7 @@ msgid ""
 "Of course they won't! Do what you must - you've earned it!\n"
 "\n"
 "Farewell, stalwart $(scene.badfantasy). We will remember you always!"
-msgstr ""
-"Bien sûr qu'il ne le resteront pas ! Fais ce que tu dois faire - Tu le mérite !\n"
-"\n"
-"Adieu, stalwart $(scene.badfantasy). Nous nous souviendrons de toi à jamais !"
+msgstr "Bien sûr qu'ils ne le resteront pas ! Fais ce que tu dois faire - tu l'as mérité !\n\nAdieu, vaillant $(scene.badfantasy). Nous nous souviendrons de toi à jamais !"
 
 # ──────────────────────────────────────────────
 # CONVO #? : 507000
@@ -104202,83 +103794,83 @@ msgstr "Données de valeur : Pots-de-vin de Harrow"
 
 #: /data/items/bound earth spirit 2 (dietrich).item:UIRep:description
 msgid "Summons a Force 2 Earth Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire de Terre de Force 2. Le fétiche se consume entièrement lors de son utilisation."
+msgstr "Invoque un Esprit de la Terre de Puissance 2. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/bound earth spirit 2 (dietrich).item:UIRep:name
 msgid "Force 2 Earth Elemental Fetish"
-msgstr "Fétiche d'Élémentaire de Terre Force 2"
+msgstr "Fétiche de Terre, puissance 2"
 
 #: /data/items/bound earth spirit 3 (dietrich).item:UIRep:description
 msgid "Summons a Force 3 Earth Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire de Terre de Force 3. Le fétiche se consume entièrement lors de son utilisation."
+msgstr "Invoque un Esprit de la Terre de Puissance 3. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/bound earth spirit 3 (dietrich).item:UIRep:name
 msgid "Force 3 Earth Elemental Fetish"
-msgstr "Fétiche d'Élémentaire de Terre Force 3"
+msgstr "Fétiche de Terre, puissance 3"
 
 #: /data/items/bound earth spirit 4 (dietrich).item:UIRep:description
 msgid "Summons a Force 4 Earth Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire de Terre de Force 4. Le fétiche se consume entièrement lors de son utilisation."
+msgstr "Invoque un Esprit de la Terre de Puissance 4. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/bound earth spirit 4 (dietrich).item:UIRep:name
 msgid "Force 4 Earth Elemental Fetish"
-msgstr "Fétiche d'Élémentaire de Terre Force 4"
+msgstr "Fétiche de Terre, puissance 4"
 
 #: /data/items/bound earth spirit 5 (dietrich).item:UIRep:description
 msgid "Summons a Force 5 Earth Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire de Terre de Force 5. Le fétiche se consume entièrement lors de son utilisation."
+msgstr "Invoque un Esprit de la Terre de Puissance 5. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/bound earth spirit 5 (dietrich).item:UIRep:name
 msgid "Force 5 Earth Elemental Fetish"
-msgstr "Fétiche d'Élémentaire de Terre Force 5"
+msgstr "Fétiche de Terre, puissance 5"
 
 #: /data/items/bound earth spirit 6 (dietrich).item:UIRep:description
 msgid "Summons a Force 6 Earth Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire de Terre de Force 6. Le fétiche se consume entièrement lors de son utilisation."
+msgstr "Invoque un Esprit de la Terre de Puissance 6. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/bound earth spirit 6 (dietrich).item:UIRep:name
 msgid "Force 6 Earth Elemental Fetish"
-msgstr "Fétiche d'Élémentaire de Terre Force 6"
+msgstr "Fétiche de Terre, puissance 6"
 
 #: /data/items/bound fire spirit 2 (dietrich).item:UIRep:description
 msgid "Summons a Force 2 Fire Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire de Feu de Force 2. Le fétiche se consume entièrement lors de son utilisation."
+msgstr "Invoque un Esprit du Feu de Puissance 2. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/bound fire spirit 2 (dietrich).item:UIRep:name
 msgid "Force 2 Fire Elemental Fetish"
-msgstr "Fétiche d'Élémentaire de Feu Force 2"
+msgstr "Fétiche de Feu, puissance 2"
 
 #: /data/items/bound fire spirit 3 (dietrich).item:UIRep:description
 msgid "Summons a Force 3 Fire Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire de Feu de Force 3. Le fétiche se consume entièrement lors de son utilisation."
+msgstr "Invoque un Esprit du Feu de Puissance 3. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/bound fire spirit 3 (dietrich).item:UIRep:name
 msgid "Force 3 Fire Elemental Fetish"
-msgstr "Fétiche d'Élémentaire de Feu Force 3"
+msgstr "Fétiche de Feu, puissance 3"
 
 #: /data/items/bound fire spirit 4 (dietrich).item:UIRep:description
 msgid "Summons a Force 4 Fire Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire de Feu de Force 4. Le fétiche se consume entièrement lors de son utilisation."
+msgstr "Invoque un Esprit du Feu de Puissance 4. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/bound fire spirit 4 (dietrich).item:UIRep:name
 msgid "Force 4 Fire Elemental Fetish"
-msgstr "Fétiche d'Élémentaire de Feu Force 4"
+msgstr "Fétiche de Feu, puissance 4"
 
 #: /data/items/bound fire spirit 5 (dietrich).item:UIRep:description
 msgid "Summons a Force 5 Fire Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire de Feu de Force 5. Le fétiche se consume entièrement lors de son utilisation."
+msgstr "Invoque un Esprit du Feu de Puissance 5. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/bound fire spirit 5 (dietrich).item:UIRep:name
 msgid "Force 5 Fire Elemental Fetish"
-msgstr "Fétiche d'Élémentaire de Feu Force 5"
+msgstr "Fétiche de Feu, puissance 5"
 
 #: /data/items/bound fire spirit 6 (dietrich).item:UIRep:description
 msgid "Summons a Force 6 Fire Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire de Feu de Force 6. Le fétiche se consume entièrement lors de son utilisation."
+msgstr "Invoque un Esprit du Feu de Puissance 6. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/bound fire spirit 6 (dietrich).item:UIRep:name
 msgid "Force 6 Fire Elemental Fetish"
-msgstr "Fétiche d'Élémentaire de Feu Force 6"
+msgstr "Fétiche de Feu, puissance 6"
 
 #: /data/items/cyberdeckexcalibur (blitz).item:UIRep:description
 msgid "The deck that every decker dreams of owning. It's the Holy Grail of cyberdecks."
@@ -105284,11 +104876,11 @@ msgstr "Affinité avec la terre"
 msgid ""
 "Gain Item:\n"
 "Bound Earth Elemental"
-msgstr "Gain Objet : Fétiche de Terre"
+msgstr "Gain Objet : Fétiche d'Esprit de la Terre"
 
 #: /data/chars/dietrich_focus_2_a.cvf:CharacterVariant:long_desc
 msgid "Dietrich now carries a Earth Elemental fetish on each mission."
-msgstr "Dietrich porte désormais un fétiche Elémentaire de Terre pour chaque mission."
+msgstr "Dietrich porte désormais un fétiche d'Esprit de la Terre pour chaque mission."
 
 #: /data/chars/eiger_focus_3_b.cvf:CharacterVariant:name
 msgid "Shotgun Ammo Mod"
@@ -105314,11 +104906,11 @@ msgstr "Affinité avec le feu"
 msgid ""
 "Gain Item:\n"
 "Bound Fire Elemental"
-msgstr "Gain Objet : Fétiche de Feu"
+msgstr "Gain Objet : Fétiche d'Esprit du Feu"
 
 #: /data/chars/dietrich_focus_2_b.cvf:CharacterVariant:long_desc
 msgid "Dietrich now carries a Fire Elemental fetish on each mission."
-msgstr "Dietrich porte maintenant un fétiche d'élémentaire de feu à chaque mission."
+msgstr "Dietrich porte maintenant un fétiche d'Esprit du Feu à chaque mission."
 
 #: /data/chars/eiger_focus_3_a.cvf:CharacterVariant:name
 msgid "Sniper Specialist II"
@@ -115898,7 +115490,7 @@ msgstr ""
 "Donc, une fois que j'aurai ouvert une porte, vous devrez entrer en courant, libérer le verrou, puis ressortir. Je ne pourrai pas faire grand-chose d'autre avant."
 
 msgid "You hold a door open. We run in, release the lock, and get out again. Do that twice, once for each door."
-msgstr "Vous tenez une porte ouverte. Nous entrons, on libère le verrou, on ressort. Deux fois, une par porte."
+msgstr "Tu tiens une porte ouverte. Nous entrons, on libère le verrou, on ressort. Deux fois, une par porte."
 
 msgid "That's right. Once we've released both locks, you need to get out of there as quickly as possible. I'll lock the place down behind you."
 msgstr "C'est ça. Une fois qu'on aura libéré les deux verrous, il faudra sortir de là aussi vite que possible. Je verrouillerai l'endroit derrière vous."
@@ -136517,11 +136109,11 @@ msgstr "Enjambée : Mouvement +4"
 
 #: /data/items/berlin_bound water spirit 3.item:UIRep:name
 msgid "Force 3 Water Elemental Fetish"
-msgstr "Fétiche d'Élémentaire d'Eau Force 3"
+msgstr "Fétiche d’Eau, puissance 3"
 
 #: /data/items/berlin_bound water spirit 3.item:UIRep:description
 msgid "Summons a Force 3 Water Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire d'Eau de Force 3. Le fétiche se consume entièrement lors de son utilisation."
+msgstr "Invoque un Esprit de l'Eau de Puissance 3. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/berlin_player_magetraditional.item:UIRep:name
 msgid "Thaumaturgic Armor"
@@ -136541,11 +136133,11 @@ msgstr "Un processeur qui stimule les compétences intellectuelles de son utilis
 
 #: /data/items/berlin_bound water spirit 5.item:UIRep:name
 msgid "Force 5 Water Elemental Fetish"
-msgstr "Fétiche d'Élémentaire d'Eau Force 5"
+msgstr "Fétiche d’Eau, puissance 5"
 
 #: /data/items/berlin_bound water spirit 5.item:UIRep:description
 msgid "Summons a Force 5 Water Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire d'Eau de Force 5. Le fétiche se consume entièrement lors de son utilisation."
+msgstr "Invoque un Esprit de l'Eau de Puissance 5. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/berlin_hydraulic jack mk 1.item:UIRep:name
 msgid "Hydraulic Jack Mk 1"
@@ -136571,19 +136163,19 @@ msgstr "Mêlée : un katana ayant subi le procédé Dikote, ce qui le rend vrai
 
 #: /data/items/berlin_bound water spirit 2.item:UIRep:name
 msgid "Force 2 Water Elemental Fetish"
-msgstr "Fétiche d'Élémentaire d'Eau Force 2"
+msgstr "Fétiche d’Eau, puissance 2"
 
 #: /data/items/berlin_bound water spirit 2.item:UIRep:description
 msgid "Summons a Force 2 Water Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire d'Eau de Force 2. Le fétiche se consume entièrement lors de son utilisation."
+msgstr "Invoque un Esprit de l'Eau de Puissance 2. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/berlin_bound water spirit 4.item:UIRep:name
 msgid "Force 4 Water Elemental Fetish"
-msgstr "Fétiche d'Élémentaire d'Eau Force 4"
+msgstr "Fétiche d’Eau, puissance 4"
 
 #: /data/items/berlin_bound water spirit 4.item:UIRep:description
 msgid "Summons a Force 4 Water Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire d'Eau de Force 4. Le fétiche se consume entièrement lors de son utilisation."
+msgstr "Invoque un Esprit de l'Eau de Puissance 4. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/berlin_spell slo-mo.item:UIRep:name
 msgid "Slo-Mo"
@@ -136624,11 +136216,11 @@ msgstr "Venin : PV -2 par tour"
 
 #: /data/items/berlin_bound water spirit 1.item:UIRep:name
 msgid "Force 1 Water Elemental Fetish"
-msgstr "Fétiche d'Élémentaire d'Eau Force 1"
+msgstr "Fétiche d’Eau, puissance 1"
 
 #: /data/items/berlin_bound water spirit 1.item:UIRep:description
 msgid "Summons a Force 1 Water Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire d'Eau de Force 1. Le fétiche se consume entièrement lors de son utilisation."
+msgstr "Invoque un Esprit de l'Eau de Puissance 1. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/berlin_pain resistance.item:UIRep:name
 msgid "Pain Resistance"
@@ -136660,11 +136252,11 @@ msgstr "Cyberœil alpha haut de gamme de Renraku avec amplification visuelle. Co
 
 #: /data/items/berlin_bound water spirit 6.item:UIRep:name
 msgid "Force 6 Water Elemental Fetish"
-msgstr "Fétiche d'Élémentaire d'Eau Force 6"
+msgstr "Fétiche d’Eau, puissance 6"
 
 #: /data/items/berlin_bound water spirit 6.item:UIRep:description
 msgid "Summons a Force 6 Water Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire d'Eau de Force 6. Le fétiche se consume entièrement lors de son utilisation."
+msgstr "Invoque un Esprit de l'Eau de Puissance 6. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/berlin_mage vision.item:UIRep:name
 msgid "Mage Vision"
@@ -137043,11 +136635,11 @@ msgstr "Ranime un coéquipier avec 100 % de sa santé totale. Consommé à l'usa
 
 #: /data/items/berlin_bound abomination spirit 5.item:UIRep:name
 msgid "Force 5 Abomination Elemental Fetish"
-msgstr "Fétiche d'Élémentaire Abomination Force 5"
+msgstr "Fétiche d’Abomination, puissance 5"
 
 #: /data/items/berlin_bound abomination spirit 5.item:UIRep:description
 msgid "Summons a Force 5 Abomination Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire Abomination de Force 5. Le fétiche se consume entièrement lors de son utilisation."
+msgstr "Invoque un Esprit Abomination de Puissance 5. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/berlin_player_outfit_combat2fast.item:UIRep:name
 msgid "Victory Rapid Transit Light Jumpsuit"
@@ -137059,11 +136651,11 @@ msgstr "Pour les runners pressés : tissu respirant, gel et densiplast. +1 en E
 
 #: /data/items/berlin_bound abomination spirit 6.item:UIRep:name
 msgid "Force 6 Abomination Elemental Fetish"
-msgstr "Fétiche d'Élémentaire Abomination Force 6"
+msgstr "Fétiche d’Abomination, puissance 6"
 
 #: /data/items/berlin_bound abomination spirit 6.item:UIRep:description
 msgid "Summons a Force 6 Abomination Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire Abomination de Force 6. Le fétiche se consume entièrement lors de son utilisation."
+msgstr "Invoque un Esprit Abomination de Puissance 6. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/berlin_ar 3 colt m23.item:UIRep:description /data/items/enemy_ar
 msgid "Rifle: An easy favorite of runners, combining high stopping power with ammo capacity in a comfortable and familiar package."
@@ -137071,19 +136663,19 @@ msgstr "Fusil : favori des runners, gros pouvoir d'arrêt, munitions, prise en 
 
 #: /data/items/berlin_bound abomination spirit 3.item:UIRep:name
 msgid "Force 3 Abomination Elemental Fetish"
-msgstr "Fétiche d'Élémentaire Abomination Force 3"
+msgstr "Fétiche d’Abomination, puissance 3"
 
 #: /data/items/berlin_bound abomination spirit 3.item:UIRep:description
 msgid "Summons a Force 3 Abomination Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire Abomination de Force 3. Le fétiche se consume entièrement lors de son utilisation."
+msgstr "Invoque un Esprit Abomination de Puissance 3. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/berlin_bound abomination spirit 4.item:UIRep:name
 msgid "Force 4 Abomination Elemental Fetish"
-msgstr "Fétiche d'Élémentaire Abomination Force 4"
+msgstr "Fétiche d’Abomination, puissance 4"
 
 #: /data/items/berlin_bound abomination spirit 4.item:UIRep:description
 msgid "Summons a Force 4 Abomination Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire Abomination de Force 4. Le fétiche se consume entièrement lors de son utilisation."
+msgstr "Invoque un Esprit Abomination de Puissance 4. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/berlin_player_samuraimilitary.item:UIRep:name
 msgid "Refurb UCAS Shock Gear"
@@ -137095,11 +136687,11 @@ msgstr "Équipement milspec des UCAS, customisé pour les ombres. Confère +1 en
 
 #: /data/items/berlin_bound abomination spirit 1.item:UIRep:name
 msgid "Force 1 Abomination Elemental Fetish"
-msgstr "Fétiche d'Élémentaire Abomination Force 1"
+msgstr "Fétiche d’Abomination, puissance 1"
 
 #: /data/items/berlin_bound abomination spirit 1.item:UIRep:description
 msgid "Summons a Force 1 Abomination Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire Abomination de Force 1. Le fétiche se consume entièrement lors de son utilisation."
+msgstr "Invoque un Esprit Abomination de Puissance 1. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/berlin_bumonagold.item:UIRep:name
 msgid "BuMoNA Gold Trauma Kit"
@@ -137111,11 +136703,11 @@ msgstr "Ranime un coéquipier avec 50 % de sa santé totale. Consommé à l'usag
 
 #: /data/items/berlin_bound abomination spirit 2.item:UIRep:name
 msgid "Force 2 Abomination Elemental Fetish"
-msgstr "Fétiche d'Élémentaire Abomination Force 2"
+msgstr "Fétiche d’Abomination, puissance 2"
 
 #: /data/items/berlin_bound abomination spirit 2.item:UIRep:description
 msgid "Summons a Force 2 Abomination Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire Abomination de Force 2. Le fétiche se consume entièrement lors de son utilisation."
+msgstr "Invoque un Esprit Abomination de Puissance 2. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/berlin_player_outfit_thebestoutfit.item:UIRep:name
 msgid "Prototype Combat Suit"
@@ -137386,11 +136978,11 @@ msgstr "Le medkit le plus basique, qui soigne son porteur ou n'importe quel memb
 
 #: /data/items/berlin_bound toxic spirit 6.item:UIRep:name
 msgid "Force 6 Toxic Elemental Fetish"
-msgstr "Fétiche d'Élémentaire Toxique Force 6"
+msgstr "Fétiche Toxique, puissance 6"
 
 #: /data/items/berlin_bound toxic spirit 6.item:UIRep:description
 msgid "Summons a Force 6 Toxic Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire Toxique de Force 6. Le fétiche se consume entièrement lors de son utilisation."
+msgstr "Invoque un Esprit Toxique de Puissance 6. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/pain editor.item:UIRep:description
 msgid "Bioware. A cluster of specialized nervous tissue that filters out pain responses. +1 Willpower, -1 Intelligence."
@@ -137414,11 +137006,11 @@ msgstr "Mêlée : envoyez la balle dans les gradins avec cette vieille batte."
 
 #: /data/items/berlin_bound toxic spirit 3.item:UIRep:name
 msgid "Force 3 Toxic Elemental Fetish"
-msgstr "Fétiche d'Élémentaire Toxique Force 3"
+msgstr "Fétiche Toxique, puissance 3"
 
 #: /data/items/berlin_bound toxic spirit 3.item:UIRep:description
 msgid "Summons a Force 3 Toxic Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire Toxique de Force 3. Le fétiche se consume entièrement lors de son utilisation."
+msgstr "Invoque un Esprit Toxique de Puissance 3. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/berlin_spell stunbolt 2.item:UIRep:description
 msgid "A stun spell which does -1 AP to the target and ongoing -1 AP that lasts 1 RND."
@@ -137430,11 +137022,11 @@ msgstr "Étourdissement : PA -1 par tour"
 
 #: /data/items/berlin_bound toxic spirit 2.item:UIRep:name
 msgid "Force 2 Toxic Elemental Fetish"
-msgstr "Fétiche d'Élémentaire Toxique Force 2"
+msgstr "Fétiche Toxique, puissance 2"
 
 #: /data/items/berlin_bound toxic spirit 2.item:UIRep:description
 msgid "Summons a Force 2 Toxic Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire Toxique de Force 2. Le fétiche se consume entièrement lors de son utilisation."
+msgstr "Invoque un Esprit Toxique de Puissance 2. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/berlin_grenade 1 (flashbang).item:UIRep:name
 msgid "Esprit Flashbang Grenade"
@@ -137446,11 +137038,11 @@ msgstr "La grenade non létale de base d'Esprit. Inflige -1 PA à tous ceux touc
 
 #: /data/items/berlin_bound toxic spirit 5.item:UIRep:name
 msgid "Force 5 Toxic Elemental Fetish"
-msgstr "Fétiche d'Élémentaire Toxique Force 5"
+msgstr "Fétiche Toxique, puissance 5"
 
 #: /data/items/berlin_bound toxic spirit 5.item:UIRep:description
 msgid "Summons a Force 5 Toxic Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire Toxique de Force 5. Le fétiche se consume entièrement lors de son utilisation."
+msgstr "Invoque un Esprit Toxique de Puissance 5. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/berlin_player_adeptstealth.item:UIRep:name
 msgid "Stealth Suit"
@@ -137462,11 +137054,11 @@ msgstr "Un costume furtif d'Ares qui confère +1 en Esquive et +1 en Mouvement."
 
 #: /data/items/berlin_bound toxic spirit 4.item:UIRep:name
 msgid "Force 4 Toxic Elemental Fetish"
-msgstr "Fétiche d'Élémentaire Toxique Force 4"
+msgstr "Fétiche Toxique, puissance 4"
 
 #: /data/items/berlin_bound toxic spirit 4.item:UIRep:description
 msgid "Summons a Force 4 Toxic Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire Toxique de Force 4. Le fétiche se consume entièrement lors de son utilisation."
+msgstr "Invoque un Esprit Toxique de Puissance 4. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/berlin_player_adeptstarter.item:UIRep:name
 msgid "Secure Adept Clothing"
@@ -137478,11 +137070,11 @@ msgstr "Vêtements de base pour l'adepte qui court les ombres."
 
 #: /data/items/berlin_bound toxic spirit 1.item:UIRep:name
 msgid "Force 1 Toxic Elemental Fetish"
-msgstr "Fétiche d'Élémentaire Toxique Force 1"
+msgstr "Fétiche Toxique, puissance 1"
 
 #: /data/items/berlin_bound toxic spirit 1.item:UIRep:description
 msgid "Summons a Force 1 Toxic Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire Toxique de Force 1. Le fétiche se consume entièrement lors de son utilisation."
+msgstr "Invoque un Esprit Toxique de Puissance 1. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/berlin_player_outfit_tech25skill.item:UIRep:description
 msgid "Good protection. Decking and drone integration. The outfit of choice for many tech-savvy runners. Grants +1 Decking and +1 Drone Combat."
@@ -137515,11 +137107,11 @@ msgstr "Une grenade flash efficace. Inflige -2 PA à tous ceux touchés par son 
 
 #: /data/items/berlin_bound air spirit 6.item:UIRep:name
 msgid "Force 6 Air Elemental Fetish"
-msgstr "Fétiche d'Élémentaire d'Air Force 6"
+msgstr "Fétiche d’Air, puissance 6"
 
 #: /data/items/berlin_bound air spirit 6.item:UIRep:description
 msgid "Summons a Force 6 Air Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire d'Air de Force 6. Le fétiche se consume entièrement lors de son utilisation."
+msgstr "Invoque un Esprit de l'Air de Puissance 6. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/berlin_scorpyrine high melee.item:UIRep:description
 msgid "A crushing claw attack that does -16 HP DMG."
@@ -137564,11 +137156,11 @@ msgstr "Un programme d'attaque puissant dirigé contre une cible unique, inflige
 
 #: /data/items/berlin_bound air spirit 1.item:UIRep:name
 msgid "Force 1 Air Elemental Fetish"
-msgstr "Fétiche d'Élémentaire d'Air Force 1"
+msgstr "Fétiche d’Air, puissance 1"
 
 #: /data/items/berlin_bound air spirit 1.item:UIRep:description
 msgid "Summons a Force 1 Air Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire d'Air de Force 1. Le fétiche se consume entièrement lors de son utilisation."
+msgstr "Invoque un Esprit de l'Air de Puissance 1. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/berlin_sword 3 jadesword.item:UIRep:name
 msgid "Ares Mono-Sword"
@@ -137605,11 +137197,11 @@ msgstr "Lance-grenades Errant"
 
 #: /data/items/berlin_bound air spirit 5.item:UIRep:name
 msgid "Force 5 Air Elemental Fetish"
-msgstr "Fétiche d'Élémentaire d'Air Force 5"
+msgstr "Fétiche d’Air, puissance 5"
 
 #: /data/items/berlin_bound air spirit 5.item:UIRep:description
 msgid "Summons a Force 5 Air Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire d'Air de Force 5. Le fétiche se consume entièrement lors de son utilisation."
+msgstr "Invoque un Esprit de l'Air de Puissance 5. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/berlin_ar 3 ares alpha.item:UIRep:description
 msgid "Ares' top-of-the-line assault rifle. Its bullpup design allows for the accuracy of a long barrel in a small, lightweight package."
@@ -137617,11 +137209,11 @@ msgstr "Le meilleur fusil d'assaut d'Ares. Son architecture bullpup permet la pr
 
 #: /data/items/berlin_bound air spirit 4.item:UIRep:name
 msgid "Force 4 Air Elemental Fetish"
-msgstr "Fétiche d'Élémentaire d'Air Force 4"
+msgstr "Fétiche d’Air, puissance 4"
 
 #: /data/items/berlin_bound air spirit 4.item:UIRep:description
 msgid "Summons a Force 4 Air Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire d'Air de Force 4. Le fétiche se consume entièrement lors de son utilisation."
+msgstr "Invoque un Esprit de l'Air de Puissance 4. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/berlin_celestial mana fist.item:UIRep:name
 msgid "Celestial Mana Fist"
@@ -137633,11 +137225,11 @@ msgstr "« Coup de poing » magique : perce jusqu'à 8 points d'Armure. Recha
 
 #: /data/items/berlin_bound air spirit 3.item:UIRep:name
 msgid "Force 3 Air Elemental Fetish"
-msgstr "Fétiche d'Élémentaire d'Air Force 3"
+msgstr "Fétiche d’Air, puissance 3"
 
 #: /data/items/berlin_bound air spirit 3.item:UIRep:description
 msgid "Summons a Force 3 Air Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire d'Air de Force 3. Le fétiche se consume entièrement lors de son utilisation."
+msgstr "Invoque un Esprit de l'Air de Puissance 3. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/berlin_player_deckerstarter.item:UIRep:name
 msgid "Secure Decker Clothing"
@@ -137649,11 +137241,11 @@ msgstr "Vêtements de base pour le decker qui court les ombres."
 
 #: /data/items/berlin_bound air spirit 2.item:UIRep:name
 msgid "Force 2 Air Elemental Fetish"
-msgstr "Fétiche d'Élémentaire d'Air Force 2"
+msgstr "Fétiche d’Air, puissance 2"
 
 #: /data/items/berlin_bound air spirit 2.item:UIRep:description
 msgid "Summons a Force 2 Air Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire d'Air de Force 2. Le fétiche se consume entièrement lors de son utilisation."
+msgstr "Invoque un Esprit de l'Air de Puissance 2. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/berlin_sh 1 benelli raffaello.item:UIRep:description
 msgid "Shotgun: A low-end, all-purpose shotgun."
@@ -137787,11 +137379,11 @@ msgstr "Un kit de réparation d'expert pour les drones, réparant au moins 30 PV
 
 #: /data/items/berlin_bound fire spirit 1.item:UIRep:name
 msgid "Force 1 Fire Elemental Fetish"
-msgstr "Fétiche d'Élémentaire de Feu Force 1"
+msgstr "Fétiche de Feu, puissance 1"
 
 #: /data/items/berlin_bound fire spirit 1.item:UIRep:description
 msgid "Summons a Force 1 Fire Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire de Feu de Force 1. Le fétiche se consume entièrement lors de son utilisation."
+msgstr "Invoque un Esprit du Feu de Puissance 1. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/berlin_sh 2 remington 990.item:UIRep:description
 msgid "Shotgun: A shotgun seemingly made for shadowrunners."
@@ -137851,11 +137443,11 @@ msgstr "SMG : une mitraillette aux spécifications militaires facile à trouver
 
 #: /data/items/berlin_bound nature spirit 6.item:UIRep:name
 msgid "Force 6 Nature Elemental Fetish"
-msgstr "Fétiche d'Élémentaire de Nature Force 6"
+msgstr "Fétiche de Nature, puissance 6"
 
 #: /data/items/berlin_bound nature spirit 6.item:UIRep:description
 msgid "Summons a Force 6 Nature Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire de Nature de Force 6. Le fétiche se consume entièrement lors de son utilisation."
+msgstr "Invoque un Esprit de la Nature de Puissance 6. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/berlin_smg 1 uzi iii (smartlink).item:UIRep:description
 msgid "SMG: The most popular submachine gun in the world, with a built-in Smartlink system."
@@ -137885,11 +137477,11 @@ msgstr "Crée un programme de système expert (ESP) Attaquant."
 
 #: /data/items/berlin_bound nature spirit 3.item:UIRep:name
 msgid "Force 3 Nature Elemental Fetish"
-msgstr "Fétiche d'Élémentaire de Nature Force 3"
+msgstr "Fétiche de Nature, puissance 3"
 
 #: /data/items/berlin_bound nature spirit 3.item:UIRep:description
 msgid "Summons a Force 3 Nature Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire de Nature de Force 3. Le fétiche se consume entièrement lors de son utilisation."
+msgstr "Invoque un Esprit de la Nature de Puissance 3. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/berlin_smg 3 sck model 100.item:UIRep:description
 msgid "SMG: The submachine gun made famous by the Renraku Red Samurai."
@@ -137897,11 +137489,11 @@ msgstr "SMG : la mitraillette rendue célèbre par les Red Samurai de Renraku."
 
 #: /data/items/berlin_bound nature spirit 2.item:UIRep:name
 msgid "Force 2 Nature Elemental Fetish"
-msgstr "Fétiche d'Élémentaire de Nature Force 2"
+msgstr "Fétiche de Nature, puissance 2"
 
 #: /data/items/berlin_bound nature spirit 2.item:UIRep:description
 msgid "Summons a Force 2 Nature Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire de Nature de Force 2. Le fétiche se consume entièrement lors de son utilisation."
+msgstr "Invoque un Esprit de la Nature de Puissance 2. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/berlin_spell manaball 1.item:UIRep:description
 msgid "A magical explosion that pierces up to 2 Armor."
@@ -137909,11 +137501,11 @@ msgstr "Une explosion magique qui perce jusqu'à 2 points d'Armure."
 
 #: /data/items/berlin_bound nature spirit 5.item:UIRep:name
 msgid "Force 5 Nature Elemental Fetish"
-msgstr "Fétiche d'Élémentaire de Nature Force 5"
+msgstr "Fétiche de Nature, puissance 5"
 
 #: /data/items/berlin_bound nature spirit 5.item:UIRep:description
 msgid "Summons a Force 5 Nature Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire de Nature de Force 5. Le fétiche se consume entièrement lors de son utilisation."
+msgstr "Invoque un Esprit de la Nature de Puissance 5. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/berlin_sr 3 ranger arms sm-3.item:UIRep:description
 msgid "Rifle: Extremely powerful, and with a variable-magnification scope. Pierces up to 1 Armor."
@@ -137921,11 +137513,11 @@ msgstr "Fusil : très puissant, lunette variable, perce 1 point d'Armure."
 
 #: /data/items/berlin_bound nature spirit 4.item:UIRep:name
 msgid "Force 4 Nature Elemental Fetish"
-msgstr "Fétiche d'Élémentaire de Nature Force 4"
+msgstr "Fétiche de Nature, puissance 4"
 
 #: /data/items/berlin_bound nature spirit 4.item:UIRep:description
 msgid "Summons a Force 4 Nature Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire de Nature de Force 4. Le fétiche se consume entièrement lors de son utilisation."
+msgstr "Invoque un Esprit de la Nature de Puissance 4. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/berlin_spell toxic bolt 3.item:UIRep:name
 msgid "Acid Bolt III"
@@ -137965,11 +137557,11 @@ msgstr "Acide : PV -3 par tour"
 
 #: /data/items/berlin_bound nature spirit 1.item:UIRep:name
 msgid "Force 1 Nature Elemental Fetish"
-msgstr "Fétiche d'Élémentaire de Nature Force 1"
+msgstr "Fétiche de Nature, puissance 1"
 
 #: /data/items/berlin_bound nature spirit 1.item:UIRep:description
 msgid "Summons a Force 1 Nature Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire de Nature de Force 1. Le fétiche se consume entièrement lors de son utilisation."
+msgstr "Invoque un Esprit de la Nature de Puissance 1. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/berlin_spell toxic bolt 4.item:UIRep:name
 msgid "Acid Bolt IV"
@@ -138591,11 +138183,11 @@ msgstr "Un gilet protecteur en Kevlar et matériaux légers. Offre une excellent
 
 #: /data/items/berlin_bound earth spirit 1.item:UIRep:name
 msgid "Force 1 Earth Elemental Fetish"
-msgstr "Fétiche d'Élémentaire de Terre Force 1"
+msgstr "Fétiche de Terre, puissance 1"
 
 #: /data/items/berlin_bound earth spirit 1.item:UIRep:description
 msgid "Summons a Force 1 Earth Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire de Terre de Force 1. Le fétiche se consume entièrement lors de son utilisation."
+msgstr "Invoque un Esprit de la Terre de Puissance 1. Le fétiche se consume entièrement lors de son utilisation."
 
 #: /data/items/enhanced articulation.item:UIRep:description
 msgid "Bioware. Coats and lubricates joint surfaces of the legs to provide extreme fluidity of motion. +1 Dodge, +1 Quickness."
@@ -141705,7 +141297,7 @@ msgid "Using Stone Body Power"
 msgstr "Corps de pierre"
 
 msgid "Using this fetish summons a Force 6 Toxic Elemental. The fetish is consumed when used."
-msgstr "Invoque un Élémentaire Toxique de Force 6. Le fétiche se consume entièrement lors de son utilisation."
+msgstr "Invoque un Esprit Toxique de Puissance 6. Le fétiche se consume entièrement lors de son utilisation."
 
 msgid "Utility Man"
 msgstr "Ouvrier d'entretien"
@@ -142928,3 +142520,187 @@ msgstr "COUVERTURE LÉGÈRE\\nINTERPOSÉE"
 #. TRADFR-AJOUT
 msgid "LIGHT COVER\nINTERVENING"
 msgstr "COUVERTURE LÉGÈRE\nINTERPOSÉE"
+
+#. TRADFR-AJOUT
+msgid "Sutterlin Front Door"
+msgstr "Porte principale de Sutterlin"
+
+#. TRADFR-AJOUT
+msgid "Computer Workstation"
+msgstr "Poste de travail"
+
+#. TRADFR-AJOUT
+msgid "Door 01"
+msgstr "Porte 01"
+
+#. TRADFR-AJOUT
+msgid "Facility Camera Controls"
+msgstr "Commandes des caméras"
+
+#. TRADFR-AJOUT
+msgid "Hallway Vent"
+msgstr "Ventilation du couloir"
+
+#. TRADFR-AJOUT
+msgid "Matrix Node Door 1"
+msgstr "Nœud de la Porte 1"
+
+#. TRADFR-AJOUT
+msgid "Matrix Node Door 2"
+msgstr "Nœud de la Porte 2"
+
+#. TRADFR-AJOUT
+msgid "Matrix Node Hatch"
+msgstr "Trappe du nœud de la Matrice"
+
+#. TRADFR-AJOUT
+msgid "Sec Matrix Entrance"
+msgstr "Entrée de la matrice"
+
+#. TRADFR-AJOUT
+msgid "Security Cameras Node"
+msgstr "Nœud des caméras"
+
+#. TRADFR-AJOUT
+msgid "Security Grate 2"
+msgstr "Grille de sécurité 2"
+
+#. TRADFR-AJOUT
+msgid "Security Grate 3"
+msgstr "Grille de sécurité 3"
+
+#. TRADFR-AJOUT
+msgid "Security Grate 4"
+msgstr "Grille de sécurité 4"
+
+#. TRADFR-AJOUT
+msgid "West Door"
+msgstr "Porte ouest"
+
+#. TRADFR-AJOUT
+msgid "HEAVY COVER"
+msgstr "COUVERTURE LOURDE"
+
+#. TRADFR-AJOUT
+msgid "HEAVY COVER\nINTERVENING"
+msgstr "COUVERTURE LOURDE\nINTERPOSÉE"
+
+#. TRADFR-AJOUT
+msgid "APEX Drone Gyro Weapon Mount"
+msgstr "Monture d’arme gyroscopique du drone APEX"
+
+#. TRADFR-AJOUT
+msgid "Air Smmon"
+msgstr "Invocation d’air"
+
+#. TRADFR-AJOUT
+msgid "Alpha Cams FX Matrix Door"
+msgstr "Porte Matrix FX Caméras Alpha"
+
+#. TRADFR-AJOUT
+msgid "Astral Entity"
+msgstr "Entité astrale"
+
+#. TRADFR-AJOUT
+msgid "Aztecthnology Terminal"
+msgstr "Terminal d'Aztechnology"
+
+#. TRADFR-AJOUT
+msgid "B Aztecthnology Inventory Terminal"
+msgstr "Terminal d'inventaire d'Aztechnology B"
+
+#. TRADFR-AJOUT
+msgid "Becks Wife"
+msgstr "La femme de Becks"
+
+#. TRADFR-AJOUT
+msgid "Beta Cams FX Matrix Door"
+msgstr "Porte Matrix FX Caméras Beta"
+
+#. TRADFR-AJOUT
+msgid "Bu Mo Na Footlocker"
+msgstr "Coffre Bu Mo Na"
+
+#. TRADFR-AJOUT
+msgid "Cell Hack"
+msgstr "Pirater la cellule"
+
+#. TRADFR-AJOUT
+msgid "DNA Scanner"
+msgstr "Scanneur ADN"
+
+#. TRADFR-AJOUT
+msgid "Dermal Plating Mk 1"
+msgstr "Armure dermique Mk 1"
+
+#. TRADFR-AJOUT
+msgid "Dermal Plating Mk 2"
+msgstr "Armure dermique Mk 2"
+
+#. TRADFR-AJOUT
+msgid "Elevator Terminal2"
+msgstr "Terminal d’ascenseur 2"
+
+#. TRADFR-AJOUT
+msgid "Laboratory Lockdown Engaged"
+msgstr "Verrouillage du laboratoire activé"
+
+#. TRADFR-AJOUT
+msgid "Magnifiker Floor 2 Speaker"
+msgstr "Haut-parleur étage 2 Magnifiker"
+
+#. TRADFR-AJOUT
+msgid "Magnifiker Floor 3 Speaker"
+msgstr "Haut-parleur étage 3 Magnifiker"
+
+#. TRADFR-AJOUT
+msgid "Matrix Firewall2"
+msgstr "Pare-feu Matrix 2"
+
+#. TRADFR-AJOUT
+msgid "Matrix Firewall3"
+msgstr "Pare-feu Matrix 3"
+
+#. TRADFR-AJOUT
+msgid "Matrix Firewall4"
+msgstr "Pare-feu Matrix 4"
+
+#. TRADFR-AJOUT
+msgid "Pi 2 Pain Inducer"
+msgstr "Inducteur de douleur (Pi 2)"
+
+#. TRADFR-AJOUT
+msgid "Propaganda Cabnet"
+msgstr "Armoire à propagande"
+
+#. TRADFR-AJOUT
+msgid "Pump 1 Console"
+msgstr "Console de pompe 1"
+
+#. TRADFR-AJOUT
+msgid "Pump 2 Console"
+msgstr "Console de pompe 2"
+
+#. TRADFR-AJOUT
+msgid "Revenge Harrow"
+msgstr "Vengeance de Harrow"
+
+#. TRADFR-AJOUT
+msgid "Room 1 Speaker"
+msgstr "Haut-parleur salle 1"
+
+#. TRADFR-AJOUT
+msgid "Side LTG Box"
+msgstr "Boîte latérale LTG"
+
+#. TRADFR-AJOUT
+msgid "Tripwire Wave Pistol 1"
+msgstr "Pistolet à fil de détente Wave 1"
+
+#. TRADFR-AJOUT
+msgid "Tripwire2 Wave Pistol 1"
+msgstr "Pistolet à fil de détente Wave 2-1"
+
+#. TRADFR-AJOUT
+msgid "Tripwire2 Wave Pistol 2"
+msgstr "Pistolet à fil de détente Wave 2-2"
