@@ -73043,12 +73043,7 @@ msgstr ""
 "- WraithLike44 <19:01:29/11-18-54>"
 
 #: /data/convos/527abf9e636134b83400302e.convo:ConversationNode:text
-msgid ""
-">>>>>[Streets aren’t safe at the moment. If people aren’t out already, they'd better have some food and water stockpiled.\n"
-"\n"
-"The Schockwellenreiter posted something about the Lobatchevski, but I haven’t been able to find any evidence to corroborate that. Like Jast claims, it’s just the Rammbock defending their turf against these free agents.]<<<<<\n"
-"\n"
-"- Tolstoi <19:17:06/11-18-54>"
+msgid ">>>>>[Streets aren’t safe at the moment. If people aren’t out already, they'd better have some food and water stockpiled.\n\nThe Shockwellenreiter posted something about the Lobatchevski, but I haven’t been able to find any evidence to corroborate that. Like Jast claims, it’s just the Rammbock defending their turf against these free agents.]<<<<<\n\n- Tolstoi <19:17:06/11-18-54>"
 msgstr ""
 ">>>>>[Les rues ne sont pas sûres en ce moment. Si les gens ne sont pas déjà dehors, ils feraient mieux d'avoir de la nourriture et de l'eau en réserve.\n"
 "\n"
@@ -89251,7 +89246,7 @@ msgstr "\"D'une certaine manière, c'est une bonne chose pour nous,\" ajoute Hau
 msgid ""
 "Dr. Kristine Martin, director of research at Universal Omnitech, took a more cautious view of the CSMDS pandemic. \"This disease - or a mutant strain of it - could still do to us what it's doing to the dragons. That's why it's imperative that we find a cure quickly.\n"
 "\n"
-"\"Thankfully, we're getting close to doing just that. While standard zeta-interferon treatments have proven ineffective, we have been working around the clock to gengineer a variant of Z-interferon that can combat the disease.\\"
+"\"Thankfully, we're getting close to doing just that. While standard zeta-interferon treatments have proven ineffective, we have been working around the clock to gengineer a variant of Z-interferon that can combat the disease.\""
 msgstr ""
 "La Dre Kristine Martin, directrice de la recherche chez Universal Omnitech, adopte une vision plus prudente sur la pandémie du SDMIE. \"Cette maladie - ou une souche mutante de cette maladie - pourrait avoir les mêmes effets sur nous que sur les dragons. C'est pourquoi il est impératif que nous trouvions rapidement un remède.\"\n"
 "\n"
@@ -91441,21 +91436,7 @@ msgstr "Ce nœud contient le mot de passe de la porte de l'armurerie."
 # CONVO #? : 498000
 # ──────────────────────────────────────────────
 #: /data/convos/52fd38313361329c22001da5.convo:ConversationNode:text
-msgid ""
-"Total Missions Complete: $(global.mission_complete) \n"
-"Total Total Time: $(global.elapsed_time) \n"
-"Total Good Time: $(global.good_combat_time), $(global.good_friendly_time) \n"
-"Total Kills: $(global.kills) \n"
-"Total Damage Sent: $(global.dmg_snd) \n"
-"Total Damage Received: $(global.dmg_rcv) \n"
-"Total Heal Items Consumed: $(global.heal_item) \n"
-"Total Cheats: $(global.cheats_used) \n"
-"Current Time: $(team.good_combat_time), $(team.good_friendly_time)\n"
-"Current Kills: $(team.kills)\n"
-"Current Cheats: $(team.cheats_used)\n"
-"Player Kills: $(player.kills)\n"
-"Player Deaths: $(player.deaths)\n"
-"Player Damage: $(player.dmg_snd)"
+msgid "Total Missions Complete: $(global.mission_complete) \nTotal Total Time: $(global.elapsed_time) \nTotal Good Time: $(global.good_combat_time) , $(global.good_friendly_time) \nTotal Kills: $(global.kills) \nTotal Damage Sent: $(global.dmg_snd) \nTotal Damage Received: $(global.dmg_rcv) \nTotal Heal Items Consumed: $(global.heal_item) \nTotal Cheats: $(global.cheats_used) \nCurrent Time: $(team.good_combat_time) , $(team.good_friendly_time)\nCurrent Kills: $(team.kills)\nCurrent Cheats: $(team.cheats_used)\nPlayer Kills: $(player.kills)\nPlayer Deaths: $(player.deaths)\nPlayer Damage: $(player.dmg_snd)"
 msgstr "Missions totales terminées : $(global.mission_complete) \nTemps total : $(global.elapsed_time) \nTotal bon temps : $(global.good_combat_time), $(global.good_friendly_time) \nTotal d'ennemis tués : $(global.kills) \nDégâts totaux infligés : $(global.dmg_snd) \nDégâts totaux reçus : $(global.dmg_rcv) \nTotal d'objets de soin consommés : $(global.heal_item) \nTotal de triches : $(global.cheats_used) \nTemps actuel : $(team.good_combat_time), $(team.good_friendly_time)\nEnnemis tués actuellement : $(team.kills)\nTriches actuelles : $(team.cheats_used)\nEnnemis tués par le joueur : $(player.kills)\nMorts du joueur : $(player.deaths)\nDégâts infligés par le joueur : $(player.dmg_snd)"
 
 # ──────────────────────────────────────────────
@@ -94919,18 +94900,6 @@ msgid "Return to the Kreuzbasar in preparation for the attack on Vaulcair's esta
 msgstr "Retournez au Kreuzbasar afin de préparer l'assaut sur le domaine de Vauclair."
 
 #: /data/scenes/a3_apexrising_s2.srt:SceneDef:scene_synopsis
-msgid ""
-"Your trip back to the Kreuzbasar is a restless one. Now that APEX has been dealt with, the window of opportunity that you’ve been waiting for has opened. The Harfeld Manor is vulnerable.\n"
-"\n"
-"The video feed that the AI showed you circles over and over in your head. Vauclair, and Audran, and the strange woman in the containment device. The revelation that Vauclair runs the Harfeld estate. And his assertion that... *something*... was set to happen tonight.\n"
-"\n"
-"The train glides to a stop. You push through the doors and onto the platform. There’s no time to waste."
-msgstr ""
-"Le trajet de retour vers le Kreuzbasar est agité. Maintenant qu'APEX n'est plus une menace, la fenêtre d'opportunité que vous attendiez s'est enfin ouverte. Le domaine de Harfeld est vulnérable.\n"
-"\n"
-"Les images que l'IA vous a montrées tournent en boucle dans votre tête. Vauclair, et Audran, et cette étrange femme dans le caisson de confinement. La révélation que Vauclair dirige le domaine de Harfeld. Et son affirmation que... *quelque chose*... devait se produire ce soir.\n"
-"\n"
-"Le train s'immobilise en douceur. Vous vous frayez un chemin à travers les portes jusqu'au quai. Pas une seconde à perdre."
 
 #: /data/scenes/a3_haven.srt:CharacterInstance:char_name
 msgid "New Civilian"
@@ -95317,18 +95286,6 @@ msgstr "Descendre aux niveaux inférieurs"
 #: /data/scenes/a3_endgame_s3.srt:SceneDef:scene_synopsis
 #: /data/scenes/a3_endgame_s3.srt:SceneDef:scene_synopsis (variante
 #: post-révélation)
-msgid ""
-"You squeeze through the narrow gap beneath the floor panels and climb down into a large space beneath the lab complex. Darkness surrounds you, and the air smells moldy and stale.\n"
-"\n"
-"As your eyes slowly adjust to the light, you can make out the dim planes of cobweb-covered walls and scattered construction equipment. Judging by the dust and disrepair, this place appears to have been abandoned long ago.\n"
-"\n"
-"Meanwhile, somewhere else beneath the Harfeld Manor, Dr. Adrian Vauclair is preparing to wake a dragon and unleash it on an unsuspecting Berlin."
-msgstr ""
-"Vous vous glissez par l'étroit passage sous les panneaux du plancher et descendez dans un vaste espace sous le complexe du laboratoire. Les ténèbres vous environnent, et l'air sent la moisissure et le renfermé.\n"
-"\n"
-"Tandis que vos yeux s'accoutument peu à peu à la lumière, vous distinguez les plans ternes des murs couverts de toiles d'araignée et l'équipement de construction épars. À en juger par la poussière et l'état de délabrement, cet endroit semble abandonné depuis longtemps.\n"
-"\n"
-"Pendant ce temps, quelque part ailleurs sous le domaine de Harfeld, le Dr Adrian Vauclair se prépare à réveiller un dragon et à le lâcher sur un Berlin qui ne s'y attend pas."
 
 #: /data/scenes/a3_endgame_s4.srt:SceneDef:scene_title
 msgid "INTO THE DARK"
@@ -98856,34 +98813,10 @@ msgid "Wound: Increases Damage by 1"
 msgstr "Blessure : augmente les dégâts de 1"
 
 #: /data/misc/epilogue_earlyexit.bytes
-msgid ""
-"You chose to leave town with nothing but a credstick, your wits, and your damaged reputation.\n"
-"\n"
-"Oh, and your dog. He decided to stick around.\n"
-"\n"
-"One year later, you die in an alley. The official story is, \"Cram overdose.\" But what do those autopsy technicians know, anyways? Just a little huff every once in a while never hurt anybody. \n"
-"\n"
-"Oh, and the rest of your team died trying to avenge Monika without you. Good job, hero."
-msgstr "Vous avez choisi de quitter la ville avec pour seule richesse une puces-de-crédit, votre aplomb et votre réputation entachée.\n\nOh, et votre chien. Lui, il a décidé de rester.\n\nUn an plus tard, vous mourez dans une ruelle. La version officielle : « overdose de cram ». Mais que savent ces techniciens légistes, après tout ? Un petit rail de temps en temps, ça n'a jamais fait de mal à personne.\n\nOh, et le reste de votre équipe est mort en tentant de venger Monika sans vous. Beau travail, héros."
 
 #: /data/misc/epilogue_labintact_fwingapex.bytes
-msgid ""
-"Berlin NewsFax contains just one report of a shootout in an abandoned holdfast in the countryside, east of Berlin. In a matter of hours, the report vanishes without a trace, as do several prominent deckers who attempt to dig deeper into the event. \n"
-"The Flux State's anarchist rule remains until 2055 when joint corporate forces, acting with the support of the German government, invade the city. It's widely known that the Great Dragon Lofywr is responsible for orchestrating this action; the Golden Wyrm is said to be surprised by the speed and ferocity with which the F-State assembles to repel the attack. In 2060, rumors surface of Lofwyr meeting with an unknown representative of the Flux State. Hostilities abruptly cease - a truce is signed the same year, and Berlin is again divided by a wall.\n"
-"The Great Dragon Dunkelzahn is elected President of the United Canadian and American States in 2057. He is promptly assassinated as he leaves an inauguration party at the Watergate Hotel while in human form. Popular opinion is that another great dragon is responsible, as \"only a dragon can kill a dragon\"... but those in the shadows hint that an act of powerful blood magic is the cause.\n"
-"Rumors of an exchange between a \"godlike\" artificial intelligence and the feathered serpent Mujaji, ruler of Azania, first begin to surface in 2061. A decker named Tolstoi claims that this is a new stage in ongoing negotiations between the AI and dragonkind, but this claim cannot be confirmed.\n"
-"The name of Dr. Adrian Vauclair has since been lost to the shadows...\n"
-msgstr "Le Berlin NewsFax ne consacre qu'un seul reportage à une fusillade survenue dans une forteresse abandonnée de la campagne, à l'est de Berlin. En quelques heures, le reportage disparaît sans laisser de trace, tout comme plusieurs deckers de renom qui avaient tenté de creuser l'affaire.\n\nLa règle anarchiste de le Flux State perdure jusqu'en 2055, lorsque des forces corporatistes conjointes, avec l'appui du gouvernement allemand, envahissent la ville. Tout le monde sait que le Grand Dragon Lofwyr en est l'orchestrateur ; on prétend que le Wyrm doré a été surpris par la vitesse et la férocité avec lesquelles le F-État s'est dressé pour repousser l'assaut. En 2060, des rumeurs font état d'une rencontre entre Lofwyr et un représentant inconnu de le Flux State. Les hostilités cessent brutalement : une trêve est signée la même année, et Berlin est à nouveau divisée par un mur.\n\nLe Grand Dragon Dunkelzahn est élu président des États-Unis canado-américains en 2057. Il est assassiné sans plus attendre alors qu'il quitte en forme humaine une fête d'investiture à l'hôtel Watergate. L'opinion publique accuse un autre grand dragon, car « seul un dragon peut tuer un dragon »... mais dans l'ombre, on murmure qu'un acte de puissante magie du sang en est la cause.\n\nDes rumeurs d'échange entre une intelligence artificielle « divine » et le serpent à plumes Mujaji, souverain de l'Azanie, commencent à filtrer en 2061. Un decker nommé Tolstoi prétend qu'il s'agit d'une nouvelle étape dans des négociations en cours entre l'IA et l'espèce des dragons, mais l'affirmation ne peut être confirmée.\n\nLe nom du Dr Adrian Vauclair, depuis, s'est perdu dans les ombres...\n"
 
 #: /data/misc/epilogue_thehorrors.bytes
-msgid ""
-"By the year 2065, metahumanity has been reduced to an endangered species.\n"
-"Huddling in sewers, subway tunnels and underground bunkers, desperate clusters of survivors fight with one another over dwindling supplies of food and water. They have long since learned to carry out their conflicts in silence; noise can attract the predators that now dominate the Earth's surface. To draw the attention of a Horror is to invite a hideous death.\n"
-"On the surface, the Horrors congregate in roiling swarms. They slither, scuttle, and crawl over the bones of metahuman civilization, hunting in packs and eviscerating anything with a heartbeat.\n"
-"The largest of these monstrosities hang impossibly in the sky above the ruins of the world's great cities, casting shadows that stretch miles across. These godlike leviathans gorge themselves on the residual misery of the long dead. Slowly but surely, they pick the carcass of mankind's reign clean.\n"
-"Hope is a thing of the past. Metahumanity has reached its end.\n"
-"But the scourge that has replaced it has just begun.\n"
-msgstr "En l'an 2065, la métahumanité s'est réduite à une espèce en voie de disparition.\n\nBlottis dans les égouts, les tunnels de métro et les bunkers souterrains, des groupes désespérés de survivants se battent entre eux pour des réserves de nourriture et d'eau qui s'amenuisent. Ils ont appris depuis longtemps à mener leurs conflits en silence : le bruit attire les prédateurs qui dominent désormais la surface de la Terre. Attirer l'attention d'un Horror, c'est inviter une mort atroce.\n\nÀ la surface, les Horrors se regroupent en essaims tournoyants. Ils rampent, fourmillent et grouillent sur les os de la civilisation métahumaine, chassant en meute et éviscérant tout ce qui a un cœur.\n\nLes plus vastes de ces monstruosités planent, défiant les lois de la nature, dans le ciel au-dessus des ruines des grandes villes du monde, projetant des ombres qui s'étirent sur des kilomètres. Ces léviathans divins se gavent de la misère résiduelle des morts de longue date. Lentement mais sûrement, ils nettoiient la carcasse du règne de l'humanité jusqu'à l'os.\n\nL'espoir appartient au passé. La métahumanité a atteint sa fin.\n\nMais le fléau qui l'a remplacée ne fait que commencer.\n"
 
 #: /data/misc/epilogue_labdestroyed_fwingkilled.bytes
 msgid ""
@@ -98906,8 +98839,6 @@ msgstr "Le Berlin NewsFax ne consacre qu'un seul reportage à une explosion de g
 
 #: /data/misc/epilogue_labintact_fwingkilled.bytes (et jumeau
 #: epilogue_labintact_fwingleftbehind.bytes, texte identique)
-msgid "Berlin NewsFax contains just one report of a shootout in an abandoned holdfast in the countryside east of Berlin. The identity of the combatants remains unknown, though several rival political factions are suspected, and the location is soon cordoned off by unidentified corporate forces. This news is eclipsed when Saeder-Krupp announces its acquisition of Arianespace, the last remaining arm of the European space program. \n\n\nThe Flux State's anarchist rule remains until 2055 when joint corporate forces, acting with the support of the German government, invade the city. It’s widely known that the Great Dragon Lofywr is responsible for orchestrating this action. After weeks of fighting, the surviving anarchists are forced to retreat to the eastern part of the city. A truce is signed in 2060 and Berlin is again divided by a wall.\n\n\nThe Great Dragon Dunkelzahn is elected President of the United Canadian and American States in 2057. He is promptly assassinated as he leaves an inauguration party at the Watergate Hotel while in human form. Popular opinion is that another great dragon is responsible, as \"only a dragon can kill a dragon\"... but those in the shadows hint that an act of powerful blood magic is the cause.\n\n\nMemories of Feuerschwinge and of the Dragonfall fade further into obscurity, replaced by the media's fascination with the dating habits of the latest simsense stars.\n\n\nThe name of Dr. Adrian Vauclair has since been lost to the shadows..."
-msgstr "Le Berlin NewsFax ne consacre qu'un seul reportage à une fusillade survenue dans une forteresse abandonnée de la campagne, à l'est de Berlin. L'identité des combattants reste inconnue, quoique plusieurs factions politiques rivales soient suspectées, et le site est rapidement bouclé par des forces corporatistes non identifiées. L'information est éclipsée lorsque Saeder-Krupp annonce l'acquisition d'Arianespace, le dernier avatar du programme spatial européen.\n\nLa règle anarchiste de le Flux State perdure jusqu'en 2055, lorsque des forces corporatistes conjointes, avec l'appui du gouvernement allemand, envahissent la ville. Tout le monde sait que le Grand Dragon Lofwyr en est l'orchestrateur. Après des semaines de combats, les anarchistes survivants doivent se replier vers l'est de la ville. Une trêve est signée en 2060 et Berlin est à nouveau divisée par un mur.\n\nLe Grand Dragon Dunkelzahn est élu président des États-Unis canado-américains en 2057. Il est assassiné sans plus attendre alors qu'il quitte en forme humaine une fête d'investiture à l'hôtel Watergate. L'opinion publique accuse un autre grand dragon, car « seul un dragon peut tuer un dragon »... mais dans l'ombre, on murmure qu'un acte de puissante magie du sang en est la cause.\n\nLes souvenirs de Feuerschwinge et du Dragonfall s'enfoncent toujours plus dans l'oubli, remplacés par la fascination des médias pour les habitudes sentimentales des dernières stars du simsense.\n\nLe nom du Dr Adrian Vauclair, depuis, s'est perdu dans les ombres...\n"
 
 #: /data/misc/epilogue_labintact_fwingreleased.bytes
 msgid "Berlin NewsFax contains just one report of a shootout in an abandoned holdfast in the countryside east of Berlin. The identity of the combatants remains unknown, though several rival political factions are suspected, and the location is soon cordoned off by unidentified corporate forces. This news is eclipsed when Saeder-Krupp announces its acquisition of Arianespace, the last remaining arm of the European space program. \n\n\nThe Flux State's anarchist rule remains until 2055 when joint corporate forces, acting with the support of the German government, invade the city. It's widely known that the Great Dragon Lofywr is responsible for orchestrating this action. After weeks of fighting, the surviving anarchists are forced to retreat to the eastern part of the city. A truce is signed in 2060 and Berlin is again divided by a wall.\n\n\nThe Great Dragon Dunkelzahn is elected President of the United Canadian and American States in 2057. He is promptly assassinated as he leaves an inauguration party at the Watergate Hotel while in human form. Popular opinion is that another great dragon is responsible, as \"only a dragon can kill a dragon\"... but those in the shadows hint that an act of powerful blood magic is the cause.\n\n\nGrainy photographs of a large winged creature crossing a full moon above the Harz Mountains circulate in Germany for several years. Conspiracy theorists take this as evidence that a new Great Dragon has emerged... but when no further sightings are reported, interest wanes.\n\n\nThe name of Dr. Adrian Vauclair has since been lost to the shadows..."
@@ -123586,8 +123517,6 @@ msgid "Heavy Cover"
 msgstr "Couvert lourd"
 
 #. TRADFR-TABLE-MIGRATION v135
-msgid "Haste AP +1"
-msgstr "Hâte PA +1"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Flanked"
@@ -123639,13 +123568,11 @@ msgid "Control"
 msgstr "Contrôler"
 
 #. TRADFR-TABLE-MIGRATION v135
-msgid "Full Auto"
+msgid "Full Auto."
 msgstr "Tir automatique"
 
 #. TRADFR-TABLE-MIGRATION v135
 #. TRADFR-TABLE-MIGRATION v135
-msgid "No wound to heal"
-msgstr "Aucune blessure à soigner"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Aim"
@@ -123670,8 +123597,6 @@ msgid "Targets an area with your current weapon and selected ability. This ends 
 msgstr "Prend pour cible une zone avec votre arme actuelle et l'abilité sélectionnée. Cela met fin à votre tour. Un ennemi qui se déplace ou attaque dans cette zone subira une contre-attaque."
 
 #. TRADFR-TABLE-MIGRATION v135
-msgid "Mark Target"
-msgstr "Marquer la cible"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Mark Target 1"
@@ -123690,8 +123615,6 @@ msgid "Marks enemy, causing them to become easier to hit."
 msgstr "Marque l'ennemi, le rendant plus facile à toucher."
 
 #. TRADFR-TABLE-MIGRATION v135
-msgid "Assassin Program."
-msgstr "Programme Assassin."
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Basic Matrix Attack"
@@ -123710,8 +123633,6 @@ msgid "An area-effect matrix attack that deals -75 IP DMG to IC and deckers."
 msgstr "Une attaque matricielle de zone qui inflige -75 PI aux CI et aux deckers."
 
 #. TRADFR-TABLE-MIGRATION v135
-msgid "Heal Wound III"
-msgstr "Soins III"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Game Difficulty: Normal"
@@ -124636,13 +124557,9 @@ msgid "High Threat Response Team Arrival: 25 turns"
 msgstr "Arrivée de l'équipe d'intervention : 25 tours"
 
 #. TRADFR-TABLE-MIGRATION v135
-msgid "The glittering halls of the Aztechnology facility stand in sharp contrast to the megacorp's unsavory reputation. Everything in here screams “money,” from the mirror-polish on the floors to the obsidian inlays in the walls.\n\nThe generators - and the Bloodline project - lie somewhere beneath your feet."
-msgstr "Les salles scintillantes de l'installation d'Aztechnology tranchent violemment avec la réputation peu recommandable de la mégacorp. Tout ici respire l'argent, des sols polis comme des miroirs aux incrustations d'obsidienne des murs.\n\nLes générateurs - et le projet Bloodline - se trouvent quelque part sous vos pieds."
 
 #. TRADFR-TABLE-MIGRATION v135
 #. TRADFR-TABLE-MIGRATION v135
-msgid "Elevator Control"
-msgstr "Commande d'ascenseur"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Main Floor Door Control Node"
@@ -124869,8 +124786,6 @@ msgid "Cafe Cezve"
 msgstr "Café Cezve"
 
 #. TRADFR-TABLE-MIGRATION v135
-msgid "The U-Bahn feels especially cramped on your ride back to the Kreuzbasar. In your mind's eye, you can still see the carnage that you left behind at the AG Chemie building. Memories replay themselves over and over in your mind - fleeting visions of a hulking thing made of muscle and chrome.\n\nYou put them aside. Shelve them for later. The job is over; it's time to collect your pay."
-msgstr "Le U-Bahn semble particulièrement exigu pendant votre trajet de retour vers le Kreuzbasar. Dans votre esprit, vous revoyez encore le carnage que vous avez laissé derrière vous à l'immeuble d'AG Chemie. Les souvenirs se rejouent en boucle : visions fugaces d'une chose massive faite de muscles et de chrome.\n\nVous les mettez de côté. Vous les rangerez pour plus tard. Le boulot est fini ; c'est l'heure d'encaisser."
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Door Console"
@@ -125010,8 +124925,6 @@ msgid "cardbord box"
 msgstr "Boîte en carton"
 
 #. TRADFR-TABLE-MIGRATION v135
-msgid "Enter \"Warehouse\""
-msgstr "Entrer dans l'entrepôt"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Enter Warehouse"
@@ -125022,8 +124935,6 @@ msgid "enter \"warehouse\""
 msgstr "Entrer dans l'entrepôt"
 
 #. TRADFR-TABLE-MIGRATION v135
-msgid "enter warehouse"
-msgstr "Entrer dans l'entrepôt"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Barrels"
@@ -125050,8 +124961,6 @@ msgid "courier drone"
 msgstr "drone coursier"
 
 #. TRADFR-TABLE-MIGRATION v135
-msgid "Courier Drones"
-msgstr "Drones coursiers"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "courier drones"
@@ -125234,16 +125143,12 @@ msgid "Terminal"
 msgstr "Terminal"
 
 #. TRADFR-TABLE-MIGRATION v135
-msgid "You thread your way through the trees of the Schönbuch Forest, tracing your way back to the thicket where you and Glory hid the van. The inferno that consumed Feuerstelle is spreading, and the conflagration casts the forest around you in a sinister orange light.\n\nThe heat at your back is intense. Unbearable. Far ahead, Glory blazes a trail for you to follow, shredding the foliage in her path. Marta shepherds the shellshocked initiates along behind you, doing what she can to keep them calm and moving.\n\nThe fire is moving fast, but you're faster. As Marta helps the last of the kids into the van, you put the vehicle in gear and punch the accelerator. The burning ruin of Feuerstelle recedes into the distance, a glowing speck in the rear-view mirror. The peace and safety of the Kreuzbasar lie ahead."
-msgstr "Vous vous fraiez un chemin entre les arbres de la forêt de Schönbuch, retrouvant la trace du fourré où vous et Glory aviez caché le van. La fournaise qui a dévoré la Feuerstelle se propage, et l'incendie baigne la forêt autour de vous d'une lumière orange sinistre.\n\nLa chaleur dans votre dos est intense. Insoutenable. Loin devant, Glory vous ouvre un passage en déchiquetant le feuillage sur son chemin. Marta conduit les initiés hébétés derrière vous, faisant ce qu'elle peut pour les garder calmes et en mouvement.\n\nLe feu est rapide, mais vous l'êtes davantage. Tandis que Marta aide les derniers gamins à monter dans le van, vous enclenchez et écrasez l'accélérateur. La ruine en flammes de la Feuerstelle s'éloigne, une tache incandescente dans le rétroviseur. La paix et la sécurité du Kreuzbasar sont devant vous."
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "You thread your way through the trees of the Schönbuch Forest, tracing your way back to the thicket where you and Glory hid the van. The inferno that consumed Feuerstelle is spreading, and the conflagration casts the forest around you in a sinister orange light.\n\nThe heat at your back is intense. Unbearable. Far ahead, Glory blazes a trail for you to follow, shredding the foliage in her path. The liberated initiates teeter on the edge of panic as they struggle to keep pace behind you.\n\nThe fire is moving fast, but you're faster. As Glory helps the last of the kids into the van, you put the vehicle in gear and punch the accelerator. The burning ruin of Feuerstelle recedes into the distance, a glowing speck in the rear-view mirror. The peace and safety of the Kreuzbasar lie ahead."
 msgstr "Vous vous fraiez un chemin entre les arbres de la forêt de Schönbuch, retrouvant la trace du fourré où vous et Glory aviez caché le van. La fournaise qui a dévoré la Feuerstelle se propage, et l'incendie baigne la forêt autour de vous d'une lumière orange sinistre.\n\nLa chaleur dans votre dos est intense. Insoutenable. Loin devant, Glory vous ouvre un passage en déchiquetant le feuillage sur son chemin. Les initiés libérés oscillent au bord de la panique, luttant pour suivre derrière vous.\n\nLe feu est rapide, mais vous l'êtes davantage. Tandis que Glory aide les derniers gamins à monter dans le van, vous enclenchez et écrasez l'accélérateur. La ruine en flammes de la Feuerstelle s'éloigne, une tache incandescente dans le rétroviseur. La paix et la sécurité du Kreuzbasar sont devant vous."
 
 #. TRADFR-TABLE-MIGRATION v135
-msgid "You thread your way through the trees of the Schönbuch Forest, tracing your way back to the thicket where you and Glory hid the van. The inferno that consumed Feuerstelle is spreading, and the conflagration casts the forest around you in a sinister orange light.\n\nThe heat at your back is intense. Unbearable. Far ahead, Glory blazes a trail for you to follow, shredding the foliage in her path. The liberated initiates teeter on the edge of panic as they struggle to keep pace behind you.\n\nThe fire is moving fast, but you're faster. You clamber into the van, put the vehicle in gear, and punch the accelerator. The burning ruin of Feuerstelle recedes into the distance, a glowing speck in the rear-view mirror. The peace and safety of the Kreuzbasar lie ahead."
-msgstr "Vous vous fraiez un chemin entre les arbres de la forêt de Schönbuch, retrouvant la trace du fourré où vous et Glory aviez caché le van. La fournaise qui a dévoré la Feuerstelle se propage, et l'incendie baigne la forêt autour de vous d'une lumière orange sinistre.\n\nLa chaleur dans votre dos est intense. Insoutenable. Loin devant, Glory vous ouvre un passage en déchiquetant le feuillage sur son chemin. Les initiés libérés oscillent au bord de la panique, luttant pour suivre derrière vous.\n\nLe feu est rapide, mais vous l'êtes davantage. Vous vous hissez dans le van, enclenchez et écrasez l'accélérateur. La ruine en flammes de la Feuerstelle s'éloigne, une tache incandescente dans le rétroviseur. La paix et la sécurité du Kreuzbasar sont devant vous."
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Control Panel"
@@ -125587,11 +125492,9 @@ msgstr "Votre équipe rejoint la station U-Bahn la plus proche. Vingt minutes pl
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "The U-Bahn trip back from the Adenauerplatz is a shaky one. Surprisingly, the train is packed - the only empty seats are at the very back of the car.\n\nA haggard-looking young mother marches down the aisle, dragging her three screaming children behind her. Two boys and a girl, each around six years old. As the woman nears you, her eyes fix on the frozen pouches of bio-engineered meat that you liberated from Sutterlin's executive freezer.\n\nShe opens her mouth to say something, but at that moment, the little girl jams a finger into her brother's nose. The boy howls, and the young mother's shoulders slump. Slowly, robotically, she turns back toward her destination and begins to trundle forward, dragging her squalling offspring forward with the solemnity of a funeral procession.\n\nEventually, the train hums to a stop. You debark gratefully, lugging a freezer's worth of bioware samples behind you."
-msgstr "Le retour en U-Bahn depuis l'Adenauerplatz est cahoteux. Étonnamment, le train est bondé - les seules places libres sont tout au fond de la voiture.\n\nUne jeune mère épuisée débarque dans l'allée, traînant ses trois enfants hurlants derrière elle. Deux garçons et une fille, tous d'environ six ans. À votre approche, les yeux de la femme se posent sur les poches de viande bio-ingénierie congelée que vous avez libérées du congélateur privé de Sutterlin.\n\nElle ouvre la bouche pour dire quelque chose, mais à ce moment-là, la petite fille enfonce un doigt dans le nez de son frère. Le garçon hurle, et les épaules de la jeune mère s'affaissent. Lentement, robotiquement, elle se détourne et repart, traînant sa marmaille braillarde avec la solennité d'un cortège funèbre.\n\nFinalement, le train s'arrête en ronronnant. Vous descendez avec soulagement, traînant derrière vous un congélateur entier d'échantillons bioware."
+msgstr "Le retour en U-Bahn depuis l'Adenauerplatz est cahoteux. Étonnamment, le train est bondé - les seules places libres sont tout au fond de la voiture.\n\nUne jeune mère épuisée débarque dans l'allée, traînant ses trois enfants hurlants derrière elle. Deux garçons et une fille, tous d'environ six ans. À votre approche, les yeux de la femme se posent sur les poches de viande bio-ingénierie congelée que vous avez libérées du congélateur privé de Sutterlin.\n\nElle ouvre la bouche pour dire quelque chose, mais à ce moment-là, la petite fille enfonce un doigt dans le nez de son frère. Le garçon hurle, et les épaules de la jeune mère s'affaissent. Lentement, robotiquement, elle se détourne et repart, traînant sa marmaille braillarde avec la solennité d'un cortège funèbre.\n\nFinalement, le train s'arrête en ronronnant. Vous descendez avec soulagement, traînant derrière vous un congélateur entier d'échantillons bioware.\n"
 
 #. TRADFR-TABLE-MIGRATION v135
-msgid "The U-Bahn ride home is smooth and uneventful. The high-ups at OTK International must be scrambling to try and recover their losses. It's only a matter of time before they make the call and Amsel's compromised data is uploaded to Knight Errant's commlinks.\n\nYou're going to be rolling into Aztechnology with one hell of an advantage. Not bad for a night's work..."
-msgstr "Le retour en U-Bahn se passe sans histoire. Les pontes d'OTK International doivent se démener pour limiter les dégâts. Ce n'est qu'une question de temps avant qu'ils passent l'appel et que les données compromises d'Amsel atterrissent sur les commlinks de Knight Errant.\n\nVous allez débarquer chez Aztechnology avec un sacré avantage. Pas mal pour une nuit de boulot..."
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "The U-Bahn ride home feels especially comforting today. The Berlin chapter of the Humanis Policlub has suffered a terrible blow, and you’re the one who dealt it. Volker Stahl’s plan to incite a wave of bloody violence across Berlin has been derailed.\n\nIt isn’t often that a shadowrunner gets to prevent an atrocity on the job."
@@ -125602,8 +125505,6 @@ msgid "The rest of the trip home is uneventful, but one thing is clear: Someone 
 msgstr "Le reste du trajet se déroule sans incident, mais une chose est claire : quelqu'un vous chasse. Cette embuscade n'était pas un banal affrontement de gangs, mais une tentative organisée de vous assassiner. Si Green Winters disait vrai, celui qui l'a tué est maintenant après vous.\n\nLe PDA récupéré sur vos agresseurs contient peut-être des réponses. Il est temps de rentrer à la planque et de consulter Paul Amsel."
 
 #. TRADFR-TABLE-MIGRATION v135
-msgid "Your return trip to the Kreuzbasar is a quiet one - the train from the Frankfurter Tor is empty, save for you. There's nothing to distract you from your thoughts.\n\nYou're finished with the first part of your \"audition.\" Luca Duerr is waiting at Cafe Cezve to administer the second."
-msgstr "Votre retour au Kreuzbasar se fait dans le calme - le train du Frankfurter Tor est vide, à part vous. Rien ne vient distraire vos pensées.\n\nVous avez terminé la première partie de votre \"audition\". Luca Duerr vous attend au Cafe Cezve pour administrer la seconde."
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "The fresh-air of the Kreuzbasar is a welcome relief after your time in the sewers. A cool breeze drifts across the street, carrying with it the smells of food being prepared, cheap alcohol being poured, and fires being lit against the cold.\n\nThe stench of the sewers, however, still lingers in your nose, a bad olfactory aftertaste. At least the pumps are working again - sewage overflowing into the streets would certainly smell far worse."
@@ -125614,12 +125515,8 @@ msgid "You emerge from the U-Bahn station and out onto the familiar streets of t
 msgstr "Vous émergez de la station U-Bahn pour retrouver les rues familières du Kreuzbasar. L'énergie qui règne ici tranche avec l'humeur lasse et lentement engloutie de Gesundbrunnen. Le Kreuzberg est une île d'espoir, encore à flot au milieu des courants dangereux du Flux State. Mais il n'en faudrait pas beaucoup pour la faire chavirer.\n\nIl est temps de trouver Gunari et de lui annoncer la nouvelle."
 
 #. TRADFR-TABLE-MIGRATION v135
-msgid "Your trip back to the Kreuzbasar is a restless one. Now that APEX has been dealt with, the window of opportunity that you've been waiting for has opened. The Harfeld Manor is vulnerable. \n\nThe video feed that the AI showed you circles over and over in your head. Vauclair, and Audran, and the strange woman in the containment device. The revelation that Vauclair runs the Harfeld estate. And his assertion that… *something*... was set to happen tonight."
-msgstr "Votre retour au Kreuzbasar est agité. Maintenant qu'APEX a été neutralisé, la fenêtre d'opportunité que vous attendiez s'est ouverte. Le manoir d'Harfeld est vulnérable. \n\nLes images que l'IA vous a montrées tournent encore et encore dans votre tête. Vauclair, Audran, et la mystérieuse femme dans le caisson de confinement. La révélation que Vauclair dirige le domaine d'Harfeld. Et son assertion que... *quelque chose*... devait se produire ce soir."
 
 #. TRADFR-TABLE-MIGRATION v135
-msgid "You step out of the van, climbing down into the tunnel leading back to your safehouse. \n\nJust hours ago, you saved Berlin from fire and ash, from the would-be sacrifice of Dr. Adrian Vauclair. It feels strange now, returning in secret. In silence. The other residents of the Kreuzbasar go about their business, unaware of what almost happened here tonight.\n\nIt's finally over. Your team, and your kiez, are safe once again."
-msgstr "Vous sortez du van et descendez dans le tunnel qui ramène à votre planque. \n\nIl y a quelques heures à peine, vous avez sauvé Berlin du feu et des cendres, du sacrifice que préparait le Dr Adrian Vauclair. C'est étrange, maintenant, de rentrer en secret. En silence. Les autres habitants du Kreuzbasar vaquent à leurs occupations, ignorant ce qui a failli se produire ici ce soir.\n\nC'est fini. Votre équipe et votre kiez sont à nouveau en sécurité."
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "You emerge from the foulness of the sewers only to be met with the equally dark stench of cordite and death. Although you’ve saved the kiez, it is far from unharmed. Residents wander the streets dazed, holding their wounds, tending to others, observing the damage. The look in their eyes tells the story - their illusion of safety has been shattered.\n\nYou enter Paul Amsel’s trade emporium already knowing what you’ll find there. The knowledge doesn’t make the discovery any easier. "
@@ -125726,8 +125623,6 @@ msgid "Elevator Door Exit"
 msgstr "Porte de sortie de l'ascenseur"
 
 #. TRADFR-TABLE-MIGRATION v135
-msgid "Control Room Back Door"
-msgstr "Porte arrière de la salle de contrôle"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Locked Ganger Boxes"
@@ -125802,8 +125697,6 @@ msgid "Magnifiker Amulets Collected"
 msgstr "Amulettes du Magnifiker récupérées"
 
 #. TRADFR-TABLE-MIGRATION v135
-msgid "Magnifier Amulets Collected"
-msgstr "Amulettes du Magnifiker récupérées"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Magnifiker Amulet"
@@ -125830,8 +125723,6 @@ msgid "Magnifier Amulets Collected: {0}"
 msgstr "Amulettes du Magnifiker récupérées : {0}"
 
 #. TRADFR-TABLE-MIGRATION v135
-msgid "Magnifiker Amulets"
-msgstr "Amulettes du Magnifiker"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Magnifier Amulets"
@@ -126712,8 +126603,6 @@ msgid "Action Points Upgraded"
 msgstr "Points d'action améliorés"
 
 #. TRADFR-TABLE-MIGRATION v135
-msgid "Attack"
-msgstr "Attaque"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Move + Attack"
@@ -126768,8 +126657,6 @@ msgid "Spirit Control"
 msgstr "Contrôle d'esprits"
 
 #. TRADFR-TABLE-MIGRATION v135
-msgid "Drone Control"
-msgstr "Contrôle de drone"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Chi Casting"
@@ -126924,7 +126811,7 @@ msgid "Inspect"
 msgstr "Examiner"
 
 #. TRADFR-TABLE-MIGRATION v135
-msgid "Talk"
+msgid "Talk."
 msgstr "Parler"
 
 #. TRADFR-TABLE-MIGRATION v135
@@ -126977,7 +126864,7 @@ msgid "Banish Spirit?"
 msgstr "Bannir l'esprit ?"
 
 #. TRADFR-TABLE-MIGRATION v135
-msgid "Summon Spirit"
+msgid "Summon Bug Spirit"
 msgstr "Invoquer un esprit"
 
 #. TRADFR-TABLE-MIGRATION v135
@@ -127570,8 +127457,6 @@ msgid "Perspective"
 msgstr "Perspective"
 
 #. TRADFR-TABLE-MIGRATION v135
-msgid "Free"
-msgstr "Libre"
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "Fast"
@@ -127622,11 +127507,11 @@ msgid "Role:"
 msgstr "Rôle :"
 
 #. TRADFR-TABLE-MIGRATION v135
-msgid "Gender:"
+msgid "Gender"
 msgstr "Genre :"
 
 #. TRADFR-TABLE-MIGRATION v135
-msgid "Race:"
+msgid "Race"
 msgstr "Race :"
 
 #. TRADFR-TABLE-MIGRATION v135
@@ -132693,7 +132578,7 @@ msgid "Decreases the target's Armor by 1. Lasts 2 RNDS."
 msgstr "Réduit l'Armure de la cible de 1. Dure 2 tours."
 
 msgid "Decreases the target's Armor by 2. Lasts 4 RNDS."
-msgstr "Réduit l'Armure de la cible de 2. Dure 4 tours."
+msgstr "Réduit l'Armure de la cible de 2 points. Dure 4 tours."
 
 msgid "Decreases the target's Armor by 3. Lasts 4 RNDS."
 msgstr "Réduit l'Armure de la cible de 3. Dure 4 tours."
@@ -132756,7 +132641,7 @@ msgstr "Poing de roche"
 msgid "Stone Body"
 msgstr "Corps de Pierre"
 
-msgid "Enemies within a range of 3 squares have their action costs go up by 1 AP. Lasts 3 RNDS"
+msgid "Enemies within a range of 3 squares have their action costs go up by 1 AP. Lasts 3 RNDS."
 msgstr "Le coût des actions des ennemis se trouvant dans un rayon de 3 cases augmente de 1 PA. Cet effet dure 3 tours"
 
 msgid "A explosion of acid that does 10 HP DMG, and an ongoing 5 HP DMG. Strips 1 Armor from the target. Lasts 2 RNDS."
@@ -132894,26 +132779,18 @@ msgstr "Foudre 3"
 
 # ═══ CHARGEMENTS DU HUB — dossier CHARGEMENT-HUB-ECRANS-001 (20/12, HawK-EyE) ═══
 
-msgid "Your team makes its way back to the nearest U-Bahn station. Twenty minutes later, you're on a return trip to the Kreuzbasar, leaving the filth of Drogenkippe far behind. But the image of Green Winters' twisted corpse continues to linger in your mind.\n\nYou lift one of the discs that you pulled from Winters' safe to the light. Reflections dance off of its surface.\n\nWith luck, you'll soon have the answers that you've been looking for.\n\n"
-msgstr "Votre équipe rejoint la station U-Bahn la plus proche. Vingt minutes plus tard, vous êtes en route pour le Kreuzbasar, laissant loin derrière vous la crasse de Drogenkippe. Mais l'image du cadavre tordu de Green Winters continue de hanter votre esprit.\n\nVous portez l'un des disques que vous avez subtilisés du coffre de Winters à la lumière. Des reflets dansent à sa surface.\n\nAvec un peu de chance, vous aurez bientôt les réponses que vous cherchez.\n\n"
 
-msgid "The U-Bahn trip back from the Adenauerplatz is a shaky one. Surprisingly, the train is packed - the only empty seats are at the very back of the car.\n\nA haggard-looking young mother marches down the aisle, dragging her three screaming children behind her. Two boys and a girl, each around six years old. As the woman nears you, her eyes fix on the frozen pouches of bio-engineered meat that you liberated from Sutterlin's executive freezer.\n\nShe opens her mouth to say something, but at that moment, the little girl jams a finger into her brother's nose. The boy howls, and the young mother's shoulders slump. Slowly, robotically, she turns back toward her destination and begins to trundle forward, dragging her squalling offspring forward with the solemnity of a funeral procession.\n\nEventually, the train hums to a stop. You debark gratefully, lugging a freezer's worth of bioware samples behind you.\n"
-msgstr "Le retour en U-Bahn depuis l'Adenauerplatz est cahoteux. Étonnamment, le train est bondé - les seules places libres sont tout au fond de la voiture.\n\nUne jeune mère épuisée débarque dans l'allée, traînant ses trois enfants hurlants derrière elle. Deux garçons et une fille, tous d'environ six ans. À votre approche, les yeux de la femme se posent sur les poches de viande bio-ingénierie congelée que vous avez libérées du congélateur privé de Sutterlin.\n\nElle ouvre la bouche pour dire quelque chose, mais à ce moment-là, la petite fille enfonce un doigt dans le nez de son frère. Le garçon hurle, et les épaules de la jeune mère s'affaissent. Lentement, robotiquement, elle se détourne et repart, traînant sa marmaille braillarde avec la solennité d'un cortège funèbre.\n\nFinalement, le train s'arrête en ronronnant. Vous descendez avec soulagement, traînant derrière vous un congélateur entier d'échantillons bioware.\n"
 
 msgid "The U-Bahn feels especially cramped on your ride back to the Kreuzbasar. In your mind’s eye, you can still see the carnage that you left behind at the AG Chemie building. Memories replay themselves over and over in your mind - fleeting visions of a hulking thing made of muscle and chrome.\n\nYou put them aside. Shelve them for later. The job is over; it’s time to collect your pay."
-msgstr "Le U-Bahn semble particulièrement exigu pendant votre trajet de retour vers le Kreuzbasar. Dans votre esprit, vous revoyez encore le carnage que vous avez laissé derrière vous dans le bâtiment d'AG Chemie. Les souvenirs se rejouent encore et encore dans votre tête - visions fugaces d'une chose massive faite de muscles et de chrome.\n\nVous les mettez de côté. Les rangez pour plus tard. Le travail est terminé ; il est temps d'aller toucher votre paie.\n"
+msgstr "Le U-Bahn semble particulièrement exigu pendant votre trajet de retour vers le Kreuzbasar. Dans votre esprit, vous revoyez encore le carnage que vous avez laissé derrière vous à l'immeuble d'AG Chemie. Les souvenirs se rejouent en boucle : visions fugaces d'une chose massive faite de muscles et de chrome.\n\nVous les mettez de côté. Vous les rangerez pour plus tard. Le boulot est fini ; c'est l'heure d'encaisser."
 
 msgid "The U-Bahn ride home is smooth and uneventful. The high-ups at OTK International must be scrambling to try and recover their losses. It’s only a matter of time before they make the call and Amsel’s compromised data is uploaded to Knight Errant’s commlinks.\n\nYou’re going to be rolling into Aztechnology with one hell of an advantage. Not bad for a night’s work..."
-msgstr "Le retour en U-Bahn se passe sans histoire. Les pontes d'OTK International doivent se démener pour limiter les dégâts. Ce n'est qu'une question de temps avant qu'ils passent l'appel et que les données compromises d'Amsel atterrissent sur les commlinks de Knight Errant.\n\nVous allez débarquer chez Aztechnology avec un sacré avantage. Pas mal pour une nuit de boulot...\n"
+msgstr "Le retour en U-Bahn se passe sans histoire. Les pontes d'OTK International doivent se démener pour limiter les dégâts. Ce n'est qu'une question de temps avant qu'ils passent l'appel et que les données compromises d'Amsel atterrissent sur les commlinks de Knight Errant.\n\nVous allez débarquer chez Aztechnology avec un sacré avantage. Pas mal pour une nuit de boulot..."
 
 msgid "Your trip back to the Kreuzbasar is an unsettling one. Every time you close your eyes, horrible visions flash through your mind. Bodies torn apart and by surgical machines. Mouths frozen open in neverending screams. Walls coated floor-to-ceiling in congealing blood. And through it all, the smiling face of Thorvald Enstad.\n\nYou blink. Banish the visions. They’re behind you now. You’re on your way home."
 msgstr "Votre retour au Kreuzbasar est troublant. Chaque fois que vous fermez les yeux, des visions horribles traversent votre esprit. Des corps déchiquetés par des machines chirurgicales. Des bouches figées dans des hurlements sans fin. Des murs recouverts de sang coagulant, du sol au plafond. Et par-dessus tout, le visage souriant de Thorvald Enstad.\n\nVous clignez des yeux. Chassez les visions. Elles sont derrière vous maintenant. Vous êtes en route vers la maison."
 
-msgid "Your return trip to the Kreuzbasar is a lonely one. \n\nYou spend the ride in quiet contemplation. The bugs that you were meant to plant in Aleshire's penthouse rattle in your pocket; a cheerful sound, and an intangible reminder of your decision to scrub the run.\n\nYour audition is over. The Lodge - whoever they are - are going to have to find themselves another shadowrunner.\n"
-msgstr "Votre retour au Kreuzbasar est bien solitaire. \n\nVous passez le trajet en contemplation silencieuse. Les mouchards que vous deviez planter dans le penthouse d'Aleshire s'entrechoquent dans votre poche ; un son presque réjouissant, et le rappel tenace de votre décision d'annuler le run.\n\nVotre audition est terminée. La Loge - qui qu'ils soient - devra se trouver un autre shadowrunner.\n"
 
-msgid "Your trip back to the Kreuzbasar is a restless one. Now that APEX has been dealt with, the window of opportunity that you’ve been waiting for has opened. The Harfeld Manor is vulnerable. \n\nThe video feed that the AI showed you circles over and over in your head. Vauclair, and Audran, and the strange woman in the containment device. The revelation that Vauclair runs the Harfeld estate. And his assertion that… *something*... was set to happen tonight.\n\nThe train glides to a stop. You push through the doors and onto the platform. There’s no time to waste.\n"
-msgstr "Votre retour au Kreuzbasar est agité. Maintenant qu'APEX a été neutralisé, la fenêtre d'opportunité que vous attendiez s'est ouverte. Le manoir d'Harfeld est vulnérable. \n\nLes images que l'IA vous a montrées tournent encore et encore dans votre tête. Vauclair, Audran, et la mystérieuse femme dans le caisson de confinement. La révélation que Vauclair dirige le domaine d'Harfeld. Et son assertion que... *quelque chose*... devait se produire ce soir.\n\nLe train s'immobilise en douceur. Vous forcez les portes et débouchez sur le quai. Pas une seconde à perdre.\n"
 
 
 # ═══ FUSION DONNÉES SEATTLE PARTAGÉES — dossier FUSION-SEATTLE-DONNEES-001 (20/12, HawK-EyE) ═══
@@ -133253,7 +133130,7 @@ msgstr "Beretta Model 70 (Silencieux)"
 msgid "Best gearhead this side of the UCAS. Doesn’t just sit in the rig, flying drones. So ka?"
 msgstr "Le plus grand fou du volant de ce côté des UCAS. Il ne se contente pas de faire voler ses drones les bras croisés. Capiche ?"
 
-msgid "Better than just a pipe its a tool as well."
+msgid "Better than just a pipe it's a tool as well."
 msgstr "Plus qu'une simple barre. C'est aussi un outil."
 
 msgid "Blaster 1 (Matrix)"
@@ -133403,7 +133280,7 @@ msgstr "Decker corporatiste"
 msgid "Corporate Salaryman"
 msgstr "Salarié de corporation"
 
-msgid "Coyote grants all friends within a range of 3 with Quickness +1. Lasts 3 RNDS."
+msgid "Coyote grants all allies within a range of 3 with Quickness +1. Lasts 3 RNDS."
 msgstr "Le coyote confère +1 en Rapidité à tous ses alliés se trouvant dans un rayon de 3 cases. Cet effet dure 3 tours"
 
 msgid "Coyote Totem"
@@ -133445,14 +133322,8 @@ msgstr "Tenue de Dash Young"
 msgid "David Fry II"
 msgstr "David Fry II"
 
-msgid "Decreases the target's Armor by 1. Lasts 2 rounds."
-msgstr "Réduit l'Armure de la cible de 1. Dure 2 tours."
 
-msgid "Decreases the target's Armor by 2. Lasts 4 rounds."
-msgstr "Réduit l'Armure de la cible de 2 points. Dure 4 tours."
 
-msgid "Decreases the target's Armor by 3. Lasts 4 rounds."
-msgstr "Réduit l'Armure de la cible de 3. Dure 4 tours."
 
 msgid "Direct erosion attack"
 msgstr "Attaque directe d'érosion"
@@ -133487,8 +133358,6 @@ msgstr "Inflige -1 PA à une cible unique."
 msgid "Does -2 AP to single target."
 msgstr "Inflige -2 PA à une cible unique."
 
-msgid "Does an additional -1 AP. Ignores the weapon's HP damage. -10% to hit."
-msgstr "Inflige -1 PA supplémentaire. Ignore les dégâts PV de l'arme. -10 % de chances de toucher la cible."
 
 msgid "Does an additional -2 AP. Ignores the weapon's HP damage. -10% to hit."
 msgstr "Inflige -2 PA supplémentaires. Ignore les dégâts PV de l'arme. -10 % de chances de toucher."
@@ -133670,7 +133539,7 @@ msgstr "Permet de vous soigner vous-même ou une cible alliée pour 45 PI."
 msgid "Heals yourself or a friendly target for 65 IP."
 msgstr "Permet de vous soigner vous-même ou une cible alliée de 65 PI."
 
-msgid "Heals yourself or a friendly target for 75 IP."
+msgid "Heals yourself or a friendly target for 75 IP. "
 msgstr "Permet de vous soigner vous-même ou une cible alliée de 75 PI. "
 
 msgid "Heart, energy, youth is all a troll needs to weave the mana. Not stuffy traditions."
@@ -133754,8 +133623,6 @@ msgstr "L'information, c'est la vérité. Les données sont la vérité. Elles s
 msgid "Ingram Smartgun (Silencer)"
 msgstr "Ingram Smartgun (Silencieux)"
 
-msgid "Ingram Smartgun (Smartgun)"
-msgstr "Ingram Smartgun (Smartgun)"
 
 msgid "Initiate"
 msgstr "Démarrer"
@@ -133913,10 +133780,10 @@ msgstr "Mouvement +1. Quand déclenché, vous esquivez la première attaque qui 
 msgid "My job is simple. Crush those I'm paid to crush. No questions asked."
 msgstr "Mon job est très simple. Je suis payé pour liquider les gens. Je ne pose pas de questions."
 
-msgid "My magic is a tool that supports those the Nephilim Network sends to the front lines."
+msgid "My magic is a tool that supports those the Nephilim Network sends to the front lines. "
 msgstr "Mes pouvoirs magiques servent à aider les membres du réseau Nephilim qui ont été envoyés au front. "
 
-msgid "My talent began to weaken. The Nephilim Network had the tools to forge a substitute."
+msgid "My talent began to weaken. The Nephilim Network had the tools to forge a substitute. "
 msgstr "Je commençais à perdre mes capacités. Le Réseau Nephilim avait ce qu'il fallait pour me créer un remplaçant. "
 
 msgid "Mystic Armor: Force 6"
@@ -134042,7 +133909,7 @@ msgstr "Ce costume confectionné par Renraku fait fureur dans la rue."
 msgid "Renraku made suit that's a street favorite. Grants: Throwing Weapons +1, Movement +1."
 msgstr "Ce costume confectionné par Renraku fait fureur dans la rue. Confère : +1 en Armes de jet, +1 en Mouvement."
 
-msgid "Renraku's state of the art alpha cybereye with magnification ehnancement. Adds 6% to hit"
+msgid "Renraku's state of the art alpha cybereye with magnification ehnacement. Adds 6% to hit"
 msgstr "Yeux cybernétiques Alpha haute technologie de Renraku, améliorant la capacité de zoomer. Confère 6% de chances de toucher la cible"
 
 msgid "Repair targets."
@@ -134360,7 +134227,7 @@ msgstr "La mitraillette la plus répandue au monde."
 msgid "The most popular SMG in the world. Includes silencer."
 msgstr "La mitraillette la plus répandue au monde. Inclue un silencieux."
 
-msgid "The Network allows me to speak to spirits both in the natural and the electronic world."
+msgid "The Network allows me to speak to spirits both in the natural and the electronic world. "
 msgstr "Le Réseau me permet de parler aux esprits dans le monde naturel mais aussi dans l'univers électronique. "
 
 msgid "The Network has rewarded me with state-of-the-art replacements for my meat body."
@@ -134375,16 +134242,16 @@ msgstr "Le Réseau cherchait un chaman de la rue, ayant une maîtrise totale des
 msgid "The Network wanted a shaman that comes from the streets with a full command of spirits."
 msgstr "Le Réseau cherchait un chaman de la rue, ayant une maîtrise totale des esprits."
 
-msgid "The power of Bear heals all friends with in 3 of the DMG from the most recent attack."
+msgid "The power of Bear heals all allies with in 3 of the DMG from the most recent attack."
 msgstr "Après une attaque, le pouvoir de l'Ours guérit les dégâts subis par tous ses alliés se trouvant dans un rayon de 3 cases."
 
-msgid "The power of Cat aids all friends within a range of 3 with Dodge +1. Lasts 3 RNDS."
+msgid "The power of Cat aids all allies within a range of 3 with Dodge +1. Lasts 3 RNDS."
 msgstr "Le pouvoir du Chat aide tous ses alliés dans un rayon de 3 cases en leur donnant +1 en Esquive. Cet effet dure 3 tours."
 
 msgid "The power of Eagle boosts all friends within 3 with a +15% to hit. Lasts 2 RNDS."
 msgstr "La pouvoir de l'aigle confère + 15 % de chances de toucher une cible à tous ses alliés se trouvant à une portée de 3 cases. Cet effet dure 2 tours."
 
-msgid "The power of Raccoon aids friends within a range of 3 with +2 move. Lasts 2 RNDS."
+msgid "The power of Raccoon aids allies within a range of 3 with +2 move. Lasts 2 RNDS."
 msgstr "Le pouvoir du Raton laveur aide les alliés se trouvant dans un rayon de 3 cases en leur donnant +2 en Mouvement. Cet effet dure 2 tours."
 
 msgid "The powers of the universe flow through the mage and she must use it as it commands."
@@ -134581,12 +134448,7 @@ msgid ""
 "Just hours ago, you saved Berlin from fire and ash, from the would-be sacrifice of Dr. Adrian Vauclair. It feels strange now, returning in secret. In silence. The other residents of the Kreuzbasar go about their business, unaware of what almost happened here tonight.\n"
 "\n"
 "It’s finally over. Your team, and your kiez, are safe once again."
-msgstr ""
-"Vous sortez de la camionnette et descendez par le tunnel qui ramène à votre planque. \n"
-"\n"
-"Il y a quelques heures à peine, vous avez sauvé Berlin du feu et des cendres, du sacrifice que préparait le Dr Adrian Vauclair. C'est étrange, maintenant, de rentrer en secret. En silence. Les autres habitants du Kreuzbasar vaquent à leurs occupations, ignorant ce qui a failli se produire ici ce soir.\n"
-"\n"
-"C'est enfin terminé. Votre équipe, et votre kiez, sont à nouveau en sécurité."
+msgstr "Vous sortez du van et descendez dans le tunnel qui ramène à votre planque. \n\nIl y a quelques heures à peine, vous avez sauvé Berlin du feu et des cendres, du sacrifice que préparait le Dr Adrian Vauclair. C'est étrange, maintenant, de rentrer en secret. En silence. Les autres habitants du Kreuzbasar vaquent à leurs occupations, ignorant ce qui a failli se produire ici ce soir.\n\nC'est fini. Votre équipe et votre kiez sont à nouveau en sécurité."
 
 #: /data/misc/epilogue_earlyexit.bytes — v167 : clé byte-exact du binaire (exact)
 #. CORRECTION-V167-CLÉ-BINAIRE-ÉPILOGUE
@@ -134601,7 +134463,7 @@ msgid ""
 "\n"
 "\n"
 "Oh, and the rest of your team died trying to avenge Monika without you. Good job, hero."
-msgstr "Vous avez choisi de quitter la ville avec pour seule richesse une puces-de-crédit, votre aplomb et votre réputation entachée.\n\n\nOh, et votre chien. Lui, il a décidé de rester.\n\n\nUn an plus tard, vous mourez dans une ruelle. La version officielle : « overdose de cram ». Mais que savent ces techniciens légistes, après tout ? Un petit rail de temps en temps, ça n'a jamais fait de mal à personne.\n\n\nOh, et le reste de votre équipe est mort en tentant de venger Monika sans vous. Beau travail, héros."
+msgstr "Vous avez choisi de quitter la ville avec pour seule richesse une puces-de-crédit, votre aplomb et votre réputation entachée.\n\nOh, et votre chien. Lui, il a décidé de rester.\n\nUn an plus tard, vous mourez dans une ruelle. La version officielle : « overdose de cram ». Mais que savent ces techniciens légistes, après tout ? Un petit rail de temps en temps, ça n'a jamais fait de mal à personne.\n\nOh, et le reste de votre équipe est mort en tentant de venger Monika sans vous. Beau travail, héros."
 
 #: /data/misc/epilogue_labdestroyed_fwingkilled.bytes — v167 : clé byte-exact du binaire (cp1252)
 #. CORRECTION-V167-CLÉ-BINAIRE-ÉPILOGUE
@@ -134691,33 +134553,18 @@ msgid ""
 "\n"
 "\n"
 "The name of Dr. Adrian Vauclair has since been lost to the shadows..."
-msgstr "Le Berlin NewsFax ne consacre qu'un seul reportage à une fusillade survenue dans une forteresse abandonnée de la campagne, à l'est de Berlin. En quelques heures, le reportage disparaît sans laisser de trace, tout comme plusieurs deckers de renom qui avaient tenté de creuser l'affaire. \n\n\nLa règle anarchiste de le Flux State perdure jusqu'en 2055, lorsque des forces corporatistes conjointes, avec l'appui du gouvernement allemand, envahissent la ville. Tout le monde sait que le Grand Dragon Lofwyr en est l'orchestrateur ; on prétend que le Wyrm doré a été surpris par la vitesse et la férocité avec lesquelles le F-État s'est dressé pour repousser l'assaut. En 2060, des rumeurs font état d'une rencontre entre Lofwyr et un représentant inconnu de le Flux State. Les hostilités cessent brutalement : une trêve est signée la même année, et Berlin est à nouveau divisée par un mur. \n\n\nLe Grand Dragon Dunkelzahn est élu président des États-Unis canado-américains en 2057. Il est assassiné sans plus attendre alors qu'il quitte en forme humaine une fête d'investiture à l'hôtel Watergate. L'opinion publique accuse un autre grand dragon, car « seul un dragon peut tuer un dragon »... mais dans l'ombre, on murmure qu'un acte de puissante magie du sang en est la cause. \n\n\nDes rumeurs d'échange entre une intelligence artificielle « divine » et le serpent à plumes Mujaji, souverain de l'Azanie, commencent à filtrer en 2061. Un decker nommé Tolstoi prétend qu'il s'agit d'une nouvelle étape dans des négociations en cours entre l'IA et l'espèce des dragons, mais l'affirmation ne peut être confirmée. \n\n\nLe nom du Dr Adrian Vauclair, depuis, s'est perdu dans les ombres..."
+msgstr "Le Berlin NewsFax ne consacre qu'un seul reportage à une fusillade survenue dans une forteresse abandonnée de la campagne, à l'est de Berlin. En quelques heures, le reportage disparaît sans laisser de trace, tout comme plusieurs deckers de renom qui avaient tenté de creuser l'affaire.\n\nLa règle anarchiste de le Flux State perdure jusqu'en 2055, lorsque des forces corporatistes conjointes, avec l'appui du gouvernement allemand, envahissent la ville. Tout le monde sait que le Grand Dragon Lofwyr en est l'orchestrateur ; on prétend que le Wyrm doré a été surpris par la vitesse et la férocité avec lesquelles le F-État s'est dressé pour repousser l'assaut. En 2060, des rumeurs font état d'une rencontre entre Lofwyr et un représentant inconnu de le Flux State. Les hostilités cessent brutalement : une trêve est signée la même année, et Berlin est à nouveau divisée par un mur.\n\nLe Grand Dragon Dunkelzahn est élu président des États-Unis canado-américains en 2057. Il est assassiné sans plus attendre alors qu'il quitte en forme humaine une fête d'investiture à l'hôtel Watergate. L'opinion publique accuse un autre grand dragon, car « seul un dragon peut tuer un dragon »... mais dans l'ombre, on murmure qu'un acte de puissante magie du sang en est la cause.\n\nDes rumeurs d'échange entre une intelligence artificielle « divine » et le serpent à plumes Mujaji, souverain de l'Azanie, commencent à filtrer en 2061. Un decker nommé Tolstoi prétend qu'il s'agit d'une nouvelle étape dans des négociations en cours entre l'IA et l'espèce des dragons, mais l'affirmation ne peut être confirmée.\n\nLe nom du Dr Adrian Vauclair, depuis, s'est perdu dans les ombres...\n"
 
 #: /data/misc/epilogue_labintact_fwingkilled.bytes — v167 : clé byte-exact du binaire (exact)
 #. CORRECTION-V167-CLÉ-BINAIRE-ÉPILOGUE
-msgid "Berlin NewsFax contains just one report of a shootout in an abandoned holdfast in the countryside east of Berlin. The identity of the combatants remains unknown, though several rival political factions are suspected, and the location is soon cordoned off by unidentified corporate forces. This news is eclipsed when Saeder-Krupp announces its acquisition of Arianespace, the last remaining arm of the European space program. \n\n\nThe Flux State's anarchist rule remains until 2055 when joint corporate forces, acting with the support of the German government, invade the city. It�s widely known that the Great Dragon Lofywr is responsible for orchestrating this action. After weeks of fighting, the surviving anarchists are forced to retreat to the eastern part of the city. A truce is signed in 2060 and Berlin is again divided by a wall.\n\n\nThe Great Dragon Dunkelzahn is elected President of the United Canadian and American States in 2057. He is promptly assassinated as he leaves an inauguration party at the Watergate Hotel while in human form. Popular opinion is that another great dragon is responsible, as \"only a dragon can kill a dragon\"... but those in the shadows hint that an act of powerful blood magic is the cause.\n\n\nMemories of Feuerschwinge and of the Dragonfall fade further into obscurity, replaced by the media's fascination with the dating habits of the latest simsense stars.\n\n\nThe name of Dr. Adrian Vauclair has since been lost to the shadows..."
-msgstr "Le Berlin NewsFax ne consacre qu'un seul reportage à une fusillade survenue dans une forteresse abandonnée de la campagne, à l'est de Berlin. L'identité des combattants reste inconnue, quoique plusieurs factions politiques rivales soient suspectées, et le site est rapidement bouclé par des forces corporatistes non identifiées. L'information est éclipsée lorsque Saeder-Krupp annonce l'acquisition d'Arianespace, le dernier avatar du programme spatial européen.\n\n\nLa règle anarchiste de le Flux State perdure jusqu'en 2055, lorsque des forces corporatistes conjointes, avec l'appui du gouvernement allemand, envahissent la ville. Tout le monde sait que le Grand Dragon Lofwyr en est l'orchestrateur. Après des semaines de combats, les anarchistes survivants doivent se replier vers l'est de la ville. Une trêve est signée en 2060 et Berlin est à nouveau divisée par un mur.\n\n\nLe Grand Dragon Dunkelzahn est élu président des États-Unis canado-américains en 2057. Il est assassiné sans plus attendre alors qu'il quitte en forme humaine une fête d'investiture à l'hôtel Watergate. L'opinion publique accuse un autre grand dragon, car « seul un dragon peut tuer un dragon »... mais dans l'ombre, on murmure qu'un acte de puissante magie du sang en est la cause.\n\n\nLes souvenirs de Feuerschwinge et du Dragonfall s'enfoncent toujours plus dans l'oubli, remplacés par la fascination des médias pour les habitudes sentimentales des dernières stars du simsense.\n\n\nLe nom du Dr Adrian Vauclair, depuis, s'est perdu dans les ombres..."
 
 #: /data/misc/epilogue_labintact_fwingreleased.bytes — v167 : clé byte-exact du binaire (exact)
 #. CORRECTION-V167-CLÉ-BINAIRE-ÉPILOGUE
-msgid ""
-"Berlin NewsFax contains just one report of a shootout in an abandoned holdfast in the countryside, east of Berlin. The identity of the combatants remains unknown, though several rival political factions are suspected, and the location is soon cordoned off by unidentified corporate forces. This news is eclipsed when Saeder-Krupp announces its acquisition of Arianespace, the last remaining arm of the European space program. \n"
-"\n"
-"\n"
-"The Flux State'ts anarchist rule remains until 2055 when joint corporate forces, acting with the support of the German government, invade the city. It's widely known that the Great Dragon Lofwyr is responsible for orchestrating this action. After weeks of fighting, the surviving anarchists are forced to retreat to the eastern part of the city. A truce is signed in 2060 and Berlin is again divided by a wall.\n"
-"\n"
-"The Great Dragon Dunkelzahn is elected President of the United Canadian and American States in 2057. He is promptly assassinated as he leaves an inauguration party at the Watergate Hotel while in human form. Popular opinion is that another great dragon is responsible, as \"only a dragon can kill a dragon\"... but those in the shadows hint that an act of powerful blood magic is the cause.\n"
-"\n"
-"\n"
-"Grainy photographs of a large winged creature crossing a full moon above the Harz Mountains circulate in Germany for several years. Conspiracy theorists take this as evidence that a new Great Dragon has emerged... but when no further sightings are reported, interest wanes.\n"
-"\n"
-"The name of Dr. Adrian Vauclair has since been lost to the shadows..."
-msgstr "Le Berlin NewsFax ne consacre qu'un seul reportage à une fusillade survenue dans une forteresse abandonnée de la campagne, à l'est de Berlin. L'identité des combattants reste inconnue, quoique plusieurs factions politiques rivales soient suspectées, et le site est rapidement bouclé par des forces corporatistes non identifiées. L'information est éclipsée lorsque Saeder-Krupp annonce l'acquisition d'Arianespace, le dernier avatar du programme spatial européen.\n\nLa règle anarchiste de le Flux State perdure jusqu'en 2055, lorsque des forces corporatistes conjointes, avec l'appui du gouvernement allemand, envahissent la ville. Tout le monde sait que le Grand Dragon Lofwyr en est l'orchestrateur. Après des semaines de combats, les anarchistes survivants doivent se replier vers l'est de la ville. Une trêve est signée en 2060 et Berlin est à nouveau divisée par un mur.\n\nLe Grand Dragon Dunkelzahn est élu président des États-Unis canado-américains en 2057. Il est assassiné sans plus attendre alors qu'il quitte en forme humaine une fête d'investiture à l'hôtel Watergate. L'opinion publique accuse un autre grand dragon, car « seul un dragon peut tuer un dragon »... mais dans l'ombre, on murmure qu'un acte de puissante magie du sang en est la cause.\n\nPendant plusieurs années, des photographies granuleuses d'une grande créature ailée croisant la pleine lune au-dessus du massif du Harz circulent en Allemagne. Les adeptes de la conspiration y voient la preuve de l'émergence d'un nouveau Grand Dragon... mais comme plus aucune apparition n'est signalée, l'intérêt retombe.\n\nLe nom du Dr Adrian Vauclair, depuis, s'est perdu dans les ombres..."
 
 #: /data/misc/epilogue_thehorrors.bytes — v167 : clé byte-exact du binaire (exact)
 #. CORRECTION-V167-CLÉ-BINAIRE-ÉPILOGUE
 msgid "By the year 2065, metahumanity has been reduced to an endangered species.\n\nHuddling in sewers, subway tunnels and underground bunkers, desperate clusters of survivors fight with one another over dwindling supplies of food and water. They have long since learned to carry out their conflicts in silence; noise can attract the predators that now dominate the Earth's surface. To draw the attention of a Horror is to invite a hideous death.\n\nOn the surface, the Horrors congregate in roiling swarms. They slither, scuttle, and crawl over the bones of metahuman civilization, hunting in packs and eviscerating anything with a heartbeat.\n\nThe largest of these monstrosities hang impossibly in the sky above the ruins of the world's great cities, casting shadows that stretch miles across. These godlike leviathans gorge themselves on the residual misery of the long dead. Slowly but surely, they pick the carcass of mankind's reign clean.\n\nHope is a thing of the past. Metahumanity has reached its end.\n\nBut the scourge that has replaced it has just begun."
-msgstr "En l'an 2065, la métahumanité s'est réduite à une espèce en voie de disparition.\n\nBlottis dans les égouts, les tunnels de métro et les bunkers souterrains, des groupes désespérés de survivants se battent entre eux pour des réserves de nourriture et d'eau qui s'amenuisent. Ils ont appris depuis longtemps à mener leurs conflits en silence : le bruit attire les prédateurs qui dominent désormais la surface de la Terre. Attirer l'attention d'un Horror, c'est inviter une mort atroce.\n\nÀ la surface, les Horrors se regroupent en essaims tournoyants. Ils rampent, fourmillent et grouillent sur les os de la civilisation métahumaine, chassant en meute et éviscérant tout ce qui a un cœur.\n\nLes plus vastes de ces monstruosités planent, défiant les lois de la nature, dans le ciel au-dessus des ruines des grandes villes du monde, projetant des ombres qui s'étirent sur des kilomètres. Ces léviathans divins se gavent de la misère résiduelle des morts de longue date. Lentement mais sûrement, ils nettoiient la carcasse du règne de l'humanité jusqu'à l'os.\n\nL'espoir appartient au passé. La métahumanité a atteint sa fin.\n\nMais le fléau qui l'a remplacée ne fait que commencer."
+msgstr "En l'an 2065, la métahumanité s'est réduite à une espèce en voie de disparition.\n\nBlottis dans les égouts, les tunnels de métro et les bunkers souterrains, des groupes désespérés de survivants se battent entre eux pour des réserves de nourriture et d'eau qui s'amenuisent. Ils ont appris depuis longtemps à mener leurs conflits en silence : le bruit attire les prédateurs qui dominent désormais la surface de la Terre. Attirer l'attention d'un Horror, c'est inviter une mort atroce.\n\nÀ la surface, les Horrors se regroupent en essaims tournoyants. Ils rampent, fourmillent et grouillent sur les os de la civilisation métahumaine, chassant en meute et éviscérant tout ce qui a un cœur.\n\nLes plus vastes de ces monstruosités planent, défiant les lois de la nature, dans le ciel au-dessus des ruines des grandes villes du monde, projetant des ombres qui s'étirent sur des kilomètres. Ces léviathans divins se gavent de la misère résiduelle des morts de longue date. Lentement mais sûrement, ils nettoiient la carcasse du règne de l'humanité jusqu'à l'os.\n\nL'espoir appartient au passé. La métahumanité a atteint sa fin.\n\nMais le fléau qui l'a remplacée ne fait que commencer.\n"
 
 #: /data/scenes/a1_hotel_s1.srt.bytes:SceneDef:LoadingScreen — 0.176 : LoadingScreen absente, traduction ajoutée
 #. CORRECTION-0176-LOADINGSCREEN-ABSENTE
@@ -134728,12 +134575,7 @@ msgid ""
 "\n"
 "With luck, you'll soon have the answers that you've been looking for.\n"
 ""
-msgstr ""
-"Votre équipe rejoint la station U-Bahn la plus proche. Vingt minutes plus tard, vous êtes en route pour le Kreuzbasar, laissant loin derrière vous la crasse de Drogenkippe. Mais l'image du cadavre tordu de Green Winters continue de hanter votre esprit.\n"
-"\n"
-"Vous portez l'un des disques que vous avez subtilisés du coffre de Winters à la lumière. Des reflets dansent à sa surface.\n"
-"\n"
-"Avec un peu de chance, vous aurez bientôt les réponses que vous cherchez."
+msgstr "Votre équipe rejoint la station U-Bahn la plus proche. Vingt minutes plus tard, vous êtes en route pour le Kreuzbasar, laissant loin derrière vous la crasse de Drogenkippe. Mais l'image du cadavre tordu de Green Winters continue de hanter votre esprit.\n\nVous portez l'un des disques que vous avez subtilisés du coffre de Winters à la lumière. Des reflets dansent à sa surface.\n\nAvec un peu de chance, vous aurez bientôt les réponses que vous cherchez.\n\n"
 
 #: /data/scenes/a2_lodge_s1.srt.bytes:SceneDef:LoadingScreen — 0.176 : LoadingScreen absente, traduction ajoutée
 #. CORRECTION-0176-LOADINGSCREEN-ABSENTE
@@ -134761,12 +134603,7 @@ msgid ""
 "The video feed that the AI showed you circles over and over in your head. Vauclair, and Audran, and the strange woman in the containment device. The revelation that Vauclair runs the Harfeld estate. And his assertion that… *something*... was set to happen tonight.\n"
 "\n"
 "The train glides to a stop. You push through the doors and onto the platform. There’s no time to waste."
-msgstr ""
-"Votre retour au Kreuzbasar est agité. Maintenant qu'APEX a été neutralisé, la fenêtre d'opportunité que vous attendiez s'est ouverte. Le manoir d'Harfeld est vulnérable. \n"
-"\n"
-"Les images que l'IA vous a montrées tournent encore et encore dans votre tête. Vauclair, Audran, et la mystérieuse femme dans le caisson de confinement. La révélation que Vauclair dirige le domaine d'Harfeld. Et son assertion que... *quelque chose*... devait se produire ce soir.\n"
-"Le train s'immobilise en douceur. Vous poussez les portes et déboulez sur le quai. Pas une minute à perdre.\n"
-""
+msgstr "Votre retour au Kreuzbasar est agité. Maintenant qu'APEX a été neutralisé, la fenêtre d'opportunité que vous attendiez s'est ouverte. Le manoir d'Harfeld est vulnérable. \n\nLes images que l'IA vous a montrées tournent encore et encore dans votre tête. Vauclair, Audran, et la mystérieuse femme dans le caisson de confinement. La révélation que Vauclair dirige le domaine d'Harfeld. Et son assertion que... *quelque chose*... devait se produire ce soir.\n\nLe train s'immobilise en douceur. Vous forcez les portes et débouchez sur le quai. Pas une seconde à perdre.\n"
 
 #: /data/scenes/bonus_trust_glory_s1.srt.bytes:SceneDef:LoadingScreen — 0.176 : LoadingScreen absente, traduction ajoutée
 #. CORRECTION-0176-LOADINGSCREEN-ABSENTE
@@ -134793,12 +134630,7 @@ msgid ""
 "\n"
 "The fire is moving fast, but you're faster. As Marta helps the last of the kids into the van, you put the vehicle in gear and punch the accelerator. The burning ruin of Feuerstelle recedes into the distance, a glowing speck in the rear-view mirror. The peace and safety of the Kreuzbasar lie ahead.\n"
 ""
-msgstr ""
-"Vous vous fraiez un chemin entre les arbres de la forêt de Schönbuch, retrouvant la trace du fourré où vous et Glory aviez caché le van. La fournaise qui a dévoré la Feuerstelle se propage, et l'incendie baigne la forêt autour de vous d'une lumière orange sinistre.\n"
-"\n"
-"La chaleur dans votre dos est intense. Insoutenable. Loin devant, Glory vous ouvre un passage en déchiquetant le feuillage sur son chemin. Marta conduit les initiés hébétés derrière vous, faisant ce qu'elle peut pour les garder calmes et en mouvement.\n"
-"\n"
-"Le feu est rapide, mais vous l'êtes davantage. Tandis que Marta aide les derniers gamins à monter dans le van, vous enclenchez et écrasez l'accélérateur. La ruine en flammes de la Feuerstelle s'éloigne, une tache incandescente dans le rétroviseur. La paix et la sécurité du Kreuzbasar sont devant vous"
+msgstr "Vous vous fraiez un chemin entre les arbres de la forêt de Schönbuch, retrouvant la trace du fourré où vous et Glory aviez caché le van. La fournaise qui a dévoré la Feuerstelle se propage, et l'incendie baigne la forêt autour de vous d'une lumière orange sinistre.\n\nLa chaleur dans votre dos est intense. Insoutenable. Loin devant, Glory vous ouvre un passage en déchiquetant le feuillage sur son chemin. Marta conduit les initiés hébétés derrière vous, faisant ce qu'elle peut pour les garder calmes et en mouvement.\n\nLe feu est rapide, mais vous l'êtes davantage. Tandis que Marta aide les derniers gamins à monter dans le van, vous enclenchez et écrasez l'accélérateur. La ruine en flammes de la Feuerstelle s'éloigne, une tache incandescente dans le rétroviseur. La paix et la sécurité du Kreuzbasar sont devant vous."
 
 #. TRADFR-AJOUTS — cles neuves regroupees dans leur famille
 #. d interacteurs, classees alphabetiquement.
@@ -135322,8 +135154,6 @@ msgid "Matrix"
 msgstr "Matrice"
 
 #. TRADFR-AJOUT
-msgid "Does an additional 1 AP DMG. ignores the weapon's HP damage. -10% to hit."
-msgstr "Inflige 1 dégât PA supplémentaire, mais aucun dégât PV. -10 % de chances de toucher."
 
 #. TRADFR-AJOUT
 msgid "Ar-P"
@@ -135802,8 +135632,6 @@ msgid "Aztecthnology Terminal"
 msgstr "Terminal d'Aztechnology"
 
 #. TRADFR-AJOUT
-msgid "B Aztecthnology Inventory Terminal"
-msgstr "Terminal d'inventaire d'Aztechnology B"
 
 #. TRADFR-AJOUT
 msgid "Becks Wife"
@@ -135814,7 +135642,7 @@ msgid "Beta Cams FX Matrix Door"
 msgstr "Porte Matrix FX Caméras Beta"
 
 #. TRADFR-AJOUT
-msgid "Bu Mo Na Footlocker"
+msgid "BuMoNa Footlocker"
 msgstr "Coffre Bu Mo Na"
 
 #. TRADFR-AJOUT
@@ -135916,3 +135744,7 @@ msgstr "Accès au Terminal de sécurité"
 #. TRADFR-AJOUT
 msgid "Security Logs"
 msgstr "Journaux de sécurité"
+
+#. TRADFR-AJOUT
+msgid "Does an additional 1 AP DMG. Ignores the weapon's HP damage. -10% to hit."
+msgstr "Inflige 1 dégât PA supplémentaire, mais aucun dégât PV. -10 % de chances de toucher."
