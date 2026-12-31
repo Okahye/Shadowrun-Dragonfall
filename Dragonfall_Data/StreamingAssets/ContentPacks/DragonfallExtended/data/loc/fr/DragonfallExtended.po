@@ -91747,7 +91747,6 @@ msgstr "Sélectionnez un decker pour vous brancher."
 msgid "Black IC"
 msgstr "CI noire"
 
-#: /data/scenes/a1_intro_s1.srt:CharacterInstance:char_name
 #: /data/scenes/a3_endgame_s1.srt:CharacterInstance:char_name
 msgid "Paramilitary Security Enforcer"
 msgstr "Garde de Sécurité. Paramilitaire"
@@ -91834,14 +91833,6 @@ msgstr "Récupérer votre équipement dans le van"
 msgid "Enter the Building"
 msgstr "Entrer dans le manoir"
 
-#: /data/scenes/a1_intro_s2.srt:CharacterInstance:char_name
-#: /data/scenes/a2_lodge_s1.srt:CharacterInstance:char_name
-#: /data/scenes/a2_abandonedlab_s1.srt:CharacterInstance:char_name
-#: /data/scenes/a2_abandonedlab_s1.srt:CharacterInstance:char_name
-#: /data/scenes/a2_lodge_s1.srt:CharacterInstance:char_name
-#: /data/scenes/a2_abandonedlab_s1.srt:CharacterInstance:char_name
-#: /data/scenes/a2_abandonedlab_s1.srt:CharacterInstance:char_name
-#: /data/scenes/a2_abandonedlab_s1.srt:CharacterInstance:char_name
 #: /data/scenes/a2_pharma_s1.srt:CharacterInstance:char_name
 msgid "Basilisk"
 msgstr "Basilic"
@@ -91862,7 +91853,6 @@ msgstr "Grenadier paramilitaire"
 msgid "Automated Security Drone"
 msgstr "Drone de sécurité automatique"
 
-#: /data/scenes/a1_intro_s2.srt:CharacterInstance:char_name
 #: /data/scenes/a2_aztechnologyraid_s3.srt:CharacterInstance:char_name
 msgid "Alert System"
 msgstr "Système d'alerte"
@@ -92969,7 +92959,6 @@ msgstr "Console"
 msgid "Bodyguard"
 msgstr "Garde du corps"
 
-#: /data/scenes/a2_lodge_s1.srt:CharacterInstance:char_name
 #: /data/scenes/a2_aztechnologyraid_s2.srt:CharacterInstance:char_name
 msgid "Security Camera 2"
 msgstr "Caméra de sécurité 2"
@@ -93596,7 +93585,6 @@ msgstr "BlitzErrantSwap"
 msgid "DietrichErrantSwap"
 msgstr "DietrichErrantSwap"
 
-#: /data/scenes/a2_aztechnologyraid_s3.srt:CharacterInstance:char_name
 #: /data/scenes/a2_humanis_s1.srt:CharacterInstance:char_name
 msgid "Rammbock Boss"
 msgstr "Patronne du Rammbock"
@@ -93842,7 +93830,6 @@ msgstr "Caméra de sécurité 10"
 msgid "Digital Archive Terminal"
 msgstr "Terminal d'archivage numérique"
 
-#: /data/scenes/a2_agchemie_s2.srt:CharacterInstance:char_name
 #: /data/scenes/a2_agchemie_s1.srt:CharacterInstance:char_name
 msgid "Door Controls"
 msgstr "Commandes de la porte"
@@ -94670,7 +94657,6 @@ msgstr "Garde du Corps Humain"
 msgid "Player 0"
 msgstr "Joueur 0"
 
-#: /data/scenes/a3_apexrising_s2.srt:CharacterInstance:char_name
 #: /data/scenes/a3_endgame_s3.srt:CharacterInstance:char_name
 msgid "InvisCameraFocus"
 msgstr "InvisCameraFocus"
@@ -95195,7 +95181,6 @@ msgstr "Joueur 2"
 msgid "Vanguard Mage"
 msgstr "Mage de l'avant-garde"
 
-#: /data/scenes/a3_endgame_s2.srt:CharacterInstance:char_name
 #: /data/scenes/a3_endgame_s4.srt:CharacterInstance:char_name
 msgid "Broken PDA"
 msgstr "PDA cassé"
@@ -95446,23 +95431,11 @@ msgstr "Le processus d'injection se termine, chargeant Feuerschwinge du virus mo
 
 #: /data/scenes/a3_endgame_s5.srt:SceneDef:scene_synopsis (haven, valeur par
 #: défaut)
-msgid "You step out of the van, climbing down into the tunnel leading back to your safehouse."
-msgstr "Vous sortez de la camionnette et descendez par le tunnel qui ramène à votre planque."
 
 #: /data/scenes/a3_endgame_s5.srt:SceneDef:scene_synopsis (haven, post-endgame)
-msgid ""
-"Just hours ago, you saved Berlin from fire and ash, from the would-be sacrifice of Dr. Adrian Vauclair. It feels strange now, returning in secret. In silence. The other residents of the Kreuzbasar go about their business, unaware of what almost happened here tonight.\n"
-"\n"
-"You step out of the van, climbing down into the tunnel leading back to your safehouse."
-msgstr ""
-"Il y a quelques heures à peine, vous avez sauvé Berlin du feu et des cendres, du sacrifice programmé du Dr Adrian Vauclair. C'est étrange, maintenant, de revenir en secret. En silence. Les autres résidents du Kreuzbasar vaquent à leurs occupations, ignorant ce qui a failli se produire ici ce soir.\n"
-"\n"
-"Vous sortez de la camionnette et descendez par le tunnel qui ramène à votre planque."
 
 #: /data/scenes/a3_endgame_s5.srt:SceneDef:scene_synopsis (haven, post-endgame,
 #: épilogue)
-msgid "It’s finally over. Your team, and your kiez, are safe once again."
-msgstr "C’est enfin terminé. Votre équipe, et votre kiez, sont à nouveau en sécurité."
 
 #: /data/scenes/a3_endgame_altending_s1.srt:SceneDef:scene_title
 msgid "ONE YEAR LATER"
@@ -96355,13 +96328,10 @@ msgstr "Un composant informatique assez courant, qui pourrait être modifié pou
 msgid "Datajack Impulse Transmitter"
 msgstr "Transmetteur d'Impulsions pour Datajack"
 
-#: /data/items/a3_apexrising_s1-magnifikeramulet.item:UIRep:name
-#: /data/items/a3_apexrising_s1-magnifikeramulet.item:UIRep:description
+#: /data/convos/53c44895303031e81e0013ae.convo:ConversationNode:text
 msgid "The well-dressed ork stops his pacing to stare at you as you approach. Heavy worry lines etch his forehead, and his eyes are bloodshot. He looks like he hasn't slept in a month."
 msgstr "L'ork bien habillé interrompt sa marche pour vous dévisager quand vous approchez. De profonds sillons d'inquiétude barrent son front, et ses yeux sont injectés de sang. On dirait qu'il n'a pas dormi depuis un mois."
 
-#: /data/items/a3_apexrising_s1-magnifikerbasekey.item:UIRep:name
-#: /data/items/a3_apexrising_s1-magnifikerbasekey.item:UIRep:description
 #: /data/items/a2_aztechnologyraid_s3_projectdata.item:UIRep:name
 msgid "Project Bloodline Files"
 msgstr "Fichiers du projet Bloodline"
@@ -97489,9 +97459,7 @@ msgstr "Désactivateur de Cyberware"
 msgid "Renraku's basic cybereye replacements extends and enhances your vision. Adds +3% to hit"
 msgstr "Les cybereyes de base de Renraku étendent et améliorent votre vision. Ajoute +3 % au toucher."
 
-#: /data/items/vision magnification eyes (blitz).item:UIRep:name
-#: /data/items/vision magnification eyes (blitz)
-#: (advanced).item:UIRep:description
+#: /data/items/vision magnification eyes (blitz) (advanced).item:UIRep:description
 msgid "Renraku's state-of-the-art alpha cybereye with magnification enhancement. Adds +6% to hit."
 msgstr "Le cybereye alpha de pointe de Renraku, avec amplification optique. Ajoute +6 % au toucher."
 
@@ -97674,7 +97642,6 @@ msgstr "Un tas de cadavres. Les corps sont tous vêtus d'un gilet par-balles de 
 msgid "Return to the Kreuzbasar?"
 msgstr "Retour au Kreuzbasar ?"
 
-#: /data/maps/a3_apexrising_s1.srm:CharacterInstance:char_name
 #: /data/maps/bonus_trust_eiger_s1.srm:InteractionBehaviorRoot:InteractionBehaviorInspect:inspecttext
 msgid "It looks melted. The cargo container is empty."
 msgstr "Il semble fondu. Le conteneur de chargement est vide."
@@ -97991,7 +97958,6 @@ msgstr "Manager junior Werner Harrdegger"
 msgid "Earthquake"
 msgstr "Tremblement de terre"
 
-#: /data/maps/a1_intro_s2.srm:CharacterInstance:char_name
 #: /data/maps/a2_agchemie_s2.srm:InteractionBehaviorRoot:InteractionBehaviorInspect:inspecttext
 msgid "Locked. Looks like security has control of the doors again."
 msgstr "Fermé. On dirait que la sécurité a de nouveau le contrôle des portes."
