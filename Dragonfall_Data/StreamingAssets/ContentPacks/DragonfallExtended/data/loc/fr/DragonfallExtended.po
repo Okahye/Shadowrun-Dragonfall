@@ -134414,7 +134414,7 @@ msgid ""
 "Just hours ago, you saved Berlin from fire and ash, from the would-be sacrifice of Dr. Adrian Vauclair. It feels strange now, returning in secret. In silence. The other residents of the Kreuzbasar go about their business, unaware of what almost happened here tonight.\n"
 "\n"
 "It’s finally over. Your team, and your kiez, are safe once again."
-msgstr "Vous sortez du van et descendez dans le tunnel qui ramène à votre planque. \n\nIl y a quelques heures à peine, vous avez sauvé Berlin du feu et des cendres, du sacrifice que préparait le Dr Adrian Vauclair. C'est étrange, maintenant, de rentrer en secret. En silence. Les autres habitants du Kreuzbasar vaquent à leurs occupations, ignorant ce qui a failli se produire ici ce soir.\n\nC'est fini. Votre équipe et votre kiez sont à nouveau en sécurité."
+msgstr "Vous sortez de la camionnette et descendez par le tunnel qui ramène à votre planque.\n\nIl y a quelques heures à peine, vous avez sauvé Berlin du feu et des cendres, du sacrifice programmé du Dr Adrian Vauclair. C'est étrange, maintenant, de revenir en secret. En silence. Les autres résidents du Kreuzbasar vaquent à leurs occupations, ignorant ce qui a failli se produire ici ce soir.\n\nC’est enfin terminé. Votre équipe, et votre kiez, sont à nouveau en sécurité."
 
 #: /data/misc/epilogue_earlyexit.bytes — v167 : clé byte-exact du binaire (exact)
 #. CORRECTION-V167-CLÉ-BINAIRE-ÉPILOGUE
