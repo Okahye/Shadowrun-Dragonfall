@@ -89127,7 +89127,7 @@ msgid ""
 "The Great Dragon Feuerschwinge, believed dead since 2012, returned tonight to launch a surprise attack on the city of Berlin.\n"
 "\n"
 "\"It was awful,\" said Jeni Acker, a survivor of the attack. \"She swooped down on us, crashing through buildings and vomiting flames. I thought that I was sure to die, but a strange-looking elf used his magic to save me.\""
-msgstr "FEUERSCHWINGE REVIENT, ATTAQUE BERLIN\n2054-11-22\n\nLe Grand Dragon Feuerschwinge, que l'on croyait mort depuis 2012, est revenu ce soir pour lancer une attaque surprise sur la ville de Berlin.\n\n\"C'était horrible,\" déclare Jeni Acker, une survivante de l'attaque. « Elle s'est jetée sur nous, démolissant les bâtiments et vomissant des flammes. Je pensais que j'allais mourir, mais un elfe à l'allure étrange a utilisé sa magie pour me sauver. »"
+msgstr "FEUERSCHWINGE REVIENT, ATTAQUE BERLIN\n2054-11-22\n\nLe Grand Dragon Feuerschwinge, que l'on croyait mort depuis 2012, est revenu ce soir pour lancer une attaque surprise sur la ville de Berlin.\n\n« C'était horrible, » déclare Jeni Acker, une survivante de l'attaque. « Elle s'est jetée sur nous, démolissant les bâtiments et vomissant des flammes. Je pensais que j'allais mourir, mais un elfe à l'allure étrange a utilisé sa magie pour me sauver. »"
 
 #: /data/convos/53b9efb63462385c1b00009a.convo:ConversationNode:text
 msgid ""
@@ -89150,7 +89150,7 @@ msgstr ""
 msgid ""
 "\"A lot has changed since 2012,\" the spokesman continued. \"Conventional weapons technology is more than capable of bringing down a dragon these days - even one as fearsome as the Firewing. \n"
 "\n"
-"\"That said, the fight was not one-sided. We lost several craft in our pursuit of Feuerschwinge, at a cost of several hundred million nuyen.\\"
+"\"That said, the fight was not one-sided. We lost several craft in our pursuit of Feuerschwinge, at a cost of several hundred million nuyen.\""
 msgstr "\"Beaucoup de choses ont changé depuis 2012,\" a ajouté le porte-parole. \"La technologie des armes conventionnelles est plus que capable de faire tomber un dragon de nos jours - même un dragon aussi redoutable que Feuerschwinge\".\n\n« Cela dit, le combat n'était pas à sens unique. Nous avons perdu plusieurs appareils dans notre poursuite de Feuerschwinge, pour un coût de plusieurs centaines de millions de nuyen. »"
 
 #: /data/convos/53b9efb63462385c1b00009a.convo:ConversationNode:text
@@ -89244,7 +89244,7 @@ msgstr ""
 msgid ""
 "\"In a way, this is good for us,\" Haushofer continued. \"It is, of course, tragic that so many dragons are dying so horribly of this disease. But this is the first opportunity we've had to watch a slate-wiper virus at work against an intelligent population.\n"
 "\n"
-"\"We can learn a lot by studying CSMDS, and hopefully that knowledge will help us to avoid suffering a similar fate.\\"
+"\"We can learn a lot by studying CSMDS, and hopefully that knowledge will help us to avoid suffering a similar fate.\""
 msgstr "\"D'une certaine manière, c'est une bonne chose pour nous,\" ajoute Haushofer. \"Il est bien sûr tragique que tant de dragons meurent si horriblement de cette maladie. Mais c'est la première fois que nous avons l'occasion d'observer un virus exterminateur à l'œuvre contre une population intelligente.\"\n\n« Nous pouvons apprendre beaucoup en étudiant le SDMIE, et nous espérons que ces connaissances nous aideront à éviter de subir le même sort. »"
 
 #: /data/convos/53b9efb63462385c1b00009a.convo:ConversationNode:text
@@ -89302,7 +89302,7 @@ msgstr "VIVRE DANS UN MONDE EXEMPT DE DRAGONS : LA GUERRE DE POUVOIR DE S-K EST
 msgid ""
 "\"In the wake of tragedy, we will stand strong,\" Graff-Benoit said. \"The dragons may have succumbed to CSMDS, but we - the survivors - will not succumb to despair. I will pick up the torch that Lofwyr dropped, and with it, I will carry Saeder-Krupp forward to new heights.\n"
 "\n"
-"\"This is a great day, both for me personally and for S-K as a corporate entity,\" she concluded. \"At long last, I have finally come home.\\"
+"\"This is a great day, both for me personally and for S-K as a corporate entity,\" she concluded. \"At long last, I have finally come home.\""
 msgstr ""
 "\"Dans le sillage de la tragédie, nous allons rester forts,\" a déclaré Graff-Benoit. \"Les dragons ont peut-être succombé au SDMIE, mais nous - les survivants - ne succomberont pas au désespoir. Je vais reprendre le flambeau que Lofwyr a lâché, et avec lui, je vais porter Saeder-Krupp vers de nouvelles hauteurs.\"\n"
 "\n"
@@ -89570,7 +89570,7 @@ msgid ""
 "Good $(l.man).\n"
 "\n"
 "When you are finished, come back to me so that we might discuss."
-msgstr "Parfait, $(l.man).\n\nLorsque vous aurez fini, revenez me voir afin que nous puissions discuter."
+msgstr "Parfait.\n\nLorsque vous aurez fini, revenez me voir afin que nous puissions discuter."
 
 #: /data/convos/53b9f7a63462385c1b00094a.convo:ConversationNode:text
 msgid ""
@@ -105333,7 +105333,7 @@ msgstr ""
 msgid ""
 "\"It looks to me like they're hunkering down,\" military analyst Sara Álvarez told us, \"preparing themselves for a defensive war. This is unusual for a couple of reasons.\n"
 "\n"
-"\"One, there have been no recent indications of hostilities between the Tir nations and their immediate neighbors. And two, the Tir nations are located on different continents from one another.\\"
+"\"One, there have been no recent indications of hostilities between the Tir nations and their immediate neighbors. And two, the Tir nations are located on different continents from one another.\""
 msgstr ""
 "« Il me semble qu'ils se retranchent », nous a déclaré l'analyste militaire Sara Álvarez, « qu'ils se préparent à une guerre défensive. C'est inhabituel, pour plusieurs raisons. »\n"
 "\n"
@@ -123563,7 +123563,7 @@ msgid "Vase Case"
 msgstr "Vitrine"
 
 #. TRADFR-TABLE-MIGRATION v135
-msgid "Kreuzberg. Home to nearly a half a million people and, until very recently, Monika Schäfer. Once a melting pot of cultural diversity, it's now a chaotic mess of wealth and poverty, crime and commerce, anarchy and control. It's also home to your own little slice of Berlin, a neighborhood that locals call "the Kreuzbasar" - a safe port in the eye of a storm.\n\nThe ride back to the Kreuzbasar is quiet. No one is in a talking mood. As the van veers past potholes and garbage piles, the glare of streetlights and neon signs plays across your window, painting the world in a kaleidoscope of garish colors.\n\nSoon, the van rounds a corner and skids to a halt in a narrow, crumbling alley. This is as far as Berlin's chaotic streets will take you. Your team wordlessly debarks the vehicle and climbs down into a disused section of the U-Bahn tunnel system - a well-kept secret, providing your team safe passage into the Kreuzbasar.\n\nYour safehouse waits on the other side."
+msgid "Kreuzberg. Home to nearly a half a million people and, until very recently, Monika Schäfer. Once a melting pot of cultural diversity, it's now a chaotic mess of wealth and poverty, crime and commerce, anarchy and control. It's also home to your own little slice of Berlin, a neighborhood that locals call \"the Kreuzbasar\" - a safe port in the eye of a storm.\n\nThe ride back to the Kreuzbasar is quiet. No one is in a talking mood. As the van veers past potholes and garbage piles, the glare of streetlights and neon signs plays across your window, painting the world in a kaleidoscope of garish colors.\n\nSoon, the van rounds a corner and skids to a halt in a narrow, crumbling alley. This is as far as Berlin's chaotic streets will take you. Your team wordlessly debarks the vehicle and climbs down into a disused section of the U-Bahn tunnel system - a well-kept secret, providing your team safe passage into the Kreuzbasar.\n\nYour safehouse waits on the other side."
 msgstr "Kreuzberg. Près d'un demi-million d'habitants. Et, jusqu'à très récemment, Monika Schäfer. Autrefois creuset de cultures, c'est aujourd'hui un chaos de richesse et de pauvreté, de crime et de commerce, d'anarchie et de contrôle. C'est aussi chez vous, dans votre petite part de Berlin : un quartier que les gens d'ici appellent « le Kreuzbasar », un havre de paix au cœur de la tempête.\n\nLe trajet de retour vers le Kreuzbasar est silencieux. Personne n'a envie de bavarder. La camionnette slalome entre les nids-de-poule et les tas d'ordures, et les néons des enseignes et des lampadaires balaient votre vitre de couleurs criardes.\n\nBientôt, le véhicule tourne un coin et freine brutalement dans une ruelle étroite et délabrée. Les rues de Berlin ne vous mèneront pas plus loin. Sans dire un mot, l'équipe descend dans une section désaffectée du métro : un passage sûr vers le Kreuzbasar, aussi secret que bien gardé.\n\nVotre planque attend de l'autre côté."
 
 #. TRADFR-TABLE-MIGRATION v135
@@ -125010,7 +125010,7 @@ msgid "cardbord box"
 msgstr "Boîte en carton"
 
 #. TRADFR-TABLE-MIGRATION v135
-msgid "Enter "Warehouse""
+msgid "Enter \"Warehouse\""
 msgstr "Entrer dans l'entrepôt"
 
 #. TRADFR-TABLE-MIGRATION v135
@@ -125018,7 +125018,7 @@ msgid "Enter Warehouse"
 msgstr "Entrer dans l'entrepôt"
 
 #. TRADFR-TABLE-MIGRATION v135
-msgid "enter "warehouse""
+msgid "enter \"warehouse\""
 msgstr "Entrer dans l'entrepôt"
 
 #. TRADFR-TABLE-MIGRATION v135
@@ -125602,8 +125602,8 @@ msgid "The rest of the trip home is uneventful, but one thing is clear: Someone 
 msgstr "Le reste du trajet se déroule sans incident, mais une chose est claire : quelqu'un vous chasse. Cette embuscade n'était pas un banal affrontement de gangs, mais une tentative organisée de vous assassiner. Si Green Winters disait vrai, celui qui l'a tué est maintenant après vous.\n\nLe PDA récupéré sur vos agresseurs contient peut-être des réponses. Il est temps de rentrer à la planque et de consulter Paul Amsel."
 
 #. TRADFR-TABLE-MIGRATION v135
-msgid "Your return trip to the Kreuzbasar is a quiet one - the train from the Frankfurter Tor is empty, save for you. There's nothing to distract you from your thoughts.\n\nYou're finished with the first part of your "audition." Luca Duerr is waiting at Cafe Cezve to administer the second."
-msgstr "Votre retour au Kreuzbasar se fait dans le calme - le train du Frankfurter Tor est vide, à part vous. Rien ne vient distraire vos pensées.\n\nVous avez terminé la première partie de votre "audition". Luca Duerr vous attend au Cafe Cezve pour administrer la seconde."
+msgid "Your return trip to the Kreuzbasar is a quiet one - the train from the Frankfurter Tor is empty, save for you. There's nothing to distract you from your thoughts.\n\nYou're finished with the first part of your \"audition.\" Luca Duerr is waiting at Cafe Cezve to administer the second."
+msgstr "Votre retour au Kreuzbasar se fait dans le calme - le train du Frankfurter Tor est vide, à part vous. Rien ne vient distraire vos pensées.\n\nVous avez terminé la première partie de votre \"audition\". Luca Duerr vous attend au Cafe Cezve pour administrer la seconde."
 
 #. TRADFR-TABLE-MIGRATION v135
 msgid "The fresh-air of the Kreuzbasar is a welcome relief after your time in the sewers. A cool breeze drifts across the street, carrying with it the smells of food being prepared, cheap alcohol being poured, and fires being lit against the cold.\n\nThe stench of the sewers, however, still lingers in your nose, a bad olfactory aftertaste. At least the pumps are working again - sewage overflowing into the streets would certainly smell far worse."
