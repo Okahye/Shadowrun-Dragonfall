@@ -654,10 +654,7 @@ msgid ""
 "Acknowledged.\n"
 "\n"
 "{{GM}}Without another word, Eiger's image flickers and fades from Monika's communicator.{{/GM}}"
-msgstr ""
-"Bien reçu.\n"
-"\n"
-"{{GM}}Sans un mot de plus, l'image d'Eiger vacille et s'efface du communicateur de Monika.{{/GM}}"
+msgstr "Bien reçu.\n\n{{GM}}Sans un mot de plus, l'image d'Eiger vacille et s'efface du commlink de Monika.{{/GM}}"
 
 #: /data/convos/521289d63030314008002d2b.convo:ConversationNode:text
 msgid ""
@@ -738,7 +735,7 @@ msgid ""
 "This is ridiculous.\n"
 "\n"
 "Clear the comm, rookie. *Now.*"
-msgstr "C'est ridicule.\n\nLibère le com, le bleu. *Maintenant.*"
+msgstr "C'est ridicule.\n\nLibère le commlink, le bleu. *Maintenant.*"
 
 #: /data/convos/521289d63030314008002d2b.convo:ConversationNode:text
 msgid "Monika nods at you. The smile has disappeared from her face."
@@ -1090,7 +1087,7 @@ msgstr "Monika a trouvé un moyen d'ouvrir les portes, mais cela va prendre un p
 
 #: /data/convos/524b4ce43030312c040004e9.convo:ConversationNode:text
 msgid "By “hold tight,” you mean “sit here and fry anyone who comes through the door,” don’t you? "
-msgstr "Par « maintiens ta position », tu veux dire « rester ici et défoncer toute personne qui passera par la porte », n'est-ce pas ? "
+msgstr "Par « maintenir notre position », tu veux dire « rester ici et défoncer toute personne qui passera par la porte », n'est-ce pas ? "
 
 #: /data/convos/524b4ce43030312c040004e9.convo:ConversationLink:responsetext
 msgid "No. I mean stay sharp, stay calm, and stay alive."
@@ -1170,11 +1167,11 @@ msgstr "...Quoi ?"
 
 #: /data/convos/524b4ce43030312c040004e9.convo:ConversationLink:responsetext
 msgid "I'm sorry, Eiger... we couldn't save her. Now we have to get out of here. Look for an old servants' entrance to the west of the main grounds; we'll rendezvous with you there."
-msgstr "Pardon, Eiger... nous n'avons rien pu faire. Maintenant, nous devons sortir d'ici. Cherche l'ancienne entrée de service à l'ouest du complexe, on se retrouve là-bas."
+msgstr "Pardon, Eiger... nous n'avons pas pu la sauver. Maintenant, nous devons sortir d'ici. Cherche l'ancienne entrée de service à l'ouest du complexe, on se retrouve là-bas."
 
 #: /data/convos/524b4ce43030312c040004e9.convo:ConversationLink:responsetext
 msgid "No time to explain. We'll be exiting via an old servants' entrance to the west of the main grounds. I need you to keep that exit clear."
-msgstr "Pas le temps d'expliquer. On va sortir par l'ancienne entrée de service à l'ouest de la propriété. Tu dois faire en sorte que la sortie soit dégagée."
+msgstr "Pas le temps d'expliquer. On va sortir par l'ancienne entrée de service à l'ouest du complexe. Tu dois faire en sorte que la sortie soit dégagée."
 
 #: /data/convos/524b4ce43030312c040004e9.convo:ConversationNode:text
 msgid "Well, any ideas? Something tells me we're going to have more company soon..."
@@ -16546,7 +16543,7 @@ msgstr "La turbine se met en marche en vromblant."
 # ──────────────────────────────────────────────
 #: /data/convos/527405216636614c32003ae6.convo:ConversationNode:text
 msgid ">> Water Flow Operations Control. System initializing... Done."
-msgstr ">>Contrôle des opérations de débit d'eau. Initialisation du système... Terminé."
+msgstr ">> Contrôle des opérations de débit d'eau. Initialisation du système... Terminé."
 
 #: /data/convos/527405216636614c32003ae6.convo:ConversationLink:responsetext
 msgid "{{GM}}Restart Pump #1.{{/GM}}"
@@ -16571,7 +16568,7 @@ msgid ""
 "Pump test running... PASSED.\n"
 "\n"
 "The pump is operational, but not receiving full water flow from the south turbine."
-msgstr ">> Redémarrage de la pompe... Terminé.\n\nDébit d'eau de la turbine sud... ÉCHEC.\n\nLa turbine sud a été désactivée. Le débit d'eau constant s'est arrêté.\n\nTest de la pompe en cours... RÉUSSI.\n\nLa pompe est opérationnelle, mais ne reçoit pas le débit d'eau complet de la turbine sud."
+msgstr ">> Redémarrage de la pompe... Terminé.\n\nDébit d'eau de la turbine sud... ÉCHEC.\n\nLa turbine sud a été désactivée. Le débit d'eau régulier s'est arrêté.\n\nTest de la pompe en cours... VALIDÉ.\n\nLa pompe est opérationnelle, mais ne reçoit pas le débit d'eau complet de la turbine sud."
 
 #: /data/convos/527405216636614c32003ae6.convo:ConversationNode:text
 msgid ""
@@ -16600,7 +16597,7 @@ msgid ""
 "Done.\n"
 "\n"
 "Pump restart has completed with SUCCESS. Running diagnostic... success. Pump #2 operating within normal parameters."
-msgstr ">> La pompe se désactive...\n\nBlocage détecté. Retrait de l'obstruction...\n\nTerminé.\n\nLe redémarrage de la pompe s'est effectué avec SUCCÈS. Diagnostic en cours... RÉUSSI. La pompe n° 2 fonctionne dans les paramètres normaux."
+msgstr ">> La pompe se désactive...\n\nBlocage détecté. Retrait de l'obstruction...\n\nTerminé.\n\nLe redémarrage de la pompe s'est effectué avec SUCCÈS. Diagnostic en cours... VALIDÉ. La pompe n° 2 fonctionne dans les paramètres normaux."
 
 #: /data/convos/527405216636614c32003ae6.convo:ConversationNode:text
 msgid ""
@@ -16674,7 +16671,7 @@ msgstr "{{GM}}Il hoche la tête.{{/GM}}\n\nDe HMHVV. Le virus qui nous a infect�
 
 #: /data/convos/527431c4663661902e0039a9.convo:ConversationLink:responsetext
 msgid "He wants you to continue maintaining the sewers, and he wants you to do jobs for him."
-msgstr "Il veut que vous continuiez à entretenir les égouts, et il veut que vous fassiez des travaux pour lui."
+msgstr "Il veut que vous continuiez à entretenir les égouts, et il veut que vous fassiez des petits boulots pour lui."
 
 # ──────────────────────────────────────────────
 # CONVO #? : 108000
@@ -16698,7 +16695,7 @@ msgid ""
 "If you're calling me to beg again, you might as well hang up now. \n"
 "\n"
 "I've been bled by you people for too long now. There are plenty of chop shops and organleggers out there who'd pay *good* money for--"
-msgstr "Si vous m'appelez encore pour mendier, vous pouvez raccrocher.\n\nJe me laisse saigner par vous autres depuis trop longtemps. Il y a des ateliers de démontage et des trafiquants d'organes dans le coin qui paieraient *pas mal* d'argent pour--"
+msgstr "Si vous m'appelez encore pour mendier, vous pouvez raccrocher.\n\nJe me fais saigner par vous autres depuis trop longtemps. Il y a des ateliers de démontage et des trafiquants d'organes dans le coin qui paieraient *pas mal* d'argent pour--"
 
 #: /data/convos/52b2266f346238601800433d.convo:ConversationLink:responsetext
 msgid "You're not talking to a ghoul, Doc. And I don't beg."
@@ -16736,7 +16733,7 @@ msgstr "Attrapé en flagrant délit. Vous avez des explications à fournir, Doc.
 
 #: /data/convos/52b2266f346238601800433d.convo:ConversationNode:text
 msgid "I don't know what those things have told you, $(l.name), but they are *not* customers. They've never paid me a *thing* for my services, and--"
-msgstr "Je ne sais pas ce que ces choses vous ont dit, $(l.name), mais ce ne sont *pas* des clients. Ils n'ont jamais payé *quoique ce soit* pour mes services, et--"
+msgstr "Je ne sais pas ce que ces choses vous ont dit, $(l.name), mais ce ne sont *pas* des clients. Ils n'ont jamais payé *quoi que ce soit* pour mes services, et--"
 
 #: /data/convos/52b2266f346238601800433d.convo:ConversationLink:responsetext
 msgid "They've been keeping the Kreuzbasar's sewers running, Doc."
@@ -16860,7 +16857,7 @@ msgstr "Mais... si vous êtes d'accord avec moi, pourquoi avez-vous appelé ?"
 
 #: /data/convos/52b2266f346238601800433d.convo:ConversationNode:text
 msgid "Look, $(l.name). I don't know what those things have told you, but I am *well within* my rights to charge for that material. They've never paid me a *thing* for my services, and--"
-msgstr "Écoutez, $(l.name). Je ne sais pas ce que ces choses vous ont dit, mais il est bien *dans mon droit* de facturer ce matériau. Ils n'ont jamais payé *quoique ce soit* pour mes services, et--"
+msgstr "Écoutez, $(l.name). Je ne sais pas ce que ces choses vous ont dit, mais il est bien *dans mon droit* de facturer ce matériau. Ils n'ont jamais payé *quoi que ce soit* pour mes services, et--"
 
 #: /data/convos/52b2266f346238601800433d.convo:ConversationLink:responsetext
 msgid "You're right, Doc. It is absolutely within your rights to charge whatever you want for your services."
@@ -16921,7 +16918,7 @@ msgid ""
 "{{GM}}The line goes quiet for a moment.{{/GM}}\n"
 "\n"
 "I might be able to work with that."
-msgstr "Hm. C'est une suggestion intéressante.\n\n{{GM}}La ligne est muette pendant un moment.{{/GM}}\n\nJe pourrais peut-être m'en arranger."
+msgstr "Hm. C'est une suggestion intéressante.\n\n{{GM}}La ligne se tait pendant un moment.{{/GM}}\n\nJe pourrais peut-être m'en arranger."
 
 #: /data/convos/52b2266f346238601800433d.convo:ConversationNode:text
 msgid ""
@@ -17025,7 +17022,7 @@ msgstr "{{CC}}Étiquette : Shadowrunner{{/CC}} J'ai déjà traité avec beaucou
 
 #: /data/convos/52b2266f346238601800433d.convo:ConversationLink:responsetext
 msgid "{{CC}}¥1,000{{/CC}} {{GM}}Transfer the money.{{/GM}} Deal."
-msgstr "{{CC}}¥1000{{/CC}} {{GM}}Transférer l'argent.{{/GM}} Marché conclu."
+msgstr "{{CC}}1 000 ¥{{/CC}} {{GM}}Transférer l'argent.{{/GM}} Marché conclu."
 
 #: /data/convos/52b2266f346238601800433d.convo:ConversationLink:responsetext
 msgid "Too rich for my blood. But maybe we could come to some other arrangement..."
@@ -17037,7 +17034,7 @@ msgstr "D'accord. Six cents, mais pas moins."
 
 #: /data/convos/52b2266f346238601800433d.convo:ConversationLink:responsetext
 msgid "{{CC}}¥600{{/CC}} {{GM}}Transfer the money.{{/GM}} Deal."
-msgstr "{{CC}}¥600{{/CC}} {{GM}}Transférer l'argent.{{/GM}} Marché conclu."
+msgstr "{{CC}}600 ¥{{/CC}} {{GM}}Transférer l'argent.{{/GM}} Marché conclu."
 
 #: /data/convos/52b2266f346238601800433d.convo:ConversationLink:responsetext
 msgid "That's still too expensive. I can see that we're going to have to find a different solution to this problem."
@@ -103164,7 +103161,7 @@ msgstr "Goule sauvage"
 
 #: /data/scenes/a2_sewer_s1.srt:CharacterInstance:char_name
 msgid "Dr. Exabier Ezkibel"
-msgstr "Dr Exabier Ezkibel"
+msgstr "Dr. Exabier Ezkibel"
 
 #: /data/scenes/a2_sewer_s1.srt:SceneGoal:name
 msgid "Fix the Water Pumps"
@@ -103184,11 +103181,11 @@ msgstr "Quitter les égouts"
 
 #: /data/scenes/a2_sewer_s1.srt:SceneGoal:name
 msgid "Call Dr. Ezkibel on the Nearby Commlink"
-msgstr "Appelez le Dr Ezkibel sur le Commlink à proximité"
+msgstr "Appeler le Dr. Ezkibel sur le commlink à proximité"
 
 #: /data/scenes/a2_sewer_s1.srt:SceneGoal:name
 msgid "Decide What to do About the Ghouls"
-msgstr "Décider de ce qu'il faut faire des goules"
+msgstr "Décider du sort des goules"
 
 #: /data/scenes/a2_pharma_s1.srt:SceneDef:scene_title
 msgid "LOOSE ENDS"

@@ -718,7 +718,7 @@ Correspondances anglais -> français, organisées par thème.
 - Bokmål → bokmål
 - bound spirit → esprit lié
 - brainwash → endoctriner
-- bugs → mics
+- bugs (micros-espions) → mics
 - Building Maintenance Software → Logiciel de maintenance du bâtiment
 - Burakgazi → Burakgazi
 - business acumen → sens des affaires
