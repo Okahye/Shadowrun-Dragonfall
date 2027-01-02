@@ -1,1032 +1,904 @@
-# Glossaire Shadowrun: Dragonfall (français)
+# Glossaire Shadowrun Dragonfall - VF -
 
-## Introduction
-
-Écrire pour l'écran, pas pour la page. La VF est une adaptation : phrases courtes, oralité et essentiel. Chaque ligne doit se lire vite, à voix haute, pendant que la scène défile. On peut condenser ce qui est déjà visible, sans délayer.
-
-Modifier une formulation : compare les deux versions en les lisant. Ne change la traduction que si la nouvelle sonne mieux. Sinon, garde l'ancienne.
-
-À préserver : la personnalité des personnages, le sens et la clarté du texte. N'ajoute rien qui n'y figure pas et ne raccourcis pas au point de créer une ambiguïté.
-
-Glossaire de référence : les décisions validées s'appliquent partout, y compris dans les traductions existantes. En cas de doute, suivre SR6 VF, puis Shadowrun Returns VF ; les sources externes sont un dernier recours. Un terme non attesté reste en VO et est signalé.
-
-Personnes et registre : vouvoiement avec les PNJ, tutoiement entre coéquipiers. Harmoniser tout l'échange lorsque le tutoiement est établi ; la narration reste au vous. Conserver l'argot et le familier de l'original, avec un ton soutenu pour les corporations et les interlocuteurs formels.
-
-Format : balises, jetons, codes et retours à la ligne restent intacts.
-
-Fiches de jeu : les objets, effets et programmes restent descriptifs et précis.
-
-Interacteurs : le libellé suit l'action (Ouvrir, Inspecter, Prendre, Se brancher), pas le nom technique de l'objet.
+Correspondances anglais -> français, organisées par thème.
 
 ## Interactions et objets dans les cartes
 
-- Matrix entry → Se brancher
-- Jack Out → Se débrancher
-- Hack Node → Pirater le nœud
-- Open → Ouvrir
-- Inspect → Inspecter
-- Take → Prendre
-- Hit / Press the ... key → Appuyer sur la touche ...
-- push some buttons → appuyer sur des boutons
-- gas can → bidon d'essence
-- barrel (diesel fuel) → fût
-- pull cord / start cord → cordon de démarrage
+- address book → carnet d'adresses
+- arcade cabinet → borne d'arcade
+- barrel → fût
+- Bathroom → Toilettes
+- block letters → lettres capitales
+- Board Train → Monter à bord du train
+- bookmark → marque-page
+- Cell Door → Ouvrir
+- Clearance B → Autorisation B
+- Climb Down / Go Downstairs → Descendre
+- Climb Up / Go Upstairs → Monter
 - combination pad → pavé de combinaison
-- door control (au singulier) → commande de la porte
+- Console (Door/Maintenance/Observation/Elevator) → Console de la porte / de maintenance / d'observation / d'ascenseur
+- Control Panel → Console de contrôle
+- Crate / Crates → Caisse / Caisses
+- Credstick → Créditube
+- Current Floor → Étage actuel
+- Datapad / data pad → PDA
+- Defuse Bomb → Désamorcer la bombe
 - Detention Cell Door Control → Commande de la porte de la cellule de détention
-- Vent → Bouche d'aération
+- diagnostic connector → connecteur de diagnostic
+- door control → commande de la porte
+- Door Panel → Boîtier de commande
+- Dresser → Commode
+- duraplast → duraplast
 - Elevator → Ascenseur
 - Enter X → Entrer dans X
 - Exit → Sortir
-- Personal Computer / Personal Terminal → Ordinateur personnel
-- Terminal → Terminal
-- Credstick → Créditube
-- arcade cabinet → borne d'arcade
-- Shipping Crate → Caisse d'expédition
-- Sign → Panneau
-- Medical Supplies → Fournitures médicales
-- Little Black Box → petite boîte noire
-- pinhole camera → caméra à sténopé
-- diagnostic connector → connecteur de diagnostic
-- junction box → boîte de jonction
+- Explosive Control Panel → Console de configuration des explosifs
+- FireFX → Feu
+- Floodlight → Projecteur
+- floor → sol
+- Floor N → Étage N
+- Garbage → Déchets
+- Garden → Jardin
+- gas can → bidon d'essence
+- Generator Control Panel → Console de configuration du générateur
+- Hack Node → Pirater le nœud
+- Hit / Press the ... key → Appuyer sur la touche ...
+- Humanis Door Panel → Boîtier de commande d'Humanis
+- Inspect → Inspecter
+- Jack Out → Se débrancher
 - junction → jonction
-- synthleather → similicuir
-- duraplast → duraplast (matériau conservé)
+- junction box → boîte de jonction
+- keycard → carte d'accès
+- Keycard Panel → Lecteur de carte
+- Ladder → Échelle
+- Little Black Box → petite boîte noire
+- LTG Panel → Console LTG
+- maglock → verrou magnétique
+- Matrix entry → Se brancher
+- Medical Supplies → Fournitures médicales
+- notepad → Bloc-notes
+- Open → Ouvrir
+- Operations Control → Contrôle des opérations
+- override the door controls → contourner les commandes de la porte
+- Personal Computer / Personal Terminal → Ordinateur personnel
+- pinhole camera → caméra à sténopé
+- pull cord / start cord → cordon de démarrage
+- Pump X Status Console → Console d'état de la pompe X
+- push some buttons → appuyer sur des boutons
+- Scuff Marks → Éraflures
 - Search Desk / Search the desk → Fouiller le bureau
 - Search the Archive → Fouiller les archives
-- override the door controls → contourner les commandes de la porte
-- Summon Hearth Spirit → Appeler l'esprit du foyer
-- Console (Door/Maintenance/Observation/Elevator) → Console de la porte / de maintenance / d'observation / d'ascenseur
-- Bathroom → Toilettes
-- Stairwell → Cage d'escalier
-- Climb Up / Go Upstairs → Monter
-- Climb Down / Go Downstairs → Descendre
-- Defuse Bomb → Désamorcer la bombe
-- Operations Control → Contrôle des opérations
-- Pump X Status Console → Console d'état de la pompe X
-- Turbine Controls → Commandes de la turbine
-- Van → Camionnette
-- Floodlight → Projecteur
+- Secure Door Controls → Commandes de porte sécurisée
+- Security Camera → Caméra de sécurité
 - Security Cameras → Caméras de sécurité
 - Security Logs → Journaux de sécurité
-- Secure Door Controls → Commandes de porte sécurisée
-- Cell Door → Ouvrir
-- FireFX → Feu
-- Crate / Crates → Caisse / Caisses
-- Scuff Marks → Éraflures
-- Garbage → Déchets
-- Dresser → Commode
-- Ladder → Échelle
-- Garden → Jardin
-- Board Train → Monter à bord du train
-- Datapad / data pad → PDA
-- address book → carnet d'adresses
-- notepad → Bloc-notes
-- bookmark → marque-page
-- Door Panel → Boîtier de commande
-- Humanis Door Panel → Boîtier de commande d'Humanis
+- Shipping Crate → Caisse d'expédition
 - Side Door Panel → Boîtier de commande latéral
-- keycard → carte d'accès
+- Sign → Panneau
+- Stairwell → Cage d'escalier
+- Summon Hearth Spirit → Appeler l'esprit du foyer
 - swipe your keycard → faire glisser votre carte d'accès
 - swipe-key access system → système d'accès par carte à glisser
-- Clearance B → Autorisation B
-- block letters → lettres capitales
-- maglock → verrou magnétique
-- Keycard Panel → Lecteur de carte
-- Generator Control Panel → Console de configuration du générateur
-- Explosive Control Panel → Console de configuration des explosifs
+- synthleather → similicuir
+- Take → Prendre
+- Terminal → Terminal
+- Turbine Controls → Commandes de la turbine
 - Turret Control Panel → Console de contrôle des tourelles
-- Control Panel → Console de contrôle
-- LTG Panel → Console LTG
-- Security Camera → Caméra de sécurité
-- Current Floor → Étage actuel
-- Floor N → Étage N
-- floor → sol
-
+- Van → Camionnette
+- Vent → Bouche d'aération
 ## Interfaces, HUD et menus
 
-- Game Difficulty: Normal/Easy/Hard/Very Hard → Difficulté du jeu : Normal/Facile/Difficile/Très difficile
-- MUSIC VOLUME → VOLUME MUSIQUE
-- Kept → Conservés
-- Quit → Quitter
-- Leave (menu) → Quitter
-- Male → Homme
-- East → Est
-- South → Sud
+- Access Pump Status / Access Pump Operations → Accéder à l'état / aux opérations de la pompe
+- AOE → AE
+- autoturret → tourelle automatique
 - BTHRM → SALLE DE BAINS
-- HAZARDOUS MATERIAL OVERRIDE ENGAGED → DÉROGATION POUR MATIÈRES DANGEREUSES ENGAGÉE
-- numeric keypad → clavier numérique
-- Custom Query → Requête personnalisée
-- Station History → Histoire de la station
-- information kiosk → kiosque d'information
-- food kiosk → kiosque alimentaire
-- security kiosk → kiosque de sécurité
-- Sleep mode → mode veille
-- reboot (système) → redémarrage
-- screen saver → économiseur d'écran
-- Link Established → Lien établi
 - calendar invite → invitation
+- control subroutines → sous-routines de contrôle
+- CSMDS → SDMIE
+- Custom Query → Requête personnalisée
+- door controls → commandes de la porte
+- East → Est
+- emergency system purge → purge d'urgence du système
+- food kiosk → kiosque alimentaire
+- Game Difficulty: Normal/Easy/Hard/Very Hard → Difficulté du jeu : Normal/Facile/Difficile/Très difficile
+- Gatekeeper IC → programme CI Cerbère
+- HAZARDOUS MATERIAL OVERRIDE ENGAGED → DÉROGATION POUR MATIÈRES DANGEREUSES ENGAGÉE
+- Heat → ÊTRE GRILLÉ
+- High Threat Response Team Arrival: N turns → Arrivée de l'équipe d'intervention : N tours
+- HUD APEX : Active → Actif
+- HUD APEX : Control → Contrôle : Actif/Inactif
+- Inactive → Inactif
+- information kiosk → kiosque d'information
+- Kept → Conservés
+- Leave → Quitter
+- Link Established → Lien établi
+- Locate → Localiser
+- logged in under the name → connecté sous le nom
+- Lvl N → niv. N
+- mainframe → serveur principal
+- maintenance override accepted → DÉROGATION DE MAINTENANCE ACCEPTÉE
+- Male → Homme
+- Matrix uplink → liaison montante vers la Matrice
+- MUSIC VOLUME → VOLUME MUSIQUE
+- northern lock → verrou du Nord
+- numeric keypad → clavier numérique
+- office productivity software → logiciels de productivité bureautique
+- package → paquet
+- password entry box → zone de saisie de mot de passe
 - placeholders → éléments provisoires
 - power tap → prise d'alimentation
-- High Threat Response Team Arrival: N turns → Arrivée de l'équipe d'intervention : N tours
-- HUD APEX : Active → Actif ; Inactive → Inactif
-- HUD APEX : Contrôle → Contrôle : Actif/Inactif
-- AOE → AE
-- Lvl N → niv. N
-- RNDS → tours
-- Locate → Localiser
-- Heat (être recherché par la sécurité) → ÊTRE GRILLÉ
-- CSMDS → SDMIE
-- maintenance override accepted → DÉROGATION DE MAINTENANCE ACCEPTÉE
 - Pump #N / pump #N → pompe n° N
-- South turbine water flow → Débit d'eau de la turbine sud
 - Pump test running → Test de la pompe en cours
+- Quit → Quitter
+- reboot → redémarrage
+- release → désactiver
+- RNDS → tours
 - safety lock disengaged → Verrouillage de sécurité désactivé
-- self-destruct (installation) → autodestruction
-- Access Pump Status / Access Pump Operations → Accéder à l'état / aux opérations de la pompe
-- Water Flow Operations Control → Contrôle des opérations de débit d'eau
-- Gatekeeper IC → programme CI Cerbère
-- Watcher IC → programme CI Guetteur
-- security code string → chaîne de code de sécurité
+- screen saver → économiseur d'écran
 - secure node → nœud sécurisé
-- northern lock → verrou du Nord
-- southern lock → verrou du Sud
-- release (a lock) → désactiver
-- door controls → commandes de la porte
-- security console → console de sécurité
 - security alert lockdown → verrouillage en cas d'alerte de sécurité
-- security gate → barrière de sécurité
+- security code string → chaîne de code de sécurité
+- security console → console de sécurité
 - security door → porte sécurisée
+- security gate → barrière de sécurité
+- security kiosk → kiosque de sécurité
+- self-destruct → autodestruction
+- Sleep mode → mode veille
+- socket → prise
+- South → Sud
+- South turbine water flow → Débit d'eau de la turbine sud
+- southern lock → verrou du Sud
+- Station History → Histoire de la station
 - warded door → porte protégée par un sceau
-- logged in under the name → connecté sous le nom
-- password entry box → zone de saisie de mot de passe
-- office productivity software → logiciels de productivité bureautique
-- autoturret → tourelle automatique
-- socket (électrique) → prise
-- package → paquet
-- mainframe (serveur central) → serveur principal
-- Matrix uplink → liaison montante vers la Matrice
-- emergency system purge → purge d'urgence du système
-- control subroutines → sous-routines de contrôle
-
+- Watcher IC → programme CI Guetteur
+- Water Flow Operations Control → Contrôle des opérations de débit d'eau
 ## Dialogues et narrations
 
-- Entry (document de terminal ou de laboratoire) → Page
-- entry (journal ou liste) → entrée
-- Out there → Là-dehors
-- Fair enough / That's fair / Fair point / Sounds about right → tu as raison / je te l'accorde / soit / c'est à peu près ça
-- Override (the) (X) door lock → Hacker la porte (de X).
-- Bypass the (safety) protocols → Hacker les protocoles de sécurité.
-- signal converter → convertisseur de signal
-- stand down (pour les autres) → ne pas intervenir / baisser les armes
-- leave them alone → les laisser tranquilles
 - (your) muscle → (votre) gros bras
-- tough guy → mon petit dur
-- Matrix Operations → opérations matricielles (minuscules, y compris dans la carte a1_intro)
-- Jack in. → Se brancher
-- Si t'es intelligent, toi aussi → Si t'es intelligent, tu devrais aussi
-- fingers in a lot of pies → tirer les ficelles de pas mal d'affaires / être impliqué dans plein d'affaires
-- put one's foot down → trancher net / couper court / imposer sa décision
-- hit a nerve → toucher un point sensible
-- tie up loose ends → faire le ménage
-- take the blame → endosser la responsabilité
-- trespassing → violation de propriété
-- brainwashed → endoctriné / endoctrinés selon le contexte
-- of their own accord → de leur propre gré
-- insubstantial (une projection) → immatérielle / immatériel selon le genre
-- Not again → Pas une nouvelle fois
-- connection (lien entre deux lieux) → connexion
-- compound (ensemble de bâtiments) → complexe
-- spilling through → se déverser
-- sinking ship → navire qui coule
-- disintegrates → se désintégrer
-- security blanket → doudou
-- inner circle → cercle intime
-- guffaw → éclat de rire
-- bleed someone out → saigner quelqu'un à mort
-- holiday roast → rôti de Noël
-- definite possibility → tout à fait possible
-- magical training → formation magique
-- work one's magic → utiliser ses pouvoirs
-- Whisper (indication GM) → Chuchotement
-- Walk away → S'éloigner
-- ward → sceau
-- warble → chanter
-- tap (communications) → intercepter
-- Rabbit Hole → Terrier du Lapin
-- rubble → gravats
-- hackles → poils
-- Communionists → Communionistes
-- hung out to dry → laisser en plan
-- No dice → Pas question
-- make it worth my while → ça en vaudra la peine
-- You don't know me from Adam → Vous ne savez rien de moi
-- where I'm coming from → de quoi je parle
-- way out → issue
-- whistleblower → lanceur d'alerte
-- smuggler → passeur / contrebandier
-- smuggling ring → réseau de contrebande
-- shipment → expédition
-- containment zone → zone de confinement
-- moral high ground → carte de la morale
-- take the high road → adopter la voie haute
-- lapdog → larbin
-- her lapdog → toutou
-- wageslave → esclave salarié
-- Cautionary tale → Avertissement
-- Pattern (comportement) → Manège / cycle
-- Rough waters ahead → Pas de tout repos
-- Get to the point → Venir au fait
-- watch it → fais attention
-- wiseass → malin / frimeur
-- son of a bitch → saloperie / fils de pute
-- take a joke → prendre une blague
-- talk down to → parler de haut
-- my sympathies → mes condoléances
-- good eye → bon œil
-- line of work → métier
-- on the job → en service
-- do your thing → faites votre travail
-- go to town → fonce / vas-y
-- do a job / have a job to do → faire un boulot / avoir un boulot à faire
-- run-of-the-mill → ordinaire / comme les autres
-- expedient retreat → retraite expéditive
-- trid show → série trid
-- Fine by me → ça me va
-- Works for me → ça me va
-- Welcome back → Bon retour
-- roll the dice → jeter les dés
-- by the numbers → selon les règles
-- look into that → se pencher sur cette affaire
-- keep waltzing down memory lane → continuer à ressasser le passé
-- pull your head out of your ass → sors la tête de ton cul
-- shake in one's boots → trembler de peur
-- bypass the security lock → contourner le verrou de sécurité
-- Dead drop → Boîte aux lettres morte
-- Ace, surnom de Monika → l'artiste
-- Good God → Mon Dieu
-- The Smiling Bandit → Le bandit souriant
-- Everything screams money → respire l'argent
+- a backward glance → un regard en arrière
+- a change of plans → un changement de plan
+- a thing that is necessary → une chose qui est nécessaire
+- a weary stare → un regard fatigué
+- Ace → l'artiste
+- aim your guns at that → braquez vos armes sur ça
+- amped up → excité / mis à bloc
+- as sharp as ever → aussi vifs que jamais
 - Attack → Attaquer
+- backward glance → regard en arrière
+- bad call → mauvaise décision
+- bleed someone out → saigner quelqu'un à mort
+- blind destruction → destruction aveugle
+- bloodshed → effusion de sang
 - boss → patron
+- brainwashed → endoctriné / endoctrinés
+- break into → forcer l'entrée de
+- by the numbers → selon les règles
+- Bypass the (safety) protocols → Hacker les protocoles de sécurité
+- bypass the security lock → contourner le verrou de sécurité
+- C'MON, BOYS! → Allez, les gars / Allez, les mecs
+- Cautionary tale → Avertissement
 - chief → chef
-- sure as hell → à coup sûr
-- look forward to → avoir hâte de
-- hold up your end of the bargain → tenir son parti du marché / tenir ses engagements
-- out of the kindness of my heart → par bonté de cœur
-- held prisoner → retenu prisonnier
-- whisper under one's breath → chuchote sous son souffle
-- intercom → interphone
-- live feed → flux vidéo
-- static (bruit d'écran) → statique
-- press our advantage → profiter de notre avantage
-- take down (une cible) → mettre à terre / éliminer
-- living hell → enfer vivant
+- cleanse oneself → se purifier
+- cold-blooded → sang-froid
+- Communion (pratique spirituelle) → Communion
+- Communionists → Communionistes
+- compound → complexe
+- connection → connexion
+- containment zone → zone de confinement
+- cool your jets → calmez-vous
+- corporate stooge → larbin corporatiste
+- corporate-types → corporatistes
+- cozy place → endroit douillet
+- crumpled form → forme froissée
 - cry of exultation → cri de joie
+- Dead drop → Boîte aux lettres morte
+- deal with → s'occuper de / se charger de
+- definite possibility → tout à fait possible
+- detention → détention
+- disintegrates → se désintégrer
+- dispatch → expédier
+- do a hard thing → faire une chose difficile
+- do a job / have a job to do → faire un boulot / avoir un boulot à faire
+- do your thing → faites votre travail
+- Don't blow a gasket → ne t'emballe pas
+- empty terminal → terminal libre
+- Entry → Page
+- entry → entrée
+- Everything screams money → respire l'argent
+- expedient retreat → retraite expéditive
+- Fair enough / That's fair / Fair point / Sounds about right → tu as raison / je te l'accorde / soit / c'est à peu près ça
+- far from blind → loin d'être aveugle
+- fatally so → fatalement
+- fearless leader → chef intrépide
+- feels wrong, somehow → semble mauvais, d'une certaine manière
+- Fine by me → ça me va
+- fingers in a lot of pies → tirer les ficelles de pas mal d'affaires / être impliqué dans plein d'affaires
+- for that kind of money → pour cette somme d'argent
+- for the sake of → pour le simple fait de
+- get APEX off of our backs → débarrasse d'APEX
+- get off on this → se plaire dans tout ça
+- get this show on the road → mettons-nous en route
+- Get to the point → Venir au fait
+- get up to speed → se mettre au courant
+- glower at → lancer un regard noir à
+- go to town → fonce / vas-y
+- good eye → bon œil
+- Good God → Mon Dieu
+- Great Dragon → Grand Dragon
+- guffaw → éclat de rire
+- hackles → poils
+- handing it another weapon → lui donner une autre arme
+- handler → contact / manipulateur
+- hang on a second → attends une seconde
+- held prisoner → retenu prisonnier
+- her lapdog → toutou
+- hideout → planque / cachette
+- hindsight is twenty-twenty → avec le recul
+- hit a nerve → toucher un point sensible
+- hold tight → maintiens ta position
+- hold up your end of the bargain → tenir son parti du marché / tenir ses engagements
+- holiday roast → rôti de Noël
+- hot water → mauvaise passe
+- hung out to dry → laisser en plan
+- I am finite → je suis fini / je suis mortel
+- in tow → en remorque
+- inevitable entropy → entropie inévitable
+- infuriating smirk → sourire narquois et agaçant
+- inner circle → cercle intime
+- insubstantial → immatérielle / immatériel
+- intercom → interphone
+- Jack in. → Se brancher
+- jagged teeth → dents acérées
+- jumped the gun → agi un peu trop vite
+- Just sayin' → je dis ça comme ça
+- keeling over → s'écrouler
+- keep waltzing down memory lane → continuer à ressasser le passé
+- kicked ass and took names → envoyé du lourd et pris des noms
+- kill list → liste de cibles
+- lapdog → larbin
+- leave them alone → les laisser tranquilles
+- like a caged bird → comme un oiseau en cage
+- line of work → métier
+- lips curl → les lèvres se retroussent
+- live feed → flux vidéo
+- liver spots → taches de vieillesse
+- living hell → enfer vivant
+- living off the grid → vivre en dehors du réseau
+- look forward to → avoir hâte de
+- look into that → se pencher sur cette affaire
+- looks up at → lève les yeux vers
+- magical training → formation magique
+- make it worth my while → ça en vaudra la peine
+- mask → camoufler
+- Matrix Operations → opérations matricielles
+- messiah complex → complexe de messie
+- moral high ground → carte de la morale
+- move on to talking about solutions → passer à la discussion des solutions
+- Mutter under your breath → murmurer sous ton souffle
+- my sympathies → mes condoléances
+- nigh unkillable → presque increvables
+- No dice → Pas question
+- no mistreatment → pas de mauvais traitements
+- no treasure → sans trésor
+- not a bad start → pas un mauvais début
+- Not again → Pas une nouvelle fois
+- of their own accord → de leur propre gré
+- on our own terms → selon nos propres conditions
+- on the job → en service
+- out for my blood → à ma peau
+- out of the kindness of my heart → par bonté de cœur
+- Out there → Là-dehors
+- Override (the) (X) door lock → Hacker la porte (de X)
+- pass out of this world → quitter ce monde
+- Pattern → Manège / cycle
+- payday → paie
+- People → Peuple
+- People-centered → centré sur le Peuple
+- per kill → par tuer
+- personal sigil → sceau personnel
+- pet spirit → esprit familier
+- physical security → agents de sécurité
 - pit of your stomach → creux de l'estomac
 - porcelain flesh → peau de porcelaine
-- razor (lame) → lame de rasoir
-- shed (du code) → se débarrasser de
-- reset (une IA / un système) → réinitialiser
-- cleanse oneself → se purifier
-- dispatch (une machine) → expédier
-- in tow → en remorque
-- payday → paie
-- Wednesday → mercredi
-- Wednesday, mot de passe ou code → Wednesday
-- fearless leader → chef intrépide
-- run (mission) → run (terme de jeu conservé)
-- handler → contact
-- handler (animaux de laboratoire) → manipulateur
-- team leader / group leader → chef d'équipe
-- mask (une caméra) → camoufler
-- infuriating smirk → sourire narquois et agaçant
-- rat's nest (câbles) → nid de câbles
-- physical security → agents de sécurité
-- cool your jets → calmez-vous
-- get this show on the road → mettons-nous en route
-- hold tight → maintiens ta position
-- safe bet → pari le plus sûr
-- hot water → mauvaise passe
-- safe deposit box → coffre-fort
-- wood chipper → broyeur à bois
-- runs the shadows → runs dans les ombres
-- soykaf → soykaf (terme de jeu conservé)
-- shadowrunner → shadowrunner (terme conservé)
-- looks up at → lève les yeux vers
-- a change of plans → un changement de plan
-- fatally so → fatalement
-- smiles weakly → sourit faiblement
-- glower at → lancer un regard noir à
-- a backward glance → un regard en arrière
-- sit on your hands → rester bien sage / ne pas bouger
-- see my point → comprendre mon point de vue
-- get off on this → se plaire dans tout ça
-- the power of it all → le pouvoir de tout ça
-- messiah complex → complexe de messie
-- the other side of the same coin → l'autre face de la même pièce
-- blind destruction → destruction aveugle
-- far from blind → loin d'être aveugle
-- I am finite → je suis fini / je suis mortel
-- inevitable entropy → entropie inévitable
-- setbacks → revers
-- pass out of this world → quitter ce monde
-- the task I have been dealt → la tâche qui m'a été confiée
-- a weary stare → un regard fatigué
-- do a hard thing → faire une chose difficile
-- a thing that is necessary → une chose qui est nécessaire
-- the luxury of morality → le luxe de la morale
-- stub out a cigarette → écraser une cigarette
-- watch over our guest → veiller sur notre invité
-- well treated → bien traité
-- no mistreatment → pas de mauvais traitements
-- short sighted → à court terme
-- this unit → cette unité
-- hang on a second → attends une seconde
-- backward glance → regard en arrière
-- pulls you aside → attire à l'écart
-- cold-blooded → sang-froid
-- wretched woman → femme misérable
-- silently raging → silencieusement furieuse
-- the first round of drinks is on me → c'est moi qui offre la première tournée
-- not a bad start → pas un mauvais début
-- feels wrong, somehow → semble mauvais, d'une certaine manière
-- Great Dragon → Grand Dragon
-- cozy place → endroit douillet
-- like a caged bird → comme un oiseau en cage
-- smiles wryly → sourit en coin
-- crumpled form → forme froissée
-- kicked ass and took names → envoyé du lourd et pris des noms
-- with the push of a button → en appuyant sur un bouton
-- no treasure → sans trésor
-- sea of blank faces → mer de visages vides
-- Just sayin' → je dis ça comme ça
-- get APEX off of our backs → débarrasse d'APEX
-- handing it another weapon → lui donner une autre arme
-- liver spots → taches de vieillesse
-- living off the grid → vivre en dehors du réseau
-- out for my blood → à ma peau
-- hindsight is twenty-twenty → avec le recul
-- second fiddle → seconds violons
-- get up to speed → se mettre au courant
-- for that kind of money → pour cette somme d'argent
-- as sharp as ever → aussi vifs que jamais
-- set things right → remettre les choses en ordre
-- nigh unkillable → presque increvables
-- saucer-eyed / eyes bulging → aux yeux exorbités / yeux exorbités
-- keeling over → s'écrouler
-- Don't blow a gasket → ne t'emballe pas
-- The long and the short of it → pour faire court
-- read up → lire et se mettre au courant
-- move on to talking about solutions → passer à la discussion des solutions
-- Communion (pratique spirituelle) → Communion (majuscule)
-- squatter → squatteur
-- pet spirit → esprit familier
-- bloodshed → effusion de sang
-- deal with (quelqu'un) → s'occuper de / se charger de
-- steer clear of → éviter / tenir à distance
-- for the sake of → pour le simple fait de
-- empty terminal → terminal libre
-- personal sigil → sceau personnel
-- hideout → planque / cachette
-- People (groupe social) → Peuple (majuscule)
-- the common man → l'homme commun
-- People-centered → centré sur le Peuple
-- corporate stooge → larbin corporatiste
-- timetable → calendrier de travail
-- per kill → par tuer
-- jagged teeth → dents acérées
-- waltz in and shoot up the place → arriver et cribler le bâtiment
-- C'MON, BOYS! → Allez, les gars / Allez, les mecs
-- kill list → liste de cibles
-- stay cool → rester calme
-- lips curl → les lèvres se retroussent
-- amped up → excité / mis à bloc
-- aim your guns at that → braquez vos armes sur ça
-- take ... at face value → prendre ... pour argent comptant
-- bad call → mauvaise décision
-- on our own terms → selon nos propres conditions
-- See that you do → Veille à le faire
-- corporate-types → corporatistes
-- what the hell have you gotten us into → putain de quoi tu nous as embarqués
-- jumped the gun → agi un peu trop vite
-- break into → forcer l'entrée de
-- Shadowrunning (activité) → shadowrunning (terme conservé)
+- press our advantage → profiter de notre avantage
 - productivity enhancers → améliorateurs de productivité
-- soykaf → soykaf (terme conservé)
-- Mutter under your breath → murmurer sous ton souffle
-- detention → détention
-
-### Loge, communications et sécurité
-
-- bugs (micros-espions) → mics
-- plant bugs → poser des mics
-- work order → ordre de travail
-- pull (influence auprès de quelqu'un) → influence
-- do-over → nouvelle chance
-- exhales heavily → soupire bruyamment
-- blinks away the tears → essuie ses larmes
-- cut and run → fuir
-- put him down → éliminer
-- mass murderer → meurtrier de masse
-- astral tampering → altération astrale
-- complete sensor package → ensemble complet de capteurs
-- post-run interview → entretien post-run
-
-### Sewer et Trust Blitz
-
-- custom job → pièce sur mesure
-- staccato → saccadé
-- chop shop → atelier de démontage
-- organlegger → trafiquant d'organes
-- bio-material → bio-matériau
-- barter system → système de troc
-- work-for-food deal → accord travail-contre-nourriture
-- water under the bridge → eau passée sous les ponts
-- get me off the hook → m'aider à m'en sortir
-- loan shark → usurier
-- run this by me → m'en parler
-- stand out like a sore thumb → se distinguer comme un bouton sur le nez
-- case in point → voici un exemple
-
-### Trust Blitz (convos 268, 273 et 280)
-
-- keycode → code d'activation
-- keycard reader → lecteur de carte d'accès
-- door buzzer → bouton d'appel
-- predatory loans → prêts usuraires
-- business acumen → sens des affaires
-- bad blood → mauvaise entente / vous vous détestez
-- tender my resignation → présenter ma démission
-- sending up red flags → mettre la puce à l'oreille
-- shoot on sight → cible à abattre
-- Meat Grinder → Grinder de viande
-- a world of hurt → bien des ennuis
-- vote of confidence → confiance
-- fine china → porcelaine fine
-- high-strung voice → voix tendue
-- good stuff (alcool) → bon alcool
-- juice (alcool) → jus
-- pregnant pause → pause lourde de sens
-- squirrelly → totalement dingue
-- busted (hors service) → hors service
-- shank (avec un stylo) → planter
-- royal pain in the ass → emmerdeur
-- stims → stims (terme de jeu conservé)
-
-### Trust Glory (convos 308 à 310)
-
-- handcrafted line of bullshit → ligne de conneries faites maison
-- doublespeak → double langage
-- cornerstone → pierre angulaire
-- self-determination → autodétermination
-- serf → serf
-- Rules of Living → Règles de vie
-- Free Living → vie libre
-- counterculture → contre-culture
-- new age self-help books → livres de développement personnel new age
-- cult manifestos → manifestes de sectes
-- rants → divagations
-- cradle (livre) → berceau
-- Roman candle → bougie romaine
-- shrine → sanctuaire
-- brainwash → endoctriner
-- fresh convert → nouvelle convertie
-- aged (viande) → affinée / affinées
-- put a dent in → porter un coup à
-- right hand → main droite
-- egg on → inciter
-- no time like the present → c'est maintenant ou jamais
-- razors (doigts) → rasoirs
-- number one → numéro un
-- old position → ancien poste
-- in the way → se mettre en travers
-- coast is clear → la voie est dégagée
-- moving air → brassage de l'air
-- bait → appât
-- high-pitched voice → voix haut perchée
-- comforting → réconfortant
-- scowl → se renfrogner
-- retract → rétracter
-
-### Trust Glory (convo 306)
-
-- Feuerstelle → Feuerstelle (nom conservé) ; la stèle de feu en apposition
-- power focus → foyer de pouvoir
-- cult of personality → culte de la personnalité
-- toxic spirit → esprit toxique
-- astral backlash → contrecoup astral
-- runaway → fuyard / fugueur
-- do some good → faire du bien
-- this is your run → c'est ton run (terme de jeu conservé)
-- purge the corruption → purger la corruption
-
-### Trust Glory (convo 318)
-
-- orichalcum / powdered orichalcum → orichalque / poudre d'orichalque
-- balm → baume ; ointment → pommade
-- alchemical balm → baume alchimique
-- astral plane → plan astral
-- astral self → projection astrale
-- cultist → cultiste
-- outsider → étranger
-- talismonger → marchand de talismans
-- bleed out → saigner à mort
-- Great Master → Grand Maître
-- servitor → serviteur
-
-### Trust Glory (convo 321)
-
-- bound spirit → esprit lié
-- Heart of Feuerstelle → Cœur de Feuerstelle
-- protective ward → sceau de protection
-- vessel (pour un esprit) → vaisseau
-- make amends → faire amende honorable
-- atone for → expier
-- desecration of corpses → profanation de cadavres
-- redemption → rédemption
-
-### Trust Eiger (convo 298)
-
-- she-troll → troll femelle
-- headware storage → mémoire cranienne
-- chipjack → chipjack (terme de jeu conservé)
-- Simsense chip → puce SimSENS
-- Melted Simsense Chip → Puce SimSENS fondue
-- single-use sims → sims à usage unique
-- sim-junkie → junkie de sims
-- slag (insulte) → garce / salaud selon le contexte
-- pulse grenade → grenade à impulsion
-- crowd dispersal device → dispositif de dispersion de foule
-- thermite reaction → réaction de thermite
-- cortex bomb → bombe cérébrale
-- cyberware deactivator → désactivateur de cybernétique
-- Lobatchevski Syndicate → Syndicat Lobatchevski
-- Winternight → Winternight (nom conservé)
-- Spetsnaz → Spetsnaz (nom conservé)
-- Bokmål → bokmål
-- shipping manifest → manifeste de transport
-- 2XS → 2XS (terme conservé)
-- Better Than Life → Better Than Life (nom conservé)
-- duraplast → duraplast (terme de jeu conservé)
-
-### Haven (convos 374 à 409)
-
-- trode nets → réseaux de trodes
-- Data Haven → Data Haven (nom conservé)
-- smuggling operation → opération de contrebande
-- Humanis Policlub / Policlub Humanis → Policlub Humanis
-- Non-Human → Non-humain
-- Civic Center → centre municipal
-- Absinthe → Absinthe (nom conservé)
-- Aljernon → Aljernon (nom conservé)
-- third eye → troisième œil
-- the Sight → la Vision
-- ward (protection magique) → protection
-- Schrotty Buchman → Schrotty Buchman (nom conservé)
-- Maliit → Maliit (nom conservé)
-- Burakgazi → Burakgazi (nom conservé)
-- soykaf shop → comptoir de soykaf
-- dummkopf → dummkopf (terme conservé ; idiot)
-- floppy disk drive reader → lecteur de disquettes
-- floppy disk / floppy disks → disquette / disquettes
-- flippy disks → flippy disks (terme conservé ; disquettes retournables)
-- index hole → trou d'index
-- Turkish coffee → café turc
-- DVD player → lecteur DVD
-- tri-vid player → lecteur trivid
-- State of the Art / SoTA → état de l'art
-- paperweight → presse-papiers
-- heat signatures → signatures thermiques
-- security troops → troupes de sécurité
-- tree line → lisière des arbres
-- halfhearted smirk → demi-sourire sans conviction
-- Schwarze Herzen / Cœurs Funèbres → Cœurs Noirs
-- Occam's razor → rasoir d'Occam
-- ganger → gangster
-- bark is worse than his bite → aboie plus qu'il ne mord
-
+- pull your head out of your ass → sors la tête de ton cul
+- pulls you aside → attire à l'écart
+- put one's foot down → trancher net / couper court / imposer sa décision
+- Rabbit Hole → Terrier du Lapin
+- rat's nest → nid de câbles
+- razor → lame de rasoir
+- read up → lire et se mettre au courant
+- reset → réinitialiser
+- roll the dice → jeter les dés
+- Rough waters ahead → Pas de tout repos
+- rubble → gravats
+- run → run
+- run-of-the-mill → ordinaire / comme les autres
+- runs the shadows → runs dans les ombres
+- safe bet → pari le plus sûr
+- safe deposit box → coffre-fort
+- saucer-eyed / eyes bulging → aux yeux exorbités / yeux exorbités
+- sea of blank faces → mer de visages vides
+- second fiddle → seconds violons
+- security blanket → doudou
+- see my point → comprendre mon point de vue
+- See that you do → Veille à le faire
+- set things right → remettre les choses en ordre
+- setbacks → revers
+- shadowrunner → shadowrunner
+- Shadowrunning → shadowrunning
+- shake in one's boots → trembler de peur
+- shed → se débarrasser de
+- shipment → expédition
+- short sighted → à court terme
+- Si t'es intelligent, toi aussi → Si t'es intelligent, tu devrais aussi
+- signal converter → convertisseur de signal
+- silently raging → silencieusement furieuse
+- sinking ship → navire qui coule
+- sit on your hands → rester bien sage / ne pas bouger
+- smiles weakly → sourit faiblement
+- smiles wryly → sourit en coin
+- smuggler → passeur / contrebandier
+- smuggling ring → réseau de contrebande
+- son of a bitch → saloperie / fils de pute
+- soykaf → soykaf
+- spilling through → se déverser
+- squatter → squatteur
+- stand down → ne pas intervenir / baisser les armes
+- static → statique
+- stay cool → rester calme
+- steer clear of → éviter / tenir à distance
+- stub out a cigarette → écraser une cigarette
+- sure as hell → à coup sûr
+- take ... at face value → prendre ... pour argent comptant
+- take a joke → prendre une blague
+- take down → mettre à terre / éliminer
+- take the blame → endosser la responsabilité
+- take the high road → adopter la voie haute
+- talk down to → parler de haut
+- tap → intercepter
+- team leader / group leader → chef d'équipe
+- the common man → l'homme commun
+- the first round of drinks is on me → c'est moi qui offre la première tournée
+- The long and the short of it → pour faire court
+- the luxury of morality → le luxe de la morale
+- the other side of the same coin → l'autre face de la même pièce
+- the power of it all → le pouvoir de tout ça
+- The Smiling Bandit → Le bandit souriant
+- the task I have been dealt → la tâche qui m'a été confiée
+- this unit → cette unité
+- tie up loose ends → faire le ménage
+- timetable → calendrier de travail
+- tough guy → mon petit dur
+- trespassing → violation de propriété
+- trid show → série trid
+- wageslave → esclave salarié
+- Walk away → S'éloigner
+- waltz in and shoot up the place → arriver et cribler le bâtiment
+- warble → chanter
+- ward → sceau / protection
+- watch it → fais attention
+- watch over our guest → veiller sur notre invité
+- way out → issue
+- Wednesday → mercredi
+- Wednesday (code) → Wednesday
+- Welcome back → Bon retour
+- well treated → bien traité
+- what the hell have you gotten us into → putain de quoi tu nous as embarqués
+- where I'm coming from → de quoi je parle
+- Whisper → Chuchotement
+- whisper under one's breath → chuchote sous son souffle
+- whistleblower → lanceur d'alerte
+- wiseass → malin / frimeur
+- with the push of a button → en appuyant sur un bouton
+- wood chipper → broyeur à bois
+- work one's magic → utiliser ses pouvoirs
+- Works for me → ça me va
+- wretched woman → femme misérable
+- You don't know me from Adam → Vous ne savez rien de moi
 ## Compétences, sorts et Matrix
 
-- Spellcasting → Sorcellerie
-- Conjuring → Conjuration
-- Spell → sortilège
-- IC → CI
-- Black IC → CI noire
-- BTL → BTL
-- Datajack → Datajack
+- -24 HP TO CAST → -24 PV POUR LANCER
+- {0} HP TO CAST → {0} PV POUR RELANCER
+- Ability → capacité
+- Acid Bolt → Trait d'acide
+- activation bit → bit d'activation
 - Aimed Throw → Lancer visé
+- Armor Piercing → Perce-armure
+- Assassin Program → Programme Assassin
+- Assassinate → Assassinat
+- Astral Perception → perception astrale
+- Attack Program → Programme d'attaque
+- Attribute → attribut
+- Augment Cyberware: X → Améliorer le cyberware : X
+- Augment Skills: Decking → Amélioration : Piratage
+- Augment: Decking → Augmentation : Piratage
+- Awakened → Éveillé / Éveillés
+- Awakening → Éveil
+- Ball Lightning → Sphère de foudre
+- Basic Matrix Attack → Attaque matricielle basique
+- Black IC → CI noire
+- Bliss → Bliss
+- BTL → BTL
+- bypass → dérivation
+- chips → puces
+- commlink → commlink
+- Compound Attack → Attaque composite
+- Conjuring → Conjuration
+- control circuit → circuit de contrôle
+- Cooldown → Recharge
+- Creates an Assassin Expert System Program → Crée un programme système expert Assassin
+- Crew → compagnons / équipe
+- Datajack → Datajack
+- Datastore → Banque de données
+- decker → decker
+- Decking → Piratage
+- Decking Boost → Boost de Piratage
+- Deflect → Déviation
+- Demon → démon / Titonius Rex
+- Demon Lord → Seigneur Démon
+- Demon Lord Karabork → Seigneur Démon Karabork
+- Does -75 IP, with ongoing -25 IP → Inflige -75 PI, puis -25 PI continus
+- Dragonslayer → Tueur de dragons
+- Earth Elemental → Élémentaire de Terre
+- Earth Elemental Fetish → Fétiche d'Élémentaire de Terre
+- Electro / Electro Core → Noyau électrique
+- Elemental → Élémentaire
+- Elemental Fetish → Fétiche d'Élémentaire
+- emergency shutdown → arrêt d'urgence
+- ESP → ESP
+- Execute Assassin ESP → Exécuter l'ESP Assassin
+- Execute Attacker ESP → Exécuter l'ESP Attaquant
+- Expert System Program → programme système expert
+- false positive → faux positif
+- Fire Elemental → Élémentaire de Feu
+- Fire Elemental Fetish → Fétiche d'Élémentaire de Feu
+- Fireball → Boule de feu
+- Firebolt → Trait de feu
+- Flamethrower → Lance-flammes
+- Gear → équipement
+- hardware firewall → pare-feu matériel
 - Heal → Soins
 - Heal I-V → Soins I-V
 - Heal Wound → Soins de blessures
 - Heal Wound I/II/III → Soins I/II/III
-- Earth Elemental Fetish → Fétiche d'Élémentaire de Terre
-- Elemental Fetish → Fétiche d'Élémentaire
-- Fire Elemental Fetish → Fétiche d'Élémentaire de Feu
-- Smartlink → smartlink
-- Ability → capacité
-- Skill → compétence
-- Attribute → attribut
-- N HP DMG → N dégât(s) PV
-- N AP DMG → N dégât(s) PA
-- Earth Elemental → Élémentaire de Terre
-- Elemental → Élémentaire
-- Fire Elemental → Élémentaire de Feu
-- Ball Lightning → Sphère de foudre
-- Fireball → Boule de feu
-- Lightning Bolt → Foudre
-- Lightning AOE → Foudre (zone)
-- Powerbolt → Éclair de force
-- Flamethrower → Lance-flammes
-- Stunball → Sphère étourdissante
-- Acid Bolt → Trait d'acide
-- Firebolt → Trait de feu
-- Tracer Shot → Tir traceur
-- Tracer Rounds → Munitions traceuses
-- Inferno → Explosion infernale
-- Bliss → Bliss
-- Deflect → Déviation
-- Medkit → Médikit / médikit(s)
-- Compound Attack → Attaque composite
-- Electro / Electro Core → Noyau électrique
-- Crew → compagnons / équipe
-- Gear → équipement
-- Sniper → tireur d'élite
-- Astral Perception → perception astrale
-- Awakening → Éveil
-- Awakened → Éveillé / Éveillés
-- Demon (Titonius Rex) → Titonius Rex
-- Demon (générique) → démon
-- Demon Lord → Seigneur Démon
-- Demon Lord Karabork → Seigneur Démon Karabork
-- Dragonslayer → Tueur de dragons
-- Razor-clawed → griffes acérées
-- Magic → magie
-- Inducer → inducteur
-- Pain Inducer → inducteur de douleur
-- ley line → ligne de ley
-- Power → Pouvoir d'adepte
-- Shutdown → Arrêt ; Désactiver / Couper selon le contexte
-- emergency shutdown → arrêt d'urgence
-- Overwatch → Vigilance
-- Mark Target N → Marquer la cible N
-- ESP → ESP
-- Expert System Program → programme système expert
-- Assassin Program → Programme Assassin
-- Assassinate → Assassinat
-- Execute Assassin ESP → Exécuter l'ESP Assassin
-- Execute Attacker ESP → Exécuter l'ESP Attaquant
-- Creates an Assassin Expert System Program → Crée un programme système expert Assassin
-- Datastore → Banque de données
-- IP, Matrix → PI
-- Basic Matrix Attack → Attaque matricielle basique
-- control circuit → circuit de contrôle
-- power spike → pointe de courant
-- Threat Assessment → évaluation des menaces
-- false positive → faux positif
-- Attack Program → Programme d'attaque
-- Overload, objectif Bloodline → Court-circuiter
-- Overload, réseau électrique → Faire disjoncter
-- Cooldown → Recharge
-- Armor Piercing → Perce-armure
-- Movement → Déplacement
-- Does -75 IP, with ongoing -25 IP → Inflige -75 PI, puis -25 PI continus
-- {0} HP TO CAST → {0} PV POUR RELANCER
-- -24 HP TO CAST → -24 PV POUR LANCER
-- No Wound to Heal → Aucune blessure à soigner
 - hijacking tool → outil de piratage
-- planning abilities → talents de planificateur
-- Decking → Piratage
-- decker → decker (terme de jeu conservé)
-- slothead → tête de deck
-- bypass (câble ou programme) → dérivation
-- sever (Matrix) → coupure
-- main Matrix line → ligne principale de la Matrice
-- hardware firewall → pare-feu matériel
-- patch in → se brancher
-- commlink → commlink (terme de jeu conservé)
-- chips (simsense) → puces
-- activation bit → bit d'activation
-- Decking Boost → Boost de Piratage
+- IC → CI
+- Inducer → inducteur
+- Inferno → Explosion infernale
+- IP, Matrix → PI
 - Key Skill: Decking → Compétence clé : Piratage
-- Augment Skills: Decking → Amélioration : Piratage
-- Augment: Decking → Augmentation : Piratage
-- Augment Cyberware: X → Améliorer le cyberware : X
-
+- ley line → ligne de ley
+- Lightning AOE → Foudre (zone)
+- Lightning Bolt → Foudre
+- Magic → magie
+- main Matrix line → ligne principale de la Matrice
+- Mark Target N → Marquer la cible N
+- Medkit → Médikit / médikit(s)
+- Movement → Déplacement
+- N AP DMG → N dégât(s) PA
+- N HP DMG → N dégât(s) PV
+- No Wound to Heal → Aucune blessure à soigner
+- Overload (Bloodline) → Court-circuiter
+- Overload (réseau électrique) → Faire disjoncter
+- Overwatch → Vigilance
+- Pain Inducer → inducteur de douleur
+- patch in → se brancher
+- planning abilities → talents de planificateur
+- Power → Pouvoir d'adepte
+- power spike → pointe de courant
+- Powerbolt → Éclair de force
+- Razor-clawed → griffes acérées
+- sever → coupure
+- Shutdown → Arrêt
+- Skill → compétence
+- slothead → tête de deck
+- Smartlink → smartlink
+- Sniper → tireur d'élite
+- Spell → sortilège
+- Spellcasting → Sorcellerie
+- Stunball → Sphère étourdissante
+- Threat Assessment → évaluation des menaces
+- Tracer Rounds → Munitions traceuses
+- Tracer Shot → Tir traceur
 ## Science et laboratoire
 
-- batch (expérience de laboratoire) → lot
-- beeper (terminal) → bipeur
-- half-life (radioactivité) → demi-vie radioactive
-- Emergency Field Trauma Unit → Unité de traumatologie de terrain
-- Wyrm Flu → Grippe du Wyrm
-- power vacuum → vide de pouvoir
-- forever task → tâche perpétuelle
-- the shelter / the shield / the shepherd → le refuge / le bouclier / le berger
-- ventilation intake fans → ventilateurs d'admission
-- manual bypass (ventilation) → dérivation manuelle
-- canister (récipient de gaz) → contenant
 - Astral Entity Containment Cell → cellule de confinement de l'entité astrale
-- blasting area → zone de dynamitage
-- venting (du virus) → purge
-- Vent A / Vent B → Aération A / Aération B
-- clinical trial → essai clinique
-- gene therapy → thérapie génique
-- Formula 17 → Formula 17 (nom conservé)
-- Panacea (virus) → Panacea (nom masculin, sans accent)
-- infusion process → processus d'infusion
-- Panacea infusion process → processus d'infusion de Panacea
-- containment unit → unité de confinement
-- containment cell → cellule de confinement
 - astral form → forme astrale
+- batch → lot
+- beeper → bipeur
+- biological control → lutte biologique
+- blasting area → zone de dynamitage
+- canister → contenant / cartouche
+- clinical trial → essai clinique
+- containment cell → cellule de confinement
+- containment unit → unité de confinement
+- Emergency Field Trauma Unit → Unité de traumatologie de terrain
+- forever task → tâche perpétuelle
+- Formula 17 → Formula 17
+- gene therapy → thérapie génique
+- germ warfare → guerre bactériologique
+- half-life → demi-vie radioactive
 - human host → hôte humain
+- infusion process → processus d'infusion
 - magical background count / global background count → fond magique du monde / fond magique mondial
 - mana rift → brèche de mana
-- plug the leak → boucher la brèche
-- biological control → lutte biologique
-- germ warfare → guerre bactériologique
+- manual bypass → dérivation manuelle
 - Matrix hard line → ligne filaire à la Matrice
-- Project Atlas → Project Atlas (nom conservé)
-- MKVI → MKVI (nom conservé)
+- MKVI → MKVI
 - MKVI Prototype → Prototype MKVI
+- Panacea → Panacea
+- Panacea infusion process → processus d'infusion de Panacea
 - Phosgene / Phosgene Gas → Phosgène / Gaz phosgène
-- Top Secret (habilitation) → très secret
-
+- plug the leak → boucher la brèche
+- power vacuum → vide de pouvoir
+- Project Atlas → Project Atlas
+- the shelter / the shield / the shepherd → le refuge / le bouclier / le berger
+- Top Secret → très secret
+- Vent A / Vent B → Aération A / Aération B
+- ventilation intake fans → ventilateurs d'admission
+- venting → purge
+- Wyrm Flu → Grippe du Wyrm
 ## Armes et équipement
 
-- Flashbang Grenade → Grenade assourdissante
+- <Lieu> Code → Code de X
 - Adrenal Pump → Pompe à adrénaline
-- Hail of Bullets → Pluie de balles
-- Razor Specialist I/II → Spécialiste des griffes I/II
+- after-market mods → modifications après-vente
 - Blade Specialist I → Spécialiste des armes de jet I
-- Thrown Weapons → Armes de jet
-- Hydraulic Jack → Vérins hydrauliques
+- Flashbang Grenade → Grenade assourdissante
 - Fray Armor → Arracher l'armure
-- Shotgun → fusil à pompe
 - Full Auto / Full Auto Fire → Tir automatique
-- Weapon Specialist → Spécialiste en armes
-- Steel Lynx → Steel Lynx (drone de combat)
-- Spray and Pray → Arroser et prier
-- Single Target. One bullet. → Une seule cible. Une seule balle.
-- Stressed Suit → Cadre stressé
+- gear up → équiper / équipez-vous
+- Hail of Bullets → Pluie de balles
+- hold-out pistol → pistolet de poche
+- Hydraulic Jack → Vérins hydrauliques
+- Lab Blast Door → Porte blindée du laboratoire
+- maintenance uniform → uniforme de maintenance
+- memory stick → clé USB
+- Mystery Box → Boîte mystère
 - Outfit → tenue
+- outgunned → mieux armés
 - Paramilitary → paramilitaire
 - Paramilitary Security → sécurité paramilitaire
-- Lab Blast Door → Porte blindée du laboratoire
-- memory stick → clé USB
-- WATCH ME → LISEZ MOI
-- <Lieu> Code → Code de X
-- Mystery Box → Boîte mystère
-- maintenance uniform → uniforme de maintenance
-- canister (cartouche de charge) → cartouche
-- payload (ici, la cartouche) → charge
-- after-market mods → modifications après-vente
+- payload → charge
 - power coupling → couplage d'alimentation
-- gear up → équiper / équipez-vous selon le contexte
-- outgunned → mieux armés (accord selon le contexte)
-- hold-out pistol → pistolet de poche (self-défense)
-
+- Razor Specialist I/II → Spécialiste des griffes I/II
+- Shotgun → fusil à pompe
+- Single Target. One bullet. → Une seule cible. Une seule balle.
+- Spray and Pray → Arroser et prier
+- Steel Lynx → Steel Lynx
+- Stressed Suit → Cadre stressé
+- Thrown Weapons → Armes de jet
+- WATCH ME → LISEZ MOI
+- Weapon Specialist → Spécialiste en armes
 ## Lieux, PNJ et noms propres
 
-- Flux-State / Flux State / F-State (organisation) → Flux State
-- U-Bahn → U-Bahn ; article élidé : l'U-Bahn
-- England → Angleterre
-- Laboratory → laboratoire
-- fire escape → sortie de secours
-- back room → arrière-boutique
-- gaunt woman → femme décharnée
-- facility → installation
-- Harfeld Manor → Manoir Harfeld
-- substructure / subbasement (sous un bâtiment) → sous-sol
-- Hub → Hub (nom conservé)
-- Arbeiters / Magnifikers → Arbeiters / Magnifikers (noms de gangs conservés)
-- Red Army Faction → Red Army Faction (nom conservé) ; article : de la Red Army Faction
-- upper levels → niveaux supérieurs
-- sublevels → niveaux inférieurs
-- clipboard → presse-papiers
-- explosion of static → explosion de parasites
-- override code → code de dérogation
-- servants' entrance → entrée de service
-- megaplex → Ruhrplex
-- Matrix Killer → Tueur de la Matrice
-- Firewing / Feuerschwinge → Feuerschwinge
-- Kreuzbasar / Kesselhaus / Altstadt / Adenauerplatz / Torstraße / Alexanderplatz / Schöneberg / Kreuzberg / Frankfurter Tor → conservé en allemand
-- Tir Tairngire → Tir Tairngire (nom conservé)
-- AugmenTech → AugmenTech (nom conservé)
-- Luca Duerr → Luca Duerr
-- Herr <Nom> → Herr <Nom>
+- Academic → Académique
+- Adversary → Adversaire
+- AG Chemie Europa → AG Chemie Europa
+- Arbeiters / Magnifikers → Arbeiters / Magnifikers
+- AugmenTech → AugmenTech
 - Aztechnology → Aztechnology
-- AG Chemie Europa → AG Chemie Europa (nom conservé)
-- Schockwellenreiter → Schockwellenreiter (nom conservé)
-- Code Indigo → Code Indigo (nom conservé)
-- Dr Adrian / Dr Adrian Vauclair → Dr Adrian Vauclair
-- Dr Ezkibel → Dr Ezkibel
-- Foreign Elf → Elfe étranger
-- Robin Hood → Robin des bois
-- Syndicate → syndicat
-- talismongeur → marchand de talismans
-- Tailor → Couturière
-- Elf Female Knight Errant Shaman → Chamane elfique Knight Errant
+- back room → arrière-boutique
+- Cafe Cezve → Café Cezve
+- CEO → PDG
+- clipboard → presse-papiers
+- Code Indigo → Code Indigo
 - Company Man → Agent corporatiste
 - corporate mage → mage corporatiste
 - corporate prick → connard corporatiste
-- Lodge → Loge
-- penthouse → penthouse
-- homeowner → propriétaire
-- Drogenkippe → Drogenkippe (nom conservé)
-- Cafe Cezve / Café Cezve → Café Cezve (nom conservé)
-- Enforcer → Exécuteur
-- Hacker Enforcer → Exécuteur Hacker
-- Ganger Enforcer → Gangster Exécuteur
-- High Threat Response / High Threat Response Team → équipe d'intervention
-- Strike Team → équipe d'assaut
-- Ghost Rat / Geisterratten → Geistratte
-- Horned God → Dieu Cornu
-- Lord → Dieu
-- Mr Grinder → Grinder / M. Grinder
-- Mr Harrow → M. Harrow
-- Night of Rage → Nuits de la Rage
-- Last Tenant → Dernier locataire
-- Tenant → locataire
+- corporate security → sécurité corporatiste
+- Corporate (adjectif) → corporatiste
+- Corporate (étiquette) → Étiquette : Corporation
 - Diehl Defense → Diehl Defense
-- Play Track → Lire la piste
-- Scorps → Scorpyrines
-- Scorpyrine → Scorpyrine
-- Hellhound → Chien des Enfers
-- Streets (sortie de la Planque) → Les Ombres
-- Persona → persona
-- xxx persona → xxx persona
-- Senior Executive → Manager senior
-- Junior Executive → Manager junior
-- Vice President / Senior Vice President → Vice-président / vice-président senior
-- Senior VP → VP senior
-- Executive Wing → Bureau de la Direction
-- executive → manager
-- Academic → Académique
+- Dr Adrian / Dr Adrian Vauclair → Dr Adrian Vauclair
+- Dr Ezkibel → Dr Ezkibel
+- Drogenkippe → Drogenkippe
+- Elf Female Knight Errant Shaman → Chamane elfique Knight Errant
+- Enforcer → Exécuteur
+- England → Angleterre
 - Etiquette Academic → Étiquette : Académique
 - Etiquette Security → Étiquette : Sécurité
 - Etiquette Street / Street → Étiquette : Gamin des Rues
 - Etiquette: Socialite → Étiquette : Mondain
-- Corporate, étiquette → Étiquette : Corporation
-- Corporate, adjectif → corporatiste
-- corporate security → sécurité corporatiste
-- Shaman → Chaman
-- Urban Shaman → Chaman Urbain
-- Shrine Spirit → esprit du sanctuaire
-- CEO → PDG
+- executive → manager
+- Executive Wing → Bureau de la Direction
+- explosion of static → explosion de parasites
+- facility → installation
+- fire escape → sortie de secours
+- Firewing / Feuerschwinge → Feuerschwinge
+- Flux-State / Flux State / F-State → Flux State
+- Foreign Elf → Elfe étranger
+- Ganger Enforcer → Gangster Exécuteur
+- gaunt woman → femme décharnée
+- Ghost Rat / Geisterratten → Geistratte
+- Hacker Enforcer → Exécuteur Hacker
+- Harfeld Manor → Manoir Harfeld
+- Hellhound → Chien des Enfers
+- Herr <Nom> → Herr <Nom>
+- High Threat Response / High Threat Response Team → équipe d'intervention
+- homeowner → propriétaire
+- Horned God → Dieu Cornu
+- Hub → Hub
+- Junior Executive → Manager junior
+- Laboratory → laboratoire
+- Landenberg Ring → Cercle Landenberg
+- Last Tenant → Dernier locataire
+- Lodge → Loge
+- Lord → Dieu
+- Luca Duerr → Luca Duerr
+- Matrix Killer → Tueur de la Matrice
+- megaplex → Ruhrplex
+- Mr Grinder → Grinder / M. Grinder
+- Mr Harrow → M. Harrow
+- Night of Rage → Nuits de la Rage
 - Norwegian → norvégien
+- override code → code de dérogation
+- penthouse → penthouse
+- Persona → persona
+- Play Track → Lire la piste
+- Red Army Faction → Red Army Faction
+- Red-Haired Disaster → Catastrophe Rousse
+- Robin Hood → Robin des bois
 - Russian → russe
 - Scandinavian → scandinave
-- Red-Haired Disaster / Catastrophe Rousse → Catastrophe Rousse
-- Adversary → Adversaire
-- Landenberg Ring / Cercle de Landenberg / Anneau de Landenberg → Cercle Landenberg
-
+- Schockwellenreiter → Schockwellenreiter
+- Scorps → Scorpyrines
+- Scorpyrine → Scorpyrine
+- Senior Executive → Manager senior
+- Senior VP → VP senior
+- servants' entrance → entrée de service
+- Shaman → Chaman
+- Shrine Spirit → esprit du sanctuaire
+- Streets → Les Ombres
+- Strike Team → équipe d'assaut
+- sublevels → niveaux inférieurs
+- substructure / subbasement → sous-sol
+- Syndicate → syndicat
+- Tailor → Couturière
+- talismongeur → marchand de talismans
+- Tenant → locataire
+- Tir Tairngire → Tir Tairngire
+- U-Bahn → U-Bahn
+- upper levels → niveaux supérieurs
+- Urban Shaman → Chaman Urbain
+- Vice President / Senior Vice President → Vice-président / vice-président senior
+- xxx persona → xxx persona
 ## Monnaie, données et quêtes
 
 - Alice fund / Alice Fund → compte d'Alice
-- funds, somme générique → argent
+- Alice Fund Authorization → Mot de passe du compte d'Alice
 - Alice's payment → paiement d'Alice
+- AUTOMATIC DEDUCTION FOR ALICE FUNDS → DÉDUCTION AUTOMATIQUE DU COMPTE D'ALICE
 - collect Alice's fee → récupérer la paie d'Alice
 - CURRENT FUNDS → SOLDE ACTUEL
-- REQUIRED FUNDS → MONTANT REQUIS
-- FUNDS SENT TO ... → MONTANT ENVOYÉ SUR LE COMPTE DE ...
-- AUTOMATIC DEDUCTION FOR ALICE FUNDS → DÉDUCTION AUTOMATIQUE DU COMPTE D'ALICE
-- Alice Fund Authorization → Mot de passe du compte d'Alice
-- Data → données
-- Victory Report → Rapport de victoire
-- encrypted → crypté
-- Paydata → Données de valeur
-- Nuyen / Nuyens → nuyen
 - Cyberdeck → Cyberdeck
 - Cyberware → Cyberware
+- Data → données
+- encrypted → crypté
 - Fixer → Fixer
+- FUNDS SENT TO ... → MONTANT ENVOYÉ SUR LE COMPTE DE ...
+- funds → argent
 - Jack → Jack
 - Jackpoint → Jackpoint
+- Nuyen / Nuyens → nuyen
+- Paydata → Données de valeur
+- REQUIRED FUNDS → MONTANT REQUIS
+- Victory Report → Rapport de victoire
+## Expressions et termes de mission
 
-## Arbitrages LHT : première carte (convos 1000 à 12000)
-
-- datajack → Datajack (casse harmonisée avec l'entrée Datajack)
-- jacked in / be jacked in → être branchée à la Matrice (accord avec le personnage ; harmonise Jack in / Se brancher)
-- door's open / isDoorOverriden → la porte est ouverte ; carte a1_intro, entrée 5 : « Porte de la salle des opérations ouverte. » (formulation validée par la relecture le 01/01/2027)
+- shut it down → arrête ça
+- touche "Y" / Appuyer sur la touche "Y" → touche "O" / Appuyer sur la touche "O"
+- Request in progress → en cours
+- 2XS → 2XS
+- a state without the Man → un État sans le Système
+- a steal → une aubaine
+- a world of hurt → bien des ennuis
+- Absinthe → Absinthe
+- aged → affinée / affinées
+- alchemical balm → baume alchimique
+- Aljernon → Aljernon
+- astral backlash → contrecoup astral
+- astral plane → plan astral
+- astral self → projection astrale
+- astral tampering → altération astrale
+- atone for → expier
+- autosurgeon → autochirurgien
+- bad blood → mauvaise entente / vous vous détestez
+- bait → appât
+- balm → baume
+- bark is worse than his bite → aboie plus qu'il ne mord
+- barter system → système de troc
+- Better Than Life → Better Than Life
+- bio-material → bio-matériau
+- bleed out → saigner à mort
+- blinks away the tears → essuie ses larmes
+- Bloodline → Bloodline
+- Bokmål → bokmål
+- bound spirit → esprit lié
+- brainwash → endoctriner
+- bugs → mics
+- Building Maintenance Software → Logiciel de maintenance du bâtiment
+- Burakgazi → Burakgazi
+- business acumen → sens des affaires
+- busted → hors service
+- case in point → voici un exemple
+- chipjack → chipjack
+- chop shop → atelier de démontage
+- Civic Center → centre municipal
+- classic → légendaire
+- coast is clear → la voie est dégagée
+- comforting → réconfortant
+- complete sensor package → ensemble complet de capteurs
+- cornerstone → pierre angulaire
+- corporate security / security mercenaries → agents de sécurité privés
+- cortex bomb → bombe cérébrale
+- counterculture → contre-culture
+- cradle → berceau
+- cram / Cram → cram / Cram
+- crowd dispersal device → dispositif de dispersion de foule
+- cult manifestos → manifestes de sectes
+- cult of personality → culte de la personnalité
+- cultist → cultiste
+- custom job → pièce sur mesure
+- cut and run → fuir
+- cybercombat → cybercombat
+- cyberware deactivator → désactivateur de cybernétique
+- Y/N → O/N
+- Data Haven → Data Haven
+- datajack → Datajack
+- desecration of corpses → profanation de cadavres
+- Disciples of the Cleaning Fire → Disciples du Feu purificateur
+- do some good → faire du bien
+- do-over → nouvelle chance
+- door buzzer → bouton d'appel
 - door locks disarm → les verrous de porte se désactivent
-- Building Maintenance Software (MCPOS) → Logiciel de maintenance du bâtiment
-- 0 % / requête en cours → en cours (ne pas afficher Terminé à 0 %)
-- smirk → sourire narquois selon le contexte
-- Relax → Reste cool / Pas de souci selon le contexte
-- hold off (distraire) → distraire la sécurité (convo 4000)
+- door's open / isDoorOverriden → la porte est ouverte
+- doublespeak → double langage
+- drek-hot → drek-hot
+- dummkopf → dummkopf
+- DVD player → lecteur DVD
+- egg on → inciter
+- exhales heavily → soupire bruyamment
+- Feuerstelle → Feuerstelle
+- fine china → porcelaine fine
+- flexible → flexible
+- flippy disks → flippy disks
+- floppy disk / floppy disks → disquette / disquettes
+- floppy disk drive reader → lecteur de disquettes
+- Frau Müller → Frau Müller
+- Alice Haeffner → Alice Haeffner
+- Maliit Holyey → Maliit Holyey
+- Free Living → vie libre
+- fresh convert → nouvelle convertie
+- ganger → gangster
+- get in your way → te gêner
+- get me off the hook → m'aider à m'en sortir
+- Glory → Glory
+- good stuff → bon alcool
+- Great Master → Grand Maître
+- halfhearted smirk → demi-sourire sans conviction
+- handcrafted line of bullshit → ligne de conneries faites maison
+- headware storage → mémoire cranienne
+- Heart of Feuerstelle → Cœur de Feuerstelle
+- heat signatures → signatures thermiques
+- high-pitched voice → voix haut perchée
+- high-strung voice → voix tendue
+- hold off → distraire la sécurité
+- holopic → holopic
+- home defense → défense du foyer
+- hours of admittance → horaires d'ouverture au public
+- Humanis Policlub / Policlub Humanis → Policlub Humanis
+- IC / CI / GLACE → CI / Glace
+- in the way → se mettre en travers
+- index hole → trou d'index
+- inhalers/day → doses inhalées/jour
+- Take the Van → Ouvrir la camionnette
+- jacked in → branché
+- jacked in / be jacked in → être branchée à la Matrice
+- juice → jus
+- junk → drogue
+- keycard reader → lecteur de carte d'accès
+- keycode → code d'activation
+- kiez → kiez
+- loan shark → usurier
+- Lobatchevski Syndicate → Syndicat Lobatchevski
+- make amends → faire amende honorable
+- Maliit → Maliit
+- mass murderer → meurtrier de masse
 - massive stroke → accident vasculaire cérébral massif
-- Smash (cyberdeck) → Briser (pas Exploser)
-- flexible (tuyau) → flexible (pas robinet)
-- slings his weapon → passe son arme par-dessus une épaule
+- Meat Grinder → Grinder de viande
+- Melted Simsense Chip → Puce SimSENS fondue
+- moving air → brassage de l'air
+- new age self-help books → livres de développement personnel new age
+- no time like the present → c'est maintenant ou jamais
+- Non-Human → Non-humain
+- novahot → novahot
+- number one → numéro un
+- Occam's razor → rasoir d'Occam
+- ointment → pommade
+- old position → ancien poste
+- organlegger → trafiquant d'organes
+- orichalcum / powdered orichalcum → orichalque / poudre d'orichalque
+- outsider → étranger
+- paperweight → presse-papiers
+- patch in / Jack in → se brancher
 - Pile in → Montez dans la camionnette
-- se barrer → se barrer (harmonisation dans la convo 12000)
-- commlink (écran qui s'éteint) → s'éteint (plutôt que redevient sombre)
-- drek-hot → drek-hot (argot conservé) ; périphrase validée : une decker qu'on pourrait qualifier de drek-hot
-- novahot → novahot (terme de jeu conservé)
-- destruction de CI → destruction de CI (formulation conservée)
-- Assez bavardé → Assez bavardé (formulation validée, convos 2000 et 5000)
-- Glory (description validée, convo 2000) → Glory. Samouraï des rues aux griffes acérées.
-
-Précisions contextuelles pour des termes déjà consignés :
-
-- hold tight → maintiens ta position ; formes contextuelles : Nous maintiendrons notre position / Par « maintiens ta position »
-- servants' entrance → entrée de service ; formes contextuelles : l'ancienne entrée de service à l'ouest du complexe / de la propriété
-- Van → Camionnette ; dans la convo 12000 : Montez dans la camionnette
-- Datajack → Datajack ; toujours avec une majuscule, y compris dans datajack de Monika
-- Decking → Piratage ; patch in / Jack in → se brancher
-
-## Arbitrages validés : convo 1000
-
-- Entrée 1 validée le 01/01/2027 : « Alerte de sécurité : Québec Six. » et « L'équipe d'intervention est en route. » ; la ligne du verrou est « Porte des opérations matricielles verrouillée. » en minuscules.
-- Entrée 2 : « Hacker la porte des opérations matricielles. » (minuscules demandées par la relecture pour la carte a1_intro).
-- Entrée 5 validée le 01/01/2027 : « Porte de la salle des opérations ouverte. »
-- Carte a1_intro : les termes « opérations » et « matricielles » restent en minuscules partout, y compris les libellés UI « Console des opérations matricielles » et « Porte des opérations matricielles ».
-
-## Recherches SR6 : convo 2000 (à arbitrer)
-
-- run / runnez → run / runnez (verbe attesté au présent : Streetpedia p. 88 et 92, Anarchy Livre de Base p. 37)
-- runneuse / shadowrunneuse → runneuse / shadowrunneuse (noms attestés : Noir Total p. 58, Anarchy p. 82 et 105)
-- passé de faire des runs → faisais / faisait des runs (attesté : Realite a la Derive p. 56, Noir Total p. 56)
-- IC / CI / GLACE → CI / Glace (contre-mesure d'intrusion : Livre de base p. 182, Anarchy p. 201)
-- IC-Breaking → aucune occurrence dans le SR6 VF ; utiliser cybercombat ou une action sur les CI
-- cybercombat → cybercombat (combat contre une CI : Anarchy p. 165)
-- détruire une CI → détruire une CI (Anarchy p. 250)
-- désactiver une glace → désactiver une glace (Anarchistes p. 55)
-- dézinguer une CI → dézinguer une CI (Le Bazar de l'Hexagone p. 98)
-- faire planter la menace → faire planter la menace (Anarchy p. 165)
-
-## Arbitrages validés : convo 2000
-
-- trids → trids (pluriel de trid, abréviation de tridéo : Anarchy Livre de Base p. 32)
-- dézingage de CI → dézingage de CI (nominalisation de « dézinguer une CI » : Le Bazar de l'Hexagone p. 98)
-- gueule d'un dragon → gueule d'un dragon (attesté : Streetpedia p. 42)
-- griller le cerveau → griller le cerveau (attesté : Feu Nourri p. 106)
-- Entrée 8 validée le 01/01/2027 : « Combien de fois je te l'ai dit ? Tu ne peux rien croire qui sorte de la gueule d'un dragon. Ces trids-poubelle vont finir par te griller le cerveau. » (seconde phrase remplacée sur demande de relecture)
-- Entrée 30 validée le 01/01/2027 : « Monika Schäfer. À l’époque vous étiez partenaires de run. Aujourd’hui c’est votre chef d’équipe. Vos talents de decker sont aiguisés, mais les siens sont novahot. Faire un run avec Monika, c’est prendre une leçon en dézingage de CI. » (formulation plus directe validée par la relecture ; présentation en deux paragraphes GM : passé/aujourd’hui, puis talents + dernière phrase ; remplace « vous partagiez vos runs dans les ombres » et « c’est devenu votre chef d’équipe »)
-- Variante non-decker : la branche `NotADecker` utilise une autre introduction (« Watched her get her first datajack... drek-hot decker to boot ») ; la formulation « Vos talents de decker » concerne la branche `Decker`.
-- Principe LHT validé par la relecture : ne pas supprimer les métaphores systématiquement ; les remplacer seulement si elles sont trop symboliques, génériques ou peu directes. Priorité au sens, à l'information de jeu, au personnage et à l'oralité.
-- Entrée 18 validée : « C'est peut-être de simples gardes du corps, mais leurs balles font tout aussi mal. » (remplace « leurs balles, elles, l'ignorent » ; seconde réplique inchangée)
-
-## Arbitrages LHT : a1_hotel (convos 13000 à 34000)
-
-- Bathroom → Toilettes (convo 29000) ; numeric keypad → clavier numérique (convos 25000 et 29000)
-- synthleather → similicuir (convo 26000) ; Datajack → Datajack (convos 16000 et 27000)
-- Bliss → Bliss (convo 19000) ; cram → cram en minuscule en prose, Cram en majuscule dans les menus, tableaux et présentations marchandes (attesté : Le Compagnon du 6eme Monde p. 48, « 2 doses de cram »)
-- Règle globale drogues validée le 01/01/2027 : majuscule dans les menus, tableaux et descriptions/présentations chez le marchand ; minuscule partout ailleurs. Bliss reste Bliss sans (Extase) ; BTL est traité séparément.
-- inhalers/day → doses inhalées/jour (convo 19000, entrées 44 et 45 ; pas ampoules/jour)
-- WATCH ME → LISEZ MOI (conservé selon le glossaire, convos 24000 et 28000)
-- jacked in → branché (convo 27000 : branché à son ordinateur fumant)
-- holopic → holopic conservé dans les propositions A1 ; le SR6 VF utilise holophoto (Livre de base p. 97), à arbitrer
-
-## Règle globale validée : invites en français (2027-01-01)
-
-- Dans les VF, `Y/N` → `O/N`. Les msgid anglais `Y/N` restent inchangés.
-- `touche "Y"` / `Appuyer sur la touche "Y"` → `touche "O"` / `Appuyer sur la touche "O"` partout, y compris les dialogues de réponse et la narration.
-- Audit du PO Drive 0207 : 5 entrées ont déjà `O/N` en VF ; 4 entrées avec `touche "Y"` sont signalées dans `a1_touche_o_20270101.json`.
-
-## Règle globale validée : Van → camionnette (2027-01-01)
-
-- `van`, `vans`, `fourgon`, `fourgons` désignant un véhicule → `camionnette`, `camionnettes` dans toutes les entrées : conversations, scènes, objectifs de scène, écrans de chargement, interacteurs et tables/UI.
-- Ajuster les articles, le genre et les pluriels (`du van` → `de la camionnette`, etc.). Corriger aussi la coquille `camionette` en `camionnette`.
-- Interacteur « Take the Van » : « Prendre la camionnette » → « Ouvrir la camionnette » (verbe d’action validé par la relecture le 01/01/2027).
-- Ne pas modifier le nom propre `van Wijk`.
-- Audit du PO Drive de référence 0.206 : 73 entrées avec van véhicule (55 conversations, 8 scènes, 10 interacteurs/tables) ; 27 propositions A1 dans `a1_van_global_LHT_20270101.json`, 46 déjà conformes.
-- Cette règle s'applique partout et remplace toute harmonisation limitée aux seules conversations.
-
-## Passe LHT Haven (convos 35000 à 50000) : propositions A1 du 01/01/2027
-
-- Registre convo 36000 : Altuğ et Goldschmidt se tutoient dans leurs répliques ; la narration conserve « vous ».
-- Registre général : PNJ au vous, coéquipiers au tu ; ne pas harmoniser les tutoiements déjà établis (Eiger, Kami, Altuğ/Goldschmidt).
-- « Quoi que ... prépare » → « Peu importe ce que ... prépare » (35000/5 et 24), plus direct.
-- « shut it down » dans une dispute → « arrête ça » (38000/15, 16, 94 et 99), plutôt que « ferme-la ».
-- « normes de Berlin » (40000/75 et 104), plutôt que « standards de Berlin ».
-- Kami : « En ce moment, j'ai des courses à faire » (42000), plutôt que « Là, j'ai des courses à faire ».
-- kiez → kiez (argot berlinois conservé).
-- tube de liaison → tube de liaison (39000/51 et 56) ; Rabbit Hole → Terrier du Lapin, avec guillemets français.
-- Bloodline → Bloodline (nom de projet conservé).
-- Frau Müller, Alice Haeffner, Maliit Holyey → noms conservés.
-- Disciples of the Cleaning Fire → Disciples du Feu purificateur (proposition A1, 40000/115, à arbitrer).
-- Summon Spirit → Invoquer un esprit (signalement A1 séparé `a1_Summon_Spirit_20270101.json`, à arbitrer ; ne pas confondre avec `Summon Bug Spirit`).
-
-## Passe LHT Humanis / Subwayslums / Pharma (ordres 51000 à 109000) : propositions A1 du 01/01/2027
-
-- Company Man → Agent corporatiste, appliqué aux convo 101000 et 104000.
-- Medkit → Médikit / médikit(s), appliqué à 87000/8.
-- Van / vans → camionnette / camionnettes, règle globale conservée.
-- safe house → planque (67000/3).
-- turf wars → guerres de gangs (84000/14 et 45).
-- junk (drogue) → drogue (84000/14 et 45).
-- a state without the Man → un État sans le Système (84000/14 et 45).
-- Rabengeister → Rabengeister (nom conservé) ; « corbeaux fantômes » comme explication.
-- underworld (Berlin) → monde souterrain (90000/12).
-- hours of admittance → horaires d'ouverture au public (90000/12).
-- shoddy-looking → de mauvaise facture (93000/7).
-- a steal → une aubaine (93000/10).
-- home defense → défense du foyer (93000/9).
-- autosurgeon → autochirurgien (103000 et 106000).
-- corporate security / security mercenaries → agents de sécurité privés (109000).
-- that was cold → « c'était à sang froid » (105000/3 et 5).
-- get in your way → te gêner (59000/12).
-- take him out (tuer) → l'éliminer (101000/8).
-- classic (it was fuckin' classic) → légendaire (103000/10).
-- Point technique : 90000/17, `NULLREFERENCE ;HATCH` reste en VO, à arbitrer.
+- plant bugs → poser des mics
+- post-run interview → entretien post-run
+- power focus → foyer de pouvoir
+- predatory loans → prêts usuraires
+- pregnant pause → pause lourde de sens
+- protective ward → sceau de protection
+- pull → influence
+- pulse grenade → grenade à impulsion
+- purge the corruption → purger la corruption
+- put a dent in → porter un coup à
+- put him down → éliminer
+- Rabengeister → Rabengeister
+- rants → divagations
+- razors → rasoirs
+- redemption → rédemption
+- Relax → Reste cool / Pas de souci
+- retract → rétracter
+- right hand → main droite
+- Roman candle → bougie romaine
+- royal pain in the ass → emmerdeur
+- Rules of Living → Règles de vie
+- run this by me → m'en parler
+- runaway → fuyard / fugueur
+- safe house → planque
+- Schrotty Buchman → Schrotty Buchman
+- Schwarze Herzen → Cœurs Noirs
+- scowl → se renfrogner
+- security troops → troupes de sécurité
+- self-determination → autodétermination
+- sending up red flags → mettre la puce à l'oreille
+- serf → serf
+- servitor → serviteur
+- shank → planter
+- she-troll → troll femelle
+- shipping manifest → manifeste de transport
+- shoddy-looking → de mauvaise facture
+- shoot on sight → cible à abattre
+- shrine → sanctuaire
+- sim-junkie → junkie de sims
+- Simsense chip → puce SimSENS
+- single-use sims → sims à usage unique
+- slag → garce / salaud
+- slings his weapon → passe son arme par-dessus une épaule
+- Smash → Briser
+- smirk → sourire narquois
+- smuggling operation → opération de contrebande
+- soykaf shop → comptoir de soykaf
+- Spetsnaz → Spetsnaz
+- squirrelly → totalement dingue
+- staccato → saccadé
+- stand out like a sore thumb → se distinguer comme un bouton sur le nez
+- State of the Art / SoTA → état de l'art
+- stims → stims
+- Summon Spirit → Invoquer un esprit
+- take him out → l'éliminer
+- talismonger → marchand de talismans
+- tender my resignation → présenter ma démission
+- that was cold → « c'était à sang froid »
+- the Sight → la Vision
+- thermite reaction → réaction de thermite
+- third eye → troisième œil
+- this is your run → c'est ton run
+- toxic spirit → esprit toxique
+- tree line → lisière des arbres
+- tri-vid player → lecteur trivid
+- trids → trids
+- trode nets → réseaux de trodes
+- turf wars → guerres de gangs
+- Turkish coffee → café turc
+- underworld → monde souterrain
+- Van / vans → camionnette / camionnettes
+- vessel → vaisseau
+- vote of confidence → confiance
+- water under the bridge → eau passée sous les ponts
+- Winternight → Winternight
+- work order → ordre de travail
+- work-for-food deal → accord travail-contre-nourriture

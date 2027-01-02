@@ -49,14 +49,14 @@ msgid ""
 "Step aside.\n"
 "\n"
 "Oh, and $(l.name)... I've gotta ask. Is the display on your trid flashing twelve o'clock back at home?"
-msgstr "{{GM}}Le coin de sa bouche esquisse un sourire narquois.{{/GM}}\n\nPousse-toi.\n\nOh, et $(l.name)... j'ai une question : est-ce que l'écran de ton trid clignote sur 0h00, à la maison ?"
+msgstr "{{GM}}Monika esquisse un sourire narquois.{{/GM}}\n\nPousse-toi.\n\nOh, et $(l.name)... ton trid clignote sur 0h00, à la maison ?"
 
 #: /data/convos/52055c5d303031a4020072b7.convo:ConversationNode:text
 msgid ""
 "{{GM}}Monika doesn't even bother jacking in to the terminal, and her cyberdeck remains slung over her shoulder. Her fingers flicker over the terminal's virtual keyboard, and a moment later, a happy chime chirps out of the security node's speakers.{{/GM}}\n"
 "\n"
 "Bingo, door's open. Let's go."
-msgstr "{{GM}}Monika ne prend même pas la peine de se brancher au terminal, et son cyberdeck reste en bandoulière sur son épaule. Ses doigts glissent sur le clavier virtuel du terminal, et un instant plus tard, un joyeux carillon retentit dans les haut-parleurs du nœud de sécurité.{{/GM}}\n\nBingo, la porte est ouverte. On y va."
+msgstr "{{GM}}Monika ne prend même pas la peine de se brancher : son cyberdeck reste en bandoulière. Ses doigts glissent sur le clavier virtuel, et un carillon joyeux retentit dans les haut-parleurs du nœud de sécurité.{{/GM}}\n\nBingo, la porte est ouverte. On y va."
 
 # ──────────────────────────────────────────────
 # CONVO #? : 2000
@@ -66,18 +66,15 @@ msgid ""
 "The estate grounds are silent, save for the faint whistling of the wind. Your team gathers near a side entrance to the old castle holdfast, cloaked in darkness.\n"
 "\n"
 "The night is peaceful."
-msgstr ""
-"La propriété semble silencieuse, assez pour qu'on entende le léger sifflement du vent. Votre équipe se rassemble près de l'entrée du vieux château, drapée dans les ténèbres.\n"
-"\n"
-"La nuit semble paisible."
+msgstr "La propriété est silencieuse, au point qu'on entend le vent siffler. Votre équipe se rassemble près de l'entrée du vieux château, drapée dans les ténèbres.\n\nLa nuit semble paisible."
 
 #: /data/convos/520a77823030315011001698.convo:ConversationNode:text
 msgid "You know it won’t last."
-msgstr "Mais vous savez que cela ne durera pas."
+msgstr "Mais vous savez que ça ne durera pas."
 
 #: /data/convos/520a77823030315011001698.convo:ConversationNode:text
 msgid "You know it for what it is: a pleasant illusion that will shatter at the sound of the first gunshot."
-msgstr "Vous le savez car vous l'avez vécu des centaines de fois. Cette douce sérénité n'est qu'une illusion qui volera en éclats au premier coup de feu."
+msgstr "Vous le savez car vous l'avez vécu des centaines de fois. Cette douce sérénité n'est qu'une illusion qui se brisera au premier coup de feu."
 
 #: /data/convos/520a77823030315011001698.convo:ConversationNode:text
 msgid ""
@@ -142,10 +139,7 @@ msgid ""
 "Besides, this should be a milk run. Security is supposed to be light. A few automatic weapons, no armor.\n"
 "\n"
 "With a little luck, they'll never know we were here."
-msgstr ""
-"Et puis ce run, ça devrait être du gâteau, la sécurité est censée être légère. Quelques armes automatiques, pas d'armures.\n"
-"\n"
-"Avec un peu de chance, ils ne sauront même pas qu'on est venu."
+msgstr "Et puis, ce run devrait être du gâteau : la sécurité est censée être légère. Quelques armes automatiques, pas d'armures.\n\nAvec un peu de chance, ils ne sauront même pas qu'on est venu."
 
 #: /data/convos/520a77823030315011001698.convo:ConversationLink:responsetext
 msgid "Just like old times, eh?"
@@ -168,10 +162,7 @@ msgid ""
 "{{GM}}Monika's smile returns, more wistful this time. The moonlight catches her face at a strange angle.{{/GM}}\n"
 "\n"
 "Yeah. Just like old times."
-msgstr ""
-"{{GM}}Le sourire de Monika revient, plus nostalgique cette fois. Le clair de lune lui donne une expression étrange.{{/GM}}\n"
-"\n"
-"Ouais. Comme au bon vieux temps."
+msgstr "{{GM}}Le sourire de Monika revient, plus nostalgique cette fois. Le clair de lune éclaire son visage sous un angle étrange.{{/GM}}\n\nOuais. Comme au bon vieux temps."
 
 #: /data/convos/520a77823030315011001698.convo:ConversationNode:text
 msgid ""
@@ -232,7 +223,7 @@ msgid ""
 "See? We're professionals. \n"
 "\n"
 "All right, people. Enough chatter. Our client wants the data from the vault, so we get him the data from the vault. Quick, quiet… and quick."
-msgstr "{{GM}}Le commlink s'éteint. Monika vous fait un clin d'œil en relâchant le bras.{{/GM}}\n\nVous voyez ? On est des pros. \n\nAllez les gars. Assez bavardé. Notre client veut les données qui se trouvent dans ce coffre, alors on va lui ramener les données du coffre. Rapidement, discrètement et... rapidement."
+msgstr "{{GM}}Le commlink s'éteint. Monika vous fait un clin d'œil en relâchant le bras.{{/GM}}\n\nVous voyez ? On est des pros. \n\nAllez les gars. Assez causé. Notre client veut les données du coffre, alors on va les lui ramener. Rapidement, discrètement et... rapidement."
 
 #: /data/convos/520a77823030315011001698.convo:ConversationNode:text
 msgid "You said “quick” twice."
@@ -267,10 +258,7 @@ msgid ""
 "{{GM}}Monika's smile returns, more wistful this time. The moonlight catches her face at a strange angle.{{/GM}}\n"
 "\n"
 "Just like old times, eh $(l.name)?"
-msgstr ""
-"{{GM}}Le sourire de Monika revient, plus nostalgique cette fois. Le clair de lune lui donne une expression étrange.{{/GM}}\n"
-"\n"
-"Comme au bon vieux temps, hein $(l.name) ?"
+msgstr "{{GM}}Le sourire de Monika revient, plus nostalgique cette fois. Le clair de lune éclaire son visage sous un angle étrange.{{/GM}}\n\nComme au bon vieux temps, hein $(l.name) ?"
 
 #: /data/convos/520a77823030315011001698.convo:ConversationNode:text
 msgid ""
@@ -347,10 +335,7 @@ msgid ""
 "The vase in this case looks both very old and very valuable. A fine scrollwork of lapis and gold leaf decorates its exterior, and the interior shimmers with the organic beauty of abalone shell. Your fixer could probably move this thing in a heartbeat.\n"
 "\n"
 "You can't help but notice that the glass encasing it looks awfully flimsy..."
-msgstr ""
-"Le vase dans cette vitrine paraît à la fois très ancien et très précieux. Un fin décor de lapis-lazuli et de feuilles d'or pare sa surface extérieure, et l'intérieur s'irise de la beauté organique d'une nacre d'ormeau. Votre fixer pourrait sans doute écouler cette pièce en un clin d'œil.\n"
-"\n"
-"Vous ne pouvez vous empêcher de remarquer que la vitre qui l'entoure paraît terriblement fragile..."
+msgstr "Le vase de cette vitrine paraît très ancien et très précieux. Un fin travail de lapis-lazuli et de feuilles d'or décore l'extérieur, et l'intérieur s'irise de la beauté organique de la nacre d'ormeau. Votre fixer pourrait sans doute s'en débarrasser en un clin d'œil.\n\nImpossible de ne pas remarquer que la vitre qui l'entoure semble terriblement fragile..."
 
 #: /data/convos/520c1984303031f40f006f18.convo:ConversationLink:responsetext
 msgid "{{GM}}Smash the glass.{{/GM}} Okay, vase, you're coming with me."
@@ -451,10 +436,7 @@ msgid ""
 "The schematic didn't have a date. Our client may have old intel.\n"
 "\n"
 "Still, our instructions were clear. The data we're looking for should be just on the other side of this door."
-msgstr ""
-"Les plans n'avaient pas de date. Notre client avait peut-être de vieux renseignements.\n"
-"\n"
-"Pour autant, nos instructions étaient claires. Les données que nous recherchons se trouvent de l'autre côté de cette porte."
+msgstr "Les plans n'étaient pas datés. Notre client avait peut-être de vieux renseignements.\n\nPour autant, nos instructions étaient claires. Les données que nous recherchons se trouvent de l'autre côté de cette porte."
 
 #: /data/convos/521289d63030314008002d2b.convo:ConversationNode:text
 msgid ""
@@ -463,7 +445,7 @@ msgid ""
 "A quick jaunt into the Matrix, a little digital hand-waving, and I'll have this thing wide open. \n"
 "\n"
 "Be right back."
-msgstr "{{GM}}Monika se passe une main dans les cheveux, révélant ainsi la gaine en plastique noir de son Datajack.{{/GM}}\n\nUne petite virée dans la Matrice, un petit tour de passe-passe digital, et ce truc sera grand ouvert.\n\nJe reviens tout de suite."
+msgstr "{{GM}}Monika se passe une main dans les cheveux, révélant ainsi la gaine en plastique noir de son Datajack.{{/GM}}\n\nUne petite virée dans la Matrice, un peu de piratage, et ce truc sera grand ouvert.\n\nJe reviens tout de suite."
 
 #: /data/convos/521289d63030314008002d2b.convo:ConversationNode:text
 msgid ""
@@ -749,7 +731,7 @@ msgstr "{{GM}}Monika se retourne vers la porte, les doigts prêts à manipuler s
 
 #: /data/convos/521289d63030314008002d2b.convo:ConversationNode:text
 msgid "Then she punches it, projecting her consciousness into cyberspace, her fingers harmonizing in the smooth rhythmic staccato that only an expert decker can achieve."
-msgstr "Elle s'élance, projetant sa conscience dans le cyberespace, ses doigts s'agitent harmonieusement dans ce staccato rythmé que seuls les deckers les plus expérimentés peuvent réaliser."
+msgstr "Elle s'élance, projetant sa conscience dans le cyberespace, ses doigts s'agitent selon un staccato régulier que seuls les deckers les plus expérimentés peuvent réaliser."
 
 #: /data/convos/521289d63030314008002d2b.convo:ConversationNode:text
 msgid ""
@@ -832,7 +814,7 @@ msgid ""
 "Slowly, painfully, Monika wrestles her jaw open. The blood welled up in her mouth comes pouring out in a slick, covering her chest. \n"
 "\n"
 "She expels a thick, guttural sound that might be a word. Satisfied, she closes her eyes and forces her mouth to make the shapes she needs. "
-msgstr "Lentement, douloureusement, Monika parvient à ouvrir la mâchoire. Le sang coule de sa bouche et jaillit, recouvrant sa poitrine.\n\nElle expulse un son grave et guttural qui pourrait être un mot. Elle ferme les yeux et force sa bouche à faire les formes dont elle a besoin. "
+msgstr "Lentement, douloureusement, Monika parvient à ouvrir la mâchoire. Le sang coule de sa bouche et jaillit, recouvrant sa poitrine.\n\nElle expulse un son grave et guttural qui pourrait être un mot. Elle ferme les yeux et force sa bouche à former les sons dont elle a besoin. "
 
 #: /data/convos/52129dc23030310815002cdb.convo:ConversationNode:text
 msgid ""
@@ -859,7 +841,7 @@ msgid ""
 "A look of resignation washes over Monika's face, and she stops fighting.\n"
 "\n"
 "Her gore-slick jaw goes slack, and she dies."
-msgstr "Un air de résignation semble s'emparer du visage de Monika, elle cesse de se battre.\n\nSa mâchoire gluante de sang se relâche, et elle meurt."
+msgstr "Un air de résignation semble s'emparer du visage de Monika. Elle cesse de se battre.\n\nSa mâchoire gluante de sang se relâche, et elle meurt."
 
 #: /data/convos/52129dc23030310815002cdb.convo:ConversationNode:text
 msgid ""
@@ -934,7 +916,7 @@ msgstr "Ce cyberdeck a été construit pour résister à une explosion. Malgré 
 
 #: /data/convos/52129dc23030310815002cdb.convo:ConversationNode:text
 msgid "As Dietrich holds Monika's thrashing body, you grab her head in both hands and hold it steady. Glory wraps a cybernetically enhanced hand around the cord leading to Monika's datajack and pries it free."
-msgstr "Pendant que Dietrich maintient le corps de Monika, vous saisissez sa tête avec les deux mains et vous la retenez fermement. Glory enveloppe de ses doigts cybernétisés le cordon attaché au Datajack de Monika et tire dessus de toutes ses forces."
+msgstr "Pendant que Dietrich maintient le corps de Monika, vous saisissez sa tête avec les deux mains et vous la retenez fermement. Glory saisit le cordon attaché au Datajack de Monika avec ses doigts cybernétisés et tire dessus de toutes ses forces."
 
 # ──────────────────────────────────────────────
 # CONVO #? : 7000
@@ -1216,7 +1198,7 @@ msgid ""
 "All right, friends. Playtime's over. \n"
 "\n"
 "All you shadowrunners are the same - skulking, sneaking. Steal a vase or two from the museum - no harm. Maybe I'd let you scamper away into the night. "
-msgstr "Très bien, les amis. On arrête de jouer. \n\nVous êtes tous pareils, les shadowrunners, à rôder et se faufiler. Voler un vase ou deux au musée, pas de mal. Je vous laisserais peut-être regagner la nuit à petites foulées. "
+msgstr "Très bien, les amis. On arrête de jouer. \n\nVous êtes tous pareils, les shadowrunners : rôder, se faufiler. Voler un vase ou deux au musée, sans mal. Je vous laisserais peut-être filer à l'anglaise. "
 
 #: /data/convos/524c5c7a30303194170016ab.convo:ConversationNode:text
 msgid ""
@@ -1403,7 +1385,7 @@ msgid ""
 "{{GM}}He buries his nose back into his comic book while tapping a meaty thumb on the black plastic slung from his belt. A high-powered stun gun.{{/GM}}\n"
 "\n"
 "Just play nice, or you'll meet Herr Zapp. "
-msgstr "Kroner est au bar là-bas. Il s'occupera de vous.\n\n{{GM}}Il replonge le nez dans sa bande dessinée tout en tapant un pouce charnu sur le plastique noir en bandoulière de sa ceinture. Un pistolet paralysant haute puissance.{{/GM}}\n\nRestez cool, ou vous ferez la rencontre de Herr Zapp. "
+msgstr "Kroner est au bar là-bas. Il s'occupera de vous.\n\n{{GM}}Il replonge le nez dans sa bande dessinée tout en tapant du pouce charnu sur le plastique noir en bandoulière de sa ceinture. Un pistolet paralysant haute puissance.{{/GM}}\n\nRestez cool, ou vous ferez la rencontre de Herr Zapp. "
 
 #: /data/convos/525c39db6636611c07003b3b.convo:ConversationNode:text
 msgid "Have fun. "
@@ -1720,7 +1702,7 @@ msgid ""
 "Yeah. Whatcha need?\n"
 "\n"
 "{{GM}}Reluctantly, he shifts his attention away from the elvish dancer swaying in front of him.{{/GM}}"
-msgstr "{{GM}}Sur le costume du responsable de salle, trop cher pour ce quartier et trop large pour être le sien, est épinglé un badge portant un nom : FRANK.{{/GM}}\n\nOuais. Qu'est-ce que tu veux ?\n\n{{GM}}À contrecœur, il détourne son attention de la danseuse elfique qui se déhanche devant lui.{{/GM}}"
+msgstr "{{GM}}Un badge portant le nom FRANK est épinglé sur le costume du responsable de salle, trop cher pour ce quartier et trop large pour lui.{{/GM}}\n\nOuais. Qu'est-ce que tu veux ?\n\n{{GM}}À contrecœur, il détourne son attention de la danseuse elfique qui se déhanche devant lui.{{/GM}}"
 
 #: /data/convos/525c4b3e6636611c07003bb3.convo:ConversationLink:responsetext
 msgid "{{CC}}Intelligence: 3{{/CC}} {{GM}}Lie.{{/GM}} Sara needs your elevator key. She says it's important."
@@ -2010,11 +1992,11 @@ msgid ""
 "{{GM}}He waves a hand dismissively.{{/GM}}\n"
 "\n"
 "Yeah. Bye. Don't let the door hit ya."
-msgstr "{{GM}}Il agite une main dédaigneusement.{{/GM}}\n\nOuep. Bye. Ne te fais pas claquer la porte au nez."
+msgstr "{{GM}}Il agite une main dédaigneusement.{{/GM}}\n\nOuais. Salut. Ne te fais pas claquer la porte au nez."
 
 #: /data/convos/525c4b3e6636611c07003bb3.convo:ConversationNode:text
 msgid "Look buddy, closed is closed, and that's what we are."
-msgstr "Écoute mon pote, fermé c'est fermé, et c'est ce qu'on est."
+msgstr "Écoute, mon pote : fermé, c'est fermé, et c'est ce qu'on est."
 
 #: /data/convos/525c4b3e6636611c07003bb3.convo:ConversationNode:text
 msgid ""
@@ -2410,12 +2392,7 @@ msgid ""
 "I get my cash, and you get your cram. \n"
 "\n"
 "No cash, no cram. Period."
-msgstr ""
-"Bon okay, Silke. Je vais t'expliquer une fois de plus comment tout ça fonctionne.\n"
-"\n"
-"Tu me files mon blé, et je te file ton cram.\n"
-"\n"
-"Pas de blé, pas de cram. Basta."
+msgstr "Bon, d'accord, Silke. Je vais t'expliquer une fois de plus comment tout ça fonctionne.\n\nTu me files mon blé, et je te file ton cram.\n\nPas de blé, pas de cram. Basta."
 
 #: /data/convos/5260338a63613410230047f5.convo:ConversationNode:text
 msgid ""
@@ -2559,7 +2536,7 @@ msgstr "Système de troc, hein ?"
 
 #: /data/convos/5260338a63613410230047f5.convo:ConversationLink:responsetext
 msgid "Your bosses might like to know that you're jamming their customers in exchange for their merch. What do you think?"
-msgstr "Tes patrons aimeraient sûrement savoir que tu leur plates leurs clients en échange de *leurs matos*. Qu'est-ce que tu en penses ?"
+msgstr "Tes patrons aimeraient sûrement savoir que tu leur balances leurs clients en échange de *leurs matos*. Qu'est-ce que tu en penses ?"
 
 #: /data/convos/5260338a63613410230047f5.convo:ConversationNode:text
 msgid ""
@@ -2690,7 +2667,7 @@ msgid ""
 "The disc labeled \"WATCH ME\" looks almost new. The others are clearly much older, and many of them are badly scratched.\n"
 "\n"
 "The last two discs in the bundle are stuck together, and when you try to pry them apart, the readable surface of the bottom disc peels away."
-msgstr "Le disque marqué « LISEZ MOI » semble presque neuf. Les autres sont nettement plus anciens, et pas mal d'entre eux sont salement rayés.\n\nLes deux derniers disques du paquet sont collés ensemble et lorsque vous essayez de les séparer, la surface lisible du disque du dessous se décolle."
+msgstr "Le disque marqué « LISEZ MOI » semble presque neuf. Les autres sont nettement plus anciens, et pas mal d'entre eux sont salement rayés.\n\nLes deux derniers disques du paquet sont collés ensemble. Lorsque vous essayez de les séparer, la surface du disque du dessous se décolle, ce qui risque de le rendre illisible."
 
 # ──────────────────────────────────────────────
 # CONVO #? : 24000
@@ -2735,12 +2712,7 @@ msgid ""
 "I'VE seen eddie's room, the dude never cleened A DAY IN HIS LIFE. i'm gonna follow him tomorrow and figure out WHAT HIS DEAL IS. \n"
 "\n"
 "Maybe he's just selling MOUTHWASH to the HOBOS a block down at the OLD BUS DEPOT hahaha."
-msgstr ""
-"OK OK OK. Je sais qu'Eddie prépare quelque chose. *Style*, je l'ai entendu aujourd'hui parler au type qui travaille à la cuisine, lui demandant où se trouvaient les produits de nettoyage. \n"
-"\n"
-"J'ai vu la chambre d'Eddie, le mec n'a pas nettoyé *un seul jour de sa vie*. je vais le suivre demain et découvrir *ce qu'il manigance*. \n"
-"\n"
-"Peut-être qu'il revend juste du *bain de bouche* aux *clochards* un pâté de maisons plus loin, au *vieux dépôt de bus* hahaha."
+msgstr "OK OK OK. Je sais qu'Eddie prépare quelque chose. *Style*, je l'ai entendu aujourd'hui parler au type qui travaille à la cuisine, lui demandant où se trouvaient les produits de nettoyage. \n\nJ'ai vu la chambre d'Eddie, le mec n'a pas nettoyé *un seul jour de sa vie*. Je vais le suivre demain et découvrir *ce qu'il manigance*. \n\nPeut-être qu'il revend juste du *bain de bouche* aux *clochards* un pâté de maisons plus loin, au *vieux dépôt de bus* hahaha."
 
 #: /data/convos/5258307a663661b41f002272.convo:ConversationNode:text
 msgid ""
@@ -2761,7 +2733,7 @@ msgid ""
 "Like Monika.\n"
 "\n"
 "And there's something else. The man's outline is... wrong. It takes a moment for the realization to sink in: His back is bent at an impossible angle."
-msgstr "La scène est étrangement familière : Le mort est toujours branché à son ordinateur, son visage crispé en un masque de douleur. De la fumée bleutée se répand par son Datajack.\n\nComme Monika.\n\nEt il y a autre chose. La position de l'homme est... mauvaise. Cela vous prend un moment pour le réaliser : Son dos est plié selon un angle impossible."
+msgstr "La scène est étrangement familière : Le corps est toujours branché à son ordinateur, le visage crispé par la douleur. De la fumée bleutée s'échappe de son Datajack.\n\nComme Monika.\n\nEt il y a autre chose. Sa posture est... incohérente. Il faut un moment pour comprendre ce qui cloche : son dos est plié selon un angle impossible."
 
 #: /data/convos/5258897d6636614001005b04.convo:ConversationNode:text
 msgid "Looks like he convulsed hard enough to break his own spine."
@@ -2866,7 +2838,7 @@ msgid ""
 "Matches the description Altuğ gave us. It's Green Winters.\n"
 "\n"
 "I don't see any signs of a struggle. If somebody did this to him while he was jacked in, they were quiet about it."
-msgstr "{{GM}}Eiger s'agenouille près du corps, se penchant pour voir son visage.{{/GM}}\n\nÇa colle à la description qu'Altuğ nous a donné. C'est Green Winters.\n\nJe ne vois aucun signe de lutte. Si quelqu'un lui a fait ça pendant qu'il était branché à la Matrice, ils ont été très discrets."
+msgstr "{{GM}}Eiger s'agenouille près du corps, se penchant pour voir son visage.{{/GM}}\n\nÇa colle à la description qu'Altuğ nous a donné. C'est Green Winters.\n\nJe ne vois aucun signe de lutte. Si quelqu'un lui a fait ça pendant qu'il était branché à la Matrice, il a été très discret."
 
 #: /data/convos/5258897d6636614001005b04.convo:ConversationNode:text
 msgid ""
@@ -2985,7 +2957,7 @@ msgstr "C'est une porte des toilettes rayée et cabossée, verrouillée avec un 
 # ──────────────────────────────────────────────
 #: /data/convos/5256e175636134002a002945.convo:ConversationNode:text
 msgid "Hey there, chief. Don't hang up - I've got a proposition for ya."
-msgstr "Salut, chef. Ne raccroche pas - j'ai une proposition pour toi."
+msgstr "Salut, chef. Ne raccroche pas, j'ai une proposition pour toi."
 
 #: /data/convos/5256e175636134002a002945.convo:ConversationLink:responsetext
 msgid "Who are you, and how did you know I was in this room?"
@@ -3087,7 +3059,7 @@ msgid ""
 "They called themselves the \"Schwarze Herzen,\" and they pretty much ran Drogenkippe until a few days ago. \n"
 "\n"
 "They weren't a pleasant bunch, but they were better than the jackasses we've got in here now."
-msgstr "Ils s'appelaient les « Schwarze Herzen », et ils contrôlaient presque tout Drogenkippe jusqu'il y a quelques jours. \n\nCe n'étaient pas des gars sympas, mais ils valaient mieux que les connards qu'on a ici maintenant."
+msgstr "Ils s'appelaient les « Schwarze Herzen », et ils contrôlaient presque tout le Drogenkippe jusqu'il y a quelques jours. \n\nCe n'étaient pas des gars sympas, mais ils valaient mieux que les connards qu'on a ici maintenant."
 
 #: /data/convos/5256e175636134002a002945.convo:ConversationLink:responsetext
 msgid "What's the deal with the new gang?"
@@ -3137,7 +3109,7 @@ msgid ""
 "{{GM}}From the pause on the other end of the line, you can tell that you've caught Blitz off guard.{{/GM}} \n"
 "\n"
 "Yeah? What's that?"
-msgstr "{{GM}}Au silence à l'autre bout de la ligne, vous sentez que vous avez pris Blitz de court.{{/GM}} \n\nAh bon ? Quoi ?"
+msgstr "{{GM}}Dans le silence à l'autre bout de la ligne, vous sentez que vous avez pris Blitz de court.{{/GM}} \n\nAh bon ? Quoi ?"
 
 #: /data/convos/5256e175636134002a002945.convo:ConversationLink:responsetext
 msgid ""
@@ -102202,13 +102174,7 @@ msgid ""
 "And, as luck would have it, home to your old partner-in-crime, Monika Schäfer.\n"
 "\n"
 "It’s your third run with Monika and her team. An old castle holdfast, one hour east of Berlin, perched on a hill overlooking the countryside. The job is standard smash-and-grab: crack the vault, grab the data, get out in one piece. A mediocre payday, but work is work. As the team gathers for Monika's pre-run briefing, you pause to take in your surroundings..."
-msgstr ""
-"La vie était belle. Des boulots faciles, une paie régulière et une équipe fiable. Mais les choses se sont gâtées et vous avez dû disparaitre des radars. Tirer un trait sur le passé pour mieux redémarrer ailleurs.\n"
-"\n"
-"La promesse de l'anonymat vous a attiré dans la cité libre de Berlin : le Flux State, une expérience grandiose d'un nouvel ordre social. Les Corpos font preuve de prudence ici. Même le Grand Dragon Lofwyr n'a que peu d'emprise sur les évolutions constantes de la structure de pouvoir de Berlin. Idéal pour un shadowrunner souhaitant partir sur de nouvelles bases. "
-"Par chance, c'est aussi la ville de votre ancienne complice, Monika Schäfer.\n"
-"\n"
-"C'est votre troisième run avec Monika et sa bande. Un ancien château, à une heure à l'Est de Berlin, perché en haut d'une colline et surplombant la campagne environnante. Le boulot est un casse classique : forcer le coffre, récupérer les données et sortir indemne. Une paie médiocre, mais un job est un job. Alors que l'équipe se réunit pour le briefing de Monika, vous marquez une pause pour observer les alentours..."
+msgstr "La vie était belle. Des boulots faciles, une paie régulière et une équipe fiable. Mais les choses se sont gâtées et vous avez dû disparaître des radars. Tirer un trait sur le passé pour mieux redémarrer ailleurs.\n\nLa promesse de l'anonymat vous a attiré dans la cité libre de Berlin : le Flux State, une expérience grandiose d'un nouvel ordre social. Les Corpos font preuve de prudence ici. Même le Grand Dragon Lofwyr n'a que peu d'emprise sur les évolutions constantes de la structure de pouvoir de Berlin. Idéal pour un shadowrunner souhaitant partir sur de nouvelles bases. Par chance, c'est aussi la ville de votre ancienne complice, Monika Schäfer.\n\nC'est votre troisième run avec Monika et sa bande. Un ancien château, à une heure à l'est de Berlin, perché en haut d'une colline et surplombant la campagne environnante. Le boulot est un casse classique : forcer le coffre, récupérer les données et sortir indemne. Une paie médiocre, mais un job est un job. Alors que l'équipe se réunit pour le briefing de Monika, vous marquez une pause pour observer les alentours..."
 
 #: /data/scenes/a1_intro_s1.srt:TsCall:Display Text at Screen Position:text
 msgid "THE HARFELD MANOR, 2054. One hour east of Berlin."
@@ -102287,10 +102253,7 @@ msgid ""
 "So far, so good. If your skirmish with security set off any alarms, you don't hear them. Monika leads the rest of the team downward, into the basement of the Harfeld Manor.\n"
 "\n"
 "Your payday is waiting. The data vault lies ahead."
-msgstr ""
-"Pour l'instant, tout va bien. Si votre escarmouche avec la sécurité a déclenché les alarmes, pour le moment vous n'entendez rien. Monika dirige le reste de l'équipe vers le sous-sol du Manoir Harfeld.\n"
-"\n"
-"Votre récompense vous attend. Le coffre-fort se trouve juste là."
+msgstr "Pour l'instant, tout va bien. Si votre escarmouche avec la sécurité a déclenché les alarmes, vous n'entendez rien pour le moment. Monika dirige le reste de l'équipe vers le sous-sol du Manoir Harfeld.\n\nVotre récompense vous attend. Le coffre-fort se trouve juste là."
 
 #: /data/scenes/a1_intro_s2.srt:TsCall:Set Screen Label Progress Bar (int):text
 msgid "Survive for $(scene.RoundsLeft) turns"
@@ -102355,7 +102318,7 @@ msgid ""
 "Opening the door to the ground-level dance club is like bashing your head into a wall of sound. Flashing lights stab your eyes, and the air is perfumed with cheap synthohol and engine grease. Everything in here is cranked up to 11. A playground for the numb.\n"
 "\n"
 "Green Winters is somewhere in this building. You steel yourself for the sensory assault and step inside. The team makes a quick check of their weapons and follows you into Das Kesselhaus. "
-msgstr "Das Kesselhaus-Hotel & Discothèque. Joyau de la couronne de Drogenkippe, le plus sale kiez de Berlin.\n\nOuvrir la porte du club de danse du rez-de-chaussée, c'est comme se cogner la tête contre un mur sonore. Les lumières clignotantes vous poignardent les yeux et l'air embaume le synthohol bon marché et la graisse de moteur. Tout ici est poussé au maximum. Un vrai parc d'attraction pour les anesthésiés.\n\nGreen Winters est quelque part dans ce bâtiment. Vous vous préparez au vacarme et poussez la porte. L'équipe vérifie rapidement ses armes et vous suit dans Das Kesselhaus. "
+msgstr "Das Kesselhaus-Hotel & Discothèque. Joyau de la couronne de Drogenkippe, le plus sale kiez de Berlin.\n\nOuvrir la porte du club de danse du rez-de-chaussée, c'est comme se cogner la tête contre un mur sonore. Les lumières clignotantes vous poignardent les yeux et l'air embaume le synthohol bon marché et la graisse de moteur. Tout ici est poussé au maximum. Un vrai parc d'attractions pour les anesthésiés.\n\nGreen Winters est quelque part dans ce bâtiment. Vous vous préparez au vacarme et poussez la porte. L'équipe vérifie rapidement ses armes et vous suit dans Das Kesselhaus. "
 
 #: /data/scenes/a1_hotel_s1.srt:TsCall:Display Text at Screen Position:text
 msgid "DAS KESSELHAUS CLUB & HOTEL. Last known location of Monika's client, Green Winters."
@@ -102479,7 +102442,7 @@ msgstr "Homme au téléphone"
 
 #: /data/scenes/a1_hotel_s1.srt:CharacterInstance:char_name
 msgid "Dancer"
-msgstr "Danceuse"
+msgstr "Danseuse"
 
 #: /data/scenes/a1_hotel_s1.srt:CharacterInstance:char_name
 msgid "Enraged Troll"
@@ -106183,7 +106146,7 @@ msgstr "Clé USB d'Altuğ"
 
 #: /data/items/a1_hotel_s1-brokendrone.item:UIRep:description
 msgid "This drone seems to have had its logic circuits fried. It can't do much but hover in place at the moment. Maybe someone around the Kreuzbasar can help."
-msgstr "Les circuits logiques de ce drone semble avoir grillés. Il ne peut pas faire grand-chose à l'heure actuelle, à part planer. Peut-être que quelqu'un au Kreuzbasar pourrait vous aider."
+msgstr "Les circuits logiques de ce drone semblent avoir grillé. Il ne peut pas faire grand-chose à l'heure actuelle, à part planer. Peut-être que quelqu'un au Kreuzbasar pourrait vous aider."
 
 #: /data/items/a1_hotel_s1-brokendrone.item:UIRep:name
 msgid "Broken Drone"
