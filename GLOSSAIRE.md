@@ -182,7 +182,7 @@ Interacteurs : le libellé suit l'action (Ouvrir, Inspecter, Prendre, Se branche
 - leave them alone → les laisser tranquilles
 - (your) muscle → (votre) gros bras
 - tough guy → mon petit dur
-- Matrix Operations → Opérations matricielles
+- Matrix Operations → opérations matricielles (minuscules, y compris dans la carte a1_intro)
 - Jack in. → Se brancher
 - Si t'es intelligent, toi aussi → Si t'es intelligent, tu devrais aussi
 - fingers in a lot of pies → tirer les ficelles de pas mal d'affaires / être impliqué dans plein d'affaires
@@ -421,7 +421,6 @@ Interacteurs : le libellé suit l'action (Ouvrir, Inspecter, Prendre, Se branche
 
 - bugs (micros-espions) → mics
 - plant bugs → poser des mics
-- comm code → code de com
 - work order → ordre de travail
 - pull (influence auprès de quelqu'un) → influence
 - do-over → nouvelle chance
@@ -452,7 +451,6 @@ Interacteurs : le libellé suit l'action (Ouvrir, Inspecter, Prendre, Se branche
 
 ### Trust Blitz (convos 268, 273 et 280)
 
-- comm / comm panel / comm button → com / panneau de com / bouton de com
 - keycode → code d'activation
 - keycard reader → lecteur de carte d'accès
 - door buzzer → bouton d'appel
@@ -698,7 +696,6 @@ Interacteurs : le libellé suit l'action (Ouvrir, Inspecter, Prendre, Se branche
 - No Wound to Heal → Aucune blessure à soigner
 - hijacking tool → outil de piratage
 - planning abilities → talents de planificateur
-- comms → coms
 - Decking → Piratage
 - decker → decker (terme de jeu conservé)
 - slothead → tête de deck
@@ -841,7 +838,7 @@ Interacteurs : le libellé suit l'action (Ouvrir, Inspecter, Prendre, Se branche
 - Enforcer → Exécuteur
 - Hacker Enforcer → Exécuteur Hacker
 - Ganger Enforcer → Gangster Exécuteur
-- High Threat Response / High Threat Response Team → Équipe d'intervention
+- High Threat Response / High Threat Response Team → équipe d'intervention
 - Strike Team → équipe d'assaut
 - Ghost Rat / Geisterratten → Geistratte
 - Horned God → Dieu Cornu
@@ -905,3 +902,131 @@ Interacteurs : le libellé suit l'action (Ouvrir, Inspecter, Prendre, Se branche
 - Fixer → Fixer
 - Jack → Jack
 - Jackpoint → Jackpoint
+
+## Arbitrages LHT : première carte (convos 1000 à 12000)
+
+- datajack → Datajack (casse harmonisée avec l'entrée Datajack)
+- jacked in / be jacked in → être branchée à la Matrice (accord avec le personnage ; harmonise Jack in / Se brancher)
+- door's open / isDoorOverriden → la porte est ouverte ; carte a1_intro, entrée 5 : « Porte de la salle des opérations ouverte. » (formulation validée par la relecture le 01/01/2027)
+- door locks disarm → les verrous de porte se désactivent
+- Building Maintenance Software (MCPOS) → Logiciel de maintenance du bâtiment
+- 0 % / requête en cours → en cours (ne pas afficher Terminé à 0 %)
+- smirk → sourire narquois selon le contexte
+- Relax → Reste cool / Pas de souci selon le contexte
+- hold off (distraire) → distraire la sécurité (convo 4000)
+- massive stroke → accident vasculaire cérébral massif
+- Smash (cyberdeck) → Briser (pas Exploser)
+- flexible (tuyau) → flexible (pas robinet)
+- slings his weapon → passe son arme par-dessus une épaule
+- Pile in → Montez dans la camionnette
+- se barrer → se barrer (harmonisation dans la convo 12000)
+- commlink (écran qui s'éteint) → s'éteint (plutôt que redevient sombre)
+- drek-hot → drek-hot (argot conservé) ; périphrase validée : une decker qu'on pourrait qualifier de drek-hot
+- novahot → novahot (terme de jeu conservé)
+- destruction de CI → destruction de CI (formulation conservée)
+- Assez bavardé → Assez bavardé (formulation validée, convos 2000 et 5000)
+- Glory (description validée, convo 2000) → Glory. Samouraï des rues aux griffes acérées.
+
+Précisions contextuelles pour des termes déjà consignés :
+
+- hold tight → maintiens ta position ; formes contextuelles : Nous maintiendrons notre position / Par « maintiens ta position »
+- servants' entrance → entrée de service ; formes contextuelles : l'ancienne entrée de service à l'ouest du complexe / de la propriété
+- Van → Camionnette ; dans la convo 12000 : Montez dans la camionnette
+- Datajack → Datajack ; toujours avec une majuscule, y compris dans datajack de Monika
+- Decking → Piratage ; patch in / Jack in → se brancher
+
+## Arbitrages validés : convo 1000
+
+- Entrée 1 validée le 01/01/2027 : « Alerte de sécurité : Québec Six. » et « L'équipe d'intervention est en route. » ; la ligne du verrou est « Porte des opérations matricielles verrouillée. » en minuscules.
+- Entrée 2 : « Hacker la porte des opérations matricielles. » (minuscules demandées par la relecture pour la carte a1_intro).
+- Entrée 5 validée le 01/01/2027 : « Porte de la salle des opérations ouverte. »
+- Carte a1_intro : les termes « opérations » et « matricielles » restent en minuscules partout, y compris les libellés UI « Console des opérations matricielles » et « Porte des opérations matricielles ».
+
+## Recherches SR6 : convo 2000 (à arbitrer)
+
+- run / runnez → run / runnez (verbe attesté au présent : Streetpedia p. 88 et 92, Anarchy Livre de Base p. 37)
+- runneuse / shadowrunneuse → runneuse / shadowrunneuse (noms attestés : Noir Total p. 58, Anarchy p. 82 et 105)
+- passé de faire des runs → faisais / faisait des runs (attesté : Realite a la Derive p. 56, Noir Total p. 56)
+- IC / CI / GLACE → CI / Glace (contre-mesure d'intrusion : Livre de base p. 182, Anarchy p. 201)
+- IC-Breaking → aucune occurrence dans le SR6 VF ; utiliser cybercombat ou une action sur les CI
+- cybercombat → cybercombat (combat contre une CI : Anarchy p. 165)
+- détruire une CI → détruire une CI (Anarchy p. 250)
+- désactiver une glace → désactiver une glace (Anarchistes p. 55)
+- dézinguer une CI → dézinguer une CI (Le Bazar de l'Hexagone p. 98)
+- faire planter la menace → faire planter la menace (Anarchy p. 165)
+
+## Arbitrages validés : convo 2000
+
+- trids → trids (pluriel de trid, abréviation de tridéo : Anarchy Livre de Base p. 32)
+- dézingage de CI → dézingage de CI (nominalisation de « dézinguer une CI » : Le Bazar de l'Hexagone p. 98)
+- gueule d'un dragon → gueule d'un dragon (attesté : Streetpedia p. 42)
+- griller le cerveau → griller le cerveau (attesté : Feu Nourri p. 106)
+- Entrée 8 validée le 01/01/2027 : « Combien de fois je te l'ai dit ? Tu ne peux rien croire qui sorte de la gueule d'un dragon. Ces trids-poubelle vont finir par te griller le cerveau. » (seconde phrase remplacée sur demande de relecture)
+- Entrée 30 validée le 01/01/2027 : « Monika Schäfer. À l’époque vous étiez partenaires de run. Aujourd’hui c’est votre chef d’équipe. Vos talents de decker sont aiguisés, mais les siens sont novahot. Faire un run avec Monika, c’est prendre une leçon en dézingage de CI. » (formulation plus directe validée par la relecture ; présentation en deux paragraphes GM : passé/aujourd’hui, puis talents + dernière phrase ; remplace « vous partagiez vos runs dans les ombres » et « c’est devenu votre chef d’équipe »)
+- Variante non-decker : la branche `NotADecker` utilise une autre introduction (« Watched her get her first datajack... drek-hot decker to boot ») ; la formulation « Vos talents de decker » concerne la branche `Decker`.
+- Principe LHT validé par la relecture : ne pas supprimer les métaphores systématiquement ; les remplacer seulement si elles sont trop symboliques, génériques ou peu directes. Priorité au sens, à l'information de jeu, au personnage et à l'oralité.
+- Entrée 18 validée : « C'est peut-être de simples gardes du corps, mais leurs balles font tout aussi mal. » (remplace « leurs balles, elles, l'ignorent » ; seconde réplique inchangée)
+
+## Arbitrages LHT : a1_hotel (convos 13000 à 34000)
+
+- Bathroom → Toilettes (convo 29000) ; numeric keypad → clavier numérique (convos 25000 et 29000)
+- synthleather → similicuir (convo 26000) ; Datajack → Datajack (convos 16000 et 27000)
+- Bliss → Bliss (convo 19000) ; cram → cram en minuscule en prose, Cram en majuscule dans les menus, tableaux et présentations marchandes (attesté : Le Compagnon du 6eme Monde p. 48, « 2 doses de cram »)
+- Règle globale drogues validée le 01/01/2027 : majuscule dans les menus, tableaux et descriptions/présentations chez le marchand ; minuscule partout ailleurs. Bliss reste Bliss sans (Extase) ; BTL est traité séparément.
+- inhalers/day → doses inhalées/jour (convo 19000, entrées 44 et 45 ; pas ampoules/jour)
+- WATCH ME → LISEZ MOI (conservé selon le glossaire, convos 24000 et 28000)
+- jacked in → branché (convo 27000 : branché à son ordinateur fumant)
+- holopic → holopic conservé dans les propositions A1 ; le SR6 VF utilise holophoto (Livre de base p. 97), à arbitrer
+
+## Règle globale validée : invites en français (2027-01-01)
+
+- Dans les VF, `Y/N` → `O/N`. Les msgid anglais `Y/N` restent inchangés.
+- `touche "Y"` / `Appuyer sur la touche "Y"` → `touche "O"` / `Appuyer sur la touche "O"` partout, y compris les dialogues de réponse et la narration.
+- Audit du PO Drive 0207 : 5 entrées ont déjà `O/N` en VF ; 4 entrées avec `touche "Y"` sont signalées dans `a1_touche_o_20270101.json`.
+
+## Règle globale validée : Van → camionnette (2027-01-01)
+
+- `van`, `vans`, `fourgon`, `fourgons` désignant un véhicule → `camionnette`, `camionnettes` dans toutes les entrées : conversations, scènes, objectifs de scène, écrans de chargement, interacteurs et tables/UI.
+- Ajuster les articles, le genre et les pluriels (`du van` → `de la camionnette`, etc.). Corriger aussi la coquille `camionette` en `camionnette`.
+- Interacteur « Take the Van » : « Prendre la camionnette » → « Ouvrir la camionnette » (verbe d’action validé par la relecture le 01/01/2027).
+- Ne pas modifier le nom propre `van Wijk`.
+- Audit du PO Drive de référence 0.206 : 73 entrées avec van véhicule (55 conversations, 8 scènes, 10 interacteurs/tables) ; 27 propositions A1 dans `a1_van_global_LHT_20270101.json`, 46 déjà conformes.
+- Cette règle s'applique partout et remplace toute harmonisation limitée aux seules conversations.
+
+## Passe LHT Haven (convos 35000 à 50000) : propositions A1 du 01/01/2027
+
+- Registre convo 36000 : Altuğ et Goldschmidt se tutoient dans leurs répliques ; la narration conserve « vous ».
+- Registre général : PNJ au vous, coéquipiers au tu ; ne pas harmoniser les tutoiements déjà établis (Eiger, Kami, Altuğ/Goldschmidt).
+- « Quoi que ... prépare » → « Peu importe ce que ... prépare » (35000/5 et 24), plus direct.
+- « shut it down » dans une dispute → « arrête ça » (38000/15, 16, 94 et 99), plutôt que « ferme-la ».
+- « normes de Berlin » (40000/75 et 104), plutôt que « standards de Berlin ».
+- Kami : « En ce moment, j'ai des courses à faire » (42000), plutôt que « Là, j'ai des courses à faire ».
+- kiez → kiez (argot berlinois conservé).
+- tube de liaison → tube de liaison (39000/51 et 56) ; Rabbit Hole → Terrier du Lapin, avec guillemets français.
+- Bloodline → Bloodline (nom de projet conservé).
+- Frau Müller, Alice Haeffner, Maliit Holyey → noms conservés.
+- Disciples of the Cleaning Fire → Disciples du Feu purificateur (proposition A1, 40000/115, à arbitrer).
+- Summon Spirit → Invoquer un esprit (signalement A1 séparé `a1_Summon_Spirit_20270101.json`, à arbitrer ; ne pas confondre avec `Summon Bug Spirit`).
+
+## Passe LHT Humanis / Subwayslums / Pharma (ordres 51000 à 109000) : propositions A1 du 01/01/2027
+
+- Company Man → Agent corporatiste, appliqué aux convo 101000 et 104000.
+- Medkit → Médikit / médikit(s), appliqué à 87000/8.
+- Van / vans → camionnette / camionnettes, règle globale conservée.
+- safe house → planque (67000/3).
+- turf wars → guerres de gangs (84000/14 et 45).
+- junk (drogue) → drogue (84000/14 et 45).
+- a state without the Man → un État sans le Système (84000/14 et 45).
+- Rabengeister → Rabengeister (nom conservé) ; « corbeaux fantômes » comme explication.
+- underworld (Berlin) → monde souterrain (90000/12).
+- hours of admittance → horaires d'ouverture au public (90000/12).
+- shoddy-looking → de mauvaise facture (93000/7).
+- a steal → une aubaine (93000/10).
+- home defense → défense du foyer (93000/9).
+- autosurgeon → autochirurgien (103000 et 106000).
+- corporate security / security mercenaries → agents de sécurité privés (109000).
+- that was cold → « c'était à sang froid » (105000/3 et 5).
+- get in your way → te gêner (59000/12).
+- take him out (tuer) → l'éliminer (101000/8).
+- classic (it was fuckin' classic) → légendaire (103000/10).
+- Point technique : 90000/17, `NULLREFERENCE ;HATCH` reste en VO, à arbitrer.
