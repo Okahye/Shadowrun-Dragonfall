@@ -1495,7 +1495,7 @@ msgstr "J'ai vraiment besoin de monter là-haut. Tu peux m'aider ?"
 
 #: /data/convos/525c39db6636611c07003b3b.convo:ConversationLink:responsetext
 msgid "Maybe you could take a room deposit now. You know, for when it opens again. "
-msgstr "Tu pourrais peut-être prendre un acompte pour la chambre maintenant. Tu sais, pour quand ça sera de nouveau ouvert. "
+msgstr "Tu pourrais peut-être prendre un acompte pour la chambre maintenant. Tu sais, pour quand elle sera de nouveau ouverte. "
 
 #: /data/convos/525c39db6636611c07003b3b.convo:ConversationLink:responsetext
 msgid "I booked a reservation last week! What's the problem?"
@@ -1522,7 +1522,7 @@ msgstr "Quelqu'un a envie d'un verre ?"
 
 #: /data/convos/525c39db6636611c07003b3b.convo:ConversationLink:responsetext
 msgid "{{CC}}Summoning: 3{{/CC}} How about option three? You drop the attitude, or one of my spirit friends drops you."
-msgstr "{{CC}}Invocation : 3{{/CC}} Et l'option trois ? Tu retrogrades, ou l'un de mes compagnons spirituels te met K.O."
+msgstr "{{CC}}Invocation : 3{{/CC}} Et l'option trois ? Tu changes d'attitude, ou l'un de mes compagnons spirituels te met K.O."
 
 #: /data/convos/525c39db6636611c07003b3b.convo:ConversationLink:responsetext
 msgid "{{CC}}Strength: 5{{/CC}} Look in my eyes, sweetheart. You really wanna go down this road?"
@@ -1553,7 +1553,7 @@ msgid ""
 "Look. I'll tell you what. If you want a room and you can pay - and I mean PAY - go talk to Frank. He can hook you up.\n"
 "\n"
 "Just don't go putting a hex on me or anything, okay?"
-msgstr "Écoute. Je vais te dire. Si tu veux une chambre et que tu peux payer - et je dis bien PAYER - va voir Frank. Il pourra te dépanner.\n\nS'il te plaît, ne me maudis ou quoi que ce soit, d'accord ?"
+msgstr "Écoute. Je vais te dire. Si tu veux une chambre et que tu peux payer - et je dis bien PAYER - va voir Frank. Il pourra te dépanner.\n\nS'il te plaît, ne me maudis pas, ou quoi que ce soit, d'accord ?"
 
 #: /data/convos/525c39db6636611c07003b3b.convo:ConversationNode:text
 msgid ""
@@ -1584,7 +1584,7 @@ msgid ""
 "All right. You wanna talk business, you go talk to Frank, back there on the VIP balcony. If he decides that you're on the level, he can get you upstairs.\n"
 "\n"
 "But God help you if he doesn't, understand? God help you."
-msgstr "Très bien. Si tu veux parler affaire, tu dois aller voir Frank, là-bas sur le balcon VIP. S'il juge que tu es fiable, il peut te faire monter à l'étage.\n\nMais que Dieu t'aide si c'est pas le cas, compris ? Que Dieu t'aide."
+msgstr "Très bien. Si tu veux parler d'affaires, tu dois aller voir Frank, là-bas sur le balcon VIP. S'il juge que tu es fiable, il peut te faire monter à l'étage.\n\nMais que Dieu t'aide si c'est pas le cas, compris ? Que Dieu t'aide."
 
 #: /data/convos/525c39db6636611c07003b3b.convo:ConversationLink:responsetext
 msgid "Smart move, pal. You'll see."
@@ -1646,7 +1646,7 @@ msgstr "J'essaie de retrouver un ami."
 
 #: /data/convos/525c39db6636611c07003b3b.convo:ConversationLink:responsetext
 msgid "Nope. Guess I'll check the place out."
-msgstr "Nope. Je suppose que je vais jeter un œil dans la salle."
+msgstr "Nope. Je suppose que je vais jeter un œil dans les lieux."
 
 #: /data/convos/525c39db6636611c07003b3b.convo:ConversationNode:text
 msgid ""
@@ -1747,12 +1747,7 @@ msgid ""
 "My problem is, I'm talking to you instead of watching Inga dance.\n"
 "\n"
 "{{GM}}He turns back to the dancer.{{/GM}}"
-msgstr ""
-"Eh bien, c'est ton problème, chummer.\n"
-"\n"
-"Moi mon problème, c'est que je te parle plutôt que de regarder Inga danser.\n"
-"\n"
-"{{GM}}Il regarde de nouveau la danseuse.{{/GM}}"
+msgstr "Eh bien, c'est ton problème, chummer.\n\nMoi, mon problème, c'est que je te parle plutôt que de regarder Inga danser.\n\n{{GM}}Il regarde de nouveau la danseuse.{{/GM}}"
 
 #: /data/convos/525c4b3e6636611c07003bb3.convo:ConversationNode:text
 msgid ""
@@ -1808,7 +1803,7 @@ msgid ""
 "Fumigatin'. Renovatin'. What's it to you? \n"
 "\n"
 "Closed is closed, and that's what we are."
-msgstr "Fumiger. Rénover. Qu'est-ce que ça peut te faire ?\n\nFermé, c'est fermé, et c'est ce qu'on est."
+msgstr "Fumigation. Rénovation. Qu'est-ce que ça peut te faire ?\n\nFermé, c'est fermé, et c'est ce qu'on est."
 
 #: /data/convos/525c4b3e6636611c07003bb3.convo:ConversationNode:text
 msgid ""
@@ -1819,7 +1814,7 @@ msgstr "{{GM}}Il se lambe les lèvres et tourne son attention sur la danseuse. E
 
 #: /data/convos/525c4b3e6636611c07003bb3.convo:ConversationLink:responsetext
 msgid "{{CC}}Intelligence: 3{{/CC}} {{GM}}Lie.{{/GM}} Sara needs your elevator key."
-msgstr "{{CC}}Intelligence : 3{{/CC}} {{GM}}Mentir.{{/GM}} Sara a besoin de ta clé d'ascenseur."
+msgstr "{{CC}}Intelligence : 3{{/CC}} {{GM}}Mentir.{{/GM}} Sara a besoin de ta clé de l'ascenseur."
 
 #: /data/convos/525c4b3e6636611c07003bb3.convo:ConversationLink:responsetext
 msgid "{{CC}}¥200{{/CC}} All right, look. I'll pay you 200 nuyen for access to the elevator. I have business upstairs."
@@ -1911,12 +1906,7 @@ msgid ""
 "A'ight, you can go up. The elevator's open.\n"
 "\n"
 "Make it quick before I change my mind."
-msgstr ""
-"{{GM}}Frank regarde le créditube que vous lui tendez, puis reporte son attention sur la danseuse. Lentement il tend la main et l'empoche.{{/GM}}\n"
-"\n"
-"'Kay, tu peux y aller. L'ascenseur est ouvert.\n"
-"\n"
-"Fais ça rapidement avant que je change d'avis."
+msgstr "{{GM}}Frank regarde le créditube que vous lui tendez, puis reporte son attention sur la danseuse. Lentement, il tend la main et l'empoche.{{/GM}}\n\n'Kay, tu peux y aller. L'ascenseur est ouvert.\n\nFais ça rapidement avant que je change d'avis."
 
 #: /data/convos/525c4b3e6636611c07003bb3.convo:ConversationNode:text
 msgid ""
@@ -1939,7 +1929,7 @@ msgid ""
 "{{GM}}Frank looks from you to Dietrich, to Eiger, to Glory, and back to you. Then he fumbles in his pocket for something.{{/GM}}\n"
 "\n"
 "Okay. Right. The elevator's open. Just... try to keep things quiet up there, okay?"
-msgstr "{{GM}}Le regard de Frank passe de vous à Dietrich, puis à Eiger, Glory et revient sur vous. Alors il cherche quelque chose dans sa poche.{{/GM}}\n\nOkay, c'est bon. L'ascenseur est ouvert. Par contre... essayez de rester discret là-dessus, okay ?"
+msgstr "{{GM}}Le regard de Frank passe de vous à Dietrich, puis à Eiger, Glory et revient sur vous. Alors il cherche quelque chose dans sa poche.{{/GM}}\n\nOkay, c'est bon. L'ascenseur est ouvert. Par contre... essayez de rester discret là-haut, okay ?"
 
 #: /data/convos/525c4b3e6636611c07003bb3.convo:ConversationLink:responsetext
 msgid "You'll never know we were here."
@@ -2028,7 +2018,7 @@ msgstr "On dirait que l'ascenseur est verrouillé, mais le système de contrôle
 
 #: /data/convos/525c5f276636614821003c03.convo:ConversationLink:responsetext
 msgid "{{CC}}Drone Control: 3{{/CC}}{{GM}}Rig into the building to call the elevator.{{/GM}}"
-msgstr "{{CC}}Contrôle de drone : 3{{/CC}} {{GM}}Se brancher sur le réseau de l'immeuble pour appeler l'ascenseur.{{/GM}}"
+msgstr "{{CC}}Contrôle de drones : 3{{/CC}} {{GM}}Se brancher au réseau de l'immeuble pour appeler l'ascenseur.{{/GM}}"
 
 # ──────────────────────────────────────────────
 # CONVO #? : 17000
@@ -2044,12 +2034,7 @@ msgid ""
 "Candy wrappers and used syringes litter the floor, and the handrails are inexplicably sticky.\n"
 "\n"
 "It would appear that cleanliness isn't a high priority for the hotel staff."
-msgstr ""
-"Cet ascenseur semble solide mécaniquement. C'est à peu près la seule qualité qu'il ait.\n"
-"\n"
-"Des emballages de bonbons et des seringues usagées jonchent le sol, et les rampes sont inexplicablement collantes.\n"
-"\n"
-"Il semblerait que la propreté ne soit pas la priorité du personnel de l'hôtel."
+msgstr "Cet ascenseur semble solide mécaniquement. C'est à peu près la seule qualité qu'il ait.\n\nDes emballages de bonbons et des seringues usagées jonchent le sol, et les mains currents sont inexplicablement collantes.\n\nIl semblerait que la propreté ne soit pas la priorité du personnel de l'hôtel."
 
 #: /data/convos/522e60066636613818004c7b.convo:ConversationLink:responsetext
 msgid "{{GM}}Ground floor: Club.{{/GM}}"
@@ -2091,14 +2076,7 @@ msgid ""
 "1) Search Guest Register by Name\n"
 "2) Search Current Guest Register by Room Number\n"
 "3) Admin Services"
-msgstr ""
-">>HRServ : Enregistrement & Services de sécurité hôteliers v. 1.1\n"
-"\n"
-"Menu de navigation :\n"
-"\n"
-"1) Parcourir le registre des clients par nom\n"
-"2) Parcourir le registre des clients actuellement enregistrés par numéro de chambre\n"
-"3) Services administratifs"
+msgstr ">>HRServ : Enregistrement & Services de sécurité hôteliers v. 1.1\n\nMenu de navigation :\n\n1) Rechercher dans le registre des clients par nom\n2) Rechercher dans le registre des clients actuellement enregistrés par numéro de chambre\n3) Services administratifs"
 
 #: /data/convos/525c7c176636614821003cf6.convo:ConversationLink:responsetext
 msgid "{{GM}}Press the 1 key.{{/GM}}"
@@ -2167,10 +2145,7 @@ msgid ""
 "Guy in the Master Suite on 4 asked for his room code to be changed again. Paranoid son of a bitch. \n"
 "\n"
 "Anyway. Dude's been renting one of our biggest rooms for months, so I guess I shouldn't complain too much. New code is 1989."
-msgstr ""
-"Le gars dans la Master Suite à l'étage 4 m'a, de nouveau, demandé de changer son code de sécurité. Fils de pute paranoïaque.\n"
-"\n"
-"Enfin bref, le mec a loué une de nos plus grandes chambres pour plusieurs mois, donc je suppose que je ne peux pas trop me plaindre. Le nouveau code est 1989."
+msgstr "Le gars dans la Master Suite à l'étage 4 m'a, de nouveau, demandé de changer son code de sécurité. Fils de pute paranoïaque.\n\nEnfin bref, le mec a loué l'une de nos plus grandes chambres pour plusieurs mois, donc je suppose que je ne peux pas trop me plaindre. Le nouveau code est 1989."
 
 #: /data/convos/525c7c176636614821003cf6.convo:ConversationNode:text
 msgid "Currently staying on Floor 3, in Room 304."
@@ -2325,7 +2300,7 @@ msgid ""
 "Sara Neumann: Bliss habit, 1 pack/day. Resolve showing signs of weakening - keep the pressure up. Shows signs of becoming a preferred customer.\n"
 "\n"
 "Nadja Bauer: Recreational multi-drug user. Displays high tolerance for chems. Preferred customer."
-msgstr "Silke Schröder : Accro au Cram, 2 doses inhalées/jour. Cliente privilégiée.\n\nSara Neumann : Accro au Bliss, 1 paquet/jour. Sa volonté faiblit, il faut continuer la pression. Montre des signes de devenir une cliente privilégiée.\n\nNadja Bauer : Consommatrice récréative de plusieurs drogues. Affiche une haute tolérance pour les médocs. Cliente privilégiée."
+msgstr "Silke Schröder : Accro au Cram, 2 ampoules/jour. Cliente privilégiée.\n\nSara Neumann : Accro au Bliss, 1 paquet/jour. Sa volonté faiblit, il faut continuer la pression. Montre des signes de devenir une cliente privilégiée.\n\nNadja Bauer : Consommatrice récréative de plusieurs drogues. Affiche une haute tolérance pour les médocs. Cliente privilégiée."
 
 #: /data/convos/525c7c176636614821003cf6.convo:ConversationNode:text
 msgid ""
@@ -2334,7 +2309,7 @@ msgid ""
 "Neumann: Bliss habit, 1 pack/day. Note to sales team: Keep the pressure up. Shows signs of becoming a preferred customer.\n"
 "\n"
 "Bauer: Recreational multi-drug user. Preferred customer."
-msgstr "Schröder : Accro au Cram, 2 doses inhalées/jour. Cliente privilégiée.\n\nNeumann : Accro au Bliss, 1 paquet/jour. Note pour l'équipe commerciale : continuer la pression. Montre des signes de devenir une cliente privilégiée.\n\nBauer : Consommatrice récréative de plusieurs drogues. Cliente privilégiée."
+msgstr "Schröder : Accro au Cram, 2 ampoules/jour. Cliente privilégiée.\n\nNeumann : Accro au Bliss, 1 paquet/jour. Note pour l'équipe commerciale : continuer la pression. Montre des signes de devenir une cliente privilégiée.\n\nBauer : Consommatrice récréative de plusieurs drogues. Cliente privilégiée."
 
 #: /data/convos/525c7c176636614821003cf6.convo:ConversationNode:text
 msgid ""
@@ -2342,7 +2317,7 @@ msgid ""
 "\n"
 "1) ROOM 304: Current Tenants: Silke Schröder. Sara Neumann. Nadja Bauer.\n"
 "2) ROOM 405: Current Tenant: Green Winters."
-msgstr "Locataires actuels :\n\n1) Chambre 304 : Locataires : Silke Schröder, Sara Neumann, Nadja Bauer.\n2) Chambre 405 : Locataire : Green Winters."
+msgstr "Locataires actuels :\n\n1) Chambre 304 : Silke Schröder, Sara Neumann, Nadja Bauer.\n2) Chambre 405 : Green Winters."
 
 # ──────────────────────────────────────────────
 # CONVO #? : 19000
@@ -2352,10 +2327,7 @@ msgid ""
 "The floor at this end of the room is beginning to cave in. A trickle of light spills up through the cracks in the floorboards from another room below. \n"
 "\n"
 "With a little force, you could probably open a hole big enough to drop down to the second floor from here."
-msgstr ""
-"Le plancher dans le coin de la pièce commence à céder. Un filet de lumière filtre entre les lattes du plancher depuis la pièce en dessous.\n"
-"\n"
-"En forçant un peu, vous pourriez probablement ouvrir un trou assez grand pour descendre au deuxième étage à partir d'ici."
+msgstr "Le plancher dans le coin de la pièce commence à céder. Un filet de lumière filtre à travers les lattes du plancher en provenance de la pièce en dessous.\n\nEn forçant un peu, vous pourriez probablement ouvrir un trou assez grand pour descendre au deuxième étage à partir d'ici."
 
 #: /data/convos/5256e0a9663661681100138d.convo:ConversationLink:responsetext
 msgid "{{GM}}Smash the boards and jump down.{{/GM}}"
@@ -2389,7 +2361,7 @@ msgid ""
 "I get my cash, and you get your cram. \n"
 "\n"
 "No cash, no cram. Period."
-msgstr "Bon, d'accord, Silke. Je vais t'expliquer une fois de plus comment tout ça fonctionne.\n\nTu me files mon blé, et je te file ton cram.\n\nPas de blé, pas de cram. Basta."
+msgstr "Bon, d'accord, Silke. Je vais t'expliquer une fois de plus comment tout ça fonctionne.\n\nTu me files ton blé, et je te file ton cram.\n\nPas de blé, pas de cram. Basta."
 
 #: /data/convos/5260338a63613410230047f5.convo:ConversationNode:text
 msgid ""
@@ -2436,7 +2408,7 @@ msgid ""
 "{{GM}}She sets her jaw, a look of disgust on her pallid face.{{/GM}}\n"
 "\n"
 "That ain't gonna happen, chummer. Not now. Not ever."
-msgstr "{{GM}}Elle serre les dents, une expression de dégoût sur le visage.{{/GM}}\n\nCe n'est pas près d'arriver, chummer. Pas maintenant, ni jamais."
+msgstr "{{GM}}Elle serre les dents, une expression de dégoût sur son visage.{{/GM}}\n\nCe n'est pas près d'arriver, chummer. Pas maintenant, ni jamais."
 
 #: /data/convos/5260338a63613410230047f5.convo:ConversationNode:text
 msgid ""
@@ -2445,12 +2417,7 @@ msgid ""
 "I give you about a half an hour before the shakes set in. When that happens, you know where to find me.\n"
 "\n"
 "{{GM}}He turns to another customer with a smirk, leaving the desperate young woman crumpled against the bar.{{/GM}}"
-msgstr ""
-"{{GM}}Le barman hausse les épaules.{{/GM}}\n"
-"\n"
-"Je te donne une demi-heure avant de commencer à trembler. Quand ça arrivera, tu sauras où me trouver.\n"
-"\n"
-"{{GM}}Il se retourne vers un autre client avec un sourire, laissant la jeune femme désespérée effondrée contre le bar.{{/GM}}"
+msgstr "{{GM}}Le barman hausse les épaules.{{/GM}}\n\nJe te donne une demi-heure avant que tu commences à trembler. Quand ça arrivera, tu sauras où me trouver.\n\n{{GM}}Il se retourne vers un autre client avec un sourire, laissant la jeune femme désespérée effondrée contre le bar.{{/GM}}"
 
 #: /data/convos/5260338a63613410230047f5.convo:ConversationNode:text
 msgid ""
@@ -2506,7 +2473,7 @@ msgid ""
 "Nothing. Just that someone with that handle checked in about a week ago. Still here, I think.\n"
 "\n"
 "Now, do you want somethin' from the bar? Or are you just here to waste my time?"
-msgstr "Rien de particulier. Juste que quelqu'un avec ce pseudo s'est enregistré il y a environ une semaine. Il est encore là, je crois.\n\nBon, je te sers un truc ou tu continues à me faire perdre mon temps ?"
+msgstr "Rien de particulier. Juste que quelqu'un avec ce pseudo s'est enregistré il y a environ une semaine. Il est encore là, je crois.\n\nBon, tu veux que je te serve un truc ou tu continues à me faire perdre mon temps ?"
 
 #: /data/convos/5260338a63613410230047f5.convo:ConversationNode:text
 msgid ""
@@ -2533,7 +2500,7 @@ msgstr "Système de troc, hein ?"
 
 #: /data/convos/5260338a63613410230047f5.convo:ConversationLink:responsetext
 msgid "Your bosses might like to know that you're jamming their customers in exchange for their merch. What do you think?"
-msgstr "Tes patrons aimeraient sûrement savoir que tu leur balances leurs clients en échange de *leurs matos*. Qu'est-ce que tu en penses ?"
+msgstr "Tes patrons aimeraient sûrement savoir que tu balances de la drogue à leurs clients en échange de *leurs matos*. Qu'est-ce que tu en penses ?"
 
 #: /data/convos/5260338a63613410230047f5.convo:ConversationNode:text
 msgid ""
@@ -2596,11 +2563,11 @@ msgstr ""
 
 #: /data/convos/525724956636613008004dd8.convo:ConversationLink:responsetext
 msgid "{{CC}}Strength: 3{{/CC}}{{GM}}Shoulder check the wall.{{/GM}}"
-msgstr "{{CC}}Force : 3{{/CC}}{{GM}}Donner un coup d'épaule contre le mur.{{/GM}}"
+msgstr "{{CC}}Force : 3{{/CC}}{{GM}}Donner un coup d'épaule au mur.{{/GM}}"
 
 #: /data/convos/525724956636613008004dd8.convo:ConversationLink:responsetext
 msgid "{{GM}}Get your muscle to slam on the wall.{{/GM}}"
-msgstr "{{GM}}Utilisez votre force pour foncer dans le mur.{{/GM}}"
+msgstr "{{GM}}Utilisez votre force pour donner un coup d'épaule au mur.{{/GM}}"
 
 #: /data/convos/525724956636613008004dd8.convo:ConversationNode:text
 msgid "You slam into the wall, and it gives way with a crunch."
@@ -2608,7 +2575,7 @@ msgstr "Vous foncez dans le mur, et il cède avec un craquement."
 
 #: /data/convos/525724956636613008004dd8.convo:ConversationNode:text
 msgid "Eiger shoulder-checks the wall, and the weak wood slats give way with a crunch."
-msgstr "Eiger cogne le mur de l'épaule, et les lattes de bois vermoulues cèdent avec un craquement."
+msgstr "Eiger donne un coup d'épaule au mur, et les lattes de bois vermoulues cèdent avec un craquement."
 
 #: /data/convos/525724956636613008004dd8.convo:ConversationNode:text
 msgid "Glory slams her cyberarm against the wall, and the weak wood slats give way with a crunch."
@@ -2616,7 +2583,7 @@ msgstr "Glory plaque son cyberbras contre le mur, et les lattes de bois vermoulu
 
 #: /data/convos/525724956636613008004dd8.convo:ConversationNode:text
 msgid "Your runner shoulder-checks the wall, and the weak wood slats give way with a crunch."
-msgstr "Votre runner cogne le mur de l'épaule, et les lattes de bois vermoulues cèdent avec un craquement."
+msgstr "Votre runner donne un coup d'épaule au mur, et les lattes de bois vermoulues cèdent avec un craquement."
 
 # ──────────────────────────────────────────────
 # CONVO #? : 23000
@@ -2674,7 +2641,7 @@ msgid ""
 "This is a standard hotel door, locked with a simple hydraulic locking mechanism. \n"
 "\n"
 "A numbered entry keypad glows softly on the door frame."
-msgstr "C'est une porte standard d'hôtel, verrouillée avec un simple mécanisme de verrouillage hydraulique.\n\nUn clavier numérique luit doucement sur le montant de la porte."
+msgstr "C'est une porte d'hôtel standard, verrouillée avec un simple mécanisme de verrouillage hydraulique.\n\nUn clavier numérique luit doucement sur le cadre de la porte."
 
 #: /data/convos/525864726636614001005a34.convo:ConversationLink:responsetext
 msgid "5870"
@@ -2685,7 +2652,7 @@ msgstr "5870"
 # ──────────────────────────────────────────────
 #: /data/convos/5258307a663661b41f002272.convo:ConversationNode:text
 msgid "Searching through the clutter on the desk, you find a small, synthleather-bound journal."
-msgstr "En fouillant dans le désordre du bureau, vous trouvez un petit journal relié en similicuir."
+msgstr "En fouillant dans le désordre sur le bureau, vous trouvez un petit journal relié en similicuir."
 
 #: /data/convos/5258307a663661b41f002272.convo:ConversationNode:text
 msgid ""
@@ -2759,7 +2726,7 @@ msgid ""
 "{{GM}}She straightens, glancing back over at the body before returning her attention to you.{{/GM}}\n"
 "\n"
 "This what happened to Monika?"
-msgstr "{{GM}}Eiger s'agenouille près du corps, se penchant pour voir son visage.{{/GM}}\n\nÇa colle à la description qu'Altuğ nous a donné. C'est Green Winters.\n\n{{GM}}Elle se redresse, jetant un coup d'œil au corps avant de se tourner vers vous.{{/GM}}\n\nC'est ce qui est arrivé à Monika ?"
+msgstr "{{GM}}Eiger s'agenouille près du corps, se penchant pour voir son visage.{{/GM}}\n\nÇa colle à la description qu'Altuğ nous a donnée. C'est Green Winters.\n\n{{GM}}Elle se redresse, jetant un coup d'œil au corps avant de se tourner vers vous.{{/GM}}\n\nC'est ce qui est arrivé à Monika ?"
 
 #: /data/convos/5258897d6636614001005b04.convo:ConversationNode:text
 msgid "I suspect that it would have. We jacked her out in time to prevent it."
@@ -2784,14 +2751,14 @@ msgid ""
 "{{GM}}Eiger takes another glance at the smoldering corpse, and you can see the doubt growing in her eyes.{{/GM}}\n"
 "\n"
 "I dunno."
-msgstr "Peut-être.\n\n{{GM}}Eiger jette un nouveau regard au cadavre fumant, ses yeux s'emplissent de doute.{{/GM}}\n\nJe ne sais pas."
+msgstr "Peut-être.\n\n{{GM}}Eiger jette un nouveau regard sur le cadavre fumant, ses yeux s'emplissent de doute.{{/GM}}\n\nJe ne sais pas."
 
 #: /data/convos/5258897d6636614001005b04.convo:ConversationNode:text
 msgid ""
 "Kneeling to inspect the body, you find smears of blood on the carpet under Winters' right arm. Moving the arm aside, you find a number written across the floor: 91612.\n"
 "\n"
 "You use your PDA to take a holopic of the number and the body, then step away."
-msgstr "En vous agenouillant pour examiner le corps, vous trouvez une trace de sang sur le tapis sous le bras droit de Winters. Vous déplacez son bras, et vous découvrez un numéro gribouillé à même le sol : 91612.\n\nVous utilisez votre PDA pour prendre un holopic du numéro et du corps, puis vous reculez."
+msgstr "En vous agenouillant pour examiner le corps, vous trouvez des traces de sang sur le tapis sous le bras droit de Winters. Vous déplacez son bras, et vous découvrez un numéro gribouillé à même le sol : 91612.\n\nVous utilisez votre PDA pour prendre un holopic du numéro et du corps, puis vous reculez."
 
 #: /data/convos/5258897d6636614001005b04.convo:ConversationNode:text
 msgid ""
@@ -2800,14 +2767,14 @@ msgid ""
 "{{GM}}Eiger takes another glance at the broken corpse, and you can see the uncertainty growing in her eyes.{{/GM}}\n"
 "\n"
 "I've seen biofeedback deaths before. Never seen anything like this."
-msgstr "Ouais. Je comprends.\n\n{{GM}}Eiger jette un nouveau regard sur le cadavre, et vous pouvez voir l'incertitude grandir dans ses yeux.{{/GM}}\n\nJ'ai déjà vu des morts par biofeedback avant. Mais je n'ai jamais vu quelque chose comme ça."
+msgstr "Ouais. Je comprends.\n\n{{GM}}Eiger jette un nouveau regard sur le cadavre, et vous pouvez voir l'incertitude grandir dans ses yeux.{{/GM}}\n\nJ'ai déjà vu des morts par biofeedback. Mais je n'ai jamais vu quelque chose comme ça."
 
 #: /data/convos/5258897d6636614001005b04.convo:ConversationNode:text
 msgid ""
 "Well, the body matches the description Burakgazi gave us... that's Green Winters.\n"
 "\n"
 "Make sure to get a holopic of the scene to show Eiger when we get back to the Kreuzbasar, yeah? She should see this."
-msgstr "Bien, le corps correspond à la description que Burakgazi nous a donné... c'est Green Winters.\n\nAssurons-nous de prendre un holopic de tout ça pour le montrer à Eiger quand nous rentrerons au Kreuzbasar, d'accord ? Elle devrait voir ça."
+msgstr "Bien, le corps correspond à la description que Burakgazi nous a donnée... c'est Green Winters.\n\nAssurons-nous de prendre un holopic de tout ça pour le montrer à Eiger quand nous rentrerons au Kreuzbasar, d'accord ? Elle devrait voir ça."
 
 #: /data/convos/5258897d6636614001005b04.convo:ConversationLink:responsetext
 msgid "Absolutely. I want to rub her nose in this."
@@ -2835,14 +2802,14 @@ msgid ""
 "Matches the description Altuğ gave us. It's Green Winters.\n"
 "\n"
 "I don't see any signs of a struggle. If somebody did this to him while he was jacked in, they were quiet about it."
-msgstr "{{GM}}Eiger s'agenouille près du corps, se penchant pour voir son visage.{{/GM}}\n\nÇa colle à la description qu'Altuğ nous a donné. C'est Green Winters.\n\nJe ne vois aucun signe de lutte. Si quelqu'un lui a fait ça pendant qu'il était branché à la Matrice, il a été très discret."
+msgstr "{{GM}}Eiger s'agenouille près du corps, se penchant pour voir son visage.{{/GM}}\n\nÇa colle à la description qu'Altuğ nous a donnée. C'est Green Winters.\n\nJe ne vois aucun signe de lutte. Si quelqu'un lui a fait ça pendant qu'il était branché à la Matrice, il a été très discret."
 
 #: /data/convos/5258897d6636614001005b04.convo:ConversationNode:text
 msgid ""
 "Nobody \"did this to him,\" Eiger. Not anyone out here in meatspace, that is.\n"
 "\n"
 "I think... I think that this is what would've happened to Monika if we hadn't jacked her out in time."
-msgstr "Personne « ne lui a fait ça », Eiger. Personne dans le monde réel, en tous cas.\n\nJe pense... Je pense que c'est ce qui serait arrivé à Monika si nous ne l'avions pas débranchée à temps."
+msgstr "Personne « ne lui a fait ça », Eiger. Personne dans le monde réel, en tout cas.\n\nJe pense... Je pense que c'est ce qui serait arrivé à Monika si nous ne l'avions pas débranchée à temps."
 
 #: /data/convos/5258897d6636614001005b04.convo:ConversationNode:text
 msgid ""
@@ -2879,7 +2846,7 @@ msgid ""
 "{{GM}}As Eiger stares into Glory's cold, dead eyes, something in her face changes. All at once, you can see something that you've never seen in Eiger before: uncertainty.{{/GM}}\n"
 "\n"
 "...Is it?"
-msgstr "Je ne pense même pas que c'est possible.\n\n{{GM}}Alors qu'Eiger regarde dans les yeux froids et morts de Glory, quelque chose change sur son visage. Tout à coup, vous pouvez voir quelque chose que vous n'avez jamais encore vu en Eiger avant : l'incertitude.{{/GM}}\n\n...C'est possible ?"
+msgstr "Je ne pense même pas que c'est possible.\n\n{{GM}}Alors qu'Eiger regarde dans les yeux froids et morts de Glory, quelque chose change sur son visage. Tout à coup, vous pouvez voir quelque chose que vous n'avez jamais vu chez Eiger : l'incertitude.{{/GM}}\n\n...C'est possible ?"
 
 #: /data/convos/5258897d6636614001005b04.convo:ConversationNode:text
 msgid ""
@@ -3042,10 +3009,7 @@ msgid ""
 "The one and only.\n"
 "\n"
 "Glad to be talking to a fan."
-msgstr ""
-"L'unique et l'original.\n"
-"\n"
-"Ravi de parler à un fan."
+msgstr "Le seul et l'unique.\n\nRavi de parler à un fan."
 
 #: /data/convos/5256e175636134002a002945.convo:ConversationNode:text
 msgid "'Course it does. In Berlin's decker community, I'm a household name."
@@ -3068,7 +3032,7 @@ msgstr "Pourquoi es-tu dans cet hôtel, et comment as-tu accès au système de s
 
 #: /data/convos/5256e175636134002a002945.convo:ConversationLink:responsetext
 msgid "{{CC}}Etiquette: Gang{{/CC}} There's something about this that you're not telling us."
-msgstr "{{CC}}Étiquette : Gang{{/CC}} Il y a quelque chose que tu ne nous dis pas, là-dessus."
+msgstr "{{CC}}Étiquette : Gang{{/CC}} Il y a quelque chose que tu ne nous dis pas à ce sujet."
 
 #: /data/convos/5256e175636134002a002945.convo:ConversationLink:responsetext
 msgid "Let's get back to business. What's in the vault?"
@@ -3157,7 +3121,7 @@ msgid ""
 "Look, what does it matter to you if I WAS a member of Schwarze Herzen? I'm sure that you have some shady friends, too, but I'm not gonna ask about 'em 'cause it's none of my business. \n"
 "\n"
 "Let's just clean out the safe and get out of here, okay?"
-msgstr "Écoute, en quoi ça t'importe que j'AIE été membre des Schwarze Herzen ? Tu as sûrement, toi aussi, des fréquentations louches, mais je ne vais pas m'en mêler. \n\nVidons juste le coffre et sortons d'ici, d'accord ?"
+msgstr "Écoute, en quoi ça t'importe que j'AIE été membre des Schwarze Herzen ? Tu as sûrement, toi aussi, des fréquentations louches, mais je ne vais pas en parler, parce que ce n'est pas mon affaire. \n\nVidons juste le coffre et sortons d'ici, d'accord ?"
 
 #: /data/convos/5256e175636134002a002945.convo:ConversationNode:text
 msgid "Gear. Money. You know, lots of good stuff."
@@ -3213,7 +3177,7 @@ msgstr "Eh bien... non. C'est-à-dire que je n'ai jamais réellement *vu* ce qu'
 
 #: /data/convos/5256e175636134002a002945.convo:ConversationNode:text
 msgid "As are we all. So, shall we go grab it?"
-msgstr "Comme nous tous. Alors, allons le chercher ?"
+msgstr "Nous aussi. Alors, allons le chercher ?"
 
 #: /data/convos/5256e175636134002a002945.convo:ConversationNode:text
 msgid ""
@@ -3289,7 +3253,7 @@ msgstr ">>Système de contrôle informatique FILCO Dyna-Safe v 2.5"
 
 #: /data/convos/525d7598663661ac04001e51.convo:ConversationLink:responsetext
 msgid "{{GM}}Access Safe{{/GM}}"
-msgstr "{{GM}}Ouvrir le coffre-fort{{/GM}}"
+msgstr "{{GM}}Accéder au coffre-fort{{/GM}}"
 
 #: /data/convos/525d7598663661ac04001e51.convo:ConversationNode:text
 msgid "PLEASE INPUT PASSWORD:"
@@ -3301,7 +3265,7 @@ msgstr "naperville"
 
 #: /data/convos/525d7598663661ac04001e51.convo:ConversationLink:responsetext
 msgid "{{CC}}Decking: 2{{/CC}}{{GM}}Bypass the security protocol.{{/GM}}"
-msgstr "{{CC}}Piratage : 2{{/CC}} {{GM}}Hacker le protocole de sécurité.{{/GM}}"
+msgstr "{{CC}}Piratage : 2{{/CC}} {{GM}}Contourner le protocole de sécurité.{{/GM}}"
 
 #: /data/convos/525d7598663661ac04001e51.convo:ConversationNode:text
 msgid "Safe Unlocked!"
@@ -102399,7 +102363,7 @@ msgstr "Malfrat"
 
 #: /data/scenes/a1_hotel_s1.srt:CharacterInstance:char_name
 msgid "Goon Enforcer"
-msgstr "Exécutant des malfrats"
+msgstr "Exécuteur des malfrats"
 
 #: /data/scenes/a1_hotel_s1.srt:CharacterInstance:char_name
 msgid "Frightened Man"
@@ -102491,11 +102455,11 @@ msgstr "Trouver un moyen d'accéder à la zone de l'hôtel"
 
 #: /data/scenes/a1_hotel_s1.srt:SceneGoal:name
 msgid "Answer the Vidphone"
-msgstr "Répondez au Vidphone"
+msgstr "Répondre au vidéophone"
 
 #: /data/scenes/a1_hotel_s1.srt:SceneGoal:name
 msgid "Meet the Man on the Top Floor"
-msgstr "Rencontrez l'Homme au dernier étage"
+msgstr "Rencontrer l'homme au dernier étage"
 
 #: /data/scenes/a1_hotel_s1.srt:SceneGoal:name
 msgid "Retrieve Silke's Belongings"
@@ -106151,11 +106115,11 @@ msgstr "Drone cassé"
 
 #: /data/items/a1_hotel_s1-cyberwareschematics.item:UIRep:description
 msgid "The schematic for a piece of cybernetic bodyware. This device produces a steady supply of the street drug known as Hyper, and stores it in an internal reservoir until accessed by the user."
-msgstr "Un schéma pour un morceau de bodyware cybernétique. Ce dispositif produit un approvisionnement régulier en une drogue connue sous le nom d'Hyper, et la stocke dans un réservoir interne jusqu'à son utilisation par l'utilisateur."
+msgstr "Un schéma d'un composant de bodyware cybernétique. Ce dispositif produit un approvisionnement régulier en une drogue connue sous le nom d'Hyper, et la stocke dans un réservoir interne jusqu'à son utilisation par l'utilisateur."
 
 #: /data/items/a1_hotel_s1-cyberwareschematics.item:UIRep:name
 msgid "Schematic: Auto-Injector (Hyper)"
-msgstr "Schéma : Auto-Injection (Hyper)"
+msgstr "Schéma : Auto-Injecteur (Hyper)"
 
 #: /data/items/a1_hotel_s1-fixeddrone.item:UIRep:description
 msgid "Given back to you by Maliit. Cannot be used by anyone but its programmed \"owner.\""
@@ -106171,11 +106135,11 @@ msgstr "Si vous portez ça à quelqu'un capable de cuisiner des drogues, vous ob
 
 #: /data/items/a1_hotel_s1-jazzformula.item:UIRep:name
 msgid "Drug Formula (Jazz)"
-msgstr "Formule médicamenteuse (Jazz)"
+msgstr "Formule de drogue (Jazz)"
 
 #: /data/items/a1_hotel_s1-junkie_bear.item:UIRep:description
 msgid "A small stuffed bear. Its fur is faded and its stitching is frayed."
-msgstr "Un petit ours en peluche. Sa fourrure est délavée et ses coutures effilochées."
+msgstr "Un petit ours en peluche. Son pelage est délavé et ses coutures effilochées."
 
 #: /data/items/a1_hotel_s1-junkie_bear.item:UIRep:name
 msgid "Silke's Teddy Bear"
@@ -106203,15 +106167,15 @@ msgstr "Permet d'accéder à l'ascenseur du club Das Kesselhaus."
 
 #: /data/items/a1_hotel_s1-keycard_elevator.item:UIRep:name
 msgid "Hotel Elevator Key"
-msgstr "Clé d'ascenseur de l'hôtel"
+msgstr "Clé de l'ascenseur de l'hôtel"
 
 #: /data/items/a1_hotel_s1-keycard_maintenance.item:UIRep:description
 msgid "Allows access to maintenance closets on hotel floors."
-msgstr "Permet d'accéder aux gaines techniques des étages de l'hôtel."
+msgstr "Permet d'accéder aux locaux de maintenance des étages de l'hôtel."
 
 #: /data/items/a1_hotel_s1-keycard_maintenance.item:UIRep:name
 msgid "Maintenance Key Fob"
-msgstr "Porte-clés de maintenance"
+msgstr "Badge de maintenance"
 
 #: /data/items/a1_hotel_s1-keycode_floor3bathroom.item:UIRep:description
 msgid "2478"
@@ -106223,7 +106187,7 @@ msgstr "Code des toilettes de l'étage 3"
 
 #: /data/items/a1_hotel_s1-keycode_gwsafe.item:UIRep:name
 msgid "Mysterious Numbers"
-msgstr "Code mystérieux"
+msgstr "Numéros mystérieux"
 
 #: /data/items/a1_hotel_s1-keycode_room401.item:UIRep:name
 msgid "Room 401 Code"
@@ -108566,17 +108530,15 @@ msgstr "La note indique : « Ne pas ouvrir. »"
 msgid ""
 "There's a note on the door.\n"
 "\"His food is in the crisper drawer. See you next week! -Steven\""
-msgstr ""
-"Il y a une note sur la porte.\n"
-"« Sa nourriture est dans le bac à légumes. À la semaine prochaine ! - Steven »"
+msgstr "Il y a une note sur la porte.\n« Sa nourriture est dans le tiroir à légumes. À la semaine prochaine ! - Steven »"
 
 #: /data/maps/a1_hotel_s1.srm:InteractionBehaviorRoot:InteractionBehaviorInspect:inspecttext
 msgid "An expensive bottle of scotch. From the color, you'd guess that the contents are at least 50% water."
-msgstr "Une bouteille de scotch hors de prix. Vu la couleur, vous parieriez que le contenu est à moitié de l'eau."
+msgstr "Une bouteille de scotch hors de prix. Vu la couleur, vous parieriez que le contenu est à moitié eau."
 
 #: /data/maps/a1_hotel_s1.srm:InteractionBehaviorRoot:InteractionBehaviorInspect:inspecttext
 msgid "A cheap sign done in block lettering across the door reads: \"Hotel closed by authority of new mgmt.\""
-msgstr "Un panneau bon marché en capitales d'imprimerie sur la porte annonce : « Hôtel fermé sur décision de la nouvelle direction. »"
+msgstr "Un panneau bon marché en lettres majuscules sur la porte annonce : « Hôtel fermé sur décision de la nouvelle direction. »"
 
 #: /data/maps/a3_rabbithole_s1.srm:InteractionBehaviorRoot:InteractionBehaviorInspect:inspecttext
 msgid "The door has been boarded shut."
